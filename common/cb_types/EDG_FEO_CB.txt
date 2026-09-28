@@ -1,0 +1,32 @@
+EDG_cb_gothic_invasion = {
+	valid_for_subject = no
+
+	prerequisites_self = {
+		has_country_flag = EDG_cb_gothic_invasion_flag
+	}
+	
+	prerequisites = {
+		or = {
+			and = {
+				is_neighbor_of = FROM
+				FROM = {
+					capital_scope = {
+						continent = europe
+					}
+				}
+			}
+			
+			FROM = {
+				any_owned_province = {
+					or = {
+						is_core = ROOT
+						is_claim = ROOT
+						is_permanent_claim = ROOT
+					}
+				}
+			}
+		}
+	}
+
+	war_goal = take_capital_imperial
+}

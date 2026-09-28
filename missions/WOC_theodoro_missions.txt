@@ -3,11 +3,292 @@
 	generic = no
 	ai = yes
 	has_country_shield = yes
-	potential = { tag = FEO } 
+	potential = { 
+		or = {
+			was_tag = FEO
+			tag = FEO 
+		}
+		NOT = { tag = GLH }
+		has_country_flag = EDG_FEO_D1_4_flag_1 
+	} 
 
-	00EDG_FEO_A1_1 = {#拉丁商人
-		icon = mission_high_income
+	00EDG_FEO_A1_1 = {#登陆色雷斯
+		icon = mission_pf_map_table
+		position = 3
+		required_missions = { 00EDG_FEO_B1_2 } 
+		provinces_to_highlight = { 
+			area = thrace_area
+			not = { country_or_non_sovereign_subject_holds = root }
+		 } 
+
+		trigger = { 
+			or = {
+				thrace_area = { 
+					country_or_non_sovereign_subject_holds = root 
+					type = all 
+				}
+				and = {
+					overlord_of = BYZ 
+					exists = BYZ
+				}
+			}
+			
+		 } 
+
+		effect = { 
+			add_country_modifier = {
+				name = EDG_FEO_A1_1_modifier_1
+				duration = 9125
+			}
+			#custom_tooltip = EDG_FEO_A1_1_tooltip
+			BYZ = {
+				complete_mission = EDG_BYZ_mission_3_20
+			}
+			custom_tooltip = " "
+			give = { region = anatolia_region }
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_FEO_A1_1_tt
+				first_limit = " 
+					overlord_of = BYZ 
+					exists = BYZ
+				"
+				first_effect = " 
+					hudavendigar_area = {
+						add_core = root
+					}
+
+				"
+			}
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_FEO_A1_1_tt_1
+				first_limit = " 
+					overlord_of = BYZ 
+					exists = BYZ
+					BYZ = {
+						owns = 151
+						num_of_cities = 2
+					}
+				"
+				first_effect = " 
+					151 = {
+						cede_province = root
+						add_core = root
+					}
+				"
+			}
+		 } 
+	}
+}
+00EDG_FEO_A1_b = {#共用任务
+	slot = 1
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		tag = FEO
+		NOT = { tag = GLH }
+		or = {
+			has_country_flag = EDG_FEO_D1_4_flag_1_a
+			has_country_flag = EDG_FEO_D1_4_flag_2_a
+		}
+	} 
+
+	00EDG_FEO_A1_b_2 = {#狄奥多里克之冠
+		icon = kingdom_of_lombardy
+		position = 6
+		required_missions = {
+			00EDG_FEO_B1_b_5
+		}
+		provinces_to_highlight = { 
+			region = italy_region
+			not = { country_or_non_sovereign_subject_holds = ROOT }
+		 } 
+
+		trigger = { 
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 30
+				region = italy_region
+			}
+		 } 
+
+		effect = { 
+			custom_tooltip = EDG_FEO_A1_b_2_tt
+			set_country_flag = EDG_FEO_annexationaction_stability_flag
+			custom_tooltip = " "
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_FEO_C1_6_tooltip_1
+				first_limit = "
+				 owns_core_province = 118
+				 "
+				first_effect = "
+				    add_country_modifier = {
+					    name = EDG_FEO_C1_6_modifier
+						duration = -1
+					}
+				"
+				second_custom_tooltip = EDG_FEO_C1_6_tooltip_2
+				second_limit = "
+				 not = {owns_core_province = 118 }
+				  "
+				second_effect =  "
+				add_country_modifier = {
+					name = EDG_FEO_C1_6_modifier
+					duration = 18250
+				}
+				"
+			}
+		 } 
+	}
+}
+00EDG_FEO_B1 = {
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		or = {
+			was_tag = FEO
+			tag = FEO 
+		}
+		NOT = { tag = GLH }
+	 } 
+
+	00EDG_FEO_B1_1 = {#杜卡斯的命运
+		icon = mission_goths_and_romans
 		position = 1
+		provinces_to_highlight = { 
+			or = {
+				province_id = 287
+				province_id = 286
+				province_id = 2413
+				province_id = 2414
+			}
+			not = { country_or_non_sovereign_subject_holds = root }
+		 } 
+
+		trigger = {  
+			OR = {
+				and = {
+					alliance_with = AZO 
+					historical_friend_with = AZO
+				}
+				and = {
+					not = {exists = AZO }
+					287= { country_or_non_sovereign_subject_holds = root }
+					286= { country_or_non_sovereign_subject_holds = root }
+					2413= { country_or_non_sovereign_subject_holds = root }
+					2414= { country_or_non_sovereign_subject_holds = root }
+				}
+				and = {
+					exists = AZO
+					war_score_against = {
+						who = AZO 
+						value = 95
+					}
+					war_with = AZO 
+				}
+			}
+		} 
+
+		effect = {  
+			FEO = {
+				capital_scope = {
+					add_trade_modifier = {
+						who = ROOT
+						duration = -1
+						power = 100
+						key = AZOV_AGREEMENT
+					}
+				}
+			}
+			give_claims = {
+				region = balkan_region
+			}
+			give_claims = {
+				region = carpathia_region
+			}
+			custom_tooltip = " "
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_FEO_C1_2_tooltip_2
+				first_limit = " 
+					and = {
+						exists = AZO
+						war_score_against = {
+							who = AZO 
+							value = 95
+						}
+						war_with = AZO 
+					}
+				"
+				first_effect = " 
+					hidden_effect = {
+						country_event = { id = EDG_FEO_missions_event.2 } 
+					}
+					tooltip = {
+						country_event = {
+							id = EDG_FEO_missions_event.2
+						}
+					}
+
+				"
+				second_custom_tooltip = EDG_FEO_C1_2_tooltip_1
+				second_limit = "
+					and = {
+						not = {exists = AZO }
+						287= { country_or_non_sovereign_subject_holds = root }
+						286= { country_or_non_sovereign_subject_holds = root }
+						2413= { country_or_non_sovereign_subject_holds = root }
+						2414= { country_or_non_sovereign_subject_holds = root }
+					}
+				"
+				second_effect = "
+					287 = {
+						add_core = root
+					}
+					286 = {
+						add_core = root
+					}
+					2413 = {
+						add_core = root
+					}
+					2414 = {
+						add_core = root
+					}
+				"
+			}
+			custom_tooltip = " "
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_FEO_B1_1_tt_1
+				first_limit = "
+					has_country_flag = EDG_FEO_event_oa_flag
+					alliance_with = AZO
+				"
+				first_effect = "
+					add_navy_tradition = 10
+					add_favors = {
+						who = AZO
+						amount = 20
+					}
+					add_trust = {
+						who = AZO
+						value = 35
+						mutual = yes
+					}
+					thrace_area = {
+						add_core = root
+					}
+				"
+			}
+		} 
+	}
+
+	00EDG_FEO_B1_2 = {#黑海霸业
+		icon = mission_establish_high_seas_navy
+		position = 2
+		required_missions = {
+			00EDG_FEO_B1_1
+			00EDG_FEO_C1_1
+		}
 		provinces_to_highlight = {  } 
 
 		trigger = { 
@@ -26,31 +307,14 @@
 			}
 		 } 
 
-		effect = { 
+		effect = {  
 			add_navy_tradition = 20
 			add_treasury = -50
 			add_country_modifier = {
 				name = EDG_FEO_A1_1_modifier
 				duration = 7300
 			}
-			remove_estate_privilege = estate_burghers_italian_coastal_influence
-		 } 
-	}
-
-	00EDG_FEO_A1_2 = {#黑海舰队
-		icon = mission_coromandel_expansion
-		position = 3
-		required_missions = { 00EDG_FEO_A1_1 } 
-		provinces_to_highlight = {  } 
-
-		trigger = { 
-			OR = {
-				navy_size = 15
-				navy_size_percentage = 1
-			}
-		 } 
-
-		effect = { 
+			give_claims = { region = anatolia_region }
 			2410 = {
 				if = {
 					limit = {
@@ -62,391 +326,68 @@
 					center_of_trade = 1
 				}
 			}
-			add_country_modifier = {
-				name = feo_black_seas_fleet
-				duration = 7300
-		    }
-		 } 
+			remove_estate_privilege = estate_burghers_italian_coastal_influence
+		} 
 	}
 
-	00EDG_FEO_A1_3 = {#爱琴海霸权
-		icon = mission_growth_of_surat
-		position = 5
-		required_missions = { 00EDG_FEO_A1_2 } 
-		provinces_to_highlight = { 
-			if = {
-				limit = {
-					OR = {
-						province_id = 4705
-						province_id = 148
-						province_id = 147
-						province_id = 146
-						province_id = 4701
-						province_id = 145
-						province_id = 164
-					}
-				}
-				NOT = { development = 15 }
-				NOT = { has_coast_defense_building_trigger = yes }
-				NOT = { country_or_non_sovereign_subject_holds = ROOT }
-			}
-			else = {
-				OR = {
-					province_id = 4700
-					province_id = 2348
-					province_id = 3003
-					province_id = 320
-					province_id = 163
-				}
-				NOT = { country_or_non_sovereign_subject_holds = ROOT }
-			}
-		 } 
-
-		trigger = { 
-			OR = {
-				num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
-					custom_trigger_tooltip = {
-						tooltip = FEO_IS_AEGEAN_PROVINCE
-						OR = {
-							province_id = 4705
-							province_id = 148
-							province_id = 147
-							province_id = 146
-							province_id = 3003
-							province_id = 4701
-							province_id = 145
-						}
-					}
-					development = 15
-					has_coast_defense_building_trigger = yes
-					value = 5
-				}
-				AND = {
-					4700 = {
-						country_or_non_sovereign_subject_holds = ROOT
-					}
-					2348 = {
-						country_or_non_sovereign_subject_holds = ROOT
-					}
-					164 = {
-						country_or_non_sovereign_subject_holds = ROOT
-					}
-					3003 = {
-						country_or_non_sovereign_subject_holds = ROOT
-					}
-					320 = {
-						country_or_non_sovereign_subject_holds = ROOT
-					}
-					163 = {
-						country_or_non_sovereign_subject_holds = ROOT
-					}
-				}
-			}
-		 } 
-
-		effect = { 
-			1319 = {
-				change_province_name = "Gothic Sea"
-			}
-
-			complex_dynamic_effect = {
-				first_custom_tooltip = FEO_IF_COMPLETED_THROUGH_AEGEAN_ISLANDS
-				first_limit = "
-						4700 = {
-							country_or_non_sovereign_subject_holds = ROOT
-						}
-						2348 = {
-							country_or_non_sovereign_subject_holds = ROOT
-						}
-						164 = {
-							country_or_non_sovereign_subject_holds = ROOT
-						}
-						3003 = {
-							country_or_non_sovereign_subject_holds = ROOT
-						}
-						320 = {
-							country_or_non_sovereign_subject_holds = ROOT
-						}
-						163 = {
-							country_or_non_sovereign_subject_holds = ROOT
-						}
-					"
-				first_effect = "
-						custom_tooltip = FEO_EVERY_AEGEAN_ISLAND_GAINS_AEGEAN_TRADING_OUTPOST
-						hidden_effect = {
-							feo_aegean_supremacy_aegean_islands_reward = yes
-						}
-					"
-				second_custom_tooltip = FEO_IF_COMPLETED_THROUGH_COASTAL_DEFENCES
-				second_limit = "
-						num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
-							custom_trigger_tooltip = {
-								tooltip = FEO_IS_AEGEAN_PROVINCE
-								OR = { province_id = 4705 province_id = 148 province_id = 147 province_id = 146 province_id = 3003 province_id = 4701 province_id = 145 province_id = 164 }
-							}
-							development = 15
-							has_coast_defense_building_trigger = yes
-							value = 5
-						}
-					"
-				second_effect = "
-						custom_tooltip = FEO_AEGEAN_PROVINCES_CANNOT_BE_RAIDED
-						hidden_effect = {
-							feo_aegean_supremacy_coastal_fortifications_reward = yes
-						}
-					"
-			}
-			
-			add_dip_power = 100
-			capital_scope = {
-					add_base_production = 3
-			}
-			
-		 } 
-	}
-
-	00EDG_FEO_A1_4 = {#干预卡帕提亚
-		icon = mission_destroy_the_hungarians
-		position = 7
-		required_missions = { 00EDG_FEO_B1_3 } 
-		provinces_to_highlight = { 
-			region = carpathia_region 
-		 } 
-
-		trigger = { 
-			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
-				region = carpathia_region 
-				value = 20
-			}
-			
-		 } 
-
-		effect = { 
-			add_prestige = 20
-			add_country_modifier = {
-				name = EDG_FEO_A1_4_modifier
-				duration = 9125
-			}
-			south_german_region = {
-				add_permanent_claim = root
-			}
-		 } 
-	}
-
-	00EDG_FEO_A1_5 = {#入侵帝国
-		icon = bohemian_borderlands
-		position = 9
-		required_missions = {
-			00EDG_FEO_A1_4
-			00EDG_FEO_B1_5
-		}
-		provinces_to_highlight = { 
-			or = {
-				region = south_german_region
-				region = north_german_region
-			}
-			
-			not = { country_or_non_sovereign_subject_holds = root }
-		 } 
-
-		trigger = { 
-			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
-				or = {
-					region = south_german_region
-					region = north_german_region
-				}
-				value = 30
-			}
-		 } 
-
-		effect = { 
-			add_prestige = 25
-			
-			complex_dynamic_effect = {
-				first_custom_tooltip = EDG_FEO_A1_5_tooltip_1
-				first_limit = "government_rank = 3"
-				first_effect = "
-				    add_country_modifier = {
-				        name = EDG_FEO_A1_5_modifier_1 
-						duration = -1         
-					} 
-				"
-				second_custom_tooltip = EDG_FEO_A1_5_tooltip_2
-				second_limit = "not = { government_rank = 3}"
-				second_effect =  "
-				add_country_modifier = {
-					name = EDG_FEO_A1_5_modifier_1 
-					duration = 7300       
-				} 
-			"
-			}
-		 } 
-	}
 }
-
-00EDG_FEO_B1 = {
+00EDG_FEO_B1_a ={#开局分支且通用
 	slot = 2
 	generic = no
 	ai = yes
 	has_country_shield = yes
-	potential = { tag = FEO } 
+	potential = { 
+		or = {
+			was_tag = FEO
+			tag = FEO 
+		}
+		NOT = { tag = GLH }
+		or = {
+			has_country_flag = EDG_FEO_D1_4_flag_1
+			has_country_flag = EDG_FEO_D1_4_flag_1_a
+			has_country_flag = EDG_FEO_D1_4_flag_2_a
+		}
+		
+	}
 
-	00EDG_FEO_B1_1 = {#奇袭哥萨克
-		icon = mission_cossack_cavalry
-		position = 2
-		required_missions = { 00EDG_FEO_C1_1 } 
+	00EDG_FEO_B1_3 = {#翻越达契亚
+		icon = mission_teutonic_knights
+		position = 3
+		required_missions = { 00EDG_FEO_B1_2 } 
 		provinces_to_highlight = { 
-			or = {
-				area = zaporizhia_area
-		        area = yedisan_area
+			or	= {
+				area = wallachia_area
+				area = moldavia_area
 			}
-			not = { country_or_non_sovereign_subject_holds = root }
+			
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
 		 } 
 
 		trigger = { 
-			zaporizhia_area = {
-				country_or_non_sovereign_subject_holds = root
+			wallachia_area = {
 				type = all
+				country_or_non_sovereign_subject_holds = ROOT
 			}
-			yedisan_area = {
-				country_or_non_sovereign_subject_holds = root
+			moldavia_area = {
 				type = all
+				country_or_non_sovereign_subject_holds = ROOT
 			}
 		 } 
 
-		effect = { 
-			add_army_tradition = 10
-			create_unit_forcelimit_percentage = {
-				type = infantry
-				special_unit_category = cossacks
-				force_limit_percentage = 0.8
+		effect = {  
+			add_country_modifier = {
+				name = EDG_FEO_B1_a_3_modifier
+				duration = -1
 			}
-			ruthenia_region = {
-				add_permanent_claim = root 
-			}
-			
-		 } 
+		} 
 	}
-
-	00EDG_FEO_B1_2 = {#跨越第聂伯河
-		icon = mission_se_along_the_river
+	00EDG_FEO_B1_4 = {#巴尔干的巴西琉斯
+		icon = conquer_tuscany
 		position = 4
-		required_missions = { 00EDG_FEO_B1_1 } 
-		provinces_to_highlight = { 
-			or = {
-				area = west_dniepr_area
-		        area = east_dniepr_area
-				
-			}
-			not = { country_or_non_sovereign_subject_holds = root }
-		 } 
-
-		trigger = { 
-			west_dniepr_area = {
-				country_or_non_sovereign_subject_holds = root
-				type = all
-			}
-			east_dniepr_area = {
-				country_or_non_sovereign_subject_holds = root
-				type = all
-			}
-			
-		 } 
-
-		effect = { 
-			add_treasury = 100
-			add_dip_power = 50
-			add_adm_power = 50
-			add_mil_power = 50
-			add_army_tradition = 20
-			add_country_modifier = {
-				name = EDG_FEO_B1_2_modifier
-				duration = 3650
-			}
-			poland_region = {
-				add_permanent_claim = root
-			}
-		 } 
-	}
-
-	00EDG_FEO_B1_3 = {#鲁塞尼亚平原
-		icon = mission_rule_ruthenia
-		position = 6
-		required_missions = { 00EDG_FEO_C1_4 00EDG_FEO_B1_2 } 
-		provinces_to_highlight = { 
-			region = ruthenia_region
-			NOT = { country_or_non_sovereign_subject_holds = ROOT }
-		 } 
-
-		trigger = { 
-			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
-				region = ruthenia_region
-				value = 20
-			}
-			280 = {
-				owned_by = ROOT
-			}
-		 } 
-
-		effect = { 
-			custom_tooltip = FEO_UPGRADE_KIEV_MONUMENT_BONUSES
-			set_country_flag = enable_monument_bonus_1_flag
-			add_country_modifier = {
-				name = EDG_FEO_B1_3_modifier
-				duration = 10950
-			}
-			country_event_with_option_insight = {
-				id = flavor_feo.7
-				option_1 = "
-					feo_conflicts_in_lithuania_event_opt_1 = yes
-				"
-				option_2 = "
-					feo_conflicts_in_lithuania_event_opt_2 = yes
-				"
-			}
-		 } 
-	}
-
-	00EDG_FEO_B1_4 = {#踏平波兰
-		icon = mission_sca_mission_lit_polish_union
-		position = 7
-		required_missions = { 00EDG_FEO_B1_3 } 
-		provinces_to_highlight = { 
-			region = poland_region
-			NOT = { country_or_non_sovereign_subject_holds = ROOT }
-		 } 
-
-		trigger = { 
-			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
-				region = poland_region
-				value = 15
-			}
-		 } 
-
-		effect = { 
-			add_prestige = 20
-			add_army_tradition = 10
-			capital_scope={
-				hussars_cavalry = ROOT
-				hussars_cavalry = ROOT
-				hussars_cavalry = ROOT
-				hussars_cavalry = ROOT
-				hussars_cavalry = ROOT
-			}
-			add_country_modifier = {
-				name = EDG_FEO_B1_4_modifier
-				duration = 7300
-			}
-			north_german_region = {
-				add_permanent_claim = root 
-			}
-		 } 
-	}
-
-	00EDG_FEO_B1_5 = {#巴尔干的巴西琉斯
-		icon = mission_balkan_conquest
-		position = 8
-		required_missions = { 00EDG_FEO_C1_5 } 
+		required_missions = {
+			00EDG_FEO_B1_3
+			00EDG_FEO_A1_1
+		}
 		provinces_to_highlight = { 
 			region = balkan_region
 			NOT = { country_or_non_sovereign_subject_holds = ROOT }
@@ -462,7 +403,9 @@
 			}
 		 } 
 
-		effect = { 
+		effect = {
+			custom_tooltip = HAB_UPGRADE_OFFICERS_PRIVILEGE
+			set_country_flag = hab_military_reform_flag
 			if = {
 				limit = {
 					has_dlc = "Leviathan"
@@ -482,6 +425,7 @@
 					set_province_flag = feo_expand_infrastructure_gold_income
 				}
 			}
+			give_claims = { region = italy_region }
 			hidden_effect = {
 				every_owned_province = {
 					limit = {
@@ -505,345 +449,30 @@
 					add_nationalism = -15
 				}
 			}
-		 } 
+		  } 
 	}
 }
-
-00EDG_FEO_C1 = {
-	slot = 3
+00EDG_FEO_B1_b_1 = {#共用任务
+	slot = 2
 	generic = no
 	ai = yes
 	has_country_shield = yes
-	potential = { tag = FEO } 
-
-	00EDG_FEO_C1_1 = {#犹如幻翳
-		icon = mission_empire
-		position = 1
-		provinces_to_highlight = {  } 
-
-		trigger = { 
-			or = {
-				has_mil_advisor = yes
-				army_tradition = 20
-			}
-			army_size_percentage = 0.9 
-		 } 
-
-		effect = { 
-			add_army_tradition = 20
-			add_country_modifier = {
-				name = EDG_FEO_C1_1_modifier
-				duration = 7300
-			}
-			crimea_region = {
-				add_permanent_claim = root
-			}
-			set_country_flag = EDG_FEO_C1_1_flag
-			set_country_flag = formed_germany_flag
-			set_country_flag = formed_byzantium_flag
-		 } 
-	}
-
-	00EDG_FEO_C1_2 = {#杜卡斯的命运
-		icon = mission_goths_and_romans
-		position = 2
-		required_missions = { 00EDG_FEO_C1_1 } 
-		provinces_to_highlight = { 
-			or = {
-				province_id = 287
-				province_id = 286
-				province_id = 2413
-				province_id = 2414
-			}
-			not = { country_or_non_sovereign_subject_holds = root }
-		 } 
-
-		trigger = { 
-			OR = {
-				and = {
-					not = {exists = AZO }
-					287= { country_or_non_sovereign_subject_holds = root }
-					286= { country_or_non_sovereign_subject_holds = root }
-					2413= { country_or_non_sovereign_subject_holds = root }
-					2414= { country_or_non_sovereign_subject_holds = root }
-				}
-				
-				and = {
-					exists = AZO
-					war_score_against = {
-						who = AZO 
-						value = 95
-					}
-					war_with = AZO 
-				}
-				
-			}
-		 } 
-
-		effect = { 
-			add_prestige = 10
-			add_treasury = 50
-			complex_dynamic_effect = {
-				first_custom_tooltip = EDG_FEO_C1_2_tooltip_2
-				first_limit = " 
-				and = {
-					exists = AZO
-					war_score_against = {
-						who = AZO 
-						value = 95
-					}
-					war_with = AZO 
-				}
-				"
-				first_effect = " 
-				hidden_effect = {
-				    country_event = { id = EDG_FEO_missions_event.2 } 
-				}
-				tooltip = {
-				    country_event = {
-				        id = EDG_FEO_missions_event.2
-				    }
-				}
-				
-				"
-				second_custom_tooltip = EDG_FEO_C1_2_tooltip_1
-				second_limit = "
-				
-					and = {
-					not = {exists = AZO }
-					287= { country_or_non_sovereign_subject_holds = root }
-					286= { country_or_non_sovereign_subject_holds = root }
-					2413= { country_or_non_sovereign_subject_holds = root }
-					2414= { country_or_non_sovereign_subject_holds = root }
-				}
-				"
-				second_effect = "
-				
-					287 = {
-				    add_core = root
-				}
-				286 = {
-				    add_core = root
-				}
-				2413 = {
-				    add_core = root
-				}
-				2414 = {
-				    add_core = root
-				}
-				"
-			}
-			set_government_rank = 2
-		 } 
-	}
-
-	00EDG_FEO_C1_3 = {#掌握克里米亚
-		icon = mission_sca_lit_conquer_crimea
-		position = 3
-		required_missions = {
-			00EDG_FEO_C1_2
-			00EDG_FEO_B1_1
-			00EDG_FEO_D1_1
+	potential = { 
+		or = {
+			was_tag = FEO
+			tag = FEO 
 		}
-		provinces_to_highlight = {
-				
-			OR = {
-					province_id = 2412
-					province_id = 2411
-					province_id = 1974
-					province_id = 286
-					province_id = 2413
-					province_id = 287
-					province_id = 2414
-			}
-			NOT = { country_or_non_sovereign_subject_holds = ROOT }
-			
-		 } 
+		NOT = { tag = GLH }
+		or = {
+			has_country_flag = EDG_FEO_D1_4_flag_1_a
+			has_country_flag = EDG_FEO_D1_4_flag_2_a
+		}
+	} 
 
-		trigger = { 
-			286 = {
-				country_or_non_sovereign_subject_holds = ROOT
-			}
-			2413 = {
-				country_or_non_sovereign_subject_holds = ROOT
-			}
-			286 = {
-				country_or_non_sovereign_subject_holds = ROOT
-			}
-			1974 = {
-				country_or_non_sovereign_subject_holds = ROOT
-			}
-			2411 = {
-				country_or_non_sovereign_subject_holds = ROOT
-			}
-			2412 = {
-				country_or_non_sovereign_subject_holds = ROOT
-			}
-			2414 = {
-				country_or_non_sovereign_subject_holds = ROOT
-			}
-		 } 
-
-		effect = { 
-			country_event_with_option_insight = {
-				id = flavor_feo.4
-				option_1 = "
-					add_years_of_income = 3
-				"
-				option_2 = "
-					add_country_modifier = {
-						name = feo_pricipate_guard_payments_secured
-						duration = 3650
-					}
-					if = {
-						limit = {
-							has_dlc = \"Cradle of Civilization\"
-						}
-						add_army_professionalism = 0.05
-					}
-					else = {
-						add_army_tradition = 10
-					}
-				"
-				option_3 = "
-					capital_scope = {
-						add_devastation = -100
-						if = {
-							limit = {
-								has_dlc = \"Mandate of Heaven\"
-							}
-							add_prosperity = 100
-						}
-						else = {
-							add_base_manpower = 1
-							add_base_production = 1
-							add_base_tax = 1
-						}
-					}
-				"
-			}
-		 } 
-	}
-
-	00EDG_FEO_C1_4 = {#哥特归来
-		icon = mission_the_renaissance_king_Mathias_Corvinus
+	00EDG_FEO_B1_b_5 = {#拉文纳之宴
+		icon = mission_native_build_army_mission
 		position = 5
-		required_missions = {
-			00EDG_FEO_C1_3
-		}
-		provinces_to_highlight = {  } 
-
-		trigger = { 
-			OR = {
-				grown_by_development = 110
-				num_of_cities = 20
-			}
-		 } 
-
-		effect = { 
-			add_prestige = 15
-			swap_free_idea_group = yes 
-			add_power_projection = { 
-				type = feo_gothia_ascendant_pp
-				amount = 15
-			}
-			custom_tooltip = " "
-			override_country_name = GOTHIA
-			set_country_flag = is_GOTHIA_flag
-			define_advisor = {
-				type = commandant
-				skill = 2
-				cost_multiplier = 0.5
-			}
-			crimea_area = {
-				limit = {
-					country_or_non_sovereign_subject_holds = ROOT
-				}
-				add_base_manpower = 2
-			}
-			custom_tooltip = " "
-			give_claims = { region = thrace_area }
-			give_claims = { region = anatolia_region }
-			give_claims = { region = ruthenia_region }
-			ural_region = {
-				add_permanent_claim = root
-			}
-			central_asia_region = {
-				add_permanent_claim = root
-			}
-			west_siberia_region = {
-				add_permanent_claim = root
-			}
-			hidden_effect = {
-				add_country_modifier = {
-					name = feo_elite_tatar_vanguard
-					duration = -1
-				}
-				country_event = {
-					id = EDG_FEO_missions_event.6
-					days = 10 
-				}
-			}
-		
-		 } 
-	}
-
-	00EDG_FEO_C1_5 = {#罗马遗梦
-		icon = mission_plc_purple_phoenix
-		position = 7
-		required_missions = { 00EDG_FEO_C1_4 } 
-		provinces_to_highlight = { 
-			OR = {
-				region = anatolia_region
-				province_id = 151
-			}
-			NOT = {
-				country_or_non_sovereign_subject_holds = ROOT
-			}
-		 } 
-
-		trigger = { 
-			151 = {
-				country_or_non_sovereign_subject_holds = ROOT
-			}
-			thrace_area = {
-				country_or_non_sovereign_subject_holds = ROOT
-				type = all
-			}
-			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
-				value = 8
-				region = anatolia_region
-			}
-
-		 } 
-
-		effect = { 
-			
-			151 = {
-				change_culture = ROOT
-			}
-			add_country_modifier = {
-				name = feo_one_goth_to_rule_them_all
-				duration = -1
-			}
-			country_event_with_option_insight = {
-				id = EDG_FEO_missions_event.1
-				option_1 = "
-					custom_tooltip = FEO_FORMING_BYZANTIUM_GIVES_US_RULER_STATS_1
-				"
-				option_2 = "
-					custom_tooltip = FEO_MOVE_GOTHIC_TO_GERMAN
-				"
-			}
-			give_claims = { region = balkan_region }
-			give_claims = { region = italy_region  }
-		 } 
-	}
-
-	00EDG_FEO_C1_6 = {#狄奥多里克遗产
-		icon = kingdom_of_lombardy
-		position = 9
-		required_missions = { 00EDG_FEO_C1_5 } 
+		required_missions = { 00EDG_FEO_B1_4 } 
 		provinces_to_highlight = { 
 			region = italy_region
 			not = { country_or_non_sovereign_subject_holds = ROOT }
@@ -857,81 +486,1343 @@
 		 } 
 
 		effect = { 
-			add_prestige = 15
 			
-			complex_dynamic_effect = {
-				first_custom_tooltip = EDG_FEO_C1_6_tooltip_1
-				first_limit = "
-				 owns_core_province = 118
-				 "
-				first_effect = "
-				    add_country_modifier = {
-					    name = EDG_FEO_C1_6_modifier
-						duration = -1
-					}
-				"
-				second_custom_tooltip = EDG_FEO_C1_6_tooltip_2
-				second_limit = "
-				 not = {owns_core_province = 118 }
-				  "
-				second_effect =  "
-				add_country_modifier = {
-					name = EDG_FEO_C1_6_modifier
-					duration = 18250
-				}
-			"
+			custom_tooltip = ITA_enable_privilege_for_military_governors
+			set_country_flag = ITA_enable_privilege_for_military_governors_flag
+			custom_tooltip = ITA_upgrade_military_governorship_with_abso
+			set_country_flag = ITA_upgrade_military_governorship_with_abso_flag
+			custom_tooltip = ITA_upgrade_military_governorship_with_autonomy_in_terr
+			set_country_flag = ITA_upgrade_military_governorship_with_autonomy_in_terr_flag
+			custom_tooltip = ITA_upgrade_military_governorship_with_army_quality
+			set_country_flag = ITA_upgrade_military_governorship_with_army_quality_flag
+			europe_superregion = {
+				add_permanent_claim = root
 			}
 		 } 
 	}
-
-	00EDG_FEO_C1_7 = {#哥特入侵
-		icon = mission_gothic_invasion
-		position = 10
-		required_missions = {
-			00EDG_FEO_A1_5
-			00EDG_FEO_C1_6
-			00EDG_FEO_E1_5
+}
+00EDG_FEO_B1_b = {#希腊
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		or = {
+			was_tag = FEO
+			tag = FEO 
 		}
+		NOT = { tag = GLH }
+		 has_country_flag = EDG_FEO_D1_4_flag_1_a
+	} 
+
+	00EDG_FEO_B1_b_6 = {#翻越阿尔卑斯
+		icon = mission_the_caucasus_rus
+		position = 6
+		required_missions = { 00EDG_FEO_B1_b_5 } 
 		provinces_to_highlight = { 
-			if = {
-				limit = {
-					hre_size = 1
-				}
-				owner = {
-					tag = emperor
-				}
-				is_capital = yes
+			or = {
+				area = languedoc_area
+				area = savoy_dauphine_area
+				area = provence_area
 			}
 		 } 
 
 		trigger = { 
-			government_rank = 3
-			if = {
-				limit = {
-					hre_size = 1
-				}
-				army_strength = {
-					who = emperor
-					value = 1
-				}
-				OR = {
-					emperor = {
-						is_enemy = ROOT
-					}
-					is_rival = emperor
-					emperor = {
-						has_been_insulted_by_root = yes
-					}
-				}
+			languedoc_area = {
+				country_or_non_sovereign_subject_holds = root
+				type = all
 			}
-			else = {
-				army_size = 200
+			savoy_dauphine_area = {
+				country_or_non_sovereign_subject_holds = root
+				type = all
+			}
+			provence_area = {
+				country_or_non_sovereign_subject_holds = root
+				type = all
 			}
 		 } 
 
 		effect = { 
+			custom_tooltip = EDG_FEO_B1_c_7_flag_tt
+			set_country_flag = EDG_FEO_B1_c_7_flag
+			languedoc_area = {
+				limit = {
+					not = { culture_group = byzantine }
+				}
+				change_culture = goths
+			}
+			savoy_dauphine_area = {
+				limit = {
+					not = { culture_group = byzantine }
+				}
+				change_culture = goths
+			}
+			provence_area = {
+				limit = {
+					not = { culture_group = byzantine }
+				}
+				change_culture = goths
+			}
+		 } 
+	}
+
+	00EDG_FEO_B1_b_7 = {#再临高卢
+		icon = french_empire
+		position = 7
+		required_missions = { 00EDG_FEO_B1_b_6 } 
+		provinces_to_highlight = { 
+			region = france_region
+			not = { country_or_non_sovereign_subject_holds = root }
+		 } 
+
+		trigger = { 
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				region = france_region 
+				value = 35
+			}
+		 } 
+
+		effect = { 
+			custom_tooltip = EDG_FEO_B1_c_6_flag_tt
+			set_country_flag = EDG_FEO_B1_c_6_flag
+			set_country_flag = EDG_FEO_B1_b_6_flag_1
+			custom_tooltip = EDG_FEO_B1_b_6_flag_tt_1
+		 } 
+	}
+}
+00EDG_FEO_C1 = {
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		or = {
+			was_tag = FEO
+			tag = FEO 
+		}
+		
+		NOT = { tag = GLH }
+	 } 
+
+	00EDG_FEO_C1_1 = {#犹如幻翳
+		icon = league_of_the_public_weal
+		position = 1
+		provinces_to_highlight = {  } 
+
+		trigger = {  
+			has_mil_advisor = yes
+			army_size_percentage = 0.9 
+		} 
+
+		effect = {  
+			add_country_modifier = {
+				name = EDG_FEO_C1_1_modifier
+				duration = 3650
+			}
+			country_event = {
+				id = EDG_FEO_missions_event.15
+			}
+		} 
+	}
+
+	00EDG_FEO_C1_2 = {#奇袭扎波罗热
+		icon = mission_impaled_soldies
+		position = 2
+		required_missions = { 
+			00EDG_FEO_C1_1 
+			00EDG_FEO_D1_1
+		} 
+		provinces_to_highlight = {  
+			or = {
+				area = zaporizhia_area
+		        area = yedisan_area
+			}
+			not = { country_or_non_sovereign_subject_holds = root }
+		} 
+
+		trigger = {  
+			not = {
+				has_country_modifier = EDG_FEO_C1_1_modifier_1
+			}
+			if = {
+				limit = {
+					has_country_flag = EDG_FEO_missions_event_15_flag
+				}
+				AND = {
+					root = {
+						war_score_against = {
+							who = ZAZ
+							value = 75
+						}
+					}
+					
+				}
+			}
+			else = {
+				zaporizhia_area = {
+					country_or_non_sovereign_subject_holds = root
+					type = all
+				}
+				yedisan_area = {
+					country_or_non_sovereign_subject_holds = root
+					type = all
+				}
+			}
+		} 
+
+		effect = {  
+			add_army_tradition = 10
+			add_prestige_or_monarch_power = {
+				amount = 15
+			}
+			add_country_modifier = {
+				name = EDG_FEO_C1_2_modifier_1
+				duration = 7300
+			}
+			if = {
+				limit = {
+					has_country_flag = EDG_FEO_missions_event_15_flag
+				}
+				country_event = {
+					id = EDG_FEO_missions_event.17
+				}
+			}
+			ruthenia_region = {
+				add_permanent_claim = root 
+			}
+		} 
+	}
+}
+00EDG_FEO_C1_a = {#开局分支且日耳曼化可用
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		or = {
+			was_tag = FEO
+			tag = FEO 
+		}
+		NOT = { tag = GLH }
+		has_country_flag = EDG_FEO_D1_4_flag_2 
+	} 
+
+	00EDG_FEO_C1_3 = {#干涉罗斯内战
+		icon = mission_steppe_warriors
+		position = 3
+		required_missions = { 00EDG_FEO_C1_2 } 
+		provinces_to_highlight = { 
+			or = {
+				area = west_dniepr_area
+		        area = east_dniepr_area
+				
+			}
+			not = { country_or_non_sovereign_subject_holds = root }
+		 } 
+
+		trigger = { 
+			west_dniepr_area = {
+				country_or_non_sovereign_subject_holds = root
+				type = all
+			}
+			east_dniepr_area = {
+				country_or_non_sovereign_subject_holds = root
+				type = all
+			}
+		 } 
+
+		effect = {  
+			add_treasury = 100
+			add_dip_power = 50
+			add_adm_power = 50
+			add_mil_power = 50
+			country_event = {
+				id = EDG_FEO_missions_event.32
+			}
+			add_country_modifier = {
+				name = EDG_FEO_B1_2_modifier
+				duration = 10950
+			}
+			poland_region = {
+				add_permanent_claim = root
+			}
+		} 
+	}
+
+	00EDG_FEO_C1_4 = {#鲁塞尼亚牧场
+		icon = mission_rule_ruthenia
+		position = 4
+		required_missions = { 00EDG_FEO_C1_3 } 
+		provinces_to_highlight = { 
+			region = ruthenia_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		 } 
+
+		trigger = { 
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				region = ruthenia_region
+				value = 25
+			}
+			280 = {
+				owned_by = ROOT
+			}
+		 } 
+
+		effect = { 
+			custom_tooltip = FEO_UPGRADE_KIEV_MONUMENT_BONUSES
+			set_country_flag = enable_monument_bonus_1_flag
+			280 = {
+				set_great_project_tier_3 = {
+					type = kiev_pechersk_lavra
+				}
+			}
+			add_country_modifier = {
+				name = EDG_FEO_B1_3_modifier
+				duration = 10950
+			}
+			country_event_with_option_insight = {
+				id = flavor_feo.7
+				option_1 = "
+					feo_conflicts_in_lithuania_event_opt_1 = yes
+				"
+				option_2 = "
+					feo_conflicts_in_lithuania_event_opt_2 = yes
+				"
+			}
+		 } 
+	}
+}
+00EDG_FEO_C1_b = {#希腊
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		or = {
+			was_tag = FEO
+			tag = FEO 
+		}
+		NOT = { tag = GLH }
+		has_country_flag = EDG_FEO_D1_4_flag_1_a
+	} 
+
+	00EDG_FEO_C1_b_3 = {#登陆尼西亚
+		icon = mission_pontic_reconquest
+		position = 3
+		required_missions = { 00EDG_FEO_B1_2 } 
+		provinces_to_highlight = { 
+			region = anatolia_region 
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		 } 
+
+		trigger = { 
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				region = anatolia_region 
+				value = 10
+			}
+		 } 
+
+		effect = { 
+			custom_tooltip = EDG_FEO_A1_1_tooltip
+			set_country_flag = EDG_FEO_A1_1_flag
+			custom_tooltip = EDG_FEO_C1_b_3_flag_tt
+			set_country_flag = EDG_FEO_C1_b_3_flag 
+			set_country_flag = EDG_FEO_C1_b_3_flag_1
+			custom_tooltip = EDG_FEO_C1_b_3_flag_tt_1
+		 } 
+	}
+	00EDG_FEO_C1_b_4 = {#入侵帝国
+		icon = join_the_empire
+		position = 5
+		required_missions = { 00EDG_FEO_B1_4 } 
+		provinces_to_highlight = { 
+			region = south_german_region
+			not = { country_or_non_sovereign_subject_holds = root }
+		 } 
+
+		trigger = { 
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				or = {
+					region = south_german_region
+					region = north_german_region
+				}
+				value = 20
+			}
+		 } 
+
+		effect = { 
+			add_prestige = 25
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_FEO_A1_5_tooltip_1
+				first_limit = "government_rank = 3"
+				first_effect = "
+				    add_country_modifier = {
+				        name = EDG_FEO_A1_5_modifier_1 
+						duration = -1         
+					} 
+				"
+				second_custom_tooltip = EDG_FEO_A1_5_tooltip_2
+				second_limit = "not = { government_rank = 3}"
+				second_effect =  "
+					add_country_modifier = {
+						name = EDG_FEO_A1_5_modifier_1 
+						duration = 7300       
+					} 
+				"
+			}
+		 } 
+	}
+	00EDG_FEO_C1_b_5 = {#哥特归来
+		icon = a_place_among_the_great_powers
+		position = 8
+		required_missions = {
+			00EDG_FEO_B1_b_7
+			00EDG_FEO_D1_b_7
+		}
+		provinces_to_highlight = { 
+			BYZ_roman_empire_decision_trigger = yes
+			or = {
+				NOT = { owned_by = ROOT }
+				not = { country_or_non_sovereign_subject_holds = ROOT }
+			}
+		 } 
+
+		trigger = { 
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				region = iberia_region
+				value = 35
+			}
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				custom_trigger_tooltip = {
+					tooltip = BYZ_highlighted_by_decision
+					BYZ_roman_empire_decision_trigger = yes
+				}
+				value = 150
+			}
+		 } 
+
+		effect = { 
+			add_splendor = 400
+			custom_tooltip = roman_culture_provinces_tooltip
+			hidden_effect = {
+				every_owned_province = {
+					limit = {
+						culture_group = ROOT
+					}
+					change_culture = roman
+				}
+			}
+			country_event = {
+				id = EDG_FEO_missions_event.6
+			}
+			if = {
+				limit = {
+					religion_group = christian
+				}
+				country_event_with_option_insight = {
+					id = MEE_Byzantine_Events.9
+					option_1 = "
+						add_adm_power = 100
+						custom_tooltip = \" \"
+						385 = {
+							if = {
+								limit = {
+									NOT = { has_tax_building_trigger = yes }
+								}
+								add_building = cathedral
+							}
+							else = {
+								add_or_upgrade_tax_building = yes
+							}
+						}
+						if = {
+							limit = {
+								BYZ_has_leviathan = yes
+							}
+							custom_tooltip = \" \"
+							custom_tooltip = BYZ_kaaba_but_only_gives_prestige_and_half_of_religious_unity
+						}
+					"
+					option_2 = "
+						add_dip_power = 100
+						custom_tooltip = \" \"
+						custom_tooltip = BYZ_relations
+						custom_tooltip = \" \"
+						385 = {
+							add_province_modifier = {
+								name = BYZ_masjid_local_pilgrimages
+								duration = -1
+							}
+						}
+					"
+				}
+			}
+		 } 
+	}
+}
+00EDG_FEO_D1 = {
+	slot = 4
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		or = {
+			was_tag = FEO
+			tag = FEO 
+		}
+		NOT = { tag = GLH }
+	  } 
+
+	00EDG_FEO_D1_1 = {#哈吉·格莱
+		icon = mission_tribal_wargames
+		position = 1
+		provinces_to_highlight = {  } 
+
+		trigger = { 
+			estate_loyalty = {
+				estate = estate_cossacks
+				loyalty = 50
+			}
+			estate_influence = {
+				estate = estate_cossacks #可以另设为：estate = all 代表所有阶层
+				influence = 40
+			}
+			num_of_estate_privileges = { 
+				estate = estate_cossacks
+				value = 4 
+			}
+		 } 
+
+		effect = { 
+			add_country_modifier = {
+				name = feo_elite_tatar_vanguard
+				duration = 3650
+			}
+			set_country_flag = feo_expand_cossack_regiments_buff_flag
+			custom_tooltip = FEO_GRANT_COSSACK_FL_FOR_EXPAND_COSSACK_REGIMENTS
+			custom_tooltip = " "
+			country_event = {
+				id = EDG_FEO_missions_event.3
+			}
+			crimea_region = {
+				add_permanent_claim = root
+			}
+		 } 
+	}
+
+	00EDG_FEO_D1_2 = {#诛灭伪汗
+		icon = mission_noble_tribes
+		position = 2
+		required_missions = {
+			00EDG_FEO_D1_1
+		}
+		provinces_to_highlight = { 
+			region = crimea_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		 } 
+
+		trigger = {  
+			or = {
+				crimea_region = {
+					country_or_non_sovereign_subject_holds = ROOT
+					type = all
+				}
+				AND = {
+					war_with = GOL
+					war_score_against = {
+						who = GOL
+						value = 75
+					}
+				}
+			}
+		} 
+		effect = {  
+			remove_country_modifier = feo_elite_tatar_vanguard
+			add_country_modifier = {
+				name = feo_elite_tatar_vanguard
+				duration = -1
+			}
+			country_event = {
+				id = EDG_FEO_missions_event.13
+			}
+			give_claims = { region = russia_region }
+			give_claims = { region = ural_region }
+			give_claims = { region = caucasia_region }
+		} 
+	}
+
+
+	
+}
+00EDG_FEO_D1_a = {#开局选路线用的
+	slot = 4
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		or = {
+			was_tag = FEO
+			tag = FEO 
+		}
+		NOT = { tag = GLH }
+		not = { has_country_flag = EDG_FEO_D1_4_flag_1_a } 
+		not = { has_country_flag = EDG_FEO_D1_4_flag_2_a }
+	 } 
+	00EDG_FEO_D1_4 = {#选择我们的路
+		icon = mission_unknown_mission
+		position = 3
+		required_missions = { 00EDG_FEO_D1_2 00EDG_FEO_C1_2 } 
+		provinces_to_highlight = { 
+			area = azov_area
+			not = { country_or_non_sovereign_subject_holds = ROOT }
+		 } 
+
+		trigger = { 
+			custom_trigger_tooltip = {
+				tooltip = EDG_FEO_D1_4_tooltip
+				always = yes
+			}
+			azov_area = {
+				country_or_non_sovereign_subject_holds = ROOT 
+				type = all
+			}
+			OR = {
+				not = { exists = AZO }
+				AZO = {
+					is_subject_of =	root
+				}
+			}
+			mission_completed = 00EDG_FEO_C1_3
+			else = {
+				prestige = 0
+			}
+		 } 
+
+		effect = {  
+			set_government_rank = 2
+			custom_tooltip = EDG_FEO_D1_4_tooltip
+			set_country_flag = EDG_FEO_D1_4_flag
+			tooltip = {
+				country_event_with_option_insight = {
+					id = EDG_FEO_missions_event.1
+					option_1 = "
+						custom_tooltip = FEO_FORMING_BYZANTIUM_GIVES_US_RULER_STATS_1
+					"
+					option_2 = "
+						custom_tooltip = FEO_MOVE_GOTHIC_TO_GERMAN
+					"
+				}
+			}
+			
+		} 
+	}
+}
+00EDG_FEO_D1_a1 = {#开局选路线用的
+	slot = 4
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		or = {
+			was_tag = FEO
+			tag = FEO 
+		}
+		or = {
+			has_country_flag = EDG_FEO_D1_4_flag_1_a
+			has_country_flag = EDG_FEO_D1_4_flag_2_a
+		}
+		NOT = { tag = GLH }
+	 } 
+	00EDG_FEO_D1_3 = {#终结鞑靼人的统治
+		icon = mission_sca_lit_conquer_crimea
+		position = 3
+		required_missions = { 00EDG_FEO_D1_2 } 
+		provinces_to_highlight = { 
+			OR = {
+				region = ural_region
+				region = central_asia_region
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		 } 
+
+		trigger = { 
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				OR = {
+					region = ural_region
+					region = central_asia_region
+				}
+				value = 25
+			}
+		 } 
+
+		effect = { 
+			set_country_flag = EDG_FEO_D1_3_flag_1
+			custom_tooltip = EDG_FEO_D1_3_flag_tt
+			custom_tooltip = " "
+			custom_tooltip = FEO_STEPPE_PROVINCES_GAIN_CONSTRUCTION_COST_AND_TIME
+			hidden_effect = {
+				every_owned_province = {
+					limit = {
+						OR = {
+							region = ural_region
+							region = central_asia_region
+						}
+					}
+					add_province_modifier = {
+						name = feo_steppe_construction_efforts
+						duration = -1
+					}
+				}
+			}
+			set_country_flag = feo_disable_cossack_aggression_flag
+			custom_tooltip = " "
+			custom_tooltip = FEO_COSSACK_AGGRESSION_NO_LONGER_FIRES
+			custom_tooltip = " "
+			give_claims = { region = west_siberia_region }
+			give_claims = { region = khorasan_region }
+			persia_superregion = {
+				add_permanent_claim = root
+			}
+		 } 
+	}
+}
+00EDG_FEO_D1_b = {#希腊
+	slot = 4
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		or = {
+			was_tag = FEO
+			tag = FEO 
+		}
+		NOT = { tag = GLH }
+		has_country_flag = EDG_FEO_D1_4_flag_1_a
+	} 
+
+	00EDG_FEO_D1_b_4 = {#将突厥人驱逐出去
+		icon = mission_conquer_kannauj
+		position = 4
+		required_missions = {
+			00EDG_FEO_C1_b_3
+			00EDG_FEO_E1_b_3
+		}
+		provinces_to_highlight = { 
+			region = anatolia_region 
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		 } 
+
+		trigger = { 
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				region = anatolia_region 
+				value = 35
+			}
+		 } 
+
+		effect = { 
+			add_accepted_culture_or_dip_power = { culture = turkish dip_reward = yes }
+		
+			custom_tooltip = " "
+			
+			custom_tooltip = BYZ_every_turkish_province
+			tooltip = {
+				add_nationalism = -10
+			}
+			hidden_effect = {
+				every_owned_province = {
+					limit = {
+						culture = turkish
+					}
+					add_nationalism = -10 
+				}
+			}
+			custom_tooltip = BYZ_every_turkish_province
+			tooltip = {
+				add_province_modifier = {
+					name = BYZ_janissary_recruitment
+					duration = 9125
+				}
+			}
+			
+			hidden_effect = {
+				every_owned_province = {
+					limit = {
+						culture = turkish
+					}
+					add_province_modifier = {
+						name = BYZ_janissary_recruitment
+						duration = 9125
+					}
+				}
+			}
+			
+			custom_tooltip = BYZ_unlock_janissary_mercenary_company
+			set_country_flag = BYZ_janissary_merc_company
+			custom_tooltip = " "
+			add_country_modifier = {
+				name = EDG_FEO_D1_5_modifier
+				duration = -1
+			}
+			create_unit_forcelimit_percentage = {
+				type = infantry
+				special_unit_category = janissaries
+				force_limit_percentage = 0.1
+			}
+			give_claims = { region = persia_region }
+			give_claims = { region = mashriq_region }
+		 } 
+	}
+
+	00EDG_FEO_D1_b_5 = {#安条克之殇
+		icon = jerusalem
+		position = 5
+		required_missions = { 00EDG_FEO_D1_b_4 } 
+		provinces_to_highlight = { 
+			region = mashriq_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		 } 
+
+		trigger = { 
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				region = mashriq_region
+				value = 15
+			}
+		 } 
+
+		effect = { 
+			add_country_modifier = {
+				name = EDG_FEO_D1_b_5_modifier
+				duration = -1
+			}
+			377 = {
+				add_trade_modifier = {
+					who = ROOT
+					duration = -1
+					power = 100
+					key = EDG_FEO_D1_b_5_tt
+				}
+			}
+			give_claims = { region = egypt_region }
+			give_claims = { region = arabia_region }
+			give_claims = { region = maghreb_region }
+		 } 
+	}
+
+	00EDG_FEO_D1_b_6 = {#亚历山大灯塔
+		icon = mission_ottoman_law
+		position = 6
+		required_missions = { 00EDG_FEO_D1_b_5 } 
+		provinces_to_highlight = { 
+			region = egypt_region
+			not = {
+				country_or_non_sovereign_subject_holds = root
+			}
+		 } 
+
+		trigger = { 
+			#NOT = { exists = LT8 }
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 15
+				region = egypt_region
+			}
+			
+		 } 
+
+		effect = { 
+			358 = {
+				add_trade_modifier = {
+					who = ROOT
+					duration = -1
+					power = 100
+					key = EDG_FEO_D1_b_5_tt
+				}
+			}
+			add_country_modifier = {
+				name = EDG_FEO_D1_b_6_modifier
+				duration = -1
+			}
+		 } 
+	}
+
+	00EDG_FEO_D1_b_7 = {#汪达尔的踪迹
+		icon = mission_unite_bengal
+		position = 7
+		required_missions = { 00EDG_FEO_D1_b_6 } 
+		provinces_to_highlight = { 
+			region = maghreb_region
+			not = { country_or_non_sovereign_subject_holds = root }
+		 } 
+
+		trigger = { 
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				region = maghreb_region
+				value = 15
+			}
+		 } 
+
+		effect = { 
+			341 = {
+				add_trade_modifier = {
+					who = ROOT
+					duration = -1
+					power = 100
+					key = EDG_FEO_D1_b_5_tt
+				}
+			}
+			add_country_modifier = {
+				name = EDG_FEO_D1_b_7_modifier
+				duration = -1
+			}
+		 } 
+	}
+}
+00EDG_FEO_E1_R0 = {#选宗教任务
+	slot = 5
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		or = {
+			was_tag = FEO
+			tag = FEO 
+		} 
+		NOT = { tag = GLH }
+	} 
+
+	00EDG_FEO_E1_R0_1 = {#信仰的十字路口
+		icon = mission_hands_praying
+		position = 1
+		provinces_to_highlight = {  } 
+
+		trigger = { 
+			OR = {
+				advisor = theologian
+				advisor = philosopher
+				hidden_trigger = {
+					AND = {
+						ai = yes
+						is_year = 1450
+					}
+				}
+			}
+		 } 
+
+		effect = { 
+			country_event = {
+				id = EDG_FEO_missions_event.7
+			}
+		 } 
+	}
+}
+00EDG_FEO_E1 = {
+	slot = 5
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		or = {
+			was_tag = FEO
+			tag = FEO 
+		}
+		NOT = { tag = GLH }
+	 } 
+	
+	00EDG_FEO_E1_1 = {#翻越高加索
+		icon = mission_conquer_50_development
+		position = 2
+		required_missions = { 00EDG_FEO_D1_1 } 
+		provinces_to_highlight = {  
+			region = caucasia_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		} 
+
+		trigger = {  
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				region = caucasia_region
+				value = 15
+			}
+		} 
+
+		effect = {  
+			add_treasury = 200
+			add_manpower = 2
+			custom_tooltip = " "
+			custom_tooltip = FEO_GAIN_MIL_POWER_PER_FORT_MAINTAIN
+			hidden_effect = {
+				every_owned_province = {
+					limit = {
+						region = caucasia_region
+						OR = {
+							has_terrain = hills
+							has_terrain = mountain
+						}
+					}
+					owner = {
+						add_mil_power = 5
+						add_dip_power = 5
+						add_mil_power = 5
+					}
+				}
+			}
+			persia_superregion = {
+				add_permanent_claim = root 
+			}
+		} 
+	}
+}
+00EDG_FEO_E1_b = {#希腊
+	slot = 5
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		or = {
+			was_tag = FEO
+			tag = FEO 
+		}
+		NOT = { tag = GLH }
+		has_country_flag = EDG_FEO_D1_4_flag_1_a
+	} 
+
+	00EDG_FEO_E1_b_3 = {#解放亚美尼亚
+		icon = mission_develop_kiev
+		position = 3
+		required_missions = { 00EDG_FEO_E1_1 } 
+		provinces_to_highlight = { 
+			OR = {
+				province_id = 2202
+				province_id = 2205
+				province_id = 419
+				province_id = 4302
+				province_id = 2307
+				province_id = 2306
+				province_id = 331
+				province_id = 2305
+			}
+			not = { country_or_non_sovereign_subject_holds = root }
+		 } 
+
+		trigger = { 
+			or = {
+				num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+					culture = armenian
+					value = 6
+				}
+				and = {
+					2202 = { country_or_non_sovereign_subject_holds = root }
+					2205 = { country_or_non_sovereign_subject_holds = root }
+					419 = { country_or_non_sovereign_subject_holds = root }
+					4302 = { country_or_non_sovereign_subject_holds = root }
+					2307 = { country_or_non_sovereign_subject_holds = root }
+					2306 = { country_or_non_sovereign_subject_holds = root }
+					331 = { country_or_non_sovereign_subject_holds = root }
+					2305 = { country_or_non_sovereign_subject_holds = root }
+				}
+			}
+			
+		 } 
+
+		effect = { 
+			add_country_modifier = {
+				name = "arm_renew_crusades"
+				duration = 7300
+			}
+			custom_tooltip = EDG_FEO_E1_b_3_tt
+			set_country_flag = EDG_FEO_E1_b_3_flag
+		 } 
+	}
+
+	00EDG_FEO_E1_b_4 = {#麦加的命运
+		icon = kok_mam_holy_cities
+		position = 6
+		required_missions = { 00EDG_FEO_D1_b_5 } 
+		provinces_to_highlight = { 
+			region = arabia_region
+			not = { country_or_non_sovereign_subject_holds = root }
+		 } 
+
+		trigger = { 
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				region = arabia_region
+				value = 15
+			}
+		 } 
+
+		effect = { 
+			custom_tooltip = ORM_UNLOCK_ARABIC_MERCHANTS_BURGHERS_PRIVILEGE
+			set_country_flag = orm_arabic_merchants_flag
+			country_event_with_option_insight = {
+				id = flavor_ormoma.2
+				option_1 = "
+					custom_tooltip = ORM_BUFF_ARABIC_MERCHANTS_PRIVILEGE_MERCHANT_BUFF
+				"
+				option_2 = "
+					custom_tooltip = ORM_BUFF_ARABIC_MERCHANTS_PRIVILEGE_LIGHT_SHIPS_BUFF
+				"
+				option_3 = "
+					custom_tooltip = ORM_BUFF_ARABIC_MERCHANTS_PRIVILEGE_DIPLOMATIC_BUFF
+				"
+			}
+		 } 
+	}
+}
+
+
+00EDG_FEO_B1_c = {#日耳曼
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		or = {
+			was_tag = FEO
+			tag = FEO
+		}
+		NOT = { tag = GLH }
+		has_country_flag = EDG_FEO_D1_4_flag_2_a
+	}
+
+	00EDG_FEO_B1_c_6 = {#高卢之巅
+		icon = french_empire
+		position = 6
+		required_missions = { 00EDG_FEO_B1_b_5 } 
+		provinces_to_highlight = { 
+			region = france_region
+			not = { country_or_non_sovereign_subject_holds = root }
+		 } 
+
+		trigger = { 
+			ile_de_france_area = {
+				country_or_non_sovereign_subject_holds = root
+				type = all
+			}
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				region = france_region 
+				value = 25
+			}
+		 } 
+
+		effect = { 
+			custom_tooltip = EDG_FEO_B1_c_6_flag_tt
+			set_country_flag = EDG_FEO_B1_c_6_flag
+			custom_tooltip = EDG_FEO_B1_c_6_flag_tt_1
+			set_country_flag = EDG_FEO_B1_c_6_flag_1
+		 } 
+	}
+
+	00EDG_FEO_B1_c_7 = {#重回伊比利亚
+		icon = mission_reclaim_andalucia
+		position = 7
+		required_missions = { 00EDG_FEO_B1_c_6 } 
+		provinces_to_highlight = { 
+			region = iberia_region
+			not = { country_or_non_sovereign_subject_holds = root }
+		 } 
+
+		trigger = { 
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				region = iberia_region
+				value = 25
+			}
+		 } 
+
+		effect = { 
+			custom_tooltip = EDG_FEO_B1_c_7_flag_tt
+			set_country_flag = EDG_FEO_B1_c_7_flag
+		 } 
+	}
+}
+00EDG_FEO_C1_c = {#日耳曼
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		or = {
+			was_tag = FEO
+			tag = FEO
+		}
+		NOT = { tag = GLH }
+		has_country_flag = EDG_FEO_D1_4_flag_2_a
+	}
+
+	00EDG_FEO_C1_c_5 = {#踏平波兰
+		icon = mission_sca_mission_lit_polish_union
+		position = 5
+		required_missions = { 00EDG_FEO_C1_4 } 
+		provinces_to_highlight = { 
+			region = poland_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		 } 
+
+		trigger = { 
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				region = poland_region
+				value = 15
+			}
+		 } 
+
+		effect = { 
+			add_prestige = 20
+			add_army_tradition = 10
+			custom_tooltip = EDG_FEO_C1_b_3_flag_tt
+			set_country_flag = EDG_FEO_C1_b_3_flag
+			capital_scope={
+				hussars_cavalry = ROOT
+				hussars_cavalry = ROOT
+				hussars_cavalry = ROOT
+				hussars_cavalry = ROOT
+				hussars_cavalry = ROOT
+			}
+			add_country_modifier = {
+				name = EDG_FEO_B1_4_modifier
+				duration = 9125
+			}
+			north_german_region = {
+				add_permanent_claim = root 
+			}
+		 } 
+	}
+
+	00EDG_FEO_C1_c_6 = {#哥特归来
+		icon = mission_gothic_invasion
+		position = 8
+		required_missions = {
+			00EDG_FEO_B1_c_7
+			00EDG_FEO_D1_c_7
+		}
+		provinces_to_highlight = {  } 
+
+		trigger = {  } 
+
+		effect = { 
+			country_event = {
+				id = EDG_FEO_missions_event.33
+			}
+		 } 
+	}
+}
+00EDG_FEO_D1_c = {#日耳曼
+	slot = 4
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		or = {
+			was_tag = FEO
+			tag = FEO
+		}
+		NOT = { tag = GLH }
+		has_country_flag = EDG_FEO_D1_4_flag_2_a
+	}
+
+	00EDG_FEO_D1_c_4 = {#回归潘诺尼亚
+		icon = mission_destroy_the_hungarians
+		position = 4
+		required_missions = { 00EDG_FEO_C1_3 } 
+		provinces_to_highlight = { 
+			region = carpathia_region 
+			not = { country_or_non_sovereign_subject_holds = root }
+		 } 
+
+		trigger = { 
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				region = carpathia_region 
+				value = 20
+			}
+		 } 
+
+		effect = { 
+			add_prestige = 20
+			add_country_modifier = {
+				name = EDG_FEO_A1_4_modifier
+				duration = 9125
+			}
+			south_german_region = {
+				add_permanent_claim = root
+			} 
+			custom_tooltip = EDG_FEO_D1_c_4_tt
+			set_country_flag = EDG_FEO_D1_c_4_flag
+		} 
+	}
+
+	00EDG_FEO_D1_c_5 = {#沿多瑙河而上
+		icon = join_the_empire
+		position = 5
+		required_missions = { 00EDG_FEO_D1_c_4 } 
+		provinces_to_highlight = { 
+			OR = {
+				region = south_german_region
+				region = north_german_region
+			}
+			not = { country_or_non_sovereign_subject_holds = root }
+		 } 
+
+		trigger = { 
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				or = {
+					region = south_german_region
+					region = north_german_region
+				}
+				value = 30
+			}
+		 } 
+
+		effect = { 
+			add_prestige = 25
+			north_german_region = {
+				add_permanent_claim = root 
+			}
+			low_countries_region = {
+				add_permanent_claim = root 
+			}
+			custom_tooltip = " "
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_FEO_A1_5_tooltip_1
+				first_limit = "government_rank = 3"
+				first_effect = "
+				    add_country_modifier = {
+				        name = EDG_FEO_A1_5_modifier_1 
+						duration = -1         
+					} 
+				"
+				second_custom_tooltip = EDG_FEO_A1_5_tooltip_2
+				second_limit = "not = { government_rank = 3}"
+				second_effect =  "
+					add_country_modifier = {
+						name = EDG_FEO_A1_5_modifier_1 
+						duration = 7300       
+					} 
+				"
+			}
+		 } 
+	}
+
+	00EDG_FEO_D1_c_6 = {#染血易北河
+		icon = electorate_of_saxony
+		position = 6
+		required_missions = { 00EDG_FEO_D1_c_5 } 
+		provinces_to_highlight = { 
+			region = north_german_region
+			not = { country_or_non_sovereign_subject_holds = root }
+		 } 
+
+		trigger = { 
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				region = north_german_region
+				value = 25
+			}
+			134 = {country_or_non_sovereign_subject_holds = ROOT}
+			266 = {country_or_non_sovereign_subject_holds = ROOT}
+			45 = {country_or_non_sovereign_subject_holds = ROOT}
+			1878 = {country_or_non_sovereign_subject_holds = ROOT}
+			85 = {country_or_non_sovereign_subject_holds = ROOT}
+		 } 
+
+		effect = {  
 			custom_tooltip = FEO_GRANT_GOTHIC_WAYS_MODIFIER_TO_GERMAN_PROVINCES
 			custom_tooltip = " "
+			
 			custom_tooltip = FEO_OCCUPYING_MAJOR_EUROPEAN_CITIES_GRANTS_PERMANENT_MODIFIER
 			hidden_effect = {
 				every_owned_province = {
@@ -1007,565 +1898,1525 @@
 					}
 				}
 			}
-		 } 
-	}
-}
-
-00EDG_FEO_D1 = {
-	slot = 4
-	generic = no
-	ai = yes
-	has_country_shield = yes
-	potential = { tag = FEO } 
-
-	00EDG_FEO_D1_1 = {#亲王先锋
-		icon = mission_non-western_cavalry_raid
-		position = 2
-		required_missions = {
-			00EDG_FEO_C1_1
-			00EDG_FEO_E1_1
-		}
-		provinces_to_highlight = {  } 
-
-		trigger = { 
-			treasury = 50
-			num_of_generals = 1
-			army_size = 10
-		 } 
-
-		effect = { 
-			add_treasury = -50
-			add_country_modifier = {
-				name = feo_elite_tatar_vanguard
-				duration = 7300
-			}
-			hidden_effect = {
-				add_mil_power = 50
-				country_event = {
-					id = EDG_FEO_missions_event.4
-					days = 180
-				}
-			}
 		} 
 	}
 
-	00EDG_FEO_D1_2 = {#挑战可汗
-		icon = mission_genghis_khan
-		position = 4
-		required_missions = { 00EDG_FEO_D1_1 } 
+	00EDG_FEO_D1_c_7 = {#来自哥特兰
+		icon = mission_slay_the_lion
+		position = 7
+		required_missions = { 00EDG_FEO_D1_c_6 } 
 		provinces_to_highlight = { 
-			region = crimea_region
-			NOT = { country_or_non_sovereign_subject_holds = ROOT }
-		 } 
-
-		trigger = { 
-			crimea_region = {
-				country_or_non_sovereign_subject_holds = ROOT
-				type = all
-			}
-		 } 
-
-		effect = { 
-			add_country_modifier = {
-				name = EDG_FEO_D1_2_modifier
-				duration = -1
-			}
-			country_event = {
-				id = EDG_FEO_missions_event.13
-			}
-			custom_tooltip = EDG_FEO_D1_2_tooltip
-			hidden_effect = {
-				every_owned_province = {
-					limit = {
-						region = crimea_region
-						has_terrain = steppe
-					}
-					owner = {
-						add_mil_power = 5
-						add_adm_power = 5
-						add_dip_power = 5
-					}
-				}
-			}
-			
-		 } 
-	}
-
-	00EDG_FEO_D1_3 = {#哥特大可汗
-		icon = mission_lit_harness_steppes
-		position = 6
-		required_missions = { 00EDG_FEO_C1_4 00EDG_FEO_D1_2 } 
-		provinces_to_highlight = { 
-			OR = {
-				region = ural_region
-				region = central_asia_region
-			}
-			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+			region = scandinavia_region
+			not = { country_or_non_sovereign_subject_holds = root }
 		 } 
 
 		trigger = { 
 			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
-				OR = {
-					region = ural_region
-					region = central_asia_region
-				}
+				region = scandinavia_region
 				value = 20
 			}
 		 } 
 
 		effect = { 
-			custom_tooltip = FEO_STEPPE_PROVINCES_GAIN_CONSTRUCTION_COST_AND_TIME
-			hidden_effect = {
-				every_owned_province = {
-					limit = {
-						OR = {
-							region = ural_region
-							region = central_asia_region
-						}
-					}
-					add_province_modifier = {
-						name = feo_steppe_construction_efforts
-						duration = -1
-					}
-				}
-			}
-			set_country_flag = feo_disable_cossack_aggression_flag
-			custom_tooltip = " "
-			custom_tooltip = FEO_COSSACK_AGGRESSION_NO_LONGER_FIRES
-			custom_tooltip = " "
-			give_claims = { region = russia_region }
-		 } 
-	}
-
-	00EDG_FEO_D1_4 = {#邀请同胞到来
-		icon = promote_the_carnevale
-		position = 7
-		required_missions = { 00EDG_FEO_D1_3 } 
-		provinces_to_highlight = { 
-			has_terrain = steppe
-			NOT = { development = 20 }
-			NOT = { num_of_buildings_in_province = 3 }
-			NOT = { is_core = ROOT }
-			owned_by = ROOT
-		 } 
-
-		trigger = { 
-			num_of_owned_provinces_with = {
-				if = {
-					limit = {
-						root = {
-							culture_group = germanic
-						}
-					}
-					culture_group = germanic
-				}
-				if = {
-					limit = {
-						root = {
-							culture_group = byzantine
-						}
-					}
-					culture_group = byzantine
-				}
-				has_terrain = steppe
-				num_of_buildings_in_province = 3
-				is_core = ROOT 
-				value = 10
-			}
-			num_of_owned_provinces_with = {
-				if = {
-					limit = {
-						root = {
-							culture_group = germanic
-						}
-					}
-					culture_group = germanic
-				}
-				if = {
-					limit = {
-						root = {
-							culture_group = byzantine
-						}
-					}
-					culture_group = byzantine
-				}
-				development = 20
-				has_terrain = steppe
-				is_core = ROOT 
-				value = 5
-			}
-		 } 
-
-		effect = { 
-			random_owned_province = {
-				limit = {
-					is_core = ROOT 
-					has_terrain = steppe
-					OR = {
-						num_of_buildings_in_province = 3
-						development = 20
-					}
-				}
-				add_base_production = 3
-			}
-			distribute_development = {
-				type = manpower
-				amount = 10
-				limit = "
-					development = 20
-					has_terrain = steppe
-				"
-				tooltip = FEO_DISTRIBUTE_IN_DEV_STEPPES_TT
-			}
-			custom_tooltip = " "
-				
-			set_country_flag = feo_upgrade_prime_herding_rights_flag
-			custom_tooltip = FEO_PRIME_HERDING_RIGHTS_GRANTS_MANPOWER
-			custom_tooltip = " "
-			add_years_of_income = 1
-			add_yearly_manpower = 1
-			
-			
-		 } 
-	}
-
-	00EDG_FEO_D1_5 = {#塞尔柱的遗产
-		icon = geo_turkoman
-		position = 8
-		required_missions = { 00EDG_FEO_C1_5 } 
-		provinces_to_highlight = { 
-			region = anatolia_region 
-			NOT = { country_or_non_sovereign_subject_holds = ROOT }
-		 } 
-
-		trigger = { 
-			anatolia_region = {
-				country_or_non_sovereign_subject_holds = ROOT
-				type = all 
-		    }
-		 } 
-
-		effect = { 
-			add_accepted_culture_or_dip_power = { culture = turkish dip_reward = yes }
-		
-			custom_tooltip = " "
-			
-			custom_tooltip = BYZ_every_turkish_province
-			tooltip = {
-				add_nationalism = -10
-			}
-			hidden_effect = {
-				every_owned_province = {
-					limit = {
-						culture = turkish
-					}
-					add_nationalism = -10 
-				}
-			}
-			custom_tooltip = BYZ_every_turkish_province
-			tooltip = {
-				add_province_modifier = {
-					name = BYZ_janissary_recruitment
-					duration = 9125
-				}
-			}
-			
-			hidden_effect = {
-				every_owned_province = {
-					limit = {
-						culture = turkish
-					}
-					add_province_modifier = {
-						name = BYZ_janissary_recruitment
-						duration = 9125
-					}
-				}
-			}
-			
-			custom_tooltip = BYZ_unlock_janissary_mercenary_company
-			set_country_flag = BYZ_janissary_merc_company
-			custom_tooltip = " "
-			add_country_modifier = {
-				name = EDG_FEO_D1_5_modifier
-				duration = -1
-			}
-			create_unit_forcelimit_percentage = {
-				type = infantry
-				special_unit_category = janissaries
-				force_limit_percentage = 0.2
-			}
-			give_claims = { region = persia_region }
-			give_claims = { region = mashriq_region }
+			custom_tooltip = HAB_MODIFY_STRONG_DUCHIES
+			set_country_flag = hab_upgraded_strong_duchies
+			custom_tooltip = AZT_NOBLE_LEVIES_BUFF_TOOLTIP
+			set_country_flag = azt_buff_noble_levies_flag
 		 } 
 	}
 }
-
-00EDG_FEO_E1 = {
+00EDG_FEO_E1_c = {#日耳曼
 	slot = 5
 	generic = no
 	ai = yes
 	has_country_shield = yes
-	potential = { tag = FEO } 
-
-	00EDG_FEO_E1_1 = {#鞑靼勇士
-		icon = mission_manchu_warrior
-		position = 1
-		provinces_to_highlight = {  } 
-
-		trigger = { 
-			estate_loyalty = {
-				estate = estate_cossacks
-				loyalty = 50
-			}
-			estate_influence = {
-				estate = estate_cossacks #可以另设为：estate = all 代表所有阶层
-				influence = 50
-			}
-			num_of_estate_privileges = { 
-				estate = estate_cossacks
-				value = 4 
-			}
-		 } 
-
-		effect = { 
-			add_treasury = -50
-			country_event = {
-				id = EDG_FEO_missions_event.3
-			}
-			custom_tooltip = EDG_FEO_E1_1_tooltip
-			
-		 } 
-	}
-
-	00EDG_FEO_E1_2 = {#面对高加索诸国
-		icon = mission_conquer_50_development
-		position = 3
-		required_missions = { 00EDG_FEO_E1_1 } 
-		provinces_to_highlight = { 
-			region = caucasia_region
-			NOT = { country_or_non_sovereign_subject_holds = ROOT }
-		 } 
-
-		trigger = { 
-			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
-				region = caucasia_region
-				value = 15
-			}
-		 } 
-
-		effect = { 
-			add_years_of_owned_provinces_production_income = {
-				years = 5
-				trigger = {
-					trade_goods = livestock
-					region = caucasia_region
-					region = crimea_region
-				}
-				custom_tooltip = FROM_CAUCASIA_LIVESTOCK
-			}
-			custom_tooltip = " "
-			custom_tooltip = FEO_GAIN_MIL_POWER_PER_FORT_MAINTAIN
-			hidden_effect = {
-				every_owned_province = {
-					limit = {
-						region = caucasia_region
-						OR = {
-							has_terrain = hills
-							has_terrain = mountain
-						}
-					}
-					owner = {
-						add_mil_power = 5
-						add_dip_power = 5
-						add_mil_power = 5
-					}
-				}
-			}
-			persia_superregion = {
-				add_permanent_claim = root 
-			}
-		 } 
-	}
-
-	00EDG_FEO_E1_3 = {#格鲁吉亚联合
-		icon = mission_fortify_rajputana
-		position = 5
-		required_missions = {
-			00EDG_FEO_E1_2
-			00EDG_FEO_D1_2
+	potential = {
+		or = {
+			was_tag = FEO
+			tag = FEO
 		}
-		provinces_to_highlight = { 
-			if = {
-				limit = {
-					ROOT = {
-						senior_union_with = GEO
-					}
-				}
-				culture = georgian
-				NOT = {
-					owned_by = GEO
-				}
-			}
-			else = {
-				culture = georgian
-				NOT = {
-					owned_by = ROOT
-				}
-			}
-		 } 
-
-		trigger = { 
-			AND = {
-				owns_all_provinces = {
-					culture = georgian
-				}
-				development_in_provinces = {
-					value = 20
-					culture = georgian
-				}
-			}
-			
-		 } 
-
-		effect = { 
-			add_treasury = 200
-			custom_tooltip = " "
-			
-			if = {
-				limit = {
-					ROOT = {
-						culture_group = byzantine
-					}
-				}
-				custom_tooltip = tre_greco_georgian_tt
-				if = {
-					limit = {
-						accepted_culture = georgian
-					}
-					remove_accepted_culture = georgian
-				}
-				add_accepted_culture = georgian_new
-				hidden_effect = {
-					every_country = {
-						limit = {
-							primary_culture = georgian
-						}
-						change_primary_culture = georgian_new
-						if = {
-							limit = {
-								has_heir = yes
-							}
-							set_heir_culture = georgian_new
-						}
-						if = {
-							limit = {
-								has_consort = yes
-								consort_culture = georgian
-							}
-							set_consort_culture = georgian_new
-						}
-					}
-					every_province = {
-						limit = {
-							culture = georgian
-						}
-						change_culture = georgian_new
-						change_original_culture = georgian_new
-					}
-				}
-			}
-			
-		 } 
+		NOT = { tag = GLH }
+		has_country_flag = EDG_FEO_D1_4_flag_2_a
 	}
 
-	00EDG_FEO_E1_4 = {#沙皇宫
-		icon = mission_take_over_the_kremlin
-		position = 7
-		required_missions = { 00EDG_FEO_D1_3 } 
+	00EDG_FEO_E1_c_2 = {#罗斯
+		icon = mission_fekete_sereg
+		position = 3
+		required_missions = { 00EDG_FEO_D1_2 } 
 		provinces_to_highlight = { 
 			region = russia_region
-			NOT = { country_or_non_sovereign_subject_holds = ROOT }
-		 } 
-
+			NOT = { country_or_non_sovereign_subject_holds = ROOT } 
+		}
 		trigger = { 
 			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 				value = 30
 				region = russia_region
-				if = {
-					limit = {
-						root = {
-							culture_group = germanic
-						}
-					}
-					culture_group = germanic
-				}
-				if = {
-					limit = {
-						root = {
-							culture_group = byzantine
-						}
-					}
-					culture_group = byzantine
-				}
 			}
 		 } 
 
-		effect = { 
+		effect = {  
+			add_country_modifier = {
+				name = feo_dominance_in_russia_modifier
+				duration = -1
+			}
+			country_event = {
+				id = EDG_FEO_missions_event.48
+			}
 			set_country_flag = feo_buff_nobility_officer_corp_flag
 			custom_tooltip = FEO_GRANT_NOBILITY_OFFICER_CORP_BUFF
 			custom_tooltip = " "
 			add_army_tradition = 10
 			custom_tooltip = " "
-			custom_tooltip = FEO_IF_COMPLETED_WITH_15_PROVINCES
 			feo_russian_claims_reward_effect = yes
+			give_claims = { region = scandinavia_region }
+			#give_claims = { superregion = eastern_europe_superregion }
+			eastern_europe_superregion = {
+				add_permanent_claim = root
+			}
+			
 			hidden_effect = {
 				add_country_modifier = {
 					name = EDG_FEO_E1_4_modifier
 					duration = -1
 				}
 			}
-			
-		 } 
+		} 
 	}
 
-	00EDG_FEO_E1_5 = {#征服土库曼诸国
-		icon = per_the_seljuk_successors
-		position = 9
-		required_missions = { 00EDG_FEO_D1_5 } 
+	00EDG_FEO_E1_c_3 = {#踏足尼德兰
+		icon = conquer_burgundy
+		position = 6
+		required_missions = { 00EDG_FEO_D1_c_5 } 
 		provinces_to_highlight = { 
-			or = {
-				region = persia_region
-				region = mashriq_region
-			}
-			not = {country_or_non_sovereign_subject_holds = ROOT}
+			region = low_countries_region
+			not = { country_or_non_sovereign_subject_holds = root }
 		 } 
 
 		trigger = { 
 			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
-				value = 35
-				or = {
-					region = persia_region
-				    region = mashriq_region
+				region = low_countries_region
+				value = 15
+			}
+		 } 
+
+		effect = { 
+			custom_tooltip = NED_MODIFY_FREE_ENTERPRISES_PRIVILEGE
+			set_country_flag = ned_buffed_free_enterprises
+			custom_tooltip = " "
+			add_dip_power = 100
+		 } 
+	}
+}
+
+
+
+#景教任务
+00EDG_FEO_A1_R1 = {
+	slot = 1
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		or = {
+			tag = FEO 
+			was_tag = FEO
+		}
+		has_country_flag = EDG_FEO_religion_1_flag
+	} 
+
+	00EDG_FEO_A1_R1_1 = {#复兴使徒教会
+		icon = mission_most_holy_synod
+		position = 9
+		provinces_to_highlight = {  } 
+
+		trigger = { 
+			or = {
+				and = {
+					num_of_estate_privileges = { 
+						estate = estate_church 
+						value = 3
+					}
+					estate_influence = {
+    					estate = estate_church 
+   						influence = 45
+					}
+				}
+				not = {
+					has_estate = estate_church 
 				}
 			}
 		 } 
 
 		effect = { 
-			add_army_tradition = 20
+			add_church_power = 100
 			add_country_modifier = {
-				name = EDG_FEO_E1_5_modifier
-				duration = -1
+				name = EDG_AK2_D2_1_modifier
+				duration = 9125
 			}
 		 } 
 	}
 }
+00EDG_FEO_B1_R1 = {
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		or = {
+			tag = FEO 
+			was_tag = FEO
+		}
+		has_country_flag = EDG_FEO_religion_1_flag
+	} 
+
+	00EDG_FEO_B1_R1_1 = {#传播福音经典
+		icon = standardize_relazioni
+		position = 10
+		required_missions = { 00EDG_FEO_C1_R1_1 } 
+		provinces_to_highlight = {  } 
+
+		trigger = { 
+			num_of_converted_provinces = {
+				amount = 25
+			}
+			has_adm_advisor_3 = yes
+			has_dip_advisor_3 = yes
+			has_mil_advisor_3 = yes
+		 } 
+
+		effect = { 
+			custom_tooltip = EDG_FEO_B1_R1_1_tt
+			set_country_flag = EDG_IR1_reform_select_2_flag_1
+			add_country_modifier = {
+				name = EDG_AK2_D2_3_modifier
+				duration = 10950
+			}
+		 } 
+	}
+}
+00EDG_FEO_C1_R1 = {
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		or = {
+			tag = FEO 
+			was_tag = FEO
+		}
+		has_country_flag = EDG_FEO_religion_1_flag
+	} 
+
+	00EDG_FEO_C1_R1_1 = {#聂斯托利重燃
+		icon = mission_rb_control_state_religion
+		position = 9
+		provinces_to_highlight = {  } 
+
+		trigger = { 
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				religion = EDG_Nestorianism
+				value = 5
+			}
+		} 
+
+		effect = { 
+			define_advisor = {
+   				type = inquisitor
+    			skill = 1
+    			culture = ROOT
+    			religion = ROOT
+				cost_multiplier = 0.25
+			}
+		 } 
+	}
+
+	00EDG_FEO_C1_R1_2 = {#拜斯那赫林的国度
+		icon = mission_autocephalous_archbishopric
+		position = 10
+		required_missions = { 00EDG_FEO_C1_R1_1 } 
+		provinces_to_highlight = { 
+			or = {
+				province_id = 151
+				province_id = 410
+				province_id = 428
+				province_id = 2313
+				province_id = 379
+				province_id = 118
+				province_id = 454
+			}
+			OR = {
+				NOT = { country_or_non_sovereign_subject_holds = ROOT }
+			}
+		 } 
+
+		trigger = { 
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				or = {
+					province_id = 151
+					province_id = 410
+					province_id = 428
+					province_id = 2313
+					province_id = 379
+					province_id = 118
+					province_id = 454
+				}
+				value = 5
+			}
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				religion = EDG_Nestorianism
+				value = 200
+			}
+		 } 
+
+		effect = { 
+			custom_tooltip = EDG_FEO_C1_R1_2_tt
+			hidden_effect = {
+				every_province = {
+					limit = {
+						country_or_non_sovereign_subject_holds = ROOT
+						religion_group = christian
+						NOT = {
+							religion = EDG_Nestorianism
+						}
+					}
+					change_religion = EDG_Nestorianism
+				}
+			}
+			set_country_flag = EDG_IR1_reform_select_12_flag
+			custom_tooltip = EDG_IR1_reform_select_12_tool
+		 } 
+	}
+}
+00EDG_FEO_D1_R1 = {
+	slot = 4
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		or = {
+			tag = FEO 
+			was_tag = FEO
+		}
+		has_country_flag = EDG_FEO_religion_1_flag
+	} 
+
+	00EDG_FEO_D1_R1_1 = {#使徒阿罗本之路
+		icon = mng_heavens_will
+		position = 10
+		required_missions = { 00EDG_FEO_C1_R1_1 00EDG_FEO_E1_R1_1 } 
+		provinces_to_highlight = { 
+			OR = {
+				province_id = 446
+				province_id = 459
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		 } 
+
+		trigger = { 
+			446 = { country_or_non_sovereign_subject_holds = ROOT }
+			459 = { country_or_non_sovereign_subject_holds = ROOT }
+			treasury = 5000
+		 } 
+
+		effect = { 
+			add_treasury = -5000
+			country_event = {
+				id = EDG_FEO_missions_event.22
+			}
+		 } 
+	}
+}
+00EDG_FEO_E1_R1 = {
+	slot = 5
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		or = {
+			tag = FEO 
+			was_tag = FEO
+		}
+		has_country_flag = EDG_FEO_religion_1_flag
+	} 
+
+	00EDG_FEO_E1_R1_1 = {#祭祀王约翰的传说
+		icon = mission_engelbrekt
+		position = 9
+		provinces_to_highlight = { 
+			province_id = 151
+			not = { country_or_non_sovereign_subject_holds = root }
+		 } 
+
+		trigger = { 
+			owns_core_province = 151
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				religion = EDG_Nestorianism
+				value = 50
+			}
+			is_defender_of_faith = yes
+			treasury = 1000
+		 } 
+
+		effect = { 
+			country_event = {
+				id = EDG_FEO_missions_event.23
+				day = 15
+			}
+			custom_tooltip = " "
+			custom_tooltip = EDG_FEO_E1_R1_1_tooltip
+		 } 
+	}
+}
+
+#穆斯林任务
+00EDG_FEO_A1_R2 = {
+	slot = 1
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		or = {
+			tag = FEO 
+			was_tag = FEO
+		}
+		has_country_flag = EDG_FEO_religion_3_flag
+	} 
+
+	00EDG_FEO_A1_R2_1 = {#推行舒拉
+		icon = mission_quran
+		position = 9
+		provinces_to_highlight = {  } 
+
+		trigger = { 
+			has_adm_advisor = yes
+			has_dip_advisor = yes
+			has_mil_advisor = yes
+		 } 
+
+		effect = { 
+			custom_tooltip = ARB_10_piety_for_adm_advisor
+			hidden_effect = {
+				for_every_level_of_advisor_do = {
+					type = adm
+					effect = "
+						if = {
+							limit = {
+								piety = 0
+							}
+							add_piety = 0.1
+						}
+						else = {
+							add_piety = -0.1
+						}
+					"
+				}
+			}
+			custom_tooltip = ARB_10_gov_reform_for_adm_advisor
+			hidden_effect = {
+				for_every_level_of_advisor_do = {
+					type = adm
+					effect = "
+						change_government_reform_progress = 10
+					"
+				}
+			}
+			custom_tooltip = ARB_1_corruption_for_dip_advisor
+			hidden_effect = {
+				for_every_level_of_advisor_do = {
+					type = dip
+					effect = "
+						add_corruption = -1
+					"
+				}
+			}
+			hidden_effect = {
+				for_every_level_of_advisor_do = {
+					type = mil
+					effect = "
+						add_army_tradition_or_mil_power = { amount = 5 }
+					"
+				}
+			}
+		 } 
+	}
+}
+00EDG_FEO_B1_R2 = {
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		or = {
+			tag = FEO 
+			was_tag = FEO
+		}
+		has_country_flag = EDG_FEO_religion_3_flag
+	}
+
+	00EDG_FEO_B1_R2_1 = {#阿拔斯的遗产
+		icon = mission_saladins_legacy
+		position = 10
+		required_missions = { 00EDG_FEO_C1_R2_1 } 
+		provinces_to_highlight = {
+			OR = {
+				area = basra_area
+				area = iraq_arabi_area
+				area = al_jazira_area
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				OR = {
+					area = basra_area
+					area = iraq_arabi_area
+					area = al_jazira_area
+				}
+				value = 11
+			}
+			410 = { country_or_non_sovereign_subject_holds = ROOT } #Baghdad
+		}
+		effect = {
+			custom_tooltip = EDG_FEO_missions_event_21_flag_tt
+			set_country_flag = EDG_FEO_missions_event_21_flag
+			custom_tooltip = " "
+			country_event_with_option_insight = {
+				id = flavor_ARB.2
+				option_1 = "
+					define_advisor = {
+						type = natural_scientist
+						skill = 2
+						culture = al_iraqiya_arabic
+						religion = ROOT
+						cost_multiplier = 0.5
+					}
+					custom_tooltip = \" \"
+					if = {
+						limit = { has_dlc = \"Rule Britannia\" }
+						change_innovativeness = 3
+					}
+					else = {
+						add_adm_power = 25
+						add_dip_power = 25
+						add_mil_power = 25
+					}
+				"
+				option_2 = "
+					define_advisor = {
+						type = theologian
+						skill = 2
+						culture = al_iraqiya_arabic
+						religion = ROOT
+						cost_multiplier = 0.5
+					}
+					
+					custom_tooltip = \" \"
+					
+					add_adm_power = 75
+				"
+				option_3 = "
+					define_advisor = {
+						type = philosopher
+						skill = 2
+						culture = al_iraqiya_arabic
+						religion = ROOT
+						cost_multiplier = 0.25
+					}
+					
+					custom_tooltip = \" \"
+					
+					add_dip_power = 75
+				"
+			}
+		} 
+	}
+}
+00EDG_FEO_C1_R2 = {
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		or = {
+			tag = FEO 
+			was_tag = FEO
+		}
+		has_country_flag = EDG_FEO_religion_3_flag
+	} 
+
+	00EDG_FEO_C1_R2_1 = {#草原上的穆斯林
+		icon = mam_refine_the_furusiyya
+		position = 9
+		provinces_to_highlight = {  } 
+
+		trigger = {  
+			religious_unity = 1
+			OR = {
+				num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+					NOT = { religion = ROOT }
+					value = 150
+				}
+				num_of_converted_provinces = { amount = 50 }
+			}
+		}
+
+		effect = { 
+			add_country_modifier = {
+				name =  EDG_FEO_C1_R2_1_modifier
+				duration = 9125
+			}
+			#add_country_modifier = {
+			#	name = hordes_unity_of_faith
+			#	duration = -1
+			#}
+		 } 
+	}
+
+	00EDG_FEO_C1_R2_2 = {#正统哈里发国
+		icon = GFX_EDG_icon_RMHcountry
+		position = 10
+		required_missions = { 00EDG_FEO_C1_R2_1 } 
+		provinces_to_highlight = { 
+			OR = {
+				province_id = 504
+				province_id = 225
+				province_id = 151
+				province_id = 410
+				province_id = 385
+				province_id = 384
+				province_id = 124
+				province_id = 125
+				province_id = 425
+				province_id = 382
+				province_id = 454
+				province_id = 347
+				province_id = 388
+				province_id = 400				
+			}
+			OR = {
+				NOT = { country_or_non_sovereign_subject_holds = ROOT }
+			}
+		 } 
+
+		trigger = { 
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 10
+				OR = {
+					province_id = 504
+					province_id = 225
+					province_id = 151
+					province_id = 410
+					province_id = 385
+					province_id = 384
+					province_id = 124
+					province_id = 125
+					province_id = 425
+					province_id = 382
+					province_id = 454
+					province_id = 347
+					province_id = 388
+					province_id = 400
+				}
+			}
+		 } 
+
+		effect = { 
+			custom_tooltip = EDG_FEO_missions_event_20_flag_tt
+			set_country_flag = EDG_FEO_missions_event_20_flag
+			custom_tooltip = " "
+			add_permanent_power_projection = {
+				type = arb_permanent_power_projection
+				amount = 10
+			}
+			add_country_modifier = {
+				name = ARB_united_islam_upgraded
+				duration = -1
+			}
+			custom_tooltip = EDG_FEO_C1_R2_2_tt
+			set_country_flag = EDG_FEO_C1_R2_2_flag
+		 } 
+	}
+}
+00EDG_FEO_D1_R2 = {
+	slot = 4
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		or = {
+			tag = FEO 
+			was_tag = FEO
+		}
+		has_country_flag = EDG_FEO_religion_3_flag
+	}
+
+	00EDG_FEO_D1_R2_1 = {#丁香之地
+		icon = mission_dominate_gujarati_trade
+		position = 10
+		required_missions = { 00EDG_FEO_C1_R2_1 } 
+		provinces_to_highlight = {  
+			OR = {
+				province_id = 541
+				province_id = 596
+				province_id = 564
+			}
+			NOT = {
+				trade_share = {
+					country = ROOT
+					share = 50
+				}
+			}
+		} 
+
+		trigger = {  
+			monthly_income = 500
+			541 = {
+				trade_share = {
+					country = ROOT
+					share = 50
+				}
+			}
+			596 = {
+				trade_share = {
+					country = ROOT
+					share = 50
+				}
+			}
+			564 = {
+				trade_share = {
+					country = ROOT
+					share = 50
+				}
+			}
+		} 
+
+		effect = {
+			add_mercantilism_or_monarch_power = { amount = 5 }
+			add_prestige_or_monarch_power = { amount = 10 }
+			add_stability_or_adm_power = yes
+			add_country_modifier = {
+				name = "thalassocracy"
+				duration = -1
+			}
+		}  
+	}
+}
+00EDG_FEO_E1_R2 = {
+	slot = 5
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		or = {
+			tag = FEO 
+			was_tag = FEO
+		} 
+		has_country_flag = EDG_FEO_religion_3_flag
+	}
+
+	00EDG_FEO_E1_R2_1 = {#保卫朝觐之路
+		icon = mission_into_arabia
+		position = 9
+		provinces_to_highlight = {
+			OR = {
+				province_id = 384
+				province_id = 385
+			}
+			OR  = {
+				NOT = { owned_by = ROOT }
+				NOT = { base_tax = 5 }
+				NOT = { has_tax_building_trigger = yes }
+			}
+		}
+		trigger = {
+			OR = {
+				piety = 0.9
+				NOT = { piety = -0.89 }
+			}
+			384 = {
+				owned_by = ROOT 
+				base_tax = 5
+				has_tax_building_trigger = yes
+			}
+			385 = {
+				owned_by = ROOT 
+				base_tax = 5
+				has_tax_building_trigger = yes
+			}
+		}
+		effect = {
+			384 = {
+				add_or_upgrade_tax_building = yes 
+				
+				add_province_modifier = {
+					name = ARB_increased_pilgrim_traction
+					duration = -1
+				}
+			}
+			385 = {
+				add_or_upgrade_tax_building = yes 
+				
+				add_province_modifier = {
+					name = ARB_increased_pilgrim_traction
+					duration = -1
+				}
+			}
+			custom_tooltip = " "
+			385 = {
+				set_great_project_tier_1 = {
+					type = kaab
+				}
+			}
+			custom_tooltip = " "
+			add_country_modifier = {
+				name = ARB_guarantors_of_peace
+				duration = -1
+			}
+			if = {
+				limit = {
+					has_estate = estate_church
+				}
+				complex_dynamic_effect = {
+					first_custom_tooltip = ARB_if_at_least_60_church_loyalty
+					first_limit = "
+						estate_loyalty = {
+							estate = estate_church
+							loyalty = 60
+						}
+					"
+					first_effect = "
+						add_country_modifier = {
+							name = ARB_support_of_the_ulema
+							duration = 7300
+						}
+					"
+				}
+			}	
+		}
+	}
+}
+
+#东正任务
+00EDG_FEO_A1_R3 = {
+	slot = 1
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		or = {
+			tag = FEO 
+			was_tag = FEO
+		}
+		has_country_flag = EDG_FEO_religion_2_flag
+	} 
+
+	00EDG_FEO_A1_R3_1 = {#打压罗斯自主教会
+		icon = mission_have_two_subjects
+		position = 9
+		provinces_to_highlight = {
+			if = {
+				limit = {
+					exists = RUS
+				}
+				owned_by = RUS
+			}
+			else_if = {
+				limit = {
+					exists = TVE
+					TVE = {
+						total_development = MOS
+					}
+				}
+				owned_by = TVE
+			}
+			else_if = {
+				limit = {
+					exists = MOS
+					MOS = {
+						total_development = NOV
+					}
+				}
+				owned_by = MOS
+			}
+			else_if = {
+				limit = {
+					exists = NOV
+					NOV = {
+						total_development = MOS
+					}
+				}
+				owned_by = NOV
+			}
+			
+			else = {
+				always = no
+			}
+		} 
+
+		trigger = {
+			if = {
+				limit = {
+					exists = RUS
+				}
+				OR = {
+					alliance_with = RUS
+					has_won_war_against = {
+						who = RUS
+						max_years_since = 20
+					}
+					total_development = RUS
+				}
+			}
+			else_if = {
+				limit = {
+					exists = UKR
+				}
+				OR = {
+					alliance_with = UKR
+					has_won_war_against = {
+						who = UKR
+						max_years_since = 20
+					}
+					total_development = UKR
+				}
+			}
+			else_if = {
+				limit = {
+					exists = MOS
+					MOS = {
+						total_development = NOV
+					}
+				}
+				OR = {
+					alliance_with = MOS
+					has_won_war_against = {
+						who = MOS
+						max_years_since = 20
+					}
+					total_development = MOS
+				}
+			}
+			else_if = {
+				limit = {
+					exists = NOV
+					NOV = {
+						total_development = MOS
+					}
+				}
+				OR = {
+					alliance_with = NOV
+					has_won_war_against = {
+						who = NOV
+						max_years_since = 20
+					}
+					total_development = NOV
+				}
+			}
+			else_if = {
+				limit = {
+					exists = TVE
+					TVE = {
+						total_development = MOS
+					}
+				}
+				OR = {
+					alliance_with = TVE
+					has_won_war_against = {
+						who = TVE
+						max_years_since = 20
+					}
+					total_development = TVE
+				}
+			}
+			else = { #Fallback.
+				is_defender_of_faith = yes
+				total_development = 500 
+			}
+		} 
+
+		effect = {
+			country_event = {
+				id = MEE_Byzantine_Events.16
+			}
+		}  
+	}
+}
+00EDG_FEO_B1_R3 = {
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		or = {
+			tag = FEO 
+			was_tag = FEO
+		} 
+		has_country_flag = EDG_FEO_religion_2_flag
+	}
+
+	00EDG_FEO_B1_R3_1 = {#重建五大牧首区
+		icon = mission_autocephalous_archbishopric
+		position = 10
+		required_missions = {
+			00EDG_FEO_C1_R3_1
+			00EDG_FEO_A1_R3_1
+		}
+		provinces_to_highlight = {
+			OR = {
+				province_id = 151
+				province_id = 2313
+				province_id = 379
+				province_id = 358
+				province_id = 118
+			}
+			OR = {
+				NOT = { religion = root }
+				NOT = { development = 30 }
+				NOT = { has_tax_building_trigger = yes }
+				NOT = { country_or_non_sovereign_subject_holds = root }
+			}
+		}
+		trigger = {
+			151 = {
+				religion = root
+				development = 30
+				has_tax_building_trigger = yes
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			2313 = {
+				religion = root
+				development = 30
+				has_tax_building_trigger = yes
+				country_or_non_sovereign_subject_holds = root
+			}
+			379 = {
+				religion = root
+				development = 30
+				has_tax_building_trigger = yes
+				country_or_non_sovereign_subject_holds = root
+			}
+			358 = {
+				religion = root
+				development = 30
+				has_tax_building_trigger = yes
+				country_or_non_sovereign_subject_holds = root
+			}
+			118 = {
+				religion = root
+				development = 30
+				has_tax_building_trigger = yes
+				country_or_non_sovereign_subject_holds = root
+			}
+			
+			patriarch_authority = 0.9
+		}
+
+		effect = {
+			country_event = {
+				id = MEE_Byzantine_Events.17
+			}
+			custom_tooltip = EDG_SPACE_TT
+			country_event = {
+				id = catholic_flavor.3
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = BYZ_upgrade_the_religious_state_estate_privilege
+			set_country_flag = BYZ_upgrade_the_religious_state_estate_privilege_flag
+			custom_tooltip = EDG_SPACE_TT
+			add_stability_or_adm_power = yes
+		} 
+	}
+}
+00EDG_FEO_C1_R3 = {
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		or = {
+			tag = FEO 
+			was_tag = FEO
+		}
+		has_country_flag = EDG_FEO_religion_2_flag
+	}
+
+	00EDG_FEO_C1_R3_1 = {#教会困境
+		icon = sway_the_pope
+		position = 9
+		provinces_to_highlight = {  } 
+
+		trigger = {
+			if = {
+				limit = {
+					has_estate = estate_church
+				}
+				OR = {
+					estate_loyalty = {
+						estate = estate_church
+						loyalty = 60
+					}
+					num_of_estate_privileges = {
+						estate = estate_church
+						value = 4
+					}
+				}
+			}
+			if = {
+				limit = {
+					has_dlc = "Third Rome"
+				}
+				EDG_has_orthodox_religious_icon_trigger = yes
+			}
+			else = {
+				patriarch_authority = 0.20
+			}
+		} 
+
+		effect = {
+			if = {
+				limit = {
+					has_dlc = "Third Rome"
+				}
+				custom_tooltip = BYZ_double_current_icon
+				hidden_effect = {
+					if = {
+						limit = {
+							current_icon = icon_eleusa
+						}
+						add_country_modifier = {
+							name = BYZ_icon_eleusa
+							duration = 5475
+						}
+					}
+					else_if = {
+						limit = {
+							current_icon = icon_pancreator
+						}
+						add_country_modifier = {
+							name = BYZ_icon_pancreator
+							duration = 5475
+						}
+					}
+					else_if = {
+						limit = {
+							current_icon = icon_nicholas
+						}
+						add_country_modifier = {
+							name = BYZ_icon_nicholas
+							duration = 5475
+						}
+					}
+					else_if = {
+						limit = {
+							current_icon = icon_climacus
+						}
+						add_country_modifier = {
+							name = BYZ_icon_climacus
+							duration = 5475
+						}
+					}
+					else_if = {
+						limit = {
+							current_icon = icon_michael
+						}
+						add_country_modifier = {
+							name = BYZ_icon_michael
+							duration = 5475
+						}
+					}
+					else = { }
+				}
+			}
+			else = {
+				define_advisor = {
+					type = theologian
+					skill = 3
+					culture = ROOT
+					religion = ROOT
+					cost_multiplier = 0.4 #so it's slightly better than event-based advisors.
+				}
+			}
+			custom_tooltip = EDG_SPACE_TT
+			add_country_modifier = { 
+				name = BYZ_restoring_faith_in_the_monarchs
+				duration = 7300
+			}
+			custom_tooltip = EDG_SPACE_TT
+			
+			complex_dynamic_effect = {
+				first_custom_tooltip = BYZ_if_we_have_religious_culture_privilege
+				first_limit = "
+					has_estate_privilege = estate_church_one_faith_one_culture
+				"
+				first_effect = "
+					change_estate_land_share = {
+						estate = estate_church
+						share = -5
+					}
+				"
+			}
+		}
+	}
+
+	00EDG_FEO_C1_R3_2 = {#弥合教会分裂
+		icon = show_piety
+		position = 10
+		required_missions = { 00EDG_FEO_C1_R3_1 } 
+		provinces_to_highlight = {
+			OR = {
+				province_id = 118
+				and = {
+					is_sea = no
+					not = { religion = root }
+					not = { owner = { religion = root } }
+					continent = europe
+				}
+			}
+		} 
+
+		trigger = {
+			118 = {
+				owned_by = root
+			}
+			calc_true_if = {
+				europe = {
+					religion = root
+					owner = { religion = root }
+					type = all
+				}
+				amount = 300
+			}
+			
+			total_development = 1000
+		} 
+
+		effect = {
+			country_event = {
+				id = MEE_Byzantine_Events.48
+			}
+		}  
+	}
+}
+00EDG_FEO_D1_R3 = {
+	slot = 4
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		or = {
+			tag = FEO 
+			was_tag = FEO
+		}
+		has_country_flag = EDG_FEO_religion_2_flag
+	}
+
+	00EDG_FEO_D1_R3_1 = {#基督世界的灯塔
+		icon = spread_piety
+		position = 10
+		required_missions = {
+			00EDG_FEO_C1_R3_1
+			00EDG_FEO_E1_R3_1
+		}
+		provinces_to_highlight = {
+			owner = {
+				religion = ROOT
+				army_size = ROOT
+			}
+		}
+
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = geo_army_size_true_faith
+				NOT = {
+					any_country = {
+						religion = ROOT
+						army_size = ROOT
+					}
+				}
+			}
+			if = {
+				limit = {
+					has_dlc = "Third Rome"
+				}
+				patriarch_authority = 1
+			}
+			OR = {
+				is_defender_of_faith = yes
+				full_idea_group = religious_ideas
+			}
+			religion_group = christian
+		}
+		
+		effect = {
+			custom_tooltip = geo_ten_provinces_manpower_tt
+			if = {
+				limit = {
+					religion_group = christian
+				}
+				add_country_modifier = {
+					name = "geo_beacon1"
+					duration = -1
+				}
+			}
+			else = {
+				add_country_modifier = {
+					name = "geo_beacon2"
+					duration = -1
+				}
+			}
+			if = {
+				limit = {
+					num_of_owned_provinces_with = {
+						religion = ROOT
+						value = 100
+					}
+				}
+				custom_tooltip = geo_100_prov_tt_yes
+			}
+			else = {
+				custom_tooltip = geo_100_prov_tt_no
+			}
+			hidden_effect = {
+				for = {
+					amount = 10
+					effect = "
+						random_owned_province = {
+							limit = {
+								religion = ROOT
+							}
+							add_base_manpower = 1
+						}
+					"
+				}
+				if = {
+					limit = {
+						num_of_owned_provinces_with = {
+							religion = ROOT
+							value = 100
+						}
+					}
+					if = {
+						limit = {
+							has_country_modifier = geo_beacon1
+						}
+						remove_country_modifier = geo_beacon1
+						add_country_modifier = {
+							name = "geo_beacon1_empowered"
+							duration = -1
+						}
+					}
+					else_if = {
+						limit = {
+							has_country_modifier = geo_beacon2
+						}
+						remove_country_modifier = geo_beacon2
+						add_country_modifier = {
+							name = "geo_beacon2_empowered"
+							duration = -1
+						}
+					}
+				}
+			}
+		} 
+	}
+}
+00EDG_FEO_E1_R3 = {
+	slot = 5
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		or = {
+			tag = FEO 
+			was_tag = FEO
+		}
+		has_country_flag = EDG_FEO_religion_2_flag
+	} 
+
+	00EDG_FEO_E1_R3_1 = {#东方灯塔
+		icon = mission_conquer_alexandria
+		position = 9
+		provinces_to_highlight = {
+			OR = {
+				province_id = 358
+				province_id = 379
+				province_id = 2313
+			}
+		}
+
+		trigger = {
+			owns = 358
+			358 = {
+				religion = ROOT
+			}
+			358 = {
+				has_tax_building_trigger = yes
+			}
+			if = {
+				limit = {
+					has_dlc = "Third Rome"
+					religion = orthodox
+				}
+				358 = {
+					has_state_patriach = yes
+				}
+			}
+			owns = 379
+			379 = {
+				religion = ROOT
+			}
+			379 = {
+				has_tax_building_trigger = yes
+			}
+			if = {
+				limit = {
+					has_dlc = "Third Rome"
+					religion = orthodox
+				}
+				379 = {
+					has_state_patriach = yes
+				}
+			}
+			owns = 2313
+			2313 = {
+				religion = ROOT
+			}
+			2313 = {
+				has_tax_building_trigger = yes
+			}
+			if = {
+				limit = {
+					has_dlc = "Third Rome"
+					religion = orthodox
+				}
+				2313 = {
+					has_state_patriach = yes
+				}
+			}
+		}
+		effect = {
+			if = {
+				limit = {
+					358 = {
+						has_building = cathedral
+					}
+				}
+				358 = {
+					add_base_tax = 2
+				}
+			}
+			else_if = {
+				limit = {
+					358 = {
+						has_building = temple
+						NOT = {
+							has_building = cathedral
+						}
+					}
+				}
+				358 = {
+					hidden_effect = {
+						remove_building = temple
+					}
+					add_building = cathedral
+				}
+			}
+			else = {
+				358 = {
+					add_building = temple
+				}
+			}
+			if = {
+				limit = {
+					379 = {
+						has_building = cathedral
+					}
+				}
+				379 = {
+					add_base_tax = 2
+				}
+			}
+			else_if = {
+				limit = {
+					379 = {
+						has_building = temple
+						NOT = {
+							has_building = cathedral
+						}
+					}
+				}
+				379 = {
+					hidden_effect = {
+						remove_building = temple
+					}
+					add_building = cathedral
+				}
+			}
+			else = {
+				379 = {
+					add_building = temple
+				}
+			}
+			if = {
+				limit = {
+					2313 = {
+						has_building = cathedral
+					}
+				}
+				2313 = {
+					add_base_tax = 2
+				}
+			}
+			else_if = {
+				limit = {
+					2313 = {
+						has_building = temple
+						NOT = {
+							has_building = cathedral
+						}
+					}
+				}
+				2313 = {
+					hidden_effect = {
+						remove_building = temple
+					}
+					add_building = cathedral
+				}
+			}
+			else = {
+				2313 = {
+					add_building = temple
+				}
+			}
+			add_country_modifier = {
+				name = "geo_light_of_the_east"
+				duration = -1
+			}
+			custom_tooltip = geo_developing_orthodox_tt
+			set_country_flag = geo_orthodox_dev
+			egypt_region = {
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { is_permanent_claim = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+		}
+	}
+}
+
 
 00EDG_FEO_A2 = {
 	slot = 1
 	generic = no
 	ai = yes
 	has_country_shield = yes
-	potential = { tag = FEO } 
+	potential = { 
+		or = {
+			tag = FEO 
+			was_tag = FEO
+		}
+	 } 
 
 	00EDG_FEO_A2_1 = {#构造贸易网络
 		icon = mission_reclaim_lost_territory
@@ -1702,9 +3553,10 @@
 		provinces_to_highlight = {  } 
 
 		trigger = { 
-			monthly_income = 500
+			monthly_income = 750
 			is_bankrupt = no 
-			grown_by_development = 1000
+			#grown_by_development = 1000
+			total_own_and_non_tributary_subject_development = 1000
 			treasury = 1000
 			or = {
 				in_golden_age = yes
@@ -1736,7 +3588,12 @@
 	generic = no
 	ai = yes
 	has_country_shield = yes
-	potential = { tag = FEO } 
+	potential = { 
+		or = {
+			tag = FEO 
+			was_tag = FEO
+		}
+	 }
 
 	00EDG_FEO_B2_1 = {#建立贸易城邦
 		icon = mission_japanese_samurai
@@ -1746,14 +3603,16 @@
 
 		trigger = { 
 			treasury = 250
-			grown_by_development = 100
-			grown_by_states = 5
+			total_own_and_non_tributary_subject_development = 200
 		 } 
 
 		effect = { 
-			add_treasury = -250
-			custom_tooltip = EDG_FEO_B2_1_tooltip 
-			set_country_flag = EDG_FEO_B2_1_flag
+			add_treasury = -100
+			
+			custom_tooltip = EDG_FEO_trade_subject_type_create_flag_tt
+			set_country_flag = EDG_FEO_trade_subject_type_create_flag 
+			
+			
 			add_country_modifier = {
 				name = EDG_FEO_B2_1_modifier
 				duration = -1
@@ -1768,16 +3627,26 @@
 		provinces_to_highlight = {  } 
 
 		trigger = { 
-			treasury = 250
-			grown_by_development = 300
-			grown_by_states = 10
-			EDG_FEO_trade_subject_type = 5
+			treasury = 1500
+			total_own_and_non_tributary_subject_development = 500
+			#EDG_FEO_trade_subject_type = 5
 		 } 
 
 		effect = { 
-			add_treasury = -250
-			custom_tooltip = EDG_FEO_B2_2_tooltip
-			set_country_flag = EDG_FEO_trade_plus_subject_type_create
+			add_treasury = -1000
+
+			country_event = {
+				id = EDG_FEO_missions_event.8
+			}
+			if = {
+				limit = {
+					not = { tag = GLH }
+					
+				}
+				custom_tooltip = EDG_FEO_B2_2_tooltip
+				set_country_flag = EDG_FEO_trade_plus_subject_type_create
+			}
+			
 		 } 
 	}
 }
@@ -1787,7 +3656,12 @@
 	generic = no
 	ai = yes
 	has_country_shield = yes
-	potential = { tag = FEO } 
+	potential = { 
+		or = {
+			tag = FEO 
+			was_tag = FEO
+		}
+	 }
 
 	00EDG_FEO_C2_1 = {#亚速贸易中心
 		icon = mission_trade_company_region_abroad
@@ -1798,14 +3672,16 @@
 				NOT = { owned_by = ROOT }
 				NOT = { has_trade_building_trigger = yes }
 				not = { development = 25 }
+				not = { province_has_center_of_trade_of_level = 2 }
 			}
 		 } 
 
 		trigger = { 
 			286 = {
-				development = 25
+				development = 15
 				owned_by = ROOT
 				has_trade_building_trigger = yes
+				province_has_center_of_trade_of_level = 2
 			}
 		 } 
 
@@ -1816,7 +3692,14 @@
 			286 = {
 				set_center_level_3_center_of_trade = yes
 			}
-			add_government_reform = EDG_merchant_aristocracy_reform
+			if = {
+				limit = {
+					not = { tag = GLH }
+					not = { was_tag = GLH }
+				}
+				add_government_reform = EDG_merchant_aristocracy_reform
+			}
+			
 		 } 
 	}
 
@@ -1827,9 +3710,10 @@
 		provinces_to_highlight = {  } 
 
 		trigger = { 
+			monthly_income = 500
 			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 				province_has_center_of_trade_of_level = 2
-				value = 10
+				value = 5
 			}
 		 } 
 
@@ -1851,13 +3735,24 @@
 		provinces_to_highlight = {  } 
 
 		trigger = { 
-			EDG_FEO_trade_subject_type = 7
-			EDG_FEO_trade_plus_subject_type = 4
+			monthly_income = 750
+			OR = {
+				EDG_FEO_trade_subject_type = 5
+				EDG_FEO_trade_plus_subject_type = 10
+			}
 		 } 
 
 		effect = { 
+			add_mercantilism_or_monarch_power = { amount = 10 }
+			set_country_flag = EDG_FEO_trade_subject_type_10
+			custom_tooltip = EDG_FEO_trade_subject_type_10_tt
 			custom_tooltip = EDG_FEO_C2_3_tooltip
 			set_country_flag = EDG_FEO_subject_type_upgrades_4_flag
+			add_country_modifier = {
+				name = gbr_new_world_dominance
+				duration = -1
+			}
+			custom_tooltip = gbr_dominiate_new_world_at
 		 } 
 	}
 }
@@ -1867,7 +3762,12 @@
 	generic = no
 	ai = yes
 	has_country_shield = yes
-	potential = { tag = FEO } 
+	potential = { 
+		or = {
+			tag = FEO 
+			was_tag = FEO
+		}
+	 }
 
 	00EDG_FEO_D2_1 = {#建立站赤系统
 		icon = mission_horde_caravans
@@ -1908,6 +3808,11 @@
 			change_ruler_stat = {
 				type = adm
 				amount = 1
+			}
+			466 = {
+				set_great_project_tier_3 = {
+					type = city_of_sarai
+				}
 			}
 		 } 
 	}
@@ -1976,7 +3881,10 @@
 					amount = 2
 				}
 			}
-			
+			add_country_modifier = {
+				name = EDG_FEO_D2_2_modifier
+				duration = -1
+			}
 			custom_tooltip = SEPERATOR_TOOLTIP
 			
 			define_advisor = {
@@ -1993,7 +3901,12 @@
 	generic = no
 	ai = yes
 	has_country_shield = yes
-	potential = { tag = FEO } 
+	potential = { 
+		or = {
+			tag = FEO 
+			was_tag = FEO
+		}
+	 }
 
 	00EDG_FEO_E2_1 = {#我们的信仰
 		icon = mission_hands_praying
@@ -2023,10 +3936,10 @@
 		 } 
 
 		effect = { 
-			country_event = {
-				id = EDG_FEO_missions_event.7
+			add_country_modifier = {
+				name = EDG_FEO_E2_1_modifier
+				duration = 7300
 			}
-			custom_tooltip = EDG_FEO_E2_1_tooltip_1
 		 } 
 	}
 
@@ -2156,9 +4069,6 @@
 			    set_country_flag = hordes_religious_tolerance_tribal_privilege_flag
 			
 			    custom_tooltip = SEPERATOR_TOOLTIP
-				set_country_flag = EDG_FEO_E2_3_flag
-				custom_tooltip = EDG_FEO_E2_2_flag_tooltip
-			   
 				distribute_development = {
 				       type = production
 				       amount = 5
@@ -2195,7 +4105,7 @@
 				add_mil_power = 50
 				add_country_modifier = {
 					name = hordes_religion_of_the_steppes
-					duration = 54750
+					duration = 36500
 				}
 				"
 			}
@@ -2208,7 +4118,12 @@
 	generic = no
 	ai = yes
 	has_country_shield = yes
-	potential = { tag = FEO } 
+	potential = { 
+		or = {
+			tag = FEO 
+			was_tag = FEO
+		}
+	 }
 
 	00EDG_FEO_A3_1 = {#塞萨洛尼基贸易
 		icon = mission_dharma_mission_arabian_trade
@@ -2401,7 +4316,12 @@
 	generic = no
 	ai = yes
 	has_country_shield = yes
-	potential = { tag = FEO } 
+	potential = { 
+		or = {
+			tag = FEO 
+			was_tag = FEO
+		}
+	 }
 
 	00EDG_FEO_B3_1 = {#哥特文艺复兴
 		icon = mission_court_education
@@ -2415,7 +4335,7 @@
 			treasury = 100
 			2410 = {
 				owned_by = ROOT
-				development = 20
+				development = 15
 				EDG_has_building_temple_trigger = yes 
 				num_of_times_improved = 10
 			}
@@ -2426,16 +4346,15 @@
 			custom_tooltip = hun_refund_mana_on_tech_tt 
 			define_advisor = {
 				type = philosopher
-				name = "Gemistos Plethon"
 				skill = 2
 				culture = greek
-				religion = animism
+				religion = ROOT
 				cost_multiplier = 0.25
 			}
 			custom_tooltip = " "
 			add_country_modifier = {
 				name = BYZ_origins_of_renaissance
-				duration = 7300
+				duration = 9125
 			}
 			2410 = {
 				limit = {
@@ -2528,36 +4447,16 @@
 			province_id = 151
 			OR = {
 				NOT = { owned_by = ROOT }
-				NOT = { development = 65 }
+				NOT = { development = 50 }
 				NOT = { num_of_buildings_in_province = 10 }
-				NOT = {
-					AND = {
-						has_dlc = "Leviathan"
-						NOT = {
-							has_great_project = {
-								type = hagia_sophia 
-								tier = 3
-							}
-						}
-					}
-				}
 			}
 		 } 
 
 		trigger = { 
 			151 = {
 				owned_by = ROOT
-				development = 65
+				development = 50
 				num_of_buildings_in_province = 10
-				if = {
-					limit = {
-						has_dlc = "Leviathan"
-					}
-					has_great_project = {
-						type = hagia_sophia 
-						tier = 3
-					}
-				}
 			}
 		 } 
 
@@ -2720,7 +4619,12 @@
 	generic = no
 	ai = yes
 	has_country_shield = yes
-	potential = { tag = FEO } 
+	potential = { 
+		or = {
+			tag = FEO 
+			was_tag = FEO
+		}
+	 } 
 
 	00EDG_FEO_C3_1 = {#城市行政官手册
 		icon = conquer_east_francia
@@ -2861,7 +4765,12 @@
 	generic = no
 	ai = yes
 	has_country_shield = yes
-	potential = { tag = FEO } 
+	potential = { 
+		or = {
+			tag = FEO 
+			was_tag = FEO
+		}
+	 }
 
 	00EDG_FEO_D3_1 = {#重铸帝国桥梁
 		icon = mission_prepare_an_invasion_force
@@ -2876,6 +4785,8 @@
 		 } 
 
 		effect = { 
+			custom_tooltip = EDG_FEO_D3_1_flag_tt
+			set_country_flag = EDG_FEO_D3_1_flag
 			distribute_development = {
 				type = production
 				amount = 5
@@ -3076,7 +4987,12 @@
 	generic = no
 	ai = yes
 	has_country_shield = yes
-	potential = { tag = FEO } 
+	potential = { 
+		or = {
+			tag = FEO 
+			was_tag = FEO
+		}
+	 }
 
 	00EDG_FEO_E3_1 = {#加速城市化
 		icon = mission_pontic_reconquest
@@ -3109,13 +5025,13 @@
 			num_accepted_cultures = 3
 			OR = {
 				num_of_converted_provinces = {
-					amount = 75
+					amount = 50
 				}
 	
 				num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 					NOT = { religion = ROOT }
 					num_of_times_improved_by_owner = 3
-					value = 25
+					value = 10
 				}
 			}
 		 } 
@@ -3163,7 +5079,12 @@
 	generic = no
 	ai = yes
 	has_country_shield = yes
-	potential = { tag = FEO } 
+	potential = { 
+		or = {
+			tag = FEO 
+			was_tag = FEO
+		}
+	 }
 
 	00EDG_FEO_A4_1 = {#授予军团特权
 		icon = mission_english_absolutism
@@ -3175,17 +5096,27 @@
 			all_subject_country = { 
 				not = { liberty_desire = 25 }
 			 }
-			 mil_power = 300
-			 treasury = 500
+			 mil_power = 150
+			 treasury = 250
+			 not = {
+				has_country_modifier = EDG_FEO_B4_1_modifier
+			}
 		 } 
 
 		effect = { 
-			add_treasury = -500
-			add_mil_power = -300 
+			add_treasury = -250
+			add_mil_power = -150
 			country_event = {
 				id = EDG_FEO_missions_event.10
 			}
 			custom_tooltip = EDG_FEO_B4_1_tooltip_1_1
+			custom_tooltip = " "
+			custom_tooltip = EDG_FEO_static_modifiers_B3_tooltip
+			set_country_flag = EDG_FEO_static_modifiers_B3_flag
+			add_country_modifier = {
+				name = EDG_FEO_B4_1_modifier
+				duration = 365
+			}
 		 } 
 	}
 
@@ -3199,18 +5130,25 @@
 			all_subject_country = { 
 				not = { liberty_desire = 25 }
 			 }
-			 mil_power = 500
-			 treasury = 1000
+			 mil_power = 200
+			 treasury = 500
 		 } 
 
 		effect = { 
-			add_treasury = -1000
-			add_mil_power = -500
+			add_treasury = -500
+			add_mil_power = -200
 			country_event = {
 				id = EDG_FEO_missions_event.10
 			}
 			custom_tooltip = EDG_FEO_B4_1_tooltip_1_1
-			set_country_flag = EDG_FEO_A4_2_flag
+			custom_tooltip = " "
+			custom_tooltip = EDG_FEO_static_modifiers_B6_tooltip
+			set_country_flag = EDG_FEO_static_modifiers_B6_flag
+			#set_country_flag = EDG_FEO_A4_2_flag
+			add_country_modifier = {
+				name = EDG_FEO_B4_1_modifier_1
+				duration = -1
+			}
 		 } 
 	}
 }
@@ -3220,7 +5158,12 @@
 	generic = no
 	ai = yes
 	has_country_shield = yes
-	potential = { tag = FEO } 
+	potential = { 
+		or = {
+			tag = FEO 
+			was_tag = FEO
+		}
+	 }
 
 	00EDG_FEO_B4_1 = {#设立军团系统
 		icon = the_hundred_years_war
@@ -3229,7 +5172,10 @@
 		provinces_to_highlight = {  } 
 
 		trigger = { 
-			EDG_FEO_pronoia_subject_type = 3
+			or = {
+				EDG_FEO_pronoia_subject_type = 3
+				diplomatic_reputation = 3
+			}
 			all_subject_country = { 
 				not = { liberty_desire = 25 }
 			}
@@ -3243,6 +5189,10 @@
 				id = EDG_FEO_missions_event.10
 			}
 			custom_tooltip = EDG_FEO_B4_1_tooltip_1_1
+			add_country_modifier = {
+				name = EDG_FEO_B4_1_modifier
+				duration = 365
+			}
 		 } 
 	}
 
@@ -3256,17 +5206,27 @@
 			all_subject_country = { 
 			   not = { liberty_desire = 25 }
 		    }
-			mil_power = 300
-			treasury = 500
+			mil_power = 150
+			treasury = 250
+			not = {
+				has_country_modifier = EDG_FEO_B4_1_modifier
+			}
 	     } 
 
 		effect = { 
-			add_treasury = -500
-			add_mil_power = -300 
+			add_treasury = -250
+			add_mil_power = -150
 			country_event = {
 				id = EDG_FEO_missions_event.9
 			}
 			custom_tooltip = EDG_FEO_B4_1_tooltip_1_1
+			custom_tooltip = " "
+			custom_tooltip = EDG_FEO_static_modifiers_B4_tooltip
+			set_country_flag = EDG_FEO_static_modifiers_B4_flag
+			add_country_modifier = {
+				name = EDG_FEO_B4_1_modifier
+				duration = 365
+			}
 		 } 
 	}
 
@@ -3280,19 +5240,28 @@
 			all_subject_country = { 
 				not = { liberty_desire = 25 }
 			 }
-			 mil_power = 500
-			 treasury = 1000
+			 mil_power = 200
+			 treasury = 500
+			 not = {
+				has_country_modifier = EDG_FEO_B4_1_modifier
+			}
 		 } 
 
 		effect = { 
-			add_treasury = -1000
-			add_mil_power = -500
+			add_treasury = -500
+			add_mil_power = -200
 			country_event = {
 				id = EDG_FEO_missions_event.9
 			}
 			custom_tooltip = EDG_FEO_B4_1_tooltip_1_1
-			set_country_flag = EDG_FEO_B4_3_flag
-			
+			custom_tooltip = " "
+			custom_tooltip = EDG_FEO_static_modifiers_B5_tooltip
+			set_country_flag = EDG_FEO_static_modifiers_B5_flag
+			#set_country_flag = EDG_FEO_B4_3_flag
+			add_country_modifier = {
+				name = EDG_FEO_B4_1_modifier_2
+				duration = -1
+			}
 		 } 
 	}
 }
@@ -3302,7 +5271,12 @@
 	generic = no
 	ai = yes
 	has_country_shield = yes
-	potential = { tag = FEO } 
+	potential = { 
+		or = {
+			tag = FEO 
+			was_tag = FEO
+		}
+	 }
 
 	00EDG_FEO_C4_1 = {#星辰大海
 		icon = mission_persianate_empire
@@ -3323,7 +5297,7 @@
 			set_country_flag = EDG_FEO_pronoia_subject_create_flag_1
 			add_country_modifier = {
 				name = EDG_FEO_C4_1_modifier
-				duration = 7300
+				duration = 9125
 			}
 		 } 
 	}
@@ -3335,13 +5309,12 @@
 		provinces_to_highlight = {  } 
 
 		trigger = { 
-			total_development = 1000
-			not = {
-				great_power_rank = 4
-			}
+			total_own_and_non_tributary_subject_development = 1250
+			
 		 } 
 
 		effect = { 
+			set_government_rank = 3
 			set_country_flag = EDG_FEO_C4_2_flag
 			custom_tooltip = EDG_FEO_C4_2_tooltip
 			set_country_flag = EDG_FEO_pronoia_subject_type_15 
@@ -3383,7 +5356,12 @@
 	generic = no
 	ai = yes
 	has_country_shield = yes
-	potential = { tag = FEO } 
+	potential = { 
+		or = {
+			tag = FEO 
+			was_tag = FEO
+		}
+	 }
 
 	00EDG_FEO_D4_1 = {#划分战区司令
 		icon = mission_dhimmi
@@ -3394,16 +5372,17 @@
 		trigger = { 
 			army_professionalism = 0.2
 			army_tradition = 55
-			num_of_battles = { amount = 80 }
+			num_of_battles = { amount = 40 }
 			num_of_wars = { amount = 15 }
 		 } 
 
 		effect = { 
+			custom_tooltip = EDG_FEO_D4_1_flag_tt
 			set_country_flag = EDG_FEO_D4_1_flag
 			add_army_tradition = 10
 			add_country_modifier = {
 				name = EDG_FEO_D4_1_modifier
-				duration = 10950
+				duration = -1
 			}
 		 } 
 	}
@@ -3435,11 +5414,12 @@
 			}
 			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 				has_manpower_building_trigger = yes
-				value = 40
+				value = 10
 			}
 		 } 
 
 		effect = { 
+			custom_tooltip = EDG_FEO_D4_2_flag_tt
 			set_country_flag = EDG_FEO_D4_2_flag
 			country_event_with_insight = {
 				id = flavor_tur.246
@@ -3476,17 +5456,31 @@
 		provinces_to_highlight = {  } 
 
 		trigger = { 
-			num_of_wars = { amount = 40 }
-			army_professionalism = 0.4
+			num_of_wars = { amount = 20 }
+			army_professionalism = 0.2
 			army_tradition = 70
 		 } 
 
 		effect = { 
 			add_army_tradition = -10 
-			addarmy_professionalism = -0.1 
-			add_country_modifier = {
-				name = EDG_FEO_D4_3_modifier
-				duration = -1
+			addarmy_professionalism = -0.025
+			if = {
+				limit = { 
+					or = {
+						tag = GLH
+						was_tag = GLH
+					}
+				 }
+				 add_country_modifier = {
+					name = EDG_FEO_D4_3_modifier_1
+					duration = -1
+				}
+			}
+			else = {
+				add_country_modifier = {
+					name = EDG_FEO_D4_3_modifier
+					duration = -1
+				}
 			}
 		 } 
 	}
@@ -3497,7 +5491,12 @@
 	generic = no
 	ai = yes
 	has_country_shield = yes
-	potential = { tag = FEO } 
+	potential = { 
+		or = {
+			tag = FEO 
+			was_tag = FEO
+		}
+	 }
 
 	00EDG_FEO_E4_1 = {#统领禁卫军团
 		icon = qng_ten_grand_campaigns
@@ -3506,14 +5505,16 @@
 		provinces_to_highlight = {  } 
 
 		trigger = { 
-			janissary_percentage = 0.25
-			army_professionalism = 0.4
+			#janissary_percentage = 0.25
+			army_professionalism = 0.2
 			army_tradition = 70
 		 } 
 
 		effect = { 
+			custom_tooltip = EDG_FEO_E4_1_flag_tt
+			set_country_flag = EDG_FEO_E4_1_flag
 			add_army_tradition = -10 
-			add_army_professionalism = -0.1 
+			add_army_professionalism = -0.025
 			add_country_modifier = {
 				name = EDG_FEO_E4_1_modifier
 				duration = -1
@@ -3529,13 +5530,13 @@
 
 		trigger = { 
 			janissary_percentage = 0.25
-			army_professionalism = 0.4
+			army_professionalism = 0.2
 			army_tradition = 70
 		}
 
 		effect = { 
-			add_army_tradition = -10
-			add_army_professionalism = -0.1 
+			add_army_tradition = -5
+			add_army_professionalism = -0.025
 			add_country_modifier = {
 				name = EDG_FEO_E4_2_modifier
 				duration = -1

@@ -1,5 +1,4 @@
 # If you add religions, and use those tags, do not change them without changing everywhere they are used.
-
 # Uses all 'modifiers' possible thats exported as a Modifier.
 # EDG_Bogomili = {#波格米勒
 # EDG_Celtic_Church = {#海岛基督教
@@ -12,26 +11,27 @@
 # EDG_Mozarabic = {#穆扎赖卜派
 # EDG_catharism = {#清洁派
 # catholic
-
- 
 christian = {
 	defender_of_faith = yes
 	can_form_personal_unions = yes
-	
-	center_of_religion = 118 # Rome
-
+	center_of_religion = 118	# Rome
 	# Flag emblem values - Used for Dynamic Setup of Random Nations.
 	# Emblem texture: game/gfx/interface/client_state_symbols_large.dds
 	# Can be overridden per religion.
-	flags_with_emblem_percentage = 33 # default == 0
-	flag_emblem_index_range = { 1 57 }
-
-
-	EDG_Bogomili = {#波格米勒
-		color = { 7 54 69 }
+	flags_with_emblem_percentage = 33	# default == 0
+	flag_emblem_index_range = {
+		1
+		57
+	}
+	EDG_Bogomili = {
+		#波格米勒
+		color = {
+			7
+			54
+			69
+		}
 		icon = 40
 		allow_female_defenders_of_the_faith = yes
-
 		allowed_center_conversion = {
 			catholic
 		}
@@ -39,20 +39,16 @@ christian = {
 			land_morale = 0.1
 			global_unrest = -1
 		}
-		
 		country_as_secondary = {
 			land_morale = 0.1
 			global_unrest = -1
 		}
-		
 		allowed_conversion = {
 			orthodox
 			reformed
 			protestant
 		}
-		
-		uses_hussite_power = yes				# Uses church power/aspect mechanics
-		
+		uses_hussite_power = yes		# Uses church power/aspect mechanics
 		aspects = {
 			EDG_Bogomili_aspect_1
 			EDG_Bogomili_aspect_2
@@ -62,9 +58,11 @@ christian = {
 			EDG_Bogomili_aspect_6
 		}
 		aspects_name = PROTESTANT_ASPECTS
-		
-		heretic = { PENTECOSTAL PURITAN CONGREGATIONALIST }
-		
+		heretic = {
+			PENTECOSTAL
+			PURITAN
+			CONGREGATIONALIST
+		}
 		on_convert = {
 			change_religion = EDG_Bogomili
 			add_prestige = -100
@@ -76,7 +74,6 @@ christian = {
 			remove_country_modifier = the_declaration_of_indulgence
 			remove_country_modifier = de_heretico_comburendo
 			remove_country_modifier = the_conventicle_act
-			
 			add_country_modifier = {
 				name = "conversion_zeal"
 				duration = 3650
@@ -95,13 +92,16 @@ christian = {
 				}
 			}
 		}
-		
 	}
-	EDG_Celtic_Church = {#海岛基督教
-		color = { 75 221 64 }
+	EDG_Celtic_Church = {
+		#海岛基督教
+		color = {
+			75
+			221
+			64
+		}
 		icon = 39
 		allow_female_defenders_of_the_faith = yes
-
 		allowed_center_conversion = {
 			catholic
 		}
@@ -109,12 +109,10 @@ christian = {
 			idea_cost = -0.05
 			may_recruit_female_generals = yes
 		}
-		
 		country_as_secondary = {
 			idea_cost = -0.05
 			may_recruit_female_generals = yes
 		}
-		
 		allowed_conversion = {
 			reformed
 			protestant
@@ -122,9 +120,11 @@ christian = {
 		can_have_secondary_religion = yes
 		personal_deity = yes
 		misguided_heretic = yes		# Other christians hate them less
-		
-		heretic = { PENTECOSTAL PURITAN CONGREGATIONALIST }
-		
+		heretic = {
+			PENTECOSTAL
+			PURITAN
+			CONGREGATIONALIST
+		}
 		on_convert = {
 			change_religion = EDG_Celtic_Church
 			add_prestige = -100
@@ -136,7 +136,6 @@ christian = {
 			remove_country_modifier = the_declaration_of_indulgence
 			remove_country_modifier = de_heretico_comburendo
 			remove_country_modifier = the_conventicle_act
-			
 			add_country_modifier = {
 				name = "conversion_zeal"
 				duration = 3650
@@ -155,45 +154,41 @@ christian = {
 				}
 			}
 		}
-		
 	}
-	
-	EDG_Great_Celtic_Church = {#大凯尔宗
-		color = { 145 172 207 }
+	EDG_Great_Celtic_Church = {
+		#大凯尔宗
+		color = {
+			145
+			172
+			207
+		}
 		icon = 42
 		allow_female_defenders_of_the_faith = yes
-
 		allowed_center_conversion = {
 			catholic
 		}
 		country = {
-			manpower_in_own_culture_provinces = 0.10
+			manpower_in_own_culture_provinces = 0.1
 			institution_spread_from_true_faith = 0.25
 		}
-		
 		country_as_secondary = {
-			manpower_in_own_culture_provinces = 0.10
+			manpower_in_own_culture_provinces = 0.1
 			institution_spread_from_true_faith = 0.25
 		}
-		
 		has_patriarchs = yes		# Uses patriarch authority
 		#misguided_heretic = yes		# Other christians hate them less
-		
 		orthodox_icons = {
 			# If no icon has ai_will_do above 1 - <current patriarch authority> , the AI will not enact it. (60% PA = 0.6 -> ai_will_do has to be at least 0.4)
-
-			EDG_GCC_icons_1 = {#圣亚历山大
+			EDG_GCC_icons_1 = {
+				#圣亚历山大
 				mil_tech_cost_modifier = -0.1
 				manpower_in_true_faith_provinces = 0.2
-				
 				allow = {
 					always = yes
 				}
-
 				visible = {
 					always = yes
 				}
-
 				ai_will_do = {
 					factor = 0.05
 					modifier = {
@@ -206,18 +201,16 @@ christian = {
 					}
 				}
 			}
-			EDG_GCC_icons_6 = {#圣罗伯特
+			EDG_GCC_icons_6 = {
+				#圣罗伯特
 				army_tradition = 0.5
 				shock_damage = 0.1
-				
 				allow = {
 					always = yes
 				}
-
 				visible = {
 					always = yes
 				}
-
 				ai_will_do = {
 					factor = 0.05
 					modifier = {
@@ -230,19 +223,16 @@ christian = {
 					}
 				}
 			}
-
-			EDG_GCC_icons_2 = {#圣安德鲁
+			EDG_GCC_icons_2 = {
+				#圣安德鲁
 				global_unrest = -2
 				global_tax_modifier = 0.2
-				
 				allow = {
 					always = yes
 				}
-
 				visible = {
 					always = yes
 				}
-				
 				ai_will_do = {
 					factor = 0.02
 					modifier = {
@@ -267,32 +257,27 @@ christian = {
 					}
 				}
 			}
-
-			EDG_GCC_icons_3 = {#圣帕特里克
-				development_cost = -0.10
+			EDG_GCC_icons_3 = {
+				#圣帕特里克
+				development_cost = -0.1
 				build_cost = -0.1
-				
 				allow = {
 					always = yes
 				}
-
 				visible = {
 					always = yes
 				}
-				
 				ai_will_do = {
 					factor = 0
 				}
 			}
-	
-			EDG_GCC_icons_4 = {#圣大卫
+			EDG_GCC_icons_4 = {
+				#圣大卫
 				missionaries = 1
 				global_missionary_strength = 0.02
-				
 				visible = {
 					always = yes
 				}
-				
 				allow = {
 					always = yes
 				}
@@ -300,19 +285,22 @@ christian = {
 					factor = 0.01
 				}
 			}
-
-			EDG_GCC_icons_5_x = {#占位符
-				visible = { always = no }
-				allow = { always = no }
+			EDG_GCC_icons_5_x = {
+				#占位符
+				visible = {
+					always = no
+				}
+				allow = {
+					always = no
+				}
 			}
-			EDG_GCC_icons_5 = {#圣乔治
+			EDG_GCC_icons_5 = {
+				#圣乔治
 				global_autonomy = -0.05
 				global_trade_goods_size_modifier = 0.1
-
 				visible = {
 					always = yes
 				}
-
 				allow = {
 					always = yes
 				}
@@ -325,16 +313,22 @@ christian = {
 				}
 			}
 		}
-		
-		heretic = { PENTECOSTAL PURITAN CONGREGATIONALIST }
-		
-		date = 1534.11.3 # act of supremacy
+		heretic = {
+			PENTECOSTAL
+			PURITAN
+			CONGREGATIONALIST
+		}
+		date = 1534.11.3		# act of supremacy
 	}
-	EDG_Krstjani = {#克尔斯蒂亚尼
-		color = { 225 225 188 }
+	EDG_Krstjani = {
+		#克尔斯蒂亚尼
+		color = {
+			225
+			225
+			188
+		}
 		icon = 32
 		allow_female_defenders_of_the_faith = yes
-
 		allowed_center_conversion = {
 			catholic
 		}
@@ -342,20 +336,24 @@ christian = {
 			tolerance_own = 1
 			tolerance_heretic = 1
 		}
-		
 		country_as_secondary = {
 			tolerance_own = 1
 			tolerance_heretic = 1
 		}
-		
 		allowed_conversion = {
 			reformed
 			protestant
 		}
+		can_have_secondary_religion = yes
 		misguided_heretic = yes
-		
-		holy_sites = { 140 151 2313 358 118 379 }
-		
+		holy_sites = {
+			140
+			151
+			2313
+			358
+			118
+			379
+		}
 		blessings = {
 			EDG_Krstjani_blessing_1
 			EDG_Krstjani_blessing_2
@@ -364,11 +362,12 @@ christian = {
 			EDG_Krstjani_blessing_5
 			EDG_Krstjani_blessing_6
 		}
-		
 		name = ANGLICAN_ASPECTS
-		
-		heretic = { PENTECOSTAL PURITAN CONGREGATIONALIST }
-		
+		heretic = {
+			PENTECOSTAL
+			PURITAN
+			CONGREGATIONALIST
+		}
 		on_convert = {
 			change_religion = EDG_Krstjani
 			add_prestige = -100
@@ -380,7 +379,6 @@ christian = {
 			remove_country_modifier = the_declaration_of_indulgence
 			remove_country_modifier = de_heretico_comburendo
 			remove_country_modifier = the_conventicle_act
-			
 			add_country_modifier = {
 				name = "conversion_zeal"
 				duration = 3650
@@ -399,14 +397,16 @@ christian = {
 				}
 			}
 		}
-		
 	}
-	
-	EDG_Nestorianism = {#景教
-		color = { 225 225 188 }
+	EDG_Nestorianism = {
+		#景教
+		color = {
+			225
+			225
+			188
+		}
 		icon = 33
 		allow_female_defenders_of_the_faith = yes
-
 		allowed_center_conversion = {
 			catholic
 		}
@@ -414,7 +414,6 @@ christian = {
 			missionary_maintenance_cost = -0.15
 			stability_cost_modifier = -0.15
 		}
-		
 		country_as_secondary = {
 			missionary_maintenance_cost = -0.15
 			stability_cost_modifier = -0.15
@@ -422,15 +421,11 @@ christian = {
 		province = {
 			local_state_maintenance_modifier = -0.25
 		}
-		
-		
 		allowed_conversion = {
 			reformed
 			protestant
 		}
-		
 		misguided_heretic = yes		# Other christians hate them less
-		
 		uses_judaism_power = yes
 		aspects_name = EDG_Nestorianism_aspects
 		aspects = {
@@ -441,24 +436,19 @@ christian = {
 			EDG_Nestorianism_aspects_A5
 			EDG_Nestorianism_aspects_A6
 			EDG_Nestorianism_aspects_A7
-
-			EDG_Nestorianism_aspects_B1 
+			EDG_Nestorianism_aspects_B1
 			EDG_Nestorianism_aspects_B2
-			EDG_Nestorianism_aspects_B5#新增，且无条件使用，这样写是为了游戏界面的对称
+			EDG_Nestorianism_aspects_B5			#新增，且无条件使用，这样写是为了游戏界面的对称
 			#以下需要条件才能使用
-			EDG_Nestorianism_aspects_B3 
+			EDG_Nestorianism_aspects_B3
 			EDG_Nestorianism_aspects_B4
-			
-			
 			EDG_Nestorianism_aspects_C1
-			EDG_Nestorianism_aspects_C2 
-			EDG_Nestorianism_aspects_C5#新增，且无条件使用，这样写是为了游戏界面的对称
+			EDG_Nestorianism_aspects_C2
+			EDG_Nestorianism_aspects_C5			#新增，且无条件使用，这样写是为了游戏界面的对称
 			#以下需要条件才能使用
 			EDG_Nestorianism_aspects_C3
 			EDG_Nestorianism_aspects_C4
-			
 		}
-
 		celebrate = {
 			cost = 100
 			allow = {
@@ -485,13 +475,13 @@ christian = {
 					duration = 3650
 				}
 				EDG_Nestorianism_effect_1 = yes
-				
 			}
-			
 		}
-		
-		heretic = { PENTECOSTAL PURITAN CONGREGATIONALIST }
-		
+		heretic = {
+			PENTECOSTAL
+			PURITAN
+			CONGREGATIONALIST
+		}
 		on_convert = {
 			change_religion = EDG_Nestorianism
 			add_prestige = -100
@@ -503,7 +493,6 @@ christian = {
 			remove_country_modifier = the_declaration_of_indulgence
 			remove_country_modifier = de_heretico_comburendo
 			remove_country_modifier = the_conventicle_act
-			
 			add_country_modifier = {
 				name = "conversion_zeal"
 				duration = 3650
@@ -522,14 +511,16 @@ christian = {
 				}
 			}
 		}
-		
 	}
-	
-	EDG_Waldenses = {#瓦勒度派
-		color = { 53 77 172 }
+	EDG_Waldenses = {
+		#瓦勒度派
+		color = {
+			53
+			77
+			172
+		}
 		icon = 34
 		allow_female_defenders_of_the_faith = yes
-
 		allowed_center_conversion = {
 			catholic
 		}
@@ -537,19 +528,15 @@ christian = {
 			advisor_cost = -0.1
 			yearly_corruption = -0.1
 		}
-		
 		country_as_secondary = {
 			advisor_cost = -0.1
 			yearly_corruption = -0.1
 		}
-		
 		allowed_conversion = {
 			reformed
 			protestant
 		}
-		
-		uses_church_power = yes				# Uses church power/aspect mechanics
-		
+		uses_church_power = yes		# Uses church power/aspect mechanics
 		aspects = {
 			EDG_Waldenses_aspect_1
 			EDG_Waldenses_aspect_2
@@ -561,9 +548,11 @@ christian = {
 			EDG_Waldenses_aspect_8
 		}
 		aspects_name = PROTESTANT_ASPECTS
-		
-		heretic = { PENTECOSTAL PURITAN CONGREGATIONALIST }
-		
+		heretic = {
+			PENTECOSTAL
+			PURITAN
+			CONGREGATIONALIST
+		}
 		on_convert = {
 			change_religion = EDG_Waldenses
 			add_prestige = -100
@@ -575,7 +564,6 @@ christian = {
 			remove_country_modifier = the_declaration_of_indulgence
 			remove_country_modifier = de_heretico_comburendo
 			remove_country_modifier = the_conventicle_act
-			
 			add_country_modifier = {
 				name = "conversion_zeal"
 				duration = 3650
@@ -594,15 +582,16 @@ christian = {
 				}
 			}
 		}
-		
 	}
-	
-	
-	EDG_Lollards = {#罗拉德派
-		color = { 172 53 63 }
+	EDG_Lollards = {
+		#罗拉德派
+		color = {
+			172
+			53
+			63
+		}
 		icon = 38
 		allow_female_defenders_of_the_faith = yes
-
 		allowed_center_conversion = {
 			catholic
 		}
@@ -610,20 +599,20 @@ christian = {
 			shock_damage = 0.1
 			development_cost = -0.1
 		}
-		
 		country_as_secondary = {
 			shock_damage = 0.1
 			development_cost = -0.1
-		} 
-		
+		}
 		allowed_conversion = {
 			reformed
 			protestant
 		}
 		fervor = yes
-		
-		heretic = { PENTECOSTAL PURITAN CONGREGATIONALIST }
-		
+		heretic = {
+			PENTECOSTAL
+			PURITAN
+			CONGREGATIONALIST
+		}
 		on_convert = {
 			change_religion = EDG_Lollards
 			add_prestige = -100
@@ -635,7 +624,6 @@ christian = {
 			remove_country_modifier = the_declaration_of_indulgence
 			remove_country_modifier = de_heretico_comburendo
 			remove_country_modifier = the_conventicle_act
-			
 			add_country_modifier = {
 				name = "conversion_zeal"
 				duration = 3650
@@ -654,14 +642,16 @@ christian = {
 				}
 			}
 		}
-		
 	}
-	
-	EDG_Euchites = {#祷告派
-		color = { 230 195 162 }
+	EDG_Euchites = {
+		#祷告派
+		color = {
+			230
+			195
+			162
+		}
 		icon = 35
 		allow_female_defenders_of_the_faith = yes
-
 		allowed_center_conversion = {
 			catholic
 		}
@@ -669,24 +659,23 @@ christian = {
 			manpower_in_true_faith_provinces = 0.1
 			heir_chance = 0.5
 		}
-		
 		country_as_secondary = {
 			manpower_in_true_faith_provinces = 0.1
 			heir_chance = 0.5
-		} 
+		}
 		province = {
 			local_manpower_modifier = 0.15
 		}
-		
 		allowed_conversion = {
 			reformed
 			protestant
 		}
-		
 		fervor = yes
-		
-		heretic = { PENTECOSTAL PURITAN CONGREGATIONALIST }
-		
+		heretic = {
+			PENTECOSTAL
+			PURITAN
+			CONGREGATIONALIST
+		}
 		on_convert = {
 			change_religion = EDG_Euchites
 			add_prestige = -100
@@ -698,7 +687,6 @@ christian = {
 			remove_country_modifier = the_declaration_of_indulgence
 			remove_country_modifier = de_heretico_comburendo
 			remove_country_modifier = the_conventicle_act
-			
 			add_country_modifier = {
 				name = "conversion_zeal"
 				duration = 3650
@@ -717,14 +705,16 @@ christian = {
 				}
 			}
 		}
-		
 	}
-	
-	EDG_Mozarabic = {#穆扎赖卜派
-		color = { 241 221 203 }
+	EDG_Mozarabic = {
+		#穆扎赖卜派
+		color = {
+			241
+			221
+			203
+		}
 		icon = 36
 		allow_female_defenders_of_the_faith = yes
-
 		allowed_center_conversion = {
 			catholic
 		}
@@ -732,7 +722,6 @@ christian = {
 			global_trade_goods_size_modifier = 0.1
 			tolerance_heathen = 2
 		}
-		
 		country_as_secondary = {
 			global_trade_goods_size_modifier = 0.1
 			tolerance_heathen = 2
@@ -740,14 +729,20 @@ christian = {
 		province = {
 			local_unrest = -1
 		}
-		
 		allowed_conversion = {
 			reformed
 			protestant
 		}
-		
-		holy_sites = { 206 219 225 118 379 333 151 220 }
-		
+		holy_sites = {
+			206
+			219
+			225
+			118
+			379
+			333
+			151
+			220
+		}
 		blessings = {
 			EDG_Mozarabic_blessing_1
 			EDG_Mozarabic_blessing_2
@@ -758,9 +753,11 @@ christian = {
 			EDG_Mozarabic_blessing_7
 			EDG_Mozarabic_blessing_8
 		}
-		 
-		heretic = { PENTECOSTAL PURITAN CONGREGATIONALIST }
-		
+		heretic = {
+			PENTECOSTAL
+			PURITAN
+			CONGREGATIONALIST
+		}
 		on_convert = {
 			change_religion = EDG_Mozarabic
 			add_prestige = -100
@@ -772,7 +769,6 @@ christian = {
 			remove_country_modifier = the_declaration_of_indulgence
 			remove_country_modifier = de_heretico_comburendo
 			remove_country_modifier = the_conventicle_act
-			
 			add_country_modifier = {
 				name = "conversion_zeal"
 				duration = 3650
@@ -791,13 +787,16 @@ christian = {
 				}
 			}
 		}
-		
 	}
-	EDG_catharism = {#清洁派
-		color = { 150 220 238 }
+	EDG_catharism = {
+		#清洁派
+		color = {
+			150
+			220
+			238
+		}
 		icon = 30
 		allow_female_defenders_of_the_faith = yes
-
 		allowed_center_conversion = {
 			catholic
 		}
@@ -805,19 +804,15 @@ christian = {
 			monarch_admin_power = 1
 			global_tax_modifier = 0.1
 		}
-		
 		country_as_secondary = {
 			monarch_admin_power = 1
 			global_tax_modifier = 0.1
 		}
-		
-		uses_anglican_power = yes				# Uses church power/aspect mechanics
-		
+		uses_anglican_power = yes		# Uses church power/aspect mechanics
 		allowed_conversion = {
 			reformed
 			protestant
 		}
-		
 		aspects = {
 			EDG_catharism_aspect_1
 			EDG_catharism_aspect_2
@@ -828,10 +823,11 @@ christian = {
 			EDG_catharism_aspect_7
 		}
 		aspects_name = ANGLICAN_ASPECTS
-		
-		heretic = { PENTECOSTAL PURITAN CONGREGATIONALIST }
-		
-		
+		heretic = {
+			PENTECOSTAL
+			PURITAN
+			CONGREGATIONALIST
+		}
 		on_convert = {
 			#add_reform_desire = 0.02
 			change_religion = EDG_catharism
@@ -844,7 +840,6 @@ christian = {
 			remove_country_modifier = the_declaration_of_indulgence
 			remove_country_modifier = de_heretico_comburendo
 			remove_country_modifier = the_conventicle_act
-			
 			add_country_modifier = {
 				name = "conversion_zeal"
 				duration = 3650
@@ -863,13 +858,7 @@ christian = {
 				}
 			}
 		}
-		
 	}
-	
-	
-	
-	
-	
 	catholic = {
 		color = {
 			204
@@ -1435,12 +1424,14 @@ christian = {
 			}
 		}
 	}
-
 	anglican = {
-		color = { 135 77 255 }
+		color = {
+			135
+			77
+			255
+		}
 		icon = 28
 		allow_female_defenders_of_the_faith = yes
-
 		allowed_center_conversion = {
 			catholic
 		}
@@ -1448,13 +1439,10 @@ christian = {
 			development_cost = -0.1
 			technology_cost = -0.05
 		}
-		
 		country_as_secondary = {
 			idea_cost = -0.1
 		}
-		
-		uses_anglican_power = yes				# Uses church power/aspect mechanics
-		
+		uses_anglican_power = yes		# Uses church power/aspect mechanics
 		aspects = {
 			divorce_consort_aspect
 			gain_consort_aspect
@@ -1467,16 +1455,20 @@ christian = {
 			icons_of_the_church_aspect
 		}
 		aspects_name = ANGLICAN_ASPECTS
-		
-		heretic = { PENTECOSTAL PURITAN CONGREGATIONALIST }
-		
-		date = 1534.11.3 # act of supremacy
+		heretic = {
+			PENTECOSTAL
+			PURITAN
+			CONGREGATIONALIST
+		}
+		date = 1534.11.3		# act of supremacy
 	}
-	
 	hussite = {
-		color = { 244 55 9 }
+		color = {
+			244
+			55
+			9
+		}
 		icon = 22
-
 		allowed_center_conversion = {
 			catholic
 		}
@@ -1484,13 +1476,10 @@ christian = {
 			shock_damage_received = -0.05
 			global_heretic_missionary_strength = 0.02
 		}
-		
 		country_as_secondary = {
 			shock_damage_received = -0.025
 		}
-		
-		uses_hussite_power = yes				# Uses church power/aspect mechanics
-		
+		uses_hussite_power = yes		# Uses church power/aspect mechanics
 		aspects = {
 			clerical_poverty_aspect
 			bread_and_wine_aspect
@@ -1505,14 +1494,19 @@ christian = {
 			rekindle_the_hussite_wars_aspect
 		}
 		aspects_name = PROTESTANT_ASPECTS
-		
-		heretic = { TABORITE UTRAQUIST ORPHAN }
+		heretic = {
+			TABORITE
+			UTRAQUIST
+			ORPHAN
+		}
 	}
-	
 	protestant = {
-		color = { 0 0 178 }
+		color = {
+			0
+			0
+			178
+		}
 		icon = 2
-
 		allowed_conversion = {
 			reformed
 			catholic
@@ -1525,12 +1519,10 @@ christian = {
 			improve_relation_modifier = 0.15
 			church_loyalty_modifier = 0.1
 		}
-		
 		country_as_secondary = {
 			idea_cost = -0.1
 		}
-		
-		uses_church_power = yes				# Uses church power/aspect mechanics
+		uses_church_power = yes		# Uses church power/aspect mechanics
 		aspects = {
 			organised_through_bishops_aspect
 			priests_may_marry_aspect
@@ -1549,17 +1541,15 @@ christian = {
 			head_of_the_church_aspect
 		}
 		aspects_name = PROTESTANT_ASPECTS
-		
 		hre_heretic_religion = yes
-		
-		will_get_center = { #Refered to even for initial CoR Spawn
+		will_get_center = {
+			#Refered to even for initial CoR Spawn
 			any_owned_province = {
 				can_have_center_of_reformation_trigger = {
 					RELIGION = protestant
 				}
 			}
 		}
-
 		on_convert = {
 			change_religion = protestant
 			add_prestige = -100
@@ -1571,7 +1561,6 @@ christian = {
 			remove_country_modifier = the_declaration_of_indulgence
 			remove_country_modifier = de_heretico_comburendo
 			remove_country_modifier = the_conventicle_act
-	
 			if = {
 				limit = {
 					has_country_flag = reformation_money
@@ -1600,7 +1589,9 @@ christian = {
 			}
 			if = {
 				limit = {
-					NOT = { has_country_flag = reformation_money }
+					NOT = {
+						has_country_flag = reformation_money
+					}
 					NOT = {
 						calc_true_if = {
 							all_province = {
@@ -1611,7 +1602,7 @@ christian = {
 						}
 					}
 				}
-				add_years_of_income = 1.0
+				add_years_of_income = 1
 				hidden_effect = {
 					random_owned_province = {
 						limit = {
@@ -1625,11 +1616,10 @@ christian = {
 				}
 				custom_tooltip = CENTER_OF_REFORMATION_POSSIBLE
 			}
-			
 			add_country_modifier = {
 				name = "conversion_zeal"
 				duration = 3650
-			}			
+			}
 			set_country_flag = reformation_money
 			every_known_country = {
 				limit = {
@@ -1644,14 +1634,19 @@ christian = {
 				}
 			}
 		}
-		
-		heretic = { PENTECOSTAL PURITAN CONGREGATIONALIST }
-		
+		heretic = {
+			PENTECOSTAL
+			PURITAN
+			CONGREGATIONALIST
+		}
 		date = 1517.10.31
 	}
-
 	reformed = {
-		color = { 76 76 229 }
+		color = {
+			76
+			76
+			229
+		}
 		icon = 3
 		allowed_conversion = {
 			protestant
@@ -1664,20 +1659,18 @@ christian = {
 			tolerance_heretic = 2
 			advisor_pool = 3
 		}
-		
 		country_as_secondary = {
 			global_unrest = -1
 			advisor_cost = -0.1
 		}
-
-		will_get_center = { #Refered to even for initial CoR Spawn
+		will_get_center = {
+			#Refered to even for initial CoR Spawn
 			any_owned_province = {
 				can_have_center_of_reformation_trigger = {
 					RELIGION = reformed
 				}
 			}
 		}
-		
 		on_convert = {
 			change_religion = reformed
 			add_prestige = -100
@@ -1689,7 +1682,6 @@ christian = {
 			remove_country_modifier = the_declaration_of_indulgence
 			remove_country_modifier = de_heretico_comburendo
 			remove_country_modifier = the_conventicle_act
-			
 			if = {
 				limit = {
 					has_country_flag = reformation_money
@@ -1718,7 +1710,9 @@ christian = {
 			}
 			if = {
 				limit = {
-					NOT = { has_country_flag = reformation_money }
+					NOT = {
+						has_country_flag = reformation_money
+					}
 					NOT = {
 						calc_true_if = {
 							all_province = {
@@ -1729,7 +1723,7 @@ christian = {
 						}
 					}
 				}
-				add_years_of_income = 1.0
+				add_years_of_income = 1
 				hidden_effect = {
 					random_owned_province = {
 						limit = {
@@ -1761,16 +1755,20 @@ christian = {
 				}
 			}
 		}
-		
-		heretic = { METHODIST BAPTIST QUAKER }
-		
+		heretic = {
+			METHODIST
+			BAPTIST
+			QUAKER
+		}
 		date = 1536.5.1
-		
 		fervor = yes
 	}
-
 	orthodox = {
-		color = { 178 127 0 }
+		color = {
+			178
+			127
+			0
+		}
 		icon = 4
 		country = {
 			stability_cost_modifier = -0.1
@@ -1783,37 +1781,33 @@ christian = {
 		province = {
 			local_missionary_strength = -0.01
 		}
-
-
 		allowed_center_conversion = {
 			catholic
 		}
-
 		# allowed_conversion = {
 		# 	catholic
 		# }
-		
-		
-		heretic = { OLD_BELIEVER MOLOKAN DUKHOBOR KHLYST SKOPTSY ICONOCLAST }
-		
+		heretic = {
+			OLD_BELIEVER
+			MOLOKAN
+			DUKHOBOR
+			KHLYST
+			SKOPTSY
+			ICONOCLAST
+		}
 		has_patriarchs = yes		# Uses patriarch authority
 		misguided_heretic = yes		# Other christians hate them less
-		
 		orthodox_icons = {
 			# If no icon has ai_will_do above 1 - <current patriarch authority> , the AI will not enact it. (60% PA = 0.6 -> ai_will_do has to be at least 0.4)
-
 			icon_michael = {
 				mil_advisor_cost = -0.1
 				mil_tech_cost_modifier = -0.1
-				
 				allow = {
 					always = yes
 				}
-
 				visible = {
 					always = yes
 				}
-
 				ai_will_do = {
 					factor = 0.05
 					modifier = {
@@ -1826,19 +1820,15 @@ christian = {
 					}
 				}
 			}
-
 			icon_eleusa = {
 				global_unrest = -3
 				harsh_treatment_cost = -0.25
-				
 				allow = {
 					always = yes
 				}
-
 				visible = {
 					always = yes
 				}
-				
 				ai_will_do = {
 					factor = 0.02
 					modifier = {
@@ -1863,32 +1853,25 @@ christian = {
 					}
 				}
 			}
-
 			icon_pancreator = {
-				development_cost = -0.10
+				development_cost = -0.1
 				build_cost = -0.1
-				
 				allow = {
 					always = yes
 				}
-
 				visible = {
 					always = yes
 				}
-				
 				ai_will_do = {
 					factor = 0
 				}
 			}
-	
 			icon_nicholas = {
 				improve_relation_modifier = 0.25
 				ae_impact = -0.1
-				
 				visible = {
 					always = yes
 				}
-				
 				allow = {
 					always = yes
 				}
@@ -1896,15 +1879,12 @@ christian = {
 					factor = 0.01
 				}
 			}
-
 			icon_climacus = {
 				global_institution_spread = 0.25
 				embracement_cost = -0.2
-
 				visible = {
 					always = yes
 				}
-
 				allow = {
 					always = yes
 				}
@@ -1916,7 +1896,9 @@ christian = {
 							calc_true_if = {
 								all_owned_province = {
 									current_institution = 1
-									NOT = { current_institution = 95 }
+									NOT = {
+										current_institution = 95
+									}
 								}
 								amount = 1
 							}
@@ -1927,44 +1909,40 @@ christian = {
 						calc_true_if = {
 							all_owned_province = {
 								current_institution = 1
-								NOT = { current_institution = 95 }
+								NOT = {
+									current_institution = 95
+								}
 							}
 							amount = 5
 						}
 					}
 				}
 			}
-
-			icon_andrew_EDG = {#圣安德烈
+			icon_andrew_EDG = {
+				#圣安德烈
 				naval_morale = 0.2
 				navy_tradition = 1
-				
 				allow = {
 					always = yes
 				}
-
 				visible = {
 					always = yes
 					tag = SCO
 				}
-
 				ai_will_do = {
 					factor = 0.05
 				}
 			}
-
-			icon_george_EDG = {#圣乔治
+			icon_george_EDG = {
+				#圣乔治
 				reinforce_cost_modifier = -0.1
 				army_tradition = 0.5
-				
 				allow = {
 					always = yes
 				}
-
 				visible = {
 					always = yes
 				}
-
 				ai_will_do = {
 					factor = 0.05
 					modifier = {
@@ -1977,19 +1955,16 @@ christian = {
 					}
 				}
 			}
-
-			icon_peter_and_paul_EDG = {#圣彼得和圣保罗
+			icon_peter_and_paul_EDG = {
+				#圣彼得和圣保罗
 				missionaries = 1
 				global_missionary_strength = 0.02
-				
 				allow = {
 					always = yes
 				}
-
 				visible = {
 					always = yes
 				}
-
 				ai_will_do = {
 					factor = 0.05
 					modifier = {
@@ -2004,51 +1979,49 @@ christian = {
 					}
 				}
 			}
-
-			icon_wuyan_infinite_EDG = {#圣无言
+			icon_wuyan_infinite_EDG = {
+				#圣无言
 				papal_influence = 100
 				curia_powers_cost = -0.5
-				
 				allow = {
 					always = yes
 				}
-
 				visible = {
 					always = yes
 					has_country_flag = EDG_orthodox_caidan_icon_flag
 				}
-
 				ai_will_do = {
 					factor = 0
 				}
 			}
-
-			icon_laner_saphira_EDG = {#圣蓝蓝
+			icon_laner_saphira_EDG = {
+				#圣蓝蓝
 				yearly_harmony = 100
 				harmonization_speed = 0.5
-				
 				allow = {
 					always = yes
 				}
-
 				visible = {
 					always = yes
 					has_country_flag = EDG_orthodox_caidan_icon_flag
 				}
-
 				ai_will_do = {
 					factor = 0
 				}
 			}
 		}
 	}
-	
 	coptic = {
-	
 		flags_with_emblem_percentage = 20
-		flag_emblem_index_range = { 1 4 }
-
-		color = { 178 38 76 }
+		flag_emblem_index_range = {
+			1
+			4
+		}
+		color = {
+			178
+			38
+			76
+		}
 		icon = 14
 		country = {
 			defensiveness = 0.15
@@ -2061,13 +2034,20 @@ christian = {
 		province = {
 			local_missionary_strength = -0.02
 		}
-		
-		heretic = { ZAMIKAELITES STEPHANITES EUSTATHIANS }
-		
+		heretic = {
+			ZAMIKAELITES
+			STEPHANITES
+			EUSTATHIANS
+		}
 		misguided_heretic = yes
-		
-		holy_sites = { 358 1227 2313 1234 419 379 }
-		
+		holy_sites = {
+			358
+			1227
+			2313
+			1234
+			419
+			379
+		}
 		blessings = {
 			legitimize_government
 			encourage_warriors_of_the_faith
@@ -2077,22 +2057,19 @@ christian = {
 			EDG_COP_blessing_6
 		}
 	}
-	
 	harmonized_modifier = harmonized_christian
-	
 	crusade_name = CRUSADE
 }
 
 muslim = {
 	defender_of_faith = yes
-	
-	center_of_religion = 385 # Mecca
-
+	center_of_religion = 385	# Mecca
 	flags_with_emblem_percentage = 33
-	flag_emblem_index_range = { 97 106 } #Including Star of David / Seal of Suleyman
-	
+	flag_emblem_index_range = {
+		97
+		106
+	}	#Including Star of David / Seal of Suleyman
 	ai_will_propagate_through_trade = yes
-
 	religious_schools = {
 		hanafi_school = {
 			potential_invite_scholar = {
@@ -2102,28 +2079,42 @@ muslim = {
 					has_country_flag = privilege_can_always_invite_hanafi_school
 				}
 			}
-
 			# THIS = Nation wanting to invite the scholar, FROM = Nation that follows that school
 			can_invite_scholar = {
 				if = {
 					limit = {
-						NOT = { has_country_flag = no_scholar_adm_cost }
+						NOT = {
+							has_country_flag = no_scholar_adm_cost
+						}
 					}
 					adm_power_cost = 50
 				}
 				if = {
 					limit = {
-						NOT = { religion = sunni }
-						NOT = { religion = ibadi }
+						NOT = {
+							religion = sunni
+						}
+						NOT = {
+							religion = ibadi
+						}
 					}
-					NOT = { piety = -0.5 }
+					NOT = {
+						piety = -0.5
+					}
 				}
 				if = {
 					limit = {
-						NOT = { has_country_flag = can_always_invite_hanafi_school }
-						NOT = { has_country_flag = privilege_can_always_invite_hanafi_school }
+						NOT = {
+							has_country_flag = can_always_invite_hanafi_school
+						}
+						NOT = {
+							has_country_flag = privilege_can_always_invite_hanafi_school
+						}
 					}
-					reverse_has_opinion = { who = FROM value = 150 }
+					reverse_has_opinion = {
+						who = FROM
+						value = 150
+					}
 					OR = {
 						alliance_with = FROM
 						is_subject_of = FROM
@@ -2135,35 +2126,45 @@ muslim = {
 					limit = {
 						ai = yes
 					}
-					NOT = { has_country_modifier = has_invited_scholar_recently }
+					NOT = {
+						has_country_modifier = has_invited_scholar_recently
+					}
 				}
-				NOT = { has_country_modifier = hanafi_scholar_modifier }
+				NOT = {
+					has_country_modifier = hanafi_scholar_modifier
+				}
 			}
-
 			# THIS = Nation wanting to invite the scholar, FORM = Nation that sends scholar
 			on_invite_scholar = {
 				if = {
 					limit = {
-						NOT = { has_country_flag = no_scholar_adm_cost }
+						NOT = {
+							has_country_flag = no_scholar_adm_cost
+						}
 					}
 					adm_power_cost = 50
 				}
 				clear_religious_scholar_modifiers_effect = yes
 				custom_tooltip = INVITE_SCHOLAR_COUNTRY_TEXT
-				add_country_modifier = { name = hanafi_scholar_modifier duration = 7300 }
-				if = {	#Ensures that the AI doesn't waste all of their ADM power on inviting scholars should they be able to invite them baseline
+				add_country_modifier = {
+					name = hanafi_scholar_modifier
+					duration = 7300
+				}
+				if = {
+					#Ensures that the AI doesn't waste all of their ADM power on inviting scholars should they be able to invite them baseline
 					limit = {
 						ai = yes
 					}
-					add_country_modifier = { name = has_invited_scholar_recently duration = 7300 hidden = yes }
+					add_country_modifier = {
+						name = has_invited_scholar_recently
+						duration = 7300
+						hidden = yes
+					}
 				}
 			}
-
 			# If you don't set this it will expand on_invite_scholar effect which might be super big
 			invite_scholar_modifier_display = hanafi_scholar_modifier
-
 			picture = "GFX_icon_muslim_school_hanafi"
-
 			# religion_sub_modifier = no is possible, will hide icon in religious screen
 			adm_tech_cost_modifier = -0.05
 		}
@@ -2175,29 +2176,45 @@ muslim = {
 					has_country_flag = privilege_can_always_invite_hanbali_school
 				}
 			}
-
 			# THIS = Nation wanting to invite the scholar, FROM = Nation that follows that school
 			can_invite_scholar = {
 				if = {
 					limit = {
-						NOT = { has_country_flag = no_scholar_adm_cost }
-						NOT = { has_country_flag = EDG_hanbali_no_scholar_adm_cost }
+						NOT = {
+							has_country_flag = no_scholar_adm_cost
+						}
+						NOT = {
+							has_country_flag = EDG_hanbali_no_scholar_adm_cost
+						}
 					}
 					adm_power_cost = 50
 				}
 				if = {
 					limit = {
-						NOT = { religion = sunni }
-						NOT = { religion = ibadi }
+						NOT = {
+							religion = sunni
+						}
+						NOT = {
+							religion = ibadi
+						}
 					}
-					NOT = { piety = -0.5 }
+					NOT = {
+						piety = -0.5
+					}
 				}
 				if = {
 					limit = {
-						NOT = { has_country_flag = can_always_invite_hanbali_school }
-						NOT = { has_country_flag = privilege_can_always_invite_hanbali_school }
+						NOT = {
+							has_country_flag = can_always_invite_hanbali_school
+						}
+						NOT = {
+							has_country_flag = privilege_can_always_invite_hanbali_school
+						}
 					}
-					reverse_has_opinion = { who = FROM value = 150 }
+					reverse_has_opinion = {
+						who = FROM
+						value = 150
+					}
 					OR = {
 						alliance_with = FROM
 						is_subject_of = FROM
@@ -2209,36 +2226,48 @@ muslim = {
 					limit = {
 						ai = yes
 					}
-					NOT = { has_country_modifier = has_invited_scholar_recently }
+					NOT = {
+						has_country_modifier = has_invited_scholar_recently
+					}
 				}
-				NOT = { has_country_modifier = hanbali_scholar_modifier }
+				NOT = {
+					has_country_modifier = hanbali_scholar_modifier
+				}
 			}
-
 			# THIS = Nation wanting to invite the scholar, FORM = Nation that sends scholar
 			on_invite_scholar = {
 				if = {
 					limit = {
-						NOT = { has_country_flag = no_scholar_adm_cost }
-						NOT = { has_country_flag = EDG_hanbali_no_scholar_adm_cost }
+						NOT = {
+							has_country_flag = no_scholar_adm_cost
+						}
+						NOT = {
+							has_country_flag = EDG_hanbali_no_scholar_adm_cost
+						}
 					}
 					adm_power_cost = 50
 				}
 				clear_religious_scholar_modifiers_effect = yes
 				custom_tooltip = INVITE_SCHOLAR_COUNTRY_TEXT
-				add_country_modifier = { name = hanbali_scholar_modifier duration = 7300 }
-				if = {	#Ensures that the AI doesn't waste all of their ADM power on inviting scholars should they be able to invite them baseline
+				add_country_modifier = {
+					name = hanbali_scholar_modifier
+					duration = 7300
+				}
+				if = {
+					#Ensures that the AI doesn't waste all of their ADM power on inviting scholars should they be able to invite them baseline
 					limit = {
 						ai = yes
 					}
-					add_country_modifier = { name = has_invited_scholar_recently duration = 7300 hidden = yes }
+					add_country_modifier = {
+						name = has_invited_scholar_recently
+						duration = 7300
+						hidden = yes
+					}
 				}
 			}
-
 			# If you don't set this it will expand on_invite_scholar effect which might be super big
 			invite_scholar_modifier_display = hanbali_scholar_modifier
-
 			picture = "GFX_icon_muslim_school_hanbali"
-
 			ae_impact = -0.1
 		}
 		maliki_school = {
@@ -2249,28 +2278,42 @@ muslim = {
 					has_country_flag = privilege_can_always_invite_maliki_school
 				}
 			}
-
 			# THIS = Nation wanting to invite the scholar, FROM = Nation that follows that school
 			can_invite_scholar = {
 				if = {
 					limit = {
-						NOT = { has_country_flag = no_scholar_adm_cost }
+						NOT = {
+							has_country_flag = no_scholar_adm_cost
+						}
 					}
 					adm_power_cost = 50
 				}
 				if = {
 					limit = {
-						NOT = { religion = sunni }
-						NOT = { religion = ibadi }
+						NOT = {
+							religion = sunni
+						}
+						NOT = {
+							religion = ibadi
+						}
 					}
-					NOT = { piety = -0.5 }
+					NOT = {
+						piety = -0.5
+					}
 				}
 				if = {
 					limit = {
-						NOT = { has_country_flag = can_always_invite_maliki_school }
-						NOT = { has_country_flag = privilege_can_always_invite_maliki_school }
+						NOT = {
+							has_country_flag = can_always_invite_maliki_school
+						}
+						NOT = {
+							has_country_flag = privilege_can_always_invite_maliki_school
+						}
 					}
-					reverse_has_opinion = { who = FROM value = 150 }
+					reverse_has_opinion = {
+						who = FROM
+						value = 150
+					}
 					OR = {
 						alliance_with = FROM
 						is_subject_of = FROM
@@ -2282,35 +2325,45 @@ muslim = {
 					limit = {
 						ai = yes
 					}
-					NOT = { has_country_modifier = has_invited_scholar_recently }
+					NOT = {
+						has_country_modifier = has_invited_scholar_recently
+					}
 				}
-				NOT = { has_country_modifier = maliki_scholar_modifier }
+				NOT = {
+					has_country_modifier = maliki_scholar_modifier
+				}
 			}
-
 			# THIS = Nation wanting to invite the scholar, FORM = Nation that sends scholar
 			on_invite_scholar = {
 				if = {
 					limit = {
-						NOT = { has_country_flag = no_scholar_adm_cost }
+						NOT = {
+							has_country_flag = no_scholar_adm_cost
+						}
 					}
 					adm_power_cost = 50
 				}
 				clear_religious_scholar_modifiers_effect = yes
 				custom_tooltip = INVITE_SCHOLAR_COUNTRY_TEXT
-				add_country_modifier = { name = maliki_scholar_modifier duration = 7300 }
-				if = {	#Ensures that the AI doesn't waste all of their ADM power on inviting scholars should they be able to invite them baseline
+				add_country_modifier = {
+					name = maliki_scholar_modifier
+					duration = 7300
+				}
+				if = {
+					#Ensures that the AI doesn't waste all of their ADM power on inviting scholars should they be able to invite them baseline
 					limit = {
 						ai = yes
 					}
-					add_country_modifier = { name = has_invited_scholar_recently duration = 7300 hidden = yes }
+					add_country_modifier = {
+						name = has_invited_scholar_recently
+						duration = 7300
+						hidden = yes
+					}
 				}
 			}
-
 			# If you don't set this it will expand on_invite_scholar effect which might be super big
 			invite_scholar_modifier_display = maliki_scholar_modifier
-
 			picture = "GFX_icon_muslim_school_maliki"
-
 			development_cost = -0.1
 		}
 		shafii_school = {
@@ -2321,28 +2374,42 @@ muslim = {
 					has_country_flag = privilege_can_always_invite_shafii_school
 				}
 			}
-
 			# THIS = Nation wanting to invite the scholar, FROM = Nation that follows that school
 			can_invite_scholar = {
 				if = {
 					limit = {
-						NOT = { has_country_flag = no_scholar_adm_cost }
+						NOT = {
+							has_country_flag = no_scholar_adm_cost
+						}
 					}
 					adm_power_cost = 50
 				}
 				if = {
 					limit = {
-						NOT = { religion = sunni }
-						NOT = { religion = ibadi }
+						NOT = {
+							religion = sunni
+						}
+						NOT = {
+							religion = ibadi
+						}
 					}
-					NOT = { piety = -0.5 }
+					NOT = {
+						piety = -0.5
+					}
 				}
 				if = {
 					limit = {
-						NOT = { has_country_flag = can_always_invite_shafii_school }
-						NOT = { has_country_flag = privilege_can_always_invite_shafii_school }
+						NOT = {
+							has_country_flag = can_always_invite_shafii_school
+						}
+						NOT = {
+							has_country_flag = privilege_can_always_invite_shafii_school
+						}
 					}
-					reverse_has_opinion = { who = FROM value = 150 }
+					reverse_has_opinion = {
+						who = FROM
+						value = 150
+					}
 					OR = {
 						alliance_with = FROM
 						is_subject_of = FROM
@@ -2354,35 +2421,45 @@ muslim = {
 					limit = {
 						ai = yes
 					}
-					NOT = { has_country_modifier = has_invited_scholar_recently }
+					NOT = {
+						has_country_modifier = has_invited_scholar_recently
+					}
 				}
-				NOT = { has_country_modifier = shafii_scholar_modifier }
+				NOT = {
+					has_country_modifier = shafii_scholar_modifier
+				}
 			}
-
 			# THIS = Nation wanting to invite the scholar, FORM = Nation that sends scholar
 			on_invite_scholar = {
 				if = {
 					limit = {
-						NOT = { has_country_flag = no_scholar_adm_cost }
+						NOT = {
+							has_country_flag = no_scholar_adm_cost
+						}
 					}
 					adm_power_cost = 50
 				}
 				clear_religious_scholar_modifiers_effect = yes
 				custom_tooltip = INVITE_SCHOLAR_COUNTRY_TEXT
-				add_country_modifier = { name = shafii_scholar_modifier duration = 7300 }
-				if = {	#Ensures that the AI doesn't waste all of their ADM power on inviting scholars should they be able to invite them baseline
+				add_country_modifier = {
+					name = shafii_scholar_modifier
+					duration = 7300
+				}
+				if = {
+					#Ensures that the AI doesn't waste all of their ADM power on inviting scholars should they be able to invite them baseline
 					limit = {
 						ai = yes
 					}
-					add_country_modifier = { name = has_invited_scholar_recently duration = 7300 hidden = yes }
+					add_country_modifier = {
+						name = has_invited_scholar_recently
+						duration = 7300
+						hidden = yes
+					}
 				}
 			}
-
 			# If you don't set this it will expand on_invite_scholar effect which might be super big
 			invite_scholar_modifier_display = shafii_scholar_modifier
-
 			picture = "GFX_icon_muslim_school_shafii"
-
 			merchants = 1
 		}
 		#Shias
@@ -2394,28 +2471,42 @@ muslim = {
 					has_country_flag = privilege_can_always_invite_ismaili_school
 				}
 			}
-
 			# THIS = Nation wanting to invite the scholar, FROM = Nation that follows that school
 			can_invite_scholar = {
 				if = {
 					limit = {
-						NOT = { has_country_flag = no_scholar_adm_cost }
+						NOT = {
+							has_country_flag = no_scholar_adm_cost
+						}
 					}
 					adm_power_cost = 50
 				}
 				if = {
 					limit = {
-						NOT = { religion = shiite }
-						NOT = { religion = ibadi }
+						NOT = {
+							religion = shiite
+						}
+						NOT = {
+							religion = ibadi
+						}
 					}
-					NOT = { piety = -0.5 }
+					NOT = {
+						piety = -0.5
+					}
 				}
 				if = {
 					limit = {
-						NOT = { has_country_flag = can_always_invite_ismaili_school }
-						NOT = { has_country_flag = privilege_can_always_invite_ismaili_school }
+						NOT = {
+							has_country_flag = can_always_invite_ismaili_school
+						}
+						NOT = {
+							has_country_flag = privilege_can_always_invite_ismaili_school
+						}
 					}
-					reverse_has_opinion = { who = FROM value = 150 }
+					reverse_has_opinion = {
+						who = FROM
+						value = 150
+					}
 					OR = {
 						alliance_with = FROM
 						is_subject_of = FROM
@@ -2427,35 +2518,45 @@ muslim = {
 					limit = {
 						ai = yes
 					}
-					NOT = { has_country_modifier = has_invited_scholar_recently }
+					NOT = {
+						has_country_modifier = has_invited_scholar_recently
+					}
 				}
-				NOT = { has_country_modifier = ismaili_scholar_modifier }
+				NOT = {
+					has_country_modifier = ismaili_scholar_modifier
+				}
 			}
-
 			# THIS = Nation wanting to invite the scholar, FORM = Nation that sends scholar
 			on_invite_scholar = {
 				if = {
 					limit = {
-						NOT = { has_country_flag = no_scholar_adm_cost }
+						NOT = {
+							has_country_flag = no_scholar_adm_cost
+						}
 					}
 					adm_power_cost = 50
 				}
 				clear_religious_scholar_modifiers_effect = yes
 				custom_tooltip = INVITE_SCHOLAR_COUNTRY_TEXT
-				add_country_modifier = { name = ismaili_scholar_modifier duration = 7300 }
-				if = {	#Ensures that the AI doesn't waste all of their ADM power on inviting scholars should they be able to invite them baseline
+				add_country_modifier = {
+					name = ismaili_scholar_modifier
+					duration = 7300
+				}
+				if = {
+					#Ensures that the AI doesn't waste all of their ADM power on inviting scholars should they be able to invite them baseline
 					limit = {
 						ai = yes
 					}
-					add_country_modifier = { name = has_invited_scholar_recently duration = 7300 hidden = yes }
+					add_country_modifier = {
+						name = has_invited_scholar_recently
+						duration = 7300
+						hidden = yes
+					}
 				}
 			}
-			
 			# If you don't set this it will expand on_invite_scholar effect which might be super big
 			invite_scholar_modifier_display = ismaili_scholar_modifier
-
 			picture = "GFX_icon_muslim_school_ismaili"
-
 			horde_unity = 1
 			legitimacy = 1
 			republican_tradition = 0.2
@@ -2469,28 +2570,42 @@ muslim = {
 					has_country_flag = privilege_can_always_invite_jafari_school
 				}
 			}
-
 			# THIS = Nation wanting to invite the scholar, FROM = Nation that follows that school
 			can_invite_scholar = {
 				if = {
 					limit = {
-						NOT = { has_country_flag = no_scholar_adm_cost }
+						NOT = {
+							has_country_flag = no_scholar_adm_cost
+						}
 					}
 					adm_power_cost = 50
 				}
 				if = {
 					limit = {
-						NOT = { religion = shiite }
-						NOT = { religion = ibadi }
+						NOT = {
+							religion = shiite
+						}
+						NOT = {
+							religion = ibadi
+						}
 					}
-					NOT = { piety = -0.5 }
+					NOT = {
+						piety = -0.5
+					}
 				}
 				if = {
 					limit = {
-						NOT = { has_country_flag = can_always_invite_jafari_school }
-						NOT = { has_country_flag = privilege_can_always_invite_jafari_school }
+						NOT = {
+							has_country_flag = can_always_invite_jafari_school
+						}
+						NOT = {
+							has_country_flag = privilege_can_always_invite_jafari_school
+						}
 					}
-					reverse_has_opinion = { who = FROM value = 150 }
+					reverse_has_opinion = {
+						who = FROM
+						value = 150
+					}
 					OR = {
 						alliance_with = FROM
 						is_subject_of = FROM
@@ -2502,38 +2617,48 @@ muslim = {
 					limit = {
 						ai = yes
 					}
-					NOT = { has_country_modifier = has_invited_scholar_recently }
+					NOT = {
+						has_country_modifier = has_invited_scholar_recently
+					}
 				}
-				NOT = { has_country_modifier = jafari_scholar_modifier }
+				NOT = {
+					has_country_modifier = jafari_scholar_modifier
+				}
 				NOT = {
 					has_country_flag = EDG_disable_invite_jafari_school_flag
 				}
 			}
-
 			# THIS = Nation wanting to invite the scholar, FORM = Nation that sends scholar
 			on_invite_scholar = {
 				if = {
 					limit = {
-						NOT = { has_country_flag = no_scholar_adm_cost }
+						NOT = {
+							has_country_flag = no_scholar_adm_cost
+						}
 					}
 					adm_power_cost = 50
 				}
 				clear_religious_scholar_modifiers_effect = yes
 				custom_tooltip = INVITE_SCHOLAR_COUNTRY_TEXT
-				add_country_modifier = { name = jafari_scholar_modifier duration = 7300 }
-				if = {	#Ensures that the AI doesn't waste all of their ADM power on inviting scholars should they be able to invite them baseline
+				add_country_modifier = {
+					name = jafari_scholar_modifier
+					duration = 7300
+				}
+				if = {
+					#Ensures that the AI doesn't waste all of their ADM power on inviting scholars should they be able to invite them baseline
 					limit = {
 						ai = yes
 					}
-					add_country_modifier = { name = has_invited_scholar_recently duration = 7300 hidden = yes }
+					add_country_modifier = {
+						name = has_invited_scholar_recently
+						duration = 7300
+						hidden = yes
+					}
 				}
 			}
-			
 			# If you don't set this it will expand on_invite_scholar effect which might be super big
 			invite_scholar_modifier_display = jafari_scholar_modifier
-
 			picture = "GFX_icon_muslim_school_jafari"
-
 			shock_damage = 0.1
 		}
 		zaidi_school = {
@@ -2544,28 +2669,42 @@ muslim = {
 					has_country_flag = privilege_can_always_invite_zaidi_school
 				}
 			}
-
 			# THIS = Nation wanting to invite the scholar, FROM = Nation that follows that school
 			can_invite_scholar = {
 				if = {
 					limit = {
-						NOT = { has_country_flag = no_scholar_adm_cost }
+						NOT = {
+							has_country_flag = no_scholar_adm_cost
+						}
 					}
 					adm_power_cost = 50
 				}
 				if = {
 					limit = {
-						NOT = { religion = shiite }
-						NOT = { religion = ibadi }
+						NOT = {
+							religion = shiite
+						}
+						NOT = {
+							religion = ibadi
+						}
 					}
-					NOT = { piety = -0.5 }
+					NOT = {
+						piety = -0.5
+					}
 				}
 				if = {
 					limit = {
-						NOT = { has_country_flag = can_always_invite_zaidi_school }
-						NOT = { has_country_flag = privilege_can_always_invite_zaidi_school }
+						NOT = {
+							has_country_flag = can_always_invite_zaidi_school
+						}
+						NOT = {
+							has_country_flag = privilege_can_always_invite_zaidi_school
+						}
 					}
-					reverse_has_opinion = { who = FROM value = 150 }
+					reverse_has_opinion = {
+						who = FROM
+						value = 150
+					}
 					OR = {
 						alliance_with = FROM
 						is_subject_of = FROM
@@ -2577,42 +2716,52 @@ muslim = {
 					limit = {
 						ai = yes
 					}
-					NOT = { has_country_modifier = has_invited_scholar_recently }
+					NOT = {
+						has_country_modifier = has_invited_scholar_recently
+					}
 				}
-				NOT = { has_country_modifier = zaidi_scholar_modifier }
+				NOT = {
+					has_country_modifier = zaidi_scholar_modifier
+				}
 				NOT = {
 					has_country_flag = EDG_disable_invite_zaidi_school_flag
 				}
 			}
-
 			# THIS = Nation wanting to invite the scholar, FORM = Nation that sends scholar
 			on_invite_scholar = {
 				if = {
 					limit = {
-						NOT = { has_country_flag = no_scholar_adm_cost }
+						NOT = {
+							has_country_flag = no_scholar_adm_cost
+						}
 					}
 					adm_power_cost = 50
 				}
 				clear_religious_scholar_modifiers_effect = yes
 				custom_tooltip = INVITE_SCHOLAR_COUNTRY_TEXT
-				add_country_modifier = { name = zaidi_scholar_modifier duration = 7300 }
-				if = {	#Ensures that the AI doesn't waste all of their ADM power on inviting scholars should they be able to invite them baseline
+				add_country_modifier = {
+					name = zaidi_scholar_modifier
+					duration = 7300
+				}
+				if = {
+					#Ensures that the AI doesn't waste all of their ADM power on inviting scholars should they be able to invite them baseline
 					limit = {
 						ai = yes
 					}
-					add_country_modifier = { name = has_invited_scholar_recently duration = 7300 hidden = yes }
+					add_country_modifier = {
+						name = has_invited_scholar_recently
+						duration = 7300
+						hidden = yes
+					}
 				}
 			}
-			
 			# If you don't set this it will expand on_invite_scholar effect which might be super big
 			invite_scholar_modifier_display = zaidi_scholar_modifier
-
 			picture = "GFX_icon_muslim_school_zaidi"
-
 			shock_damage_received = -0.1
 		}
-		
-		muwashid_school = {#穆瓦希德派
+		muwashid_school = {
+			#穆瓦希德派
 			potential_invite_scholar = {
 				OR = {
 					knows_of_scholar_country_capital_trigger = yes
@@ -2620,28 +2769,40 @@ muslim = {
 					has_country_flag = privilege_can_always_invite_muwashid_school
 				}
 			}
-
 			# THIS = Nation wanting to invite the scholar, FROM = Nation that follows that school
 			can_invite_scholar = {
 				if = {
 					limit = {
-						NOT = { has_country_flag = no_scholar_adm_cost }
+						NOT = {
+							has_country_flag = no_scholar_adm_cost
+						}
 					}
 					adm_power_cost = 50
 				}
 				if = {
 					limit = {
-						NOT = { religion = shiite }
-						NOT = { religion = ibadi }
+						NOT = {
+							religion = shiite
+						}
+						NOT = {
+							religion = ibadi
+						}
 					}
 					piety = 0.5
 				}
 				if = {
 					limit = {
-						NOT = { has_country_flag = can_always_invite_muwashid_school }
-						NOT = { has_country_flag = privilege_can_always_invite_muwashid_school }
+						NOT = {
+							has_country_flag = can_always_invite_muwashid_school
+						}
+						NOT = {
+							has_country_flag = privilege_can_always_invite_muwashid_school
+						}
 					}
-					reverse_has_opinion = { who = FROM value = 150 }
+					reverse_has_opinion = {
+						who = FROM
+						value = 150
+					}
 					OR = {
 						alliance_with = FROM
 						is_subject_of = FROM
@@ -2653,41 +2814,55 @@ muslim = {
 					limit = {
 						ai = yes
 					}
-					NOT = { has_country_modifier = has_invited_scholar_recently }
+					NOT = {
+						has_country_modifier = has_invited_scholar_recently
+					}
 				}
-				NOT = { has_country_modifier = muwashid_school_modifier }
+				NOT = {
+					has_country_modifier = muwashid_school_modifier
+				}
 			}
-
 			# THIS = Nation wanting to invite the scholar, FORM = Nation that sends scholar
 			on_invite_scholar = {
 				if = {
 					limit = {
-						NOT = { has_country_flag = no_scholar_adm_cost }
+						NOT = {
+							has_country_flag = no_scholar_adm_cost
+						}
 					}
 					adm_power_cost = 50
 				}
 				clear_religious_scholar_modifiers_effect = yes
 				custom_tooltip = INVITE_SCHOLAR_COUNTRY_TEXT
-				add_country_modifier = { name = muwashid_school_modifier duration = 7300 }
-				if = {	#Ensures that the AI doesn't waste all of their ADM power on inviting scholars should they be able to invite them baseline
+				add_country_modifier = {
+					name = muwashid_school_modifier
+					duration = 7300
+				}
+				if = {
+					#Ensures that the AI doesn't waste all of their ADM power on inviting scholars should they be able to invite them baseline
 					limit = {
 						ai = yes
 					}
-					add_country_modifier = { name = has_invited_scholar_recently duration = 7300 hidden = yes }
+					add_country_modifier = {
+						name = has_invited_scholar_recently
+						duration = 7300
+						hidden = yes
+					}
 				}
 			}
-			
 			# If you don't set this it will expand on_invite_scholar effect which might be super big
 			invite_scholar_modifier_display = muwashid_school_modifier
-
 			picture = "GFX_icon_muwashid_school"
-
 			warscore_cost_vs_other_religion = -0.1
 		}
 	}
-	
-	EDG_Muwashid = {#穆瓦希德派
-		color = { 255 243 199 }
+	EDG_Muwashid = {
+		#穆瓦希德派
+		color = {
+			255
+			243
+			199
+		}
 		icon = 48
 		allowed_center_conversion = {
 			sunni
@@ -2695,7 +2870,7 @@ muslim = {
 			ibadi
 		}
 		country = {
-			heir_chance = 1.0
+			heir_chance = 1
 			global_missionary_strength = 0.03
 			tolerance_heretic = -3
 			tolerance_heathen = -3
@@ -2709,35 +2884,47 @@ muslim = {
 		province = {
 			local_missionary_strength = -0.02
 		}
-		
-		heretic = { BEKTASHI AHMADI ZIKRI YAZIDI }
-		
-		uses_piety = yes				# Uses piety mechanics
-		
-		
+		heretic = {
+			BEKTASHI
+			AHMADI
+			ZIKRI
+			YAZIDI
+		}
+		uses_piety = yes		# Uses piety mechanics
 	}
 	sunni = {
-		color = { 0 153 0 }
+		color = {
+			0
+			153
+			0
+		}
 		icon = 5
 		country = {
-			cav_to_inf_ratio = 0.10
-			heir_chance = 1.0
+			cav_to_inf_ratio = 0.1
+			heir_chance = 1
 		}
 		country_as_secondary = {
 			trade_efficiency = 0.1
-			heir_chance = 1.0
+			heir_chance = 1
 		}
 		province = {
 			local_missionary_strength = -0.02
 		}
-		
-		heretic = { BEKTASHI AHMADI ZIKRI YAZIDI }
-		
-		uses_piety = yes				# Uses piety mechanics
+		heretic = {
+			BEKTASHI
+			AHMADI
+			ZIKRI
+			YAZIDI
+		}
+		uses_piety = yes		# Uses piety mechanics
 	}
-
-	EDG_Alawite = {#阿拉维派
-		color = { 125 110 225 }
+	EDG_Alawite = {
+		#阿拉维派
+		color = {
+			125
+			110
+			225
+		}
 		icon = 49
 		allowed_center_conversion = {
 			sunni
@@ -2745,27 +2932,34 @@ muslim = {
 			ibadi
 		}
 		country = {
-			heir_chance = 1.0
+			heir_chance = 1
 			shock_damage = 0.1
 		}
 		country_as_secondary = {
 			shock_damage = 0.1
-			heir_chance = 1.0
+			heir_chance = 1
 		}
 		province = {
 			local_missionary_strength = -0.02
 			trade_value = 0.5
 			province_trade_power_modifier = 0.25
 		}
-		
-		heretic = { BEKTASHI AHMADI ZIKRI YAZIDI }
-		
-		uses_piety = yes				# Uses piety mechanics
-		
+		heretic = {
+			BEKTASHI
+			AHMADI
+			ZIKRI
+			YAZIDI
+		}
+		uses_piety = yes		# Uses piety mechanics
 		date = 1500.10.31
 	}
-	EDG_Wahhabi = {#瓦哈比派
-		color = { 33 96 48 }
+	EDG_Wahhabi = {
+		#瓦哈比派
+		color = {
+			33
+			96
+			48
+		}
 		icon = 50
 		allowed_center_conversion = {
 			sunni
@@ -2773,30 +2967,36 @@ muslim = {
 			ibadi
 		}
 		country = {
-			heir_chance = 1.0
+			heir_chance = 1
 			ae_impact = -0.2
 		}
 		country_as_secondary = {
 			ae_impact = -0.1
-			heir_chance = 1.0
+			heir_chance = 1
 		}
 		province = {
 			local_missionary_strength = -0.02
 		}
-		
-		heretic = { BEKTASHI AHMADI ZIKRI YAZIDI }
-		
-		uses_piety = yes				# Uses piety mechanics
-		
+		heretic = {
+			BEKTASHI
+			AHMADI
+			ZIKRI
+			YAZIDI
+		}
+		uses_piety = yes		# Uses piety mechanics
 	}
 	shiite = {
-		color = { 0 204 0 }
+		color = {
+			0
+			204
+			0
+		}
 		icon = 6
 		allowed_center_conversion = {
 			sunni
 		}
 		country = {
-			heir_chance = 1.0
+			heir_chance = 1
 			land_morale = 0.05
 		}
 		country_as_secondary = {
@@ -2806,19 +3006,22 @@ muslim = {
 		province = {
 			local_missionary_strength = -0.02
 		}
-		
-		heretic = { DRUZE HURUFI ZAIDI }
-		
-		uses_piety = yes				# Uses piety mechanics
-		
-		
+		heretic = {
+			DRUZE
+			HURUFI
+			ZAIDI
+		}
+		uses_piety = yes		# Uses piety mechanics
 	}
-	
 	ibadi = {
-		color = { 0 102 0 }
+		color = {
+			0
+			102
+			0
+		}
 		icon = 16
 		country = {
-			heir_chance = 1.0
+			heir_chance = 1
 			global_trade_goods_size_modifier = 0.1
 		}
 		country_as_secondary = {
@@ -2828,21 +3031,23 @@ muslim = {
 		province = {
 			local_missionary_strength = -0.02
 		}
-		
-		heretic = { HARURI SUFRI NAJADAT AZRAQI }
-		
-		uses_piety = yes				# Uses piety mechanics
+		heretic = {
+			HARURI
+			SUFRI
+			NAJADAT
+			AZRAQI
+		}
+		uses_piety = yes		# Uses piety mechanics
 	}
-	
 	harmonized_modifier = harmonized_muslim
-	
 	crusade_name = JIHAD
 }
 
-eastern = {#东方
-
+eastern = {
+	#东方
 	religious_schools = {
-		edg_lianxi_school = {#濂溪学派
+		edg_lianxi_school = {
+			#濂溪学派
 			potential_invite_scholar = {
 				EDG_RuXue_religion_trigger = yes
 				OR = {
@@ -2851,21 +3056,29 @@ eastern = {#东方
 					has_country_flag = privilege_can_always_invite_edg_lianxi_school
 				}
 			}
-
 			# THIS = Nation wanting to invite the scholar, FROM = Nation that follows that school
 			can_invite_scholar = {
 				if = {
 					limit = {
-						NOT = { has_country_flag = no_scholar_adm_cost }
+						NOT = {
+							has_country_flag = no_scholar_adm_cost
+						}
 					}
 					adm_power_cost = 50
 				}
 				if = {
 					limit = {
-						NOT = { has_country_flag = can_always_invite_edg_lianxi_school }
-						NOT = { has_country_flag = privilege_can_always_invite_edg_lianxi_school }
+						NOT = {
+							has_country_flag = can_always_invite_edg_lianxi_school
+						}
+						NOT = {
+							has_country_flag = privilege_can_always_invite_edg_lianxi_school
+						}
 					}
-					reverse_has_opinion = { who = FROM value = 150 }
+					reverse_has_opinion = {
+						who = FROM
+						value = 150
+					}
 					OR = {
 						alliance_with = FROM
 						is_subject_of = FROM
@@ -2877,40 +3090,51 @@ eastern = {#东方
 					limit = {
 						ai = yes
 					}
-					NOT = { has_country_modifier = has_invited_scholar_recently }
+					NOT = {
+						has_country_modifier = has_invited_scholar_recently
+					}
 				}
-				NOT = { has_country_modifier = edg_lianxi_school_modifier }
+				NOT = {
+					has_country_modifier = edg_lianxi_school_modifier
+				}
 			}
-
 			# THIS = Nation wanting to invite the scholar, FORM = Nation that sends scholar
 			on_invite_scholar = {
 				if = {
 					limit = {
-						NOT = { has_country_flag = no_scholar_adm_cost }
+						NOT = {
+							has_country_flag = no_scholar_adm_cost
+						}
 					}
 					adm_power_cost = 50
 				}
 				clear_religious_scholar_modifiers_effect = yes
 				custom_tooltip = INVITE_SCHOLAR_COUNTRY_TEXT
-				add_country_modifier = { name = edg_lianxi_school_modifier duration = 7300 }
-				if = {	#Ensures that the AI doesn't waste all of their ADM power on inviting scholars should they be able to invite them baseline
+				add_country_modifier = {
+					name = edg_lianxi_school_modifier
+					duration = 7300
+				}
+				if = {
+					#Ensures that the AI doesn't waste all of their ADM power on inviting scholars should they be able to invite them baseline
 					limit = {
 						ai = yes
 					}
-					add_country_modifier = { name = has_invited_scholar_recently duration = 7300 hidden = yes }
+					add_country_modifier = {
+						name = has_invited_scholar_recently
+						duration = 7300
+						hidden = yes
+					}
 				}
 			}
-
 			# If you don't set this it will expand on_invite_scholar effect which might be super big
 			invite_scholar_modifier_display = edg_lianxi_school_modifier
-
 			picture = "GFX_icon_edg_lianxi_school"
-
 			# religion_sub_modifier = no is possible, will hide icon in religious screen
 			global_unrest = -1
 			legitimacy = 1
 		}
-		edg_hengqu_school = {#横渠学派
+		edg_hengqu_school = {
+			#横渠学派
 			potential_invite_scholar = {
 				EDG_RuXue_religion_trigger = yes
 				OR = {
@@ -2919,21 +3143,29 @@ eastern = {#东方
 					has_country_flag = privilege_can_always_invite_edg_hengqu_school
 				}
 			}
-
 			# THIS = Nation wanting to invite the scholar, FROM = Nation that follows that school
 			can_invite_scholar = {
 				if = {
 					limit = {
-						NOT = { has_country_flag = no_scholar_adm_cost }
+						NOT = {
+							has_country_flag = no_scholar_adm_cost
+						}
 					}
 					adm_power_cost = 50
 				}
 				if = {
 					limit = {
-						NOT = { has_country_flag = can_always_invite_edg_hengqu_school }
-						NOT = { has_country_flag = privilege_can_always_invite_edg_hengqu_school }
+						NOT = {
+							has_country_flag = can_always_invite_edg_hengqu_school
+						}
+						NOT = {
+							has_country_flag = privilege_can_always_invite_edg_hengqu_school
+						}
 					}
-					reverse_has_opinion = { who = FROM value = 150 }
+					reverse_has_opinion = {
+						who = FROM
+						value = 150
+					}
 					OR = {
 						alliance_with = FROM
 						is_subject_of = FROM
@@ -2945,40 +3177,51 @@ eastern = {#东方
 					limit = {
 						ai = yes
 					}
-					NOT = { has_country_modifier = has_invited_scholar_recently }
+					NOT = {
+						has_country_modifier = has_invited_scholar_recently
+					}
 				}
-				NOT = { has_country_modifier = edg_hengqu_school_modifier }
+				NOT = {
+					has_country_modifier = edg_hengqu_school_modifier
+				}
 			}
-
 			# THIS = Nation wanting to invite the scholar, FORM = Nation that sends scholar
 			on_invite_scholar = {
 				if = {
 					limit = {
-						NOT = { has_country_flag = no_scholar_adm_cost }
+						NOT = {
+							has_country_flag = no_scholar_adm_cost
+						}
 					}
 					adm_power_cost = 50
 				}
 				clear_religious_scholar_modifiers_effect = yes
 				custom_tooltip = INVITE_SCHOLAR_COUNTRY_TEXT
-				add_country_modifier = { name = edg_hengqu_school_modifier duration = 7300 }
-				if = {	#Ensures that the AI doesn't waste all of their ADM power on inviting scholars should they be able to invite them baseline
+				add_country_modifier = {
+					name = edg_hengqu_school_modifier
+					duration = 7300
+				}
+				if = {
+					#Ensures that the AI doesn't waste all of their ADM power on inviting scholars should they be able to invite them baseline
 					limit = {
 						ai = yes
 					}
-					add_country_modifier = { name = has_invited_scholar_recently duration = 7300 hidden = yes }
+					add_country_modifier = {
+						name = has_invited_scholar_recently
+						duration = 7300
+						hidden = yes
+					}
 				}
 			}
-
 			# If you don't set this it will expand on_invite_scholar effect which might be super big
 			invite_scholar_modifier_display = edg_hengqu_school_modifier
-
 			picture = "GFX_icon_edg_hengqu_school"
-
 			# religion_sub_modifier = no is possible, will hide icon in religious screen
 			adm_tech_cost_modifier = -0.1
 			institution_spread_from_true_faith = 0.33
 		}
-		edg_jingong_school = {#荆公学派
+		edg_jingong_school = {
+			#荆公学派
 			potential_invite_scholar = {
 				EDG_RuXue_religion_trigger = yes
 				OR = {
@@ -2987,21 +3230,29 @@ eastern = {#东方
 					has_country_flag = privilege_can_always_invite_edg_jingong_school
 				}
 			}
-
 			# THIS = Nation wanting to invite the scholar, FROM = Nation that follows that school
 			can_invite_scholar = {
 				if = {
 					limit = {
-						NOT = { has_country_flag = no_scholar_adm_cost }
+						NOT = {
+							has_country_flag = no_scholar_adm_cost
+						}
 					}
 					adm_power_cost = 50
 				}
 				if = {
 					limit = {
-						NOT = { has_country_flag = can_always_invite_edg_jingong_school }
-						NOT = { has_country_flag = privilege_can_always_invite_edg_jingong_school }
+						NOT = {
+							has_country_flag = can_always_invite_edg_jingong_school
+						}
+						NOT = {
+							has_country_flag = privilege_can_always_invite_edg_jingong_school
+						}
 					}
-					reverse_has_opinion = { who = FROM value = 150 }
+					reverse_has_opinion = {
+						who = FROM
+						value = 150
+					}
 					OR = {
 						alliance_with = FROM
 						is_subject_of = FROM
@@ -3013,40 +3264,51 @@ eastern = {#东方
 					limit = {
 						ai = yes
 					}
-					NOT = { has_country_modifier = has_invited_scholar_recently }
+					NOT = {
+						has_country_modifier = has_invited_scholar_recently
+					}
 				}
-				NOT = { has_country_modifier = edg_jingong_school_modifier }
+				NOT = {
+					has_country_modifier = edg_jingong_school_modifier
+				}
 			}
-
 			# THIS = Nation wanting to invite the scholar, FORM = Nation that sends scholar
 			on_invite_scholar = {
 				if = {
 					limit = {
-						NOT = { has_country_flag = no_scholar_adm_cost }
+						NOT = {
+							has_country_flag = no_scholar_adm_cost
+						}
 					}
 					adm_power_cost = 50
 				}
 				clear_religious_scholar_modifiers_effect = yes
 				custom_tooltip = INVITE_SCHOLAR_COUNTRY_TEXT
-				add_country_modifier = { name = edg_jingong_school_modifier duration = 7300 }
-				if = {	#Ensures that the AI doesn't waste all of their ADM power on inviting scholars should they be able to invite them baseline
+				add_country_modifier = {
+					name = edg_jingong_school_modifier
+					duration = 7300
+				}
+				if = {
+					#Ensures that the AI doesn't waste all of their ADM power on inviting scholars should they be able to invite them baseline
 					limit = {
 						ai = yes
 					}
-					add_country_modifier = { name = has_invited_scholar_recently duration = 7300 hidden = yes }
+					add_country_modifier = {
+						name = has_invited_scholar_recently
+						duration = 7300
+						hidden = yes
+					}
 				}
 			}
-
 			# If you don't set this it will expand on_invite_scholar effect which might be super big
 			invite_scholar_modifier_display = edg_jingong_school_modifier
-
 			picture = "GFX_icon_edg_jingong_school"
-
 			# religion_sub_modifier = no is possible, will hide icon in religious screen
 			monthly_reform_progress_modifier = 0.1
 			global_autonomy = -0.05
 		}
-		edg_yiluo_school = {#伊洛学派
+		edg_yiluo_school = {
+			#伊洛学派
 			potential_invite_scholar = {
 				EDG_RuXue_religion_trigger = yes
 				OR = {
@@ -3055,21 +3317,29 @@ eastern = {#东方
 					has_country_flag = privilege_can_always_invite_edg_yiluo_school
 				}
 			}
-
 			# THIS = Nation wanting to invite the scholar, FROM = Nation that follows that school
 			can_invite_scholar = {
 				if = {
 					limit = {
-						NOT = { has_country_flag = no_scholar_adm_cost }
+						NOT = {
+							has_country_flag = no_scholar_adm_cost
+						}
 					}
 					adm_power_cost = 50
 				}
 				if = {
 					limit = {
-						NOT = { has_country_flag = can_always_invite_edg_yiluo_school }
-						NOT = { has_country_flag = privilege_can_always_invite_edg_yiluo_school }
+						NOT = {
+							has_country_flag = can_always_invite_edg_yiluo_school
+						}
+						NOT = {
+							has_country_flag = privilege_can_always_invite_edg_yiluo_school
+						}
 					}
-					reverse_has_opinion = { who = FROM value = 150 }
+					reverse_has_opinion = {
+						who = FROM
+						value = 150
+					}
 					OR = {
 						alliance_with = FROM
 						is_subject_of = FROM
@@ -3081,40 +3351,51 @@ eastern = {#东方
 					limit = {
 						ai = yes
 					}
-					NOT = { has_country_modifier = has_invited_scholar_recently }
+					NOT = {
+						has_country_modifier = has_invited_scholar_recently
+					}
 				}
-				NOT = { has_country_modifier = edg_yiluo_school_modifier }
+				NOT = {
+					has_country_modifier = edg_yiluo_school_modifier
+				}
 			}
-
 			# THIS = Nation wanting to invite the scholar, FORM = Nation that sends scholar
 			on_invite_scholar = {
 				if = {
 					limit = {
-						NOT = { has_country_flag = no_scholar_adm_cost }
+						NOT = {
+							has_country_flag = no_scholar_adm_cost
+						}
 					}
 					adm_power_cost = 50
 				}
 				clear_religious_scholar_modifiers_effect = yes
 				custom_tooltip = INVITE_SCHOLAR_COUNTRY_TEXT
-				add_country_modifier = { name = edg_yiluo_school_modifier duration = 7300 }
-				if = {	#Ensures that the AI doesn't waste all of their ADM power on inviting scholars should they be able to invite them baseline
+				add_country_modifier = {
+					name = edg_yiluo_school_modifier
+					duration = 7300
+				}
+				if = {
+					#Ensures that the AI doesn't waste all of their ADM power on inviting scholars should they be able to invite them baseline
 					limit = {
 						ai = yes
 					}
-					add_country_modifier = { name = has_invited_scholar_recently duration = 7300 hidden = yes }
+					add_country_modifier = {
+						name = has_invited_scholar_recently
+						duration = 7300
+						hidden = yes
+					}
 				}
 			}
-
 			# If you don't set this it will expand on_invite_scholar effect which might be super big
 			invite_scholar_modifier_display = edg_yiluo_school_modifier
-
 			picture = "GFX_icon_edg_yiluo_school"
-
 			# religion_sub_modifier = no is possible, will hide icon in religious screen
 			idea_cost = -0.05
 			stability_cost_modifier = -0.1
 		}
-		edg_zhedong_school = {#浙东学派
+		edg_zhedong_school = {
+			#浙东学派
 			potential_invite_scholar = {
 				EDG_RuXue_religion_trigger = yes
 				OR = {
@@ -3123,21 +3404,29 @@ eastern = {#东方
 					has_country_flag = privilege_can_always_invite_edg_zhedong_school
 				}
 			}
-
 			# THIS = Nation wanting to invite the scholar, FROM = Nation that follows that school
 			can_invite_scholar = {
 				if = {
 					limit = {
-						NOT = { has_country_flag = no_scholar_adm_cost }
+						NOT = {
+							has_country_flag = no_scholar_adm_cost
+						}
 					}
 					adm_power_cost = 50
 				}
 				if = {
 					limit = {
-						NOT = { has_country_flag = can_always_invite_edg_zhedong_school }
-						NOT = { has_country_flag = privilege_can_always_invite_edg_zhedong_school }
+						NOT = {
+							has_country_flag = can_always_invite_edg_zhedong_school
+						}
+						NOT = {
+							has_country_flag = privilege_can_always_invite_edg_zhedong_school
+						}
 					}
-					reverse_has_opinion = { who = FROM value = 150 }
+					reverse_has_opinion = {
+						who = FROM
+						value = 150
+					}
 					OR = {
 						alliance_with = FROM
 						is_subject_of = FROM
@@ -3149,40 +3438,51 @@ eastern = {#东方
 					limit = {
 						ai = yes
 					}
-					NOT = { has_country_modifier = has_invited_scholar_recently }
+					NOT = {
+						has_country_modifier = has_invited_scholar_recently
+					}
 				}
-				NOT = { has_country_modifier = edg_zhedong_school_modifier }
+				NOT = {
+					has_country_modifier = edg_zhedong_school_modifier
+				}
 			}
-
 			# THIS = Nation wanting to invite the scholar, FORM = Nation that sends scholar
 			on_invite_scholar = {
 				if = {
 					limit = {
-						NOT = { has_country_flag = no_scholar_adm_cost }
+						NOT = {
+							has_country_flag = no_scholar_adm_cost
+						}
 					}
 					adm_power_cost = 50
 				}
 				clear_religious_scholar_modifiers_effect = yes
 				custom_tooltip = INVITE_SCHOLAR_COUNTRY_TEXT
-				add_country_modifier = { name = edg_zhedong_school_modifier duration = 7300 }
-				if = {	#Ensures that the AI doesn't waste all of their ADM power on inviting scholars should they be able to invite them baseline
+				add_country_modifier = {
+					name = edg_zhedong_school_modifier
+					duration = 7300
+				}
+				if = {
+					#Ensures that the AI doesn't waste all of their ADM power on inviting scholars should they be able to invite them baseline
 					limit = {
 						ai = yes
 					}
-					add_country_modifier = { name = has_invited_scholar_recently duration = 7300 hidden = yes }
+					add_country_modifier = {
+						name = has_invited_scholar_recently
+						duration = 7300
+						hidden = yes
+					}
 				}
 			}
-
 			# If you don't set this it will expand on_invite_scholar effect which might be super big
 			invite_scholar_modifier_display = edg_zhedong_school_modifier
-
 			picture = "GFX_icon_edg_zhedong_school"
-
 			# religion_sub_modifier = no is possible, will hide icon in religious screen
 			global_trade_goods_size_modifier = 0.1
 			monthly_splendor = 1
 		}
-		edg_ziyang_school = {#紫阳学派
+		edg_ziyang_school = {
+			#紫阳学派
 			potential_invite_scholar = {
 				EDG_RuXue_religion_trigger = yes
 				OR = {
@@ -3191,21 +3491,29 @@ eastern = {#东方
 					has_country_flag = privilege_can_always_invite_edg_ziyang_school
 				}
 			}
-
 			# THIS = Nation wanting to invite the scholar, FROM = Nation that follows that school
 			can_invite_scholar = {
 				if = {
 					limit = {
-						NOT = { has_country_flag = no_scholar_adm_cost }
+						NOT = {
+							has_country_flag = no_scholar_adm_cost
+						}
 					}
 					adm_power_cost = 50
 				}
 				if = {
 					limit = {
-						NOT = { has_country_flag = can_always_invite_edg_ziyang_school }
-						NOT = { has_country_flag = privilege_can_always_invite_edg_ziyang_school }
+						NOT = {
+							has_country_flag = can_always_invite_edg_ziyang_school
+						}
+						NOT = {
+							has_country_flag = privilege_can_always_invite_edg_ziyang_school
+						}
 					}
-					reverse_has_opinion = { who = FROM value = 150 }
+					reverse_has_opinion = {
+						who = FROM
+						value = 150
+					}
 					OR = {
 						alliance_with = FROM
 						is_subject_of = FROM
@@ -3217,40 +3525,51 @@ eastern = {#东方
 					limit = {
 						ai = yes
 					}
-					NOT = { has_country_modifier = has_invited_scholar_recently }
+					NOT = {
+						has_country_modifier = has_invited_scholar_recently
+					}
 				}
-				NOT = { has_country_modifier = edg_ziyang_school_modifier }
+				NOT = {
+					has_country_modifier = edg_ziyang_school_modifier
+				}
 			}
-
 			# THIS = Nation wanting to invite the scholar, FORM = Nation that sends scholar
 			on_invite_scholar = {
 				if = {
 					limit = {
-						NOT = { has_country_flag = no_scholar_adm_cost }
+						NOT = {
+							has_country_flag = no_scholar_adm_cost
+						}
 					}
 					adm_power_cost = 50
 				}
 				clear_religious_scholar_modifiers_effect = yes
 				custom_tooltip = INVITE_SCHOLAR_COUNTRY_TEXT
-				add_country_modifier = { name = edg_ziyang_school_modifier duration = 7300 }
-				if = {	#Ensures that the AI doesn't waste all of their ADM power on inviting scholars should they be able to invite them baseline
+				add_country_modifier = {
+					name = edg_ziyang_school_modifier
+					duration = 7300
+				}
+				if = {
+					#Ensures that the AI doesn't waste all of their ADM power on inviting scholars should they be able to invite them baseline
 					limit = {
 						ai = yes
 					}
-					add_country_modifier = { name = has_invited_scholar_recently duration = 7300 hidden = yes }
+					add_country_modifier = {
+						name = has_invited_scholar_recently
+						duration = 7300
+						hidden = yes
+					}
 				}
 			}
-
 			# If you don't set this it will expand on_invite_scholar effect which might be super big
 			invite_scholar_modifier_display = edg_ziyang_school_modifier
-
 			picture = "GFX_icon_edg_ziyang_school"
-
 			# religion_sub_modifier = no is possible, will hide icon in religious screen
 			tolerance_own = 2
 			yearly_harmony = 0.5
 		}
-		edg_kangjie_school = {#康节学派
+		edg_kangjie_school = {
+			#康节学派
 			potential_invite_scholar = {
 				EDG_RuXue_religion_trigger = yes
 				OR = {
@@ -3259,21 +3578,29 @@ eastern = {#东方
 					has_country_flag = privilege_can_always_invite_edg_kangjie_school
 				}
 			}
-
 			# THIS = Nation wanting to invite the scholar, FROM = Nation that follows that school
 			can_invite_scholar = {
 				if = {
 					limit = {
-						NOT = { has_country_flag = no_scholar_adm_cost }
+						NOT = {
+							has_country_flag = no_scholar_adm_cost
+						}
 					}
 					adm_power_cost = 50
 				}
 				if = {
 					limit = {
-						NOT = { has_country_flag = can_always_invite_edg_kangjie_school }
-						NOT = { has_country_flag = privilege_can_always_invite_edg_kangjie_school }
+						NOT = {
+							has_country_flag = can_always_invite_edg_kangjie_school
+						}
+						NOT = {
+							has_country_flag = privilege_can_always_invite_edg_kangjie_school
+						}
 					}
-					reverse_has_opinion = { who = FROM value = 150 }
+					reverse_has_opinion = {
+						who = FROM
+						value = 150
+					}
 					OR = {
 						alliance_with = FROM
 						is_subject_of = FROM
@@ -3285,40 +3612,51 @@ eastern = {#东方
 					limit = {
 						ai = yes
 					}
-					NOT = { has_country_modifier = has_invited_scholar_recently }
+					NOT = {
+						has_country_modifier = has_invited_scholar_recently
+					}
 				}
-				NOT = { has_country_modifier = edg_kangjie_school_modifier }
+				NOT = {
+					has_country_modifier = edg_kangjie_school_modifier
+				}
 			}
-
 			# THIS = Nation wanting to invite the scholar, FORM = Nation that sends scholar
 			on_invite_scholar = {
 				if = {
 					limit = {
-						NOT = { has_country_flag = no_scholar_adm_cost }
+						NOT = {
+							has_country_flag = no_scholar_adm_cost
+						}
 					}
 					adm_power_cost = 50
 				}
 				clear_religious_scholar_modifiers_effect = yes
 				custom_tooltip = INVITE_SCHOLAR_COUNTRY_TEXT
-				add_country_modifier = { name = edg_kangjie_school_modifier duration = 7300 }
-				if = {	#Ensures that the AI doesn't waste all of their ADM power on inviting scholars should they be able to invite them baseline
+				add_country_modifier = {
+					name = edg_kangjie_school_modifier
+					duration = 7300
+				}
+				if = {
+					#Ensures that the AI doesn't waste all of their ADM power on inviting scholars should they be able to invite them baseline
 					limit = {
 						ai = yes
 					}
-					add_country_modifier = { name = has_invited_scholar_recently duration = 7300 hidden = yes }
+					add_country_modifier = {
+						name = has_invited_scholar_recently
+						duration = 7300
+						hidden = yes
+					}
 				}
 			}
-
 			# If you don't set this it will expand on_invite_scholar effect which might be super big
 			invite_scholar_modifier_display = edg_kangjie_school_modifier
-
 			picture = "GFX_icon_edg_kangjie_school"
-
 			# religion_sub_modifier = no is possible, will hide icon in religious screen
 			innovativeness_gain = 0.25
 			institution_spread_from_true_faith = 0.25
 		}
-		edg_nanjian_school = {#南剑学派
+		edg_nanjian_school = {
+			#南剑学派
 			potential_invite_scholar = {
 				EDG_RuXue_religion_trigger = yes
 				OR = {
@@ -3327,21 +3665,29 @@ eastern = {#东方
 					has_country_flag = privilege_can_always_invite_edg_nanjian_school
 				}
 			}
-
 			# THIS = Nation wanting to invite the scholar, FROM = Nation that follows that school
 			can_invite_scholar = {
 				if = {
 					limit = {
-						NOT = { has_country_flag = no_scholar_adm_cost }
+						NOT = {
+							has_country_flag = no_scholar_adm_cost
+						}
 					}
 					adm_power_cost = 50
 				}
 				if = {
 					limit = {
-						NOT = { has_country_flag = can_always_invite_edg_nanjian_school }
-						NOT = { has_country_flag = privilege_can_always_invite_edg_nanjian_school }
+						NOT = {
+							has_country_flag = can_always_invite_edg_nanjian_school
+						}
+						NOT = {
+							has_country_flag = privilege_can_always_invite_edg_nanjian_school
+						}
 					}
-					reverse_has_opinion = { who = FROM value = 150 }
+					reverse_has_opinion = {
+						who = FROM
+						value = 150
+					}
 					OR = {
 						alliance_with = FROM
 						is_subject_of = FROM
@@ -3353,40 +3699,51 @@ eastern = {#东方
 					limit = {
 						ai = yes
 					}
-					NOT = { has_country_modifier = has_invited_scholar_recently }
+					NOT = {
+						has_country_modifier = has_invited_scholar_recently
+					}
 				}
-				NOT = { has_country_modifier = edg_nanjian_school_modifier }
+				NOT = {
+					has_country_modifier = edg_nanjian_school_modifier
+				}
 			}
-
 			# THIS = Nation wanting to invite the scholar, FORM = Nation that sends scholar
 			on_invite_scholar = {
 				if = {
 					limit = {
-						NOT = { has_country_flag = no_scholar_adm_cost }
+						NOT = {
+							has_country_flag = no_scholar_adm_cost
+						}
 					}
 					adm_power_cost = 50
 				}
 				clear_religious_scholar_modifiers_effect = yes
 				custom_tooltip = INVITE_SCHOLAR_COUNTRY_TEXT
-				add_country_modifier = { name = edg_nanjian_school_modifier duration = 7300 }
-				if = {	#Ensures that the AI doesn't waste all of their ADM power on inviting scholars should they be able to invite them baseline
+				add_country_modifier = {
+					name = edg_nanjian_school_modifier
+					duration = 7300
+				}
+				if = {
+					#Ensures that the AI doesn't waste all of their ADM power on inviting scholars should they be able to invite them baseline
 					limit = {
 						ai = yes
 					}
-					add_country_modifier = { name = has_invited_scholar_recently duration = 7300 hidden = yes }
+					add_country_modifier = {
+						name = has_invited_scholar_recently
+						duration = 7300
+						hidden = yes
+					}
 				}
 			}
-
 			# If you don't set this it will expand on_invite_scholar effect which might be super big
 			invite_scholar_modifier_display = edg_nanjian_school_modifier
-
 			picture = "GFX_icon_edg_nanjian_school"
-
 			# religion_sub_modifier = no is possible, will hide icon in religious screen
 			yearly_corruption = -0.1
 			global_unrest = -1
 		}
-		edg_luzhai_school = {#鲁斋学派
+		edg_luzhai_school = {
+			#鲁斋学派
 			potential_invite_scholar = {
 				EDG_RuXue_religion_trigger = yes
 				OR = {
@@ -3395,21 +3752,29 @@ eastern = {#东方
 					has_country_flag = privilege_can_always_invite_edg_luzhai_school
 				}
 			}
-
 			# THIS = Nation wanting to invite the scholar, FROM = Nation that follows that school
 			can_invite_scholar = {
 				if = {
 					limit = {
-						NOT = { has_country_flag = no_scholar_adm_cost }
+						NOT = {
+							has_country_flag = no_scholar_adm_cost
+						}
 					}
 					adm_power_cost = 50
 				}
 				if = {
 					limit = {
-						NOT = { has_country_flag = can_always_invite_edg_luzhai_school }
-						NOT = { has_country_flag = privilege_can_always_invite_edg_luzhai_school }
+						NOT = {
+							has_country_flag = can_always_invite_edg_luzhai_school
+						}
+						NOT = {
+							has_country_flag = privilege_can_always_invite_edg_luzhai_school
+						}
 					}
-					reverse_has_opinion = { who = FROM value = 150 }
+					reverse_has_opinion = {
+						who = FROM
+						value = 150
+					}
 					OR = {
 						alliance_with = FROM
 						is_subject_of = FROM
@@ -3421,40 +3786,51 @@ eastern = {#东方
 					limit = {
 						ai = yes
 					}
-					NOT = { has_country_modifier = has_invited_scholar_recently }
+					NOT = {
+						has_country_modifier = has_invited_scholar_recently
+					}
 				}
-				NOT = { has_country_modifier = edg_luzhai_school_modifier }
+				NOT = {
+					has_country_modifier = edg_luzhai_school_modifier
+				}
 			}
-
 			# THIS = Nation wanting to invite the scholar, FORM = Nation that sends scholar
 			on_invite_scholar = {
 				if = {
 					limit = {
-						NOT = { has_country_flag = no_scholar_adm_cost }
+						NOT = {
+							has_country_flag = no_scholar_adm_cost
+						}
 					}
 					adm_power_cost = 50
 				}
 				clear_religious_scholar_modifiers_effect = yes
 				custom_tooltip = INVITE_SCHOLAR_COUNTRY_TEXT
-				add_country_modifier = { name = edg_luzhai_school_modifier duration = 7300 }
-				if = {	#Ensures that the AI doesn't waste all of their ADM power on inviting scholars should they be able to invite them baseline
+				add_country_modifier = {
+					name = edg_luzhai_school_modifier
+					duration = 7300
+				}
+				if = {
+					#Ensures that the AI doesn't waste all of their ADM power on inviting scholars should they be able to invite them baseline
 					limit = {
 						ai = yes
 					}
-					add_country_modifier = { name = has_invited_scholar_recently duration = 7300 hidden = yes }
+					add_country_modifier = {
+						name = has_invited_scholar_recently
+						duration = 7300
+						hidden = yes
+					}
 				}
 			}
-
 			# If you don't set this it will expand on_invite_scholar effect which might be super big
 			invite_scholar_modifier_display = edg_luzhai_school_modifier
-
 			picture = "GFX_icon_edg_luzhai_school"
-
 			# religion_sub_modifier = no is possible, will hide icon in religious screen
 			imperial_mandate = 0.05
 			national_focus_years = -5
 		}
-		edg_zhengan_school = {#整庵学派
+		edg_zhengan_school = {
+			#整庵学派
 			potential_invite_scholar = {
 				EDG_RuXue_religion_trigger = yes
 				OR = {
@@ -3463,21 +3839,29 @@ eastern = {#东方
 					has_country_flag = privilege_can_always_invite_edg_zhengan_school
 				}
 			}
-
 			# THIS = Nation wanting to invite the scholar, FROM = Nation that follows that school
 			can_invite_scholar = {
 				if = {
 					limit = {
-						NOT = { has_country_flag = no_scholar_adm_cost }
+						NOT = {
+							has_country_flag = no_scholar_adm_cost
+						}
 					}
 					adm_power_cost = 50
 				}
 				if = {
 					limit = {
-						NOT = { has_country_flag = can_always_invite_edg_zhengan_school }
-						NOT = { has_country_flag = privilege_can_always_invite_edg_zhengan_school }
+						NOT = {
+							has_country_flag = can_always_invite_edg_zhengan_school
+						}
+						NOT = {
+							has_country_flag = privilege_can_always_invite_edg_zhengan_school
+						}
 					}
-					reverse_has_opinion = { who = FROM value = 150 }
+					reverse_has_opinion = {
+						who = FROM
+						value = 150
+					}
 					OR = {
 						alliance_with = FROM
 						is_subject_of = FROM
@@ -3489,48 +3873,63 @@ eastern = {#东方
 					limit = {
 						ai = yes
 					}
-					NOT = { has_country_modifier = has_invited_scholar_recently }
+					NOT = {
+						has_country_modifier = has_invited_scholar_recently
+					}
 				}
-				NOT = { has_country_modifier = edg_zhengan_school_modifier }
+				NOT = {
+					has_country_modifier = edg_zhengan_school_modifier
+				}
 			}
-
 			# THIS = Nation wanting to invite the scholar, FORM = Nation that sends scholar
 			on_invite_scholar = {
 				if = {
 					limit = {
-						NOT = { has_country_flag = no_scholar_adm_cost }
+						NOT = {
+							has_country_flag = no_scholar_adm_cost
+						}
 					}
 					adm_power_cost = 50
 				}
 				clear_religious_scholar_modifiers_effect = yes
 				custom_tooltip = INVITE_SCHOLAR_COUNTRY_TEXT
-				add_country_modifier = { name = edg_zhengan_school_modifier duration = 7300 }
-				if = {	#Ensures that the AI doesn't waste all of their ADM power on inviting scholars should they be able to invite them baseline
+				add_country_modifier = {
+					name = edg_zhengan_school_modifier
+					duration = 7300
+				}
+				if = {
+					#Ensures that the AI doesn't waste all of their ADM power on inviting scholars should they be able to invite them baseline
 					limit = {
 						ai = yes
 					}
-					add_country_modifier = { name = has_invited_scholar_recently duration = 7300 hidden = yes }
+					add_country_modifier = {
+						name = has_invited_scholar_recently
+						duration = 7300
+						hidden = yes
+					}
 				}
 			}
-
 			# If you don't set this it will expand on_invite_scholar effect which might be super big
 			invite_scholar_modifier_display = edg_zhengan_school_modifier
-
 			picture = "GFX_icon_edg_zhengan_school"
-
 			# religion_sub_modifier = no is possible, will hide icon in religious screen
 			missionaries = 1
 			global_heretic_missionary_strength = 0.02
 		}
 	}
-
 	flags_with_emblem_percentage = 33
-	flag_emblem_index_range = { 58 80 }
-
-	confucianism = {#理学
-		color = { 214 229 140 }
+	flag_emblem_index_range = {
+		58
+		80
+	}
+	confucianism = {
+		#理学
+		color = {
+			214
+			229
+			140
+		}
 		icon = 43
-		
 		country = {
 			tolerance_heretic = 2
 			adm_tech_cost_modifier = -0.1
@@ -3539,13 +3938,18 @@ eastern = {#东方
 			adm_tech_cost_modifier = -0.1
 			stability_cost_modifier = -0.1
 		}
-		heretic = { TAOIST }
+		heretic = {
+			TAOIST
+		}
 		uses_harmony = yes
-
 	}
-
-	buddhism = { #Theravada
-		color = { 204 76 0 }
+	buddhism = {
+		#Theravada
+		color = {
+			204
+			76
+			0
+		}
 		icon = 24
 		allowed_conversion = {
 			vajrayana
@@ -3567,20 +3971,22 @@ eastern = {#东方
 				duration = 3650
 			}
 		}
-		
-		heretic = { ZEN }
-		
+		heretic = {
+			ZEN
+		}
 		harmonized_modifier = harmonized_buddhism
-		
 		uses_karma = yes
 	}
-	
 	vajrayana = {
-		color = { 204 76 76 }
+		color = {
+			204
+			76
+			76
+		}
 		icon = 25
 		allowed_conversion = {
 			mahayana
-			buddhism #Theravada
+			buddhism			#Theravada
 		}
 		country = {
 			tolerance_heretic = 2
@@ -3598,20 +4004,22 @@ eastern = {#东方
 				duration = 3650
 			}
 		}
-		
-		heretic = { ZEN }
-		
+		heretic = {
+			ZEN
+		}
 		uses_karma = yes
-	
 		harmonized_modifier = harmonized_vajrayana
 	}
-	
 	mahayana = {
-		color = { 204 76 127 }
+		color = {
+			204
+			76
+			127
+		}
 		icon = 23
 		allowed_conversion = {
 			vajrayana
-			buddhism #Theravada
+			buddhism			#Theravada
 		}
 		country = {
 			tolerance_heretic = 2
@@ -3629,16 +4037,18 @@ eastern = {#东方
 				duration = 3650
 			}
 		}
-		
 		harmonized_modifier = harmonized_mahayana
-		
-		heretic = { ZEN }
-		
+		heretic = {
+			ZEN
+		}
 		uses_karma = yes
 	}
-
 	confucianism = {
-		color = { 214 229 140 }
+		color = {
+			214
+			229
+			140
+		}
 		icon = 9
 		country = {
 			tolerance_heretic = 2
@@ -3648,12 +4058,17 @@ eastern = {#东方
 			adm_tech_cost_modifier = -0.1
 			stability_cost_modifier = -0.1
 		}
-		heretic = { TAOIST }
+		heretic = {
+			TAOIST
+		}
 		uses_harmony = yes
 	}
-
 	shinto = {
-		color = { 204 0 0 }
+		color = {
+			204
+			0
+			0
+		}
 		icon = 10
 		country = {
 			land_morale = 0.1
@@ -3666,24 +4081,27 @@ eastern = {#东方
 			discipline = 0.05
 			global_unrest = -1
 		}
-		heretic = { SHUGENDO }
+		heretic = {
+			SHUGENDO
+		}
 		uses_isolationism = yes
-		
 		harmonized_modifier = harmonized_shinto
-		
 	}
-	
 	crusade_name = CRUSADE
-	
 }
 
 dharmic = {
-
 	flags_with_emblem_percentage = 33
-	flag_emblem_index_range = { 61 82 } #Many shared with Eastern
-
+	flag_emblem_index_range = {
+		61
+		82
+	}	#Many shared with Eastern
 	hinduism = {
-		color = { 0 204 204 }
+		color = {
+			0
+			204
+			204
+		}
 		icon = 8
 		allowed_conversion = {
 			sikhism
@@ -3697,24 +4115,25 @@ dharmic = {
 			tolerance_heretic = 1
 			tolerance_heathen = 2
 		}
-		
 		personal_deity = yes
-		
 		on_convert = {
 			change_religion = hinduism
 			add_prestige = -100
-			
 			add_country_modifier = {
 				name = "conversion_zeal"
 				duration = 3650
 			}
 		}
-		
-		heretic = { BHAKTI }
+		heretic = {
+			BHAKTI
+		}
 	}
-
 	sikhism = {
-		color = { 0 153 153 }
+		color = {
+			0
+			153
+			153
+		}
 		icon = 15
 		allowed_conversion = {
 			hinduism
@@ -3732,25 +4151,24 @@ dharmic = {
 		province = {
 			local_missionary_strength = -0.01
 		}
-		
 		on_convert = {
 			change_religion = sikhism
 			add_prestige = -100
-			
 			add_country_modifier = {
 				name = "conversion_zeal"
 				duration = 3650
 			}
 		}
-
-		heretic = { MASANDIS }
-
+		heretic = {
+			MASANDIS
+		}
 		date = 1499.01.01
-
 		gurus = {
 			guru_nanak = {
 				trigger = {
-					NOT = { has_global_flag = guru_event_happening }
+					NOT = {
+						has_global_flag = guru_event_happening
+					}
 				}
 				chance = {
 					factor = 1000
@@ -3762,19 +4180,16 @@ dharmic = {
 					share_and_consume = {
 						type = ADM
 						cost = 50
-
 						global_unrest = -1
 					}
 					work_honestly = {
 						type = DIP
 						cost = 50
-
 						production_efficiency = 0.05
 					}
 					recite_his_name = {
 						type = MIL
 						cost = 50
-
 						global_regiment_cost = -0.025
 					}
 				}
@@ -3783,7 +4198,9 @@ dharmic = {
 				trigger = {
 					is_year = 1539
 					is_month = 9
-					NOT = { has_global_flag = guru_event_happening }
+					NOT = {
+						has_global_flag = guru_event_happening
+					}
 				}
 				chance = {
 					factor = 5
@@ -3815,19 +4232,16 @@ dharmic = {
 					gurmukhi_script_teaching = {
 						type = ADM
 						cost = 50
-
 						technology_cost = -0.025
 					}
 					temple_langar = {
 						type = DIP
 						cost = 50
-
 						church_loyalty_modifier = 0.05
 					}
 					wrestling_akhara = {
 						type = MIL
 						cost = 50
-
 						yearly_army_professionalism = 0.005
 					}
 				}
@@ -3836,7 +4250,9 @@ dharmic = {
 				trigger = {
 					is_year = 1552
 					is_month = 3
-					NOT = { has_global_flag = guru_event_happening }
+					NOT = {
+						has_global_flag = guru_event_happening
+					}
 				}
 				chance = {
 					factor = 5
@@ -3868,19 +4284,16 @@ dharmic = {
 					dasvandh_collection = {
 						type = ADM
 						cost = 50
-
 						global_tax_modifier = 0.05
 					}
 					anand_karaj = {
 						type = DIP
 						cost = 50
-
 						diplomatic_reputation = 1
 					}
 					sanghat_equality = {
 						type = MIL
 						cost = 50
-
 						nobles_loyalty_modifier = 0.05
 						rajput_exclusive_loyalty_modifier = 0.05
 						maratha_exclusive_loyalty_modifier = 0.05
@@ -3891,7 +4304,9 @@ dharmic = {
 				trigger = {
 					is_year = 1574
 					is_month = 9
-					NOT = { has_global_flag = guru_event_happening }
+					NOT = {
+						has_global_flag = guru_event_happening
+					}
 				}
 				chance = {
 					factor = 5
@@ -3923,7 +4338,6 @@ dharmic = {
 					legitimize_inheritance = {
 						type = ADM
 						cost = 50
-
 						legitimacy = 0.25
 						republican_tradition = 0.1
 						devotion = 0.25
@@ -3933,13 +4347,11 @@ dharmic = {
 					scripture_hymns = {
 						type = DIP
 						cost = 50
-
 						prestige = 0.5
 					}
 					masand_system = {
 						type = MIL
 						cost = 50
-
 						global_manpower_modifier = 0.1
 					}
 				}
@@ -3948,7 +4360,9 @@ dharmic = {
 				trigger = {
 					is_year = 1581
 					is_month = 9
-					NOT = { has_global_flag = guru_event_happening }
+					NOT = {
+						has_global_flag = guru_event_happening
+					}
 				}
 				chance = {
 					factor = 5
@@ -3980,19 +4394,16 @@ dharmic = {
 					adi_granth = {
 						type = ADM
 						cost = 50
-
 						global_institution_spread = 0.1
 					}
 					the_abode_of_god = {
 						type = DIP
 						cost = 50
-
 						religious_unity = 0.1
 					}
 					martyrdom = {
 						type = MIL
 						cost = 50
-
 						land_morale = 0.05
 					}
 				}
@@ -4001,7 +4412,9 @@ dharmic = {
 				trigger = {
 					is_year = 1606
 					is_month = 6
-					NOT = { has_global_flag = guru_event_happening }
+					NOT = {
+						has_global_flag = guru_event_happening
+					}
 				}
 				chance = {
 					factor = 5
@@ -4033,7 +4446,6 @@ dharmic = {
 					throne_of_the_timeless_one = {
 						type = ADM
 						cost = 50
-
 						legitimacy = 0.25
 						republican_tradition = 0.1
 						devotion = 0.25
@@ -4043,13 +4455,11 @@ dharmic = {
 					protection_of_the_poor = {
 						type = DIP
 						cost = 50
-
 						war_exhaustion = -0.025
 					}
 					miri_and_piri = {
 						type = MIL
 						cost = 50
-
 						discipline = 0.025
 					}
 				}
@@ -4058,7 +4468,9 @@ dharmic = {
 				trigger = {
 					is_year = 1644
 					is_month = 3
-					NOT = { has_global_flag = guru_event_happening }
+					NOT = {
+						has_global_flag = guru_event_happening
+					}
 				}
 				chance = {
 					factor = 5
@@ -4090,19 +4502,16 @@ dharmic = {
 					impartial_manjis = {
 						type = ADM
 						cost = 50
-
 						yearly_corruption = -0.05
 					}
 					the_fragrance_of_a_flower = {
 						type = DIP
 						cost = 50
-
 						improve_relation_modifier = 0.1
 					}
 					one_guru = {
 						type = MIL
 						cost = 50
-
 						nobles_loyalty_modifier = 0.05
 						rajput_exclusive_loyalty_modifier = 0.05
 						maratha_exclusive_loyalty_modifier = 0.05
@@ -4113,7 +4522,9 @@ dharmic = {
 				trigger = {
 					is_year = 1661
 					is_month = 3
-					NOT = { has_global_flag = guru_event_happening }
+					NOT = {
+						has_global_flag = guru_event_happening
+					}
 				}
 				chance = {
 					factor = 5
@@ -4145,19 +4556,16 @@ dharmic = {
 					treat_the_sick = {
 						type = ADM
 						cost = 50
-
 						monarch_admin_power = 1
 					}
 					illiterate_recites_saloks = {
 						type = DIP
 						cost = 50
-
 						monarch_diplomatic_power = 1
 					}
 					young_humility = {
 						type = MIL
 						cost = 50
-
 						monarch_military_power = 1
 					}
 				}
@@ -4166,7 +4574,9 @@ dharmic = {
 				trigger = {
 					is_year = 1665
 					is_month = 3
-					NOT = { has_global_flag = guru_event_happening }
+					NOT = {
+						has_global_flag = guru_event_happening
+					}
 				}
 				chance = {
 					factor = 5
@@ -4198,19 +4608,16 @@ dharmic = {
 					the_word_of_sikh = {
 						type = ADM
 						cost = 50
-
 						missionaries = 1
 					}
 					all_kings_must_pass = {
 						type = DIP
 						cost = 50
-
 						tolerance_heretic = 2
 					}
 					resist_persecution = {
 						type = MIL
 						cost = 50
-
 						hostile_attrition = 1
 					}
 				}
@@ -4219,7 +4626,9 @@ dharmic = {
 				trigger = {
 					is_year = 1675
 					is_month = 3
-					NOT = { has_global_flag = guru_event_happening }
+					NOT = {
+						has_global_flag = guru_event_happening
+					}
 				}
 				chance = {
 					factor = 5
@@ -4251,19 +4660,16 @@ dharmic = {
 					pluralism = {
 						type = ADM
 						cost = 50
-
 						advisor_cost = -0.1
 					}
 					dharam_yudh = {
 						type = DIP
 						cost = 50
-
 						war_taxes_cost_modifier = -0.5
 					}
 					the_khalsa_sikh = {
 						type = MIL
 						cost = 50
-
 						yearly_army_professionalism = 0.005
 					}
 				}
@@ -4272,7 +4678,9 @@ dharmic = {
 				trigger = {
 					is_year = 1708
 					is_month = 3
-					NOT = { has_global_flag = guru_event_happening }
+					NOT = {
+						has_global_flag = guru_event_happening
+					}
 				}
 				chance = {
 					factor = 5
@@ -4305,38 +4713,38 @@ dharmic = {
 					eternally_living_guru = {
 						type = ADM
 						cost = 50
-
 						development_cost = -0.1
 					}
 					divine_justice = {
 						type = DIP
 						cost = 50
-
 						trade_efficiency = 0.1
 					}
 					the_unchanging_writing = {
 						type = MIL
 						cost = 50
-
 						drill_gain_modifier = 0.5
 					}
 				}
 			}
 		}
 	}
-	
 	harmonized_modifier = harmonized_dharmic
-	
 	crusade_name = CRUSADE
 }
 
 pagan = {
-
 	flags_with_emblem_percentage = 10
-	flag_emblem_index_range = { 83 96 }
-
+	flag_emblem_index_range = {
+		83
+		96
+	}
 	animism = {
-		color = { 127 0 0 }
+		color = {
+			127
+			0
+			0
+		}
 		icon = 11
 		country = {
 			tolerance_own = 1
@@ -4349,11 +4757,17 @@ pagan = {
 		province = {
 			local_missionary_strength = 0.02
 		}
-		
-		heretic = { SNAKE_CLAN }
+		heretic = {
+			SNAKE_CLAN
+		}
 	}
-	shamanism = { #Fetishism, tag kept to avoid breaking saves.
-		color = { 127 76 76 }
+	shamanism = {
+		#Fetishism, tag kept to avoid breaking saves.
+		color = {
+			127
+			76
+			76
+		}
 		icon = 12
 		country = {
 			tolerance_heathen = 2
@@ -4363,12 +4777,17 @@ pagan = {
 			tolerance_own = 2
 			loot_amount = 0.25
 		}
-
 		fetishist_cult = yes
-		heretic = { GOAT_SKULL }
+		heretic = {
+			GOAT_SKULL
+		}
 	}
 	totemism = {
-		color = { 127 115 115 }
+		color = {
+			127
+			115
+			115
+		}
 		icon = 13
 		country = {
 			tolerance_own = 1
@@ -4381,39 +4800,43 @@ pagan = {
 		province = {
 			local_missionary_strength = 0.02
 		}
-
 		ancestors = yes
-		
-		heretic = { BEAR_SPIRIT }	
+		heretic = {
+			BEAR_SPIRIT
+		}
 	}
-	
 	inti = {
-		color = { 64 115 115 }
+		color = {
+			64
+			115
+			115
+		}
 		icon = 18
 		country = {
 			tolerance_own = 2
 			global_autonomy = -0.05
 		}
-
 		country_as_secondary = {
 			tolerance_own = 2
 			global_autonomy = -0.05
 		}
-		
 		province = {
 			local_missionary_strength = 0.02
 		}
-		
 		authority = yes
 		religious_reforms = yes
 		require_reformed_for_institution_development = yes
 		reform_tooltip = INTI_REFORM_TOOLTIP
-		
-		heretic = { INTI_HERETIC }	
+		heretic = {
+			INTI_HERETIC
+		}
 	}
-	
 	nahuatl = {
-		color = { 64 115 64 }
+		color = {
+			64
+			115
+			64
+		}
 		icon = 17
 		country = {
 			land_morale = 0.1
@@ -4427,19 +4850,22 @@ pagan = {
 		province = {
 			local_missionary_strength = 0.02
 		}
-		
 		doom = yes
 		declare_war_in_regency = yes
 		religious_reforms = yes
 		require_reformed_for_institution_development = yes
 		reform_tooltip = NAHUATL_REFORM_TOOLTIP
-		
-		heretic = { NAHUATL_HERETIC }	
+		heretic = {
+			NAHUATL_HERETIC
+		}
 	}
-	
 	mesoamerican_religion = {
 		#color = { 76 25 178 }
-		color = { 127 25 178 }
+		color = {
+			127
+			25
+			178
+		}
 		icon = 19
 		country = {
 			tolerance_own = 1
@@ -4452,20 +4878,23 @@ pagan = {
 		province = {
 			local_missionary_strength = 0.02
 		}
-		
 		require_reformed_for_institution_development = yes
 		religious_reforms = yes
 		reform_tooltip = MESOAMERICAN_REFORM_TOOLTIP
-		
-		heretic = { MESOAMERICAN_HERETIC }	
+		heretic = {
+			MESOAMERICAN_HERETIC
+		}
 	}
-	
 	norse_pagan_reformed = {
 		icon = 21
-		color = { 191 191 191 }
+		color = {
+			191
+			191
+			191
+		}
 		country = {
-			land_forcelimit_modifier = 0.10
-			naval_forcelimit_modifier = 0.10
+			land_forcelimit_modifier = 0.1
+			naval_forcelimit_modifier = 0.1
 		}
 		country_as_secondary = {
 			merc_maintenance_modifier = -0.1
@@ -4474,26 +4903,34 @@ pagan = {
 		province = {
 			local_missionary_strength = 0.02
 		}
-		
 		personal_deity = yes
-		
-		heretic = { OLD_NORSE }	
+		heretic = {
+			OLD_NORSE
+		}
 	}
-	
 	tengri_pagan_reformed = {
 		icon = 27
-		color = { 25 76 217 }
+		color = {
+			25
+			76
+			217
+		}
 		country = {
 			cav_to_inf_ratio = 0.25
 			global_regiment_cost = -0.2
 		}
 		can_have_secondary_religion = yes
-		heretic = { OLD_TENGRI }
+		heretic = {
+			OLD_TENGRI
+		}
 	}
-	
 	dreamtime = {
 		icon = 29
-		color = { 197 133 43 }
+		color = {
+			197
+			133
+			43
+		}
 		country = {
 			shock_damage_received = -0.05
 			diplomatic_reputation = 1
@@ -4502,24 +4939,31 @@ pagan = {
 			shock_damage = 0.1
 			hostile_attrition = 2
 		}
-		
 		fetishist_cult = yes
-		heretic = { WAGYLKOOP MOORAMOORA GINGARRURNDE }
+		heretic = {
+			WAGYLKOOP
+			MOORAMOORA
+			GINGARRURNDE
+		}
 	}
-	
 	crusade_name = CRUSADE
 	harmonized_modifier = harmonized_pagan
 }
 
 jewish_group = {
-
 	flags_with_emblem_percentage = 33
-	flag_emblem_index_range = { 106 107 }
+	flag_emblem_index_range = {
+		106
+		107
+	}
 	defender_of_faith = yes
-
 	jewish = {
 		icon = 20
-		color = { 0 156 231 }
+		color = {
+			0
+			156
+			231
+		}
 		country = {
 			tolerance_own = 2
 			advisor_pool = 1
@@ -4531,10 +4975,8 @@ jewish_group = {
 		province = {
 			local_missionary_strength = -0.02
 		}
-		
 		uses_judaism_power = yes
 		aspects_name = JEWISH_ASPECTS
-			
 		aspects = {
 			judaism_rosh_hashanah_aspect
 			judaism_simchat_torah_aspect
@@ -4546,9 +4988,10 @@ jewish_group = {
 			judaism_remember_passover_aspect
 			judaism_purim_teachings_aspect
 		}
-		
-		heretic = { SAMARITAN KARAITE }
-
+		heretic = {
+			SAMARITAN
+			KARAITE
+		}
 		celebrate = {
 			cost = 200
 			potential = {
@@ -4566,7 +5009,9 @@ jewish_group = {
 					limit = {
 						has_church_aspect = judaism_rosh_hashanah_aspect
 					}
-					NOT = { stability = 3 }
+					NOT = {
+						stability = 3
+					}
 				}
 			}
 			effect = {
@@ -4610,7 +5055,11 @@ jewish_group = {
 				}
 				hidden_effect = {
 					if = {
-						limit = { NOT = { has_country_flag = has_celebrated_festival } }
+						limit = {
+							NOT = {
+								has_country_flag = has_celebrated_festival
+							}
+						}
 						set_country_flag = has_celebrated_festival
 					}
 				}
@@ -4621,34 +5070,49 @@ jewish_group = {
 					factor = 0
 					OR = {
 						AND = {
-							NOT = { has_church_aspect = judaism_communities_aspect }
-							NOT = { has_church_aspect = jewish_abrahamic_aspect }
-							NOT = { has_church_aspect = judaism_diplomatic_rabbi_aspect }
+							NOT = {
+								has_church_aspect = judaism_communities_aspect
+							}
+							NOT = {
+								has_church_aspect = jewish_abrahamic_aspect
+							}
+							NOT = {
+								has_church_aspect = judaism_diplomatic_rabbi_aspect
+							}
 						}
 						AND = {
-							NOT = { has_church_aspect = judaism_yom_kippur_aspect }
-							NOT = { has_church_aspect = judaism_remember_passover_aspect }
-							NOT = { has_church_aspect = judaism_purim_teachings_aspect }
+							NOT = {
+								has_church_aspect = judaism_yom_kippur_aspect
+							}
+							NOT = {
+								has_church_aspect = judaism_remember_passover_aspect
+							}
+							NOT = {
+								has_church_aspect = judaism_purim_teachings_aspect
+							}
 						}
 					}
 				}
 			}
 		}
 	}
-	
 	harmonized_modifier = harmonized_jewish_group
-	
 	crusade_name = HOLY_WAR
-	
 }
 
-
 zoroastrian_group = {
-	flag_emblem_index_range = { 110 110 }
+	flag_emblem_index_range = {
+		110
+		110
+	}
 	defender_of_faith = yes
 	zoroastrian = {
 		icon = 26
-		color = { 127 178 51 }
+		color = {
+			127
+			178
+			51
+		}
 		province = {
 			#local_missionary_strength = -0.02
 		}
@@ -4668,22 +5132,27 @@ zoroastrian_group = {
 			coptic
 			hinduism
 		}
-
-		holy_sites = { 2212 4430 2223 441 4336 }
-
+		holy_sites = {
+			2212
+			4430
+			2223
+			441
+			4336
+			433
+		}
 		blessings = {
 			blessing_yasna
 			blessing_haoma
 			blessing_navjote
 			blessing_manthras
 			blessing_dakhma
+			EDG_ZOR_blessing_6
 		}
-		
-		heretic = { MAZDAKI MANICHEAN }	
+		heretic = {
+			MAZDAKI
+			MANICHEAN
+		}
 	}
-	
 	harmonized_modifier = harmonized_zoroastrian_group
-	
 	crusade_name = HOLY_WAR
-	
 }

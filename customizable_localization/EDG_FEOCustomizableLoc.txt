@@ -1,0 +1,10 @@
+defined_text = {
+	name = StartScreenTitle
+	random = no
+	text = { #Theodoro
+		localisation_key = string_start_theodoro
+		trigger = {
+			tag = FEO
+		}
+	}
+}

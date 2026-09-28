@@ -1,0 +1,89 @@
+EDG_FEO_government_names_A = {
+	ruler_male = {
+		1 = EDG_FEO_government_names_A_1
+		2 = EDG_FEO_government_names_A_1
+		3 = EDG_FEO_government_names_A_1
+	}
+	ruler_female = {
+		1 = EDG_FEO_government_names_A_1
+		2 = EDG_FEO_government_names_A_1
+		3 = EDG_FEO_government_names_A_1
+	}
+	consort_male = {
+		1 = DUKE
+		2 = KING
+		3 = EMPEROR
+	}
+
+	consort_female = {
+		1 = CONSORT
+		2 = QUEEN_CONSORT
+		3 = EMPRESS_CONSORT
+	}
+
+	heir_male = {
+		1 = HEIR
+		2 = HEIR
+		3 = HEIR
+	}
+
+	heir_female = {
+		1 = HEIR_fem
+		2 = HEIR_fem
+		3 = HEIR_fem
+	}
+	rank = {
+		1 = EDG_FEO_government_names_A_2
+		2 = EDG_FEO_government_names_A_2
+		3 = EDG_FEO_government_names_A_2
+	}
+	trigger = {
+		has_country_flag = EDG_cb_gothic_invasion_flag
+		government_rank = 3
+	}
+}
+
+EDG_FEO_government_names_B = {
+	ruler_male = {
+		1 = EDG_FEO_government_names_B_1
+		2 = EDG_FEO_government_names_B_1
+		3 = EDG_FEO_government_names_B_1
+	}
+	ruler_female = {
+		1 = EDG_FEO_government_names_B_1
+		2 = EDG_FEO_government_names_B_1
+		3 = EDG_FEO_government_names_B_1
+	}
+	rank = {
+		1 = EDG_FEO_government_names_B_2
+		2 = EDG_FEO_government_names_B_2
+		3 = EDG_FEO_government_names_B_2
+	}
+	consort_male = {
+		1 = DUKE
+		2 = KING
+		3 = EMPEROR
+	}
+
+	consort_female = {
+		1 = CONSORT
+		2 = QUEEN_CONSORT
+		3 = EMPRESS_CONSORT
+	}
+
+	heir_male = {
+		1 = HEIR
+		2 = HEIR
+		3 = HEIR
+	}
+
+	heir_female = {
+		1 = HEIR_fem
+		2 = HEIR_fem
+		3 = HEIR_fem
+	}
+	trigger = {
+		has_country_flag = EDG_RMG_C1_6_flag
+		government_rank = 3
+	}
+}

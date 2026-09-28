@@ -130,6 +130,7 @@ estate_edg_caledonia = {
 	custom_name = {
 		desc = estate_edg_caledonia_Spanish
 		trigger = {
+			culture_group = iberian
 			NOT = {
 				primary_culture = andalucian
 			}

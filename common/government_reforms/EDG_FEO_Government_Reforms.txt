@@ -1,6 +1,7 @@
 EDG_merchant_aristocracy_reform = {#哥特集权商业帝国
 	icon = "merchant_aristocracy_reform"
 	allow_normal_conversion = no
+
 	potential = {
 		OR = {
 			has_reform = merchant_aristocracy_reform
@@ -23,17 +24,20 @@ EDG_merchant_aristocracy_reform = {#哥特集权商业帝国
 		}
 	}
 	valid_for_nation_designer = yes
+	lock_level_when_selected = yes
 	nation_designer_cost = 10
 
 	modifiers = {
-		governing_cost = -0.15
-		global_tariffs = 0.33
-		reduced_liberty_desire = 15
-		stability_cost_modifier = -0.15
-		can_recruit_janissaries = yes 
-		allow_janissaries_from_own_faith = yes 
+		governing_cost = -0.1
+		development_cost = -0.1
+		global_tariffs = 0.15
+		reduced_liberty_desire = 15	
+		trade_range_modifier = 0.33
 	}
-	has_parliament = yes
+	custom_attributes = {
+		has_parliament = yes
+	}
+	
 	conditional = {
 		allow = {
 			has_dlc = "Winds of Change"
@@ -69,30 +73,122 @@ EDG_merchant_aristocracy_reform = {#哥特集权商业帝国
 EDG_EDG_FEO_mil_Reform = {#帝国议会
     icon = "gothic_monarchy_reform"
 	potential = {
-		tag = FEO
+		or = {
+			tag = FEO
+			was_tag = FEO
+		}
 		has_country_flag = EDG_FEO_C4_2_flag
 	}
 	trigger = {
-		tag = FEO
+		or = {
+			tag = FEO
+			was_tag = FEO
+		}
 	}
 	nation_designer_cost = 100
 	modifiers = {
-		max_absolutism = 40
-		max_absolutism_effect = 0.2 
+		can_recruit_janissaries = yes 
+		allow_janissaries_from_own_faith = yes 
 		can_revoke_parliament_seats = yes 
-		can_recruit_cossacks = yes 
-		allowed_cossack_fraction = 0.2
 		parliament_backing_chance = 0.25
-		parliament_chance_of_decision = 0.5
+		drill_decay_modifier = -0.1
+		drill_gain_modifier = 0.15
 	}
 	government_abilities = {
 		EDG_FEO_mil_mechanic 
 	}
 }
 
+EDG_RMG_reform_1 = {#封建化兀鲁斯
+	icon = "China_1"
+	potential = {
+		or = {
+			has_reform = EDG_RMG_reform_1
+			have_had_reform = EDG_RMG_reform_1
+		}
+		or = {
+			tag = GLH
+			tag = RMG
+			tag = MGE
+			#was_tag = GLH
+		}
+		was_tag = FEO
+	}
+	trigger = {
+		or = {
+			has_reform = EDG_RMG_reform_1
+			have_had_reform = EDG_RMG_reform_1
+		}
+		or = {
+			tag = GLH
+			tag = RMG
+			tag = MGE
+			#was_tag = GLH
+		}
+		was_tag = FEO
+	}
+	raze_province = yes
+	lock_level_when_selected = yes
+	government_abilities = {
+		EDG_RMG_mechanic_1
+		
+	}
+	custom_attributes = {
+		enables_aristocratic_idea_group = yes
+	}
+	modifiers = {
+		raze_power_gain = -0.50
+		#core_creation = -0.05
+		#diplomatic_annexation_cost = -0.05
+		cavalry_power = 0.1
+		cavalry_flanking = 1
+		diplomatic_reputation = 2
+		#global_tariffs = 0.1
+	}
+}
 
-
-
+EDG_RMG_reform_2 = {#制度变革
+	icon = horde_riding
+	potential = {
+		or = {
+			has_reform = EDG_RMG_reform_2
+			have_had_reform = EDG_RMG_reform_2
+		}
+		or = {
+			tag = GLH
+			tag = RMG
+			tag = MGE
+			#was_tag = GLH
+		}
+		was_tag = FEO
+	}
+	trigger = {
+		or = {
+			has_reform = EDG_RMG_reform_2
+			have_had_reform = EDG_RMG_reform_2
+		}
+		or = {
+			tag = GLH
+			tag = RMG
+			tag = MGE
+			#was_tag = GLH
+		}
+		was_tag = FEO
+	}
+	government_abilities = {
+		EDG_RMG_mechanic_2
+	}
+	custom_attributes = {
+		has_parliament = yes
+	}
+	modifiers = {
+		monthly_EDG_RMG_mechanic_2_power = 0.5
+		reduced_liberty_desire = 15	
+		max_possible_parliament_seats = 10
+		development_cost = -0.1
+		max_absolutism = 25
+	}
+}
 
 
 

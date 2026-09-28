@@ -1,0 +1,32 @@
+guiTypes = {
+	windowType = {
+		name = "EDG_RMG_mechanic_power_gui"
+		size = { x = 300 y = 160 }
+		backGround = ""
+		moveable = 1
+		dontRender = ""
+		horizontalBorder = ""
+
+		iconType = { 
+			name = "government_power_bar"
+			spriteType = "GFX_EDG_SMO_progressbar"
+			position = { x = 25 y = 0 }
+		}	
+
+		# Frame
+		iconType = {
+			name = "government_power_bar_frame"
+			spriteType = "GFX_EDG_RMG_mechanic_power_2"
+			position = { x = 16 y = -20 }
+			alwaystransparent = yes
+		}	
+		### interaction button
+		guiButtonType = {
+			name = "government_interaction_button"
+			quadTextureSprite = "GFX_prussian_militarization_upgrade"
+			position = { x = -100 y = -50 }
+			buttonFont = "vic_18"
+			clicksound = back_click
+		}
+	}
+}

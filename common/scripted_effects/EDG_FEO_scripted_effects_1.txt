@@ -1,0 +1,101 @@
+
+EDG_FEO_event_3_effect_1 = {#5个哥萨克
+	hidden_effect = {
+		create_unit_forcelimit_percentage = {
+			type =	infantry
+			special_unit_category = cossacks
+			force_limit_percentage = 0.001
+		}
+		create_unit_forcelimit_percentage = {
+			type =	infantry
+			special_unit_category = cossacks
+			force_limit_percentage = 0.001
+		}
+		create_unit_forcelimit_percentage = {
+			type =	infantry
+			special_unit_category = cossacks
+			force_limit_percentage = 0.001
+		}
+		create_unit_forcelimit_percentage = {
+			type =	infantry
+			special_unit_category = cossacks
+			force_limit_percentage = 0.001
+		}
+		create_unit_forcelimit_percentage = {
+			type =	infantry
+			special_unit_category = cossacks
+			force_limit_percentage = 0.001
+		}
+	}
+	custom_tooltip = EDG_FEO_event_3_effect_tt_1
+}
+
+EDG_FEO_event_3_effect = {#10个哥萨克
+	hidden_effect = {
+		create_unit_forcelimit_percentage = {
+			type =	infantry
+			special_unit_category = cossacks
+			force_limit_percentage = 0.001
+		}
+		create_unit_forcelimit_percentage = {
+			type =	infantry
+			special_unit_category = cossacks
+			force_limit_percentage = 0.001
+		}
+		create_unit_forcelimit_percentage = {
+			type =	infantry
+			special_unit_category = cossacks
+			force_limit_percentage = 0.001
+		}
+		create_unit_forcelimit_percentage = {
+			type =	infantry
+			special_unit_category = cossacks
+			force_limit_percentage = 0.001
+		}
+		create_unit_forcelimit_percentage = {
+			type =	infantry
+			special_unit_category = cossacks
+			force_limit_percentage = 0.001
+		}
+		create_unit_forcelimit_percentage = {
+			type =	infantry
+			special_unit_category = cossacks
+			force_limit_percentage = 0.001
+		}
+		create_unit_forcelimit_percentage = {
+			type =	infantry
+			special_unit_category = cossacks
+			force_limit_percentage = 0.001
+		}
+		create_unit_forcelimit_percentage = {
+			type =	infantry
+			special_unit_category = cossacks
+			force_limit_percentage = 0.001
+		}
+		create_unit_forcelimit_percentage = {
+			type =	infantry
+			special_unit_category = cossacks
+			force_limit_percentage = 0.001
+		}
+		create_unit_forcelimit_percentage = {
+			type =	infantry
+			special_unit_category = cossacks
+			force_limit_percentage = 0.001
+		}
+	}
+	custom_tooltip = EDG_FEO_event_3_effect_tt
+}
+
+EDG_RMG_A1_2_effect = {
+	custom_tooltip = " "
+	custom_tooltip = EDG_RMG_A1_2_modifier_tt
+	if = {
+		limit = { has_country_modifier = EDG_RMG_A1_2_modifier }
+		remove_country_modifier = EDG_RMG_A1_2_modifier
+	}
+	add_country_modifier = {
+		name = EDG_RMG_A1_2_modifier
+		duration = 3650
+	}
+	custom_tooltip = " "
+}

@@ -1630,7 +1630,7 @@ EDG_FDM_mission_2 = {
 			}
 			check_variable = {
 				which = total_land_units_killed
-				value = 250
+				value = 250000
 			}
 			army_professionalism = 0.5
 			army_tradition = 75
@@ -1770,7 +1770,10 @@ EDG_FDM_mission_2 = {
 			EDG_FDM_mission_2_27
 		}
 		provinces_to_highlight = {
-			culture_group = latin
+			OR = {
+			    culture_group = latin
+				culture = EDG_FDM_italy_culture
+			}
 			NOT = {
 				owned_by = ROOT
 			}
@@ -1790,7 +1793,10 @@ EDG_FDM_mission_2 = {
 			}
 			num_of_owned_provinces_with = {
 				value = 40
-				culture_group = latin
+				OR = {
+    			    culture_group = latin
+    				culture = EDG_FDM_italian_culture
+    			}
 			}
 		}
 		effect = {
@@ -3054,6 +3060,7 @@ EDG_FDM_mission_3 = {
 				continent = europe
 				continent = africa
 			}
+			is_city = yes
 			NOT = {
 				owned_by = ROOT
 			}
@@ -3936,12 +3943,12 @@ EDG_FDM_mission_4 = {
 		}
 		trigger = {
 			OR = {
-				NOT = {
-					exists = event_target:EmperorOfChina
-				}
 				war_score_against = {
 					who = event_target:EmperorOfChina
 					value = 90
+				}
+				all_country = {
+				    is_emperor_of_china = no
 				}
 			}
 		}

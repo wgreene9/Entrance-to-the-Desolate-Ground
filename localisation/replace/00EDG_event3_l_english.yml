@@ -1541,7 +1541,6 @@ EDG_flavorGOODS.10.desc:0 ""
 EDG_flavorGOODS.10.a:0 ""
 EDG_flavorGOODS.10.b:0 ""
 
-EDG_flavorGOODS_1_a_price:0 "简化圣事"
 EDG_flavorGOODS.11.title:0 ""
 EDG_flavorGOODS.11.desc:0 ""
 EDG_flavorGOODS.11.a:0 ""
@@ -2613,3 +2612,12 @@ EDG_flavorAEL.103.desc:0 "bìNÀhKm0R†N`O	gÇyrŠkKbµk0
 EDG_flavorAEL.103.aa:0 "bòTÏu²‹w–û‹åNN…Q¹RÿNOZP'YÊ`S*`„v7r°e0"
 
 
+EDG_DLC_check_event.4.title:0 "÷‹N‰/T(uvQÖNmod"
+EDG_DLC_check_event.4.desc:0 "RVŸXKNè•^SŽNyr'Y‹WmodÿàQNNæ‰ÊSEU4„vNb	g‡eöNÿwEU4„vMOD|Q¹R'`ˆVîTÿûNUOvQÖNMODý	gïSýwNEDGµNuMOD²Qz0\n\n‚Yœg`OG0RÀNHNbugÿ÷‹HQÀhågêñT„v­d>eÆ–ÿv^nx²‹êñTêSV/T†NRVŸXKNè•0IlSŒTIlSÓbUSÿw¡l	g/T(u+R„vmod0\n\n,gagÐc:yòT(WVNS8n©sÄ‰R-N™QfÿdkYQ/kÍ‘3uNMÿ÷‹ÀhågêñT„v­d>eÆ–v^nx²‹êñT¡l	g/T(u+R„vmod0Töeÿ÷‹N‰±b	gåNNÃVtÿ\n1.bKNMRVÇÐgÐgmodÿÎNeg¡lúQÇî•˜˜0\n2.bKNMRVÇÐgÐgmodÿÎNeg¡lúQÇî•˜˜ÿNbåNNšR/fEDG„vî•˜˜0\n3.bNôvý/fSÐgÐgmodŒTEDGNwV„vÿÎN¡lúQÇî•˜˜ÿNbåNNO	gî•˜˜0\n\n÷‹(W,rN/kÁ‰0Rå‹Ðc:yTÿSvQ*bþVv^ÑSbÝOXRó`O–öeïSåNåg–„v0W¹e0"
+EDG_DLC_check_event.4.aa:0 "bòTÏu—Våwÿv^NO(W8n©sEDG„vTöeSbVvQÖNMOD0"
+EDG_DLC_check_event_4_aa_tt:0 "bòTÏu—Våwÿv^NO(W8n©sEDG„vTöeSbVvQÖNMOD0\nå‚b„v­d>eÆ–…Q	gvQÖNmodÿNOS#ûN RŽNRVŸXKNè•ÊSvQ6RjOÄu0"
+
+EDG_DLC_check_event.5.title:0 "è•ðl0Œyr+RÐc’‘"
+EDG_DLC_check_event.5.desc:0 "(W8n©sè•ðl0ŒöeÿÜb`S­^‡v^‰R·VW<SaS„v‰k¡Nöeô•/fúVšR„vÿO`—?eœ^9ei—„vãNxÛLˆ2RšR0å‚`OSb†NûNUON?eœ^9ei—0ŸSHrOA0lšFzœKQ?eœ^0	>NøvsQ„vmodÿSOôv¥cüRô‡v^‰R·VW<SaSàeÕl‰k¡NÿåNóŽNúQ°sŒvSN‰kw„vÅ`µQ0\n\nå‚`OúQ°s†N‰R·VW<SaSN‰k„vÅ`µQÿ÷‹ÀhågêñT„v­d>eÆ–ÿv^NsQí•vQÖNNRMOD0ûNUOMODý	gïSýwüRô‰R·VW<SaSàeÕl‰k¡N„vBUGÿNbåN÷‹N‰±b	g¥Ox^ÃVtÿ÷‹sQí•Nb	gNRvQÖNMODÿÅNÝOYuRVŸXKNè•0IlSŒTIlSÓbUS0\n\n,gagÐc:y(WVNS8n©sÐc:yŒT1446t^9VúQ„v˜Y‹NöNÐc:y-N†v	g™Qf0"
+EDG_DLC_check_event.5.aa:0 "bòTÏu—Våwÿv^NO(W8n©sEDG„vTöeSbVvQÖNMOD0"
+EDG_DLC_check_event_5_aa_tt:0 "bòTÏu—Våwÿv^NO(W8n©sEDG„vTöeSbVvQÖNMOD0\nå‚b„v­d>eÆ–…Q	gvQÖNmodÿNOS#ûN RŽNRVŸXKNè•ÊSvQ6RjOÄu0"

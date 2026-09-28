@@ -2,30 +2,37 @@ EDG_FEO_A1_1_modifier = {#拉丁商人
 	mercenary_cost = -0.1
 	advisor_cost = -0.15
 }
-EDG_FEO_B1_2_modifier = {#跨越第聂伯河
-	war_exhaustion = -0.07
-	country_military_power = 1 
+EDG_FEO_B1_2_modifier = {#合法征服
+	war_exhaustion = -0.05
+	can_transfer_vassal_wargoal = yes
 }
 EDG_FEO_B1_3_modifier = {#鲁塞尼亚平原
 	ae_impact = -0.1
-	improve_relation_modifier = 0.1
+	unjustified_demands = -0.33
 }
 EDG_FEO_A1_4_modifier = {#干预卡帕提亚
 	province_warscore_cost = -0.1
 	diplomats = 1 
 }
 EDG_FEO_B1_4_modifier = {#踏平波兰
-   morale_damage = 0.1 
-   is_cossack_modifier = yes
+  	allowed_cossack_fraction = 0.33
+	can_recruit_cossacks = yes
 }
 EDG_FEO_C1_1_modifier = {#犹如幻翳
-	land_morale = 0.1
-	land_maintenance_modifier = -0.15
+	reinforce_cost_modifier = -0.2
+	land_maintenance_modifier = -0.2
 }
 EDG_FEO_A1_5_modifier_1 = {#入侵帝国
 	ae_impact = -0.1
 	can_transfer_vassal_wargoal = yes
 }
+
+EDG_FEO_D1_1_modifier = {#金帐汗国的宣称者
+	land_maintenance_modifier = -0.2
+	reinforce_speed = 0.1
+	is_cossack_modifier = yes
+}
+
 EDG_FEO_D1_2_modifier = {#草原之心
 	merchants = 1 
 	caravan_power = 0.2
@@ -54,6 +61,7 @@ EDG_FEO_all_power_modifier_mil = {#军事保护
 
 EDG_FEO_B2_1_modifier = {#建立贸易城邦
 	allow_client_states = yes 
+	trade_range_modifier = 0.25
 }
 EDG_FEO_B2_2_modifier = {#已进行了讨论
 	global_tariffs = 0.20
@@ -69,11 +77,13 @@ EDG_FEO_E3_1_modifier = {#加速城市化
 	development_cost_modifier = -0.1
 }
 EDG_FEO_E3_2_modifier_1 = {#容忍
-	tolerance_of_heretics_capacity = 1 
-	tolerance_of_heathens_capacity = 1 
+	tolerance_of_heretics_capacity = 2
+	tolerance_of_heathens_capacity = 2
+	tolerance_heretic = 3
+	tolerance_heathen = 3
 }
 EDG_FEO_E3_2_modifier_2 = {#同化
-	global_missionary_strength = 0.02
+	global_missionary_strength = 0.03
 	culture_conversion_time = -0.15
 }
 EDG_FEO_C4_1_modifier = {#新兴军团
@@ -82,19 +92,19 @@ EDG_FEO_C4_1_modifier = {#新兴军团
 }
 EDG_FEO_B4_1_modifier_1 = {#征召属国兵源
 	manpower_recovery_speed = 0.2
-	discipline = 0.025
+	discipline = 0.05
 }
 EDG_FEO_B4_1_modifier_2 = {#晋升属国军官
 	land_morale = 0.05
 	general_cost = -0.1
 }
 EDG_FEO_D4_1_modifier = {#战区司令
-	general_cost = -0.1
+	general_cost = -0.25
 	army_tradition_decay = -0.01
 }
 EDG_FEO_E4_1_modifier = {#统领禁卫军团
 	reinforce_speed = 0.33
-	reinforce_cost_modifier = -0.2
+	reinforce_cost_modifier = -0.75
 	is_janissary_modifier = yes
 }
 EDG_FEO_D1_5_modifier = {#塞尔柱的遗产
@@ -110,7 +120,7 @@ EDG_FEO_D4_3_modifier = {#自由之翼
 }
 EDG_FEO_E4_2_modifier = {#四獒再临
 	shock_damage = 0.1 
-	drill_decay_modifier = -0.3
+	drill_decay_modifier = -0.35
 }
 
 EDG_FEO_C4_1_modifier_1 = {#新兴军团
@@ -119,8 +129,8 @@ EDG_FEO_C4_1_modifier_1 = {#新兴军团
 }
 
 EDG_FEO_annexationaction_plus_modifier = {#强制吞并的代价
-	reduced_liberty_desire = -25
-	diplomatic_reputation = -3
+	reduced_liberty_desire = -10
+	diplomatic_reputation = -1
 	stability_cost_modifier = -0.15
 }
 
@@ -147,7 +157,325 @@ FEO_dip_power_1_mechanic_1 = {#势如破竹
 FEO_mil_power_1_mechanic_1 = {#赤胆忠心
 	fire_damage_received = -0.1 
 }
-EDG_FEO_C1_5_decision_2_modifier = {#大歌特尼亚
-	all_power_cost = -0.05
+
+
+
+EDG_FEO_B1_a_3_modifier = {#迁徙之路
+	development_cost = -0.1
+	diplomatic_reputation = 3
+	#culture_conversion_cost = -0.20
+}
+
+EDG_FEO_A1_1_modifier_1 = {#登陆色雷斯
+	global_missionary_strength = 0.03
+	religious_unity = 0.25
+}
+
+EDG_FEO_C1_2_modifier_1 = {#奇袭扎波罗热
+	ae_impact = -0.1
+	improve_relation_modifier = 0.2
+}
+
+EDG_FEO_E2_1_modifier = {#我们的信仰
+	yearly_patriarch_authority = 0.1
+	monthly_church_power = 0.5
+	monthly_piety_accelerator = 0.003
+}
+
+EDG_FEO_C1_R2_1_modifier = {#草原上的穆斯林
+	global_heretic_missionary_strength = 0.03
+	years_of_nationalism = -5
+}
+
+EDG_FEO_missions_event_20_modifier = {#改变了学派
+	prestige = 0.5
+}
+
+EDG_FEO_B4_1_modifier = {#设立军团系统
+	reduced_liberty_desire = 5
+}
+
+EDG_FEO_missions_event_23_modifier = {#东方的传说
+	global_tax_income = -48
+	global_tax_modifier = -0.1
+	land_maintenance_modifier = 0.1
+	global_missionary_strength = 0.01
+	tolerance_own = 1
+}
+
+EDG_FEO_missions_event_24_modifier = {#智慧宫中的尘封记载
+	advisor_cost = 0.15
+	advisor_pool = -2
+	global_tax_income = -24
+	tolerance_heathen = 1
+}
+
+EDG_FEO_missions_event_25_modifier = {#哈烈遗址的景教余晖
+	movement_speed = 0.1
+	envoy_travel_time = -0.1
+}
+
+EDG_FEO_missions_event_26_modifier = {#印度河畔的庙宇
+	global_tax_income = -24
+	global_tax_modifier = -0.05
+	movement_speed = -0.1
+	envoy_travel_time = 0.1
+	church_power_modifier = 0.1
+}
+
+EDG_FEO_missions_event_27_modifier = {#古吉拉特港的繁荣
+	global_tax_income = -24
+	trade_efficiency = 0.05
+	naval_maintenance_modifier = 0.1
+	sailors_recovery_speed = -0.1
+}
+
+EDG_FEO_missions_event_28_modifier = {#圣约翰之地
+	global_missionary_strength = 0.01
+	church_power_modifier = 0.1
+	trade_efficiency = 0.05
+	tolerance_heathen = 1
+	tolerance_own = 1
+	missionaries = 1
+}
+
+EDG_FEO_missions_event_31_modifier = {#藏经阁的秘史
+	yearly_innovativeness = 0.2
+	diplomats = 1 
+	institution_spread_from_true_faith = 0.33
+	global_foreign_trade_power = 0.1
+}
+
+EDG_FEO_missions_event_5_a_modifier = {#狂猎之子
+	prestige = -0.5
+	diplomatic_reputation = -1
+	all_estate_influence_modifier = -0.05
+	legitimacy = -1
+	land_morale = 0.05
+	siege_ability = 0.1
+}
+
+EDG_FEO_exploison_1_modifier_1 = {#行省叛乱
+	land_morale = 0.1
+	discipline = 0.05
+	reinforce_speed = 0.5
+	reinforce_cost_modifier = -0.5
+	global_regiment_cost = -0.25
+	manpower_recovery_speed = -0.33
+	recover_army_morale_speed = 0.15
+}
+
+EDG_FEO_missions_event_40_modifier = {#忠诚的行省
+	liberty_desire = -15
+	governing_cost = -0.15
+	global_prosperity_growth = 0.5
+	global_monthly_devastation = -0.25
+	global_autonomy = -0.1
+	#min_autonomy = -20
+}
+
+EDG_FEO_missions_event_40_modifier_1 = {#行省效忠
+	#min_autonomy = -10
+	#min_autonomy_in_territories = -0.5
+	liberty_desire = -15
+	global_monthly_devastation = -0.25
+	years_of_nationalism = -5
+	global_autonomy = -0.1
+}
+
+EDG_FEO_missions_event_36_modifier = {#衰为其刑
+	diplomatic_annexation_cost = -0.05
+	diplomatic_upkeep = 1
+	prestige = 0.5
+	land_attrition = -0.1
+}
+
+EDG_FEO_missions_event_44_modifier = {#宣称金帐汗国
+	#cav_to_inf_ratio = 0.05
+	cavalry_power = 0.1
+	prestige = 0.5
+	land_attrition = -0.1
+	cavalry_flanking = 0.5
+}
+
+EDG_FEO_missions_event_45_modifier_1 = {#金帐汗国的继承者
+	#cav_to_inf_ratio = 0.05
+	cavalry_power = 0.2
+	cavalry_flanking = 1
+}
+
+EDG_FEO_missions_event_45_modifier_2 = {#罗马帝国的宣称者
+	diplomatic_annexation_cost = -0.1
+	monthly_splendor = 1
+}
+
+EDG_FEO_missions_event_45_modifier_3 = {#死为其名
+	prestige = 1
+	all_estate_possible_privileges = 1
+	land_attrition = -0.1
+	raze_power_gain = 0.1
+}
+
+EDG_FEO_missions_event_46_modifier_1 = {#金帐汗国的覆灭者
+	infantry_power = 0.1
+	reserves_organisation = 0.1 
+}
+
+EDG_FEO_missions_event_46_modifier_2 = {#罗马帝国的继承者
+	diplomatic_annexation_cost = -0.1
+	all_estate_possible_privileges = 1
+}
+
+EDG_FEO_missions_event_46_modifier_3 = {#继业之人
+	liberty_desire_from_subject_development = -0.25
+	diplomatic_upkeep = 1
+	prestige = 1
+	diplomatic_annexation_cost = -0.05
+}
+
+EDG_FEO_D1_b_5_modifier = {#安条克之殇
+	missionaries = 1
+	global_missionary_strength = 0.01
+}
+
+EDG_FEO_D1_b_6_modifier = {#亚历山大灯塔
+	vassal_forcelimit_bonus = 0.2
+	reduced_liberty_desire_on_other_continent = 20
+}
+
+EDG_FEO_D1_b_7_modifier = {#汪达尔的踪迹
+	trade_steering = 0.1
+	trade_range_modifier = 0.25
+}
+
+EDG_FEO_D2_2_modifier = {#重启思路
+	reduced_trade_penalty_on_non_main_tradenode = 0.15
+	global_trade_power = 0.1
+	global_foreign_trade_power = 0.1
+	placed_merchant_power_modifier = 0.1
+}
+
+EDG_RMG_C1_1_modifier = {#漫漫征程
+	cav_to_inf_ratio = 0.5
+	cavalry_flanking = 0.5
+}
+
+EDG_RMG_B1_1_modifier = {#踏平波兰
+	can_recruit_hussars = yes
+	culture_conversion_cost = -0.25
+}
+
+RMG_adm_power_mechanic_modifier = {#行政集权
+	country_admin_power = 1 
+	#monthly_EDG_RMG_mechanic_2_power = 0.05
+}
+
+RMG_dip_power_mechanic_modifier = {#商贸策略
+	country_diplomatic_power = 1
+	#monthly_EDG_RMG_mechanic_2_power = 0.05
+}
+
+RMG_mil_power_mechanic_modifier = {#整顿军备
+	country_military_power = 1 
+	#monthly_EDG_RMG_mechanic_2_power = 0.05
+}
+
+EDG_FEO_missions_event_49_modifier = {#汗八里鲁木
+	statewide_governing_cost = -0.25
+	local_prosperity_growth = 0.5
+	allowed_num_of_manufactories = 1
+	local_development_cost = -0.25
+	local_defensiveness = 0.1
+}
+
+EDG_FEO_D4_3_modifier_1 = {#自由之翼
+	fire_damage_received = -0.2
+	reinforce_speed = 0.75
+	is_hussars_modifier = yes
+}
+
+EDG_RMG_A1_2_modifier = {#罗马雄心
+	core_creation = -0.1
+	unjustified_demands = -0.2 
+}
+
+EDG_FEO_missions_event_50_modifier = {#雪耻大马士革
+	movement_speed = 0.1
+	siege_ability = 0.15
+}
+
+EDG_RMG_C1_1_modifier_2 = {#哈吉·格莱之梦
+	core_creation = -0.1
 	province_warscore_cost = -0.1
+}
+
+
+EDG_RMG_E1_4_modifier = {#流着奶与蜜之地
+	min_autonomy_in_territories = -0.1
+	global_unrest = -2
+	all_estate_possible_privileges = 1
+	loyalty_change_on_revoked = 0.1
+}
+
+EDG_RMG_E1_2_modifier = {#天朝征服者
+	
+	#monthly_EDG_RMG_mechanic_2_power = 0.5
+	prestige_decay = -0.01
+}
+
+EDG_RMG_C1_7_modifier = {#上帝之鞭
+	may_establish_frontier = yes
+	auto_explore_adjacent_to_colony = yes
+	transport_attrition = -1 
+	administrative_efficiency = 0.05
+	#monthly_EDG_RMG_mechanic_2_power = 1
+	
+}
+
+EDG_FEO_missions_event_55_e_modifier = {#动员征召
+	manpower_recovery_speed = 0.2
+	reinforce_speed = 0.35
+}
+
+EDG_FEO_missions_event_54_flag_a_modifier = {#游牧经济学
+	raze_power_gain = 0.5
+	available_province_loot = 0.5
+	loot_amount = 1
+	free_leader_pool = 1
+}
+
+EDG_FEO_missions_event_54_flag_c_modifier = {#货币改革
+	interest = -1
+	inflation_reduction = 0.2
+	global_allowed_num_of_manufactories = 1
+	build_time = -0.25
+}
+
+EDG_FEO_missions_event_54_e_modifier = {#经济强化
+	global_tariffs = 0.25
+	placed_merchant_power = 10
+}
+
+EDG_FEO_missions_event_53_b_modifier = {#注重城市发展
+	min_autonomy_in_territories = -0.1
+	global_allowed_num_of_buildings = 1
+	development_cost_in_primary_culture = -0.15
+	global_prosperity_growth = 0.2
+}
+
+EDG_FEO_missions_event_53_e_modifier = {#减少行政冗余
+	reform_progress_growth = 0.15
+	expand_infrastructure_cost_modifier = -0.25 
+	#monthly_EDG_RMG_mechanic_2_power = 0.25
+}
+
+EDG_RMG_D1_2_modifier = {#波斯之狮
+	culture_conversion_time = -0.25
+	culture_conversion_cost = -0.25 
+}
+
+EDG_FEO_missions_event_66_modifier = {#赢得汗位
+	monthly_splendor = 1
+	prestige = 1
+	#monthly_EDG_RMG_mechanic_2_power = 0.1
 }

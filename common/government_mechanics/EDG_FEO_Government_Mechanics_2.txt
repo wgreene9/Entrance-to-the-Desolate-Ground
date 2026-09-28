@@ -5,15 +5,15 @@ EDG_FEO_mil_mechanic = {#军团议会
 		FEO_adm_power_1 = {
 			max = 150
 			min = 0
-			base_monthly_growth = 0.6
-			development_scaled_monthly_growth = 0.3
-			monarch_power = adm
+			base_monthly_growth = 0.1
+			development_scaled_monthly_growth = 0.05
+			monarch_power = MIL
 			scaled_modifier = {
 				modifier = {
 					morale_damage = 0.05
 					manpower_recovery_speed = 0.1
-					drill_gain_modifier = 0.1 
-					drill_decay_modifier = -0.05
+					drill_gain_modifier = 0.15
+					drill_decay_modifier = -0.1
 					stability_cost_modifier = -0.1 
 				}
 			}
@@ -21,15 +21,15 @@ EDG_FEO_mil_mechanic = {#军团议会
 		FEO_dip_power_1 = {
 			max = 150
 			min = 0
-			base_monthly_growth = 0.6
-			development_scaled_monthly_growth = 0.3
-			monarch_power = dip 
+			base_monthly_growth = 0.1
+			development_scaled_monthly_growth = 0.05
+			monarch_power = MIL 
 			scaled_modifier = {
 				modifier = {
 					shock_damage = 0.05
 					recover_army_morale_speed = 0.1
-					drill_gain_modifier = 0.1 
-					drill_decay_modifier = -0.05
+					drill_gain_modifier = 0.15
+					drill_decay_modifier = -0.1
 					all_estate_loyalty_equilibrium = 0.1
 				}
 			}
@@ -37,15 +37,15 @@ EDG_FEO_mil_mechanic = {#军团议会
 		FEO_mil_power_1 = {
 			max = 150
 			min = 0
-			base_monthly_growth = 0.6
-			development_scaled_monthly_growth = 0.3
+			base_monthly_growth = 0.1
+			development_scaled_monthly_growth = 0.05
 			monarch_power = mil 
 			scaled_modifier = {
 				modifier = {
 					fire_damage = 0.05
 					reserves_organisation = 0.1
-					drill_gain_modifier = 0.1 
-					drill_decay_modifier = -0.05
+					drill_gain_modifier = 0.15 
+					drill_decay_modifier = -0.1
 					war_exhaustion = -0.05
 				}
 			}
@@ -60,11 +60,27 @@ EDG_FEO_mil_mechanic = {#军团议会
 				not = { has_country_modifier = FEO_adm_power_1_mechanic_1 }
 			}
 			effect = {
-				create_unit_forcelimit_percentage = {
-					type = infantry
-					special_unit_category = janissaries
-					force_limit_percentage = 0.1
+				if = {
+					limit = {
+						or = {
+							tag = GLH
+							was_tag = GLH
+						}
+					}
+					create_unit_forcelimit_percentage = {
+						type = cavalry
+						special_unit_category = janissaries
+						force_limit_percentage = 0.1
+					}
 				}
+				else = {
+					create_unit_forcelimit_percentage = {
+						type = infantry
+						special_unit_category = janissaries
+						force_limit_percentage = 0.1
+					}
+				}
+				
 				add_country_modifier = {
 					name = FEO_adm_power_1_mechanic_1
 					duration = 1825
@@ -79,11 +95,27 @@ EDG_FEO_mil_mechanic = {#军团议会
 				not = { has_country_modifier = FEO_dip_power_1_mechanic_1 }
 			}
 			effect = {
-				create_unit_forcelimit_percentage = {
-					type = infantry
-					special_unit_category = cossacks
-					force_limit_percentage = 0.1
+				if = {
+					limit = {
+						or = {
+							tag = GLH
+							was_tag = GLH
+						}
+					}
+					create_unit_forcelimit_percentage = {
+						type = cavalry
+						special_unit_category = cossacks
+						force_limit_percentage = 0.1
+					}
 				}
+				else = {
+					create_unit_forcelimit_percentage = {
+						type = infantry
+						special_unit_category = cossacks
+						force_limit_percentage = 0.1
+					}
+				}
+				
 				add_country_modifier = {
 					name = FEO_dip_power_1_mechanic_1
 					duration = 1825
@@ -98,16 +130,32 @@ EDG_FEO_mil_mechanic = {#军团议会
 				not = { has_country_modifier = FEO_mil_power_1_mechanic_1 }
 			}
 			effect = {
-				create_unit_forcelimit_percentage = {
-					type = infantry
-					special_unit_category = cossacks
-					force_limit_percentage = 0.05
+				if = {
+					limit = {
+						or = {
+							tag = GLH
+							was_tag = GLH
+						}
+					}
+					create_unit_forcelimit_percentage = {
+						type = cavalry
+						special_unit_category = hussars
+						force_limit_percentage = 0.025
+					}
 				}
-				create_unit_forcelimit_percentage = {
-					type = infantry
-					special_unit_category = janissaries
-					force_limit_percentage = 0.05
+				else = {
+					create_unit_forcelimit_percentage = {
+						type = infantry
+						special_unit_category = cossacks
+						force_limit_percentage = 0.05
+					}
+					create_unit_forcelimit_percentage = {
+						type = infantry
+						special_unit_category = janissaries
+						force_limit_percentage = 0.05
+					}
 				}
+				
 				add_country_modifier = {
 					name = FEO_mil_power_1_mechanic_1
 					duration = 1825

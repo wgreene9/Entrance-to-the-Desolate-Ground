@@ -5,17 +5,35 @@ country_event = {#1罗马的继任者
 	desc = EDG_FEO_missions_event.1.d 
 	picture = CITY_VIEW_eventPicture
 	is_triggered_only = yes
-	
+	immediate = {
+		hidden_effect = {
+			clr_country_flag = EDG_FEO_missions_event_1_flag_a
+			clr_country_flag = EDG_FEO_missions_event_1_flag_b
+		}
+	}
 	option = {
 		name = EDG_FEO_missions_event.1.a
 		custom_tooltip = FEO_FORMING_BYZANTIUM_GIVES_US_RULER_STATS_1
 		set_country_flag = EDG_FEO_missions_event_1_flag_1
-		
+		set_country_flag = EDG_FEO_D1_4_flag_1
+		set_country_flag = EDG_FEO_D1_4_flag_1_a
+		clr_country_flag = EDG_FEO_D1_4_flag_2
+		clr_country_flag = EDG_FEO_D1_4_flag_2_a
+		swap_non_generic_missions = yes
+		custom_tooltip = ITA_unlock_roman_ambition
+		set_country_flag = ITA_unlock_roman_ambition_flag
+		set_country_flag = EDG_FEO_missions_event_1_flag_a
+		swap_free_idea_group = yes 
+		custom_tooltip = EDG_FEO_A1_1_tooltip
+		set_country_flag = EDG_FEO_A1_1_flag
 	}
 	option = {
 		name = EDG_FEO_missions_event.1.b 
+		override_country_name = GOTHIA
 		custom_tooltip = FEO_MOVE_GOTHIC_TO_GERMAN
 		set_country_flag = EDG_FEO_missions_event_1_flag_2
+		custom_tooltip = FEO_UNLOCK_GOTHIC_INVASION_CB
+		set_country_flag = EDG_cb_gothic_invasion_flag
 		hidden_effect = {
 			change_primary_culture = gothic_ger
 			remove_accepted_culture = goths
@@ -34,6 +52,15 @@ country_event = {#1罗马的继任者
 			}
 			
 		}
+		custom_tooltip = EDG_FEO_missions_event_1_b_tt
+		set_country_flag = EDG_FEO_missions_event_1_b_flag
+		set_country_flag = EDG_FEO_D1_4_flag_2
+		set_country_flag = EDG_FEO_D1_4_flag_2_a
+		set_country_flag = EDG_FEO_D1_4_flag_1
+		clr_country_flag = EDG_FEO_D1_4_flag_1_a
+		swap_non_generic_missions = yes
+		set_country_flag = EDG_FEO_missions_event_1_flag_b
+		swap_free_idea_group = yes 
 	}
 }
 
@@ -46,65 +73,62 @@ country_event = {#2杜卡斯的命运
 	option = {
 		name = EDG_FEO_missions_event.2.a
 		inherit = AZO
-		add_treasury = 100
-		add_mil_power = 50
-		capital_scope = {
-			cossack_infantry = root 
-			cossack_infantry = root 
-			cossack_infantry = root 
-			cossack_infantry = root 
-			cossack_infantry = root 
+		286 = {
+			add_base_tax = 2
+			add_base_production = 2
+			add_base_manpower = 2
+
 		}
-		zaporizhia_area = {
-			add_core = root
-		}
-		yedisan_area = {
-			add_core = root
-		}
-	}
-	option = {
-		name = EDG_FEO_missions_event.2.b 
-		inherit = AZO
-		set_country_flag = EDG_FEO_missions_event_2_flag
+		#set_country_flag = EDG_FEO_missions_event_2_flag
 	}
 }
 
-country_event = {#3鞑靼勇士
+country_event = {#3术赤的后裔-自由的风1分支
 	id = EDG_FEO_missions_event.3
 	title = EDG_FEO_missions_event.3.t
 	desc = EDG_FEO_missions_event.3.d
 	picture = DIPLOMACY_SIGNING_eventPicture
 	is_triggered_only = yes
-	
 	option = {
 		name = EDG_FEO_missions_event.3.a
-		add_treasury = 50
+		add_accepted_culture = crimean
 		add_army_tradition = 20
-		add_mil_power = 50
+		add_prestige = 20
 		EDG_FEO_general = YES
+		EDG_FEO_event_3_effect_1 = yes
+		add_country_modifier = {
+			name = EDG_FEO_D1_1_modifier
+			duration = 7300
+		}
+		hidden_effect = {
+			country_event = {
+				id = EDG_FEO_missions_event.4
+				days = 730
+			}
+		}
+		custom_tooltip = EDG_FEO_missions_event_32_tt
+		set_country_flag = EDG_FEO_missions_event_3_flag_1 #鞑靼路线
+	}
+	option = {
+		name = EDG_FEO_missions_event.3.b 
+		add_accepted_culture = crimean
+		add_prestige = 10
+		add_manpower = 5
+		add_mil_power = 10
+		create_general = { 
+			tradition = 50 
+			add_shock = 2
+			add_siege = 1
+			culture = greek 
+		}
 		define_advisor = {
 			type = army_reformer
 			skill = 2
 			culture = crimean
 			cost_multiplier = 0.25
 		}
-		create_unit_forcelimit_percentage = {
-			type = infantry
-			special_unit_category = cossacks
-			force_limit_percentage = 1
-		}
-	}
-	option = {
-		name = EDG_FEO_missions_event.3.b 
-		add_prestige = 20
-		add_treasury = 50
-		define_ruler_to_general = {
-			fire = 3
-			shock = 3
-			manuever = 3
-			siege = 1
-		}
-		
+		custom_tooltip = EDG_FEO_missions_event_32_tt
+		set_country_flag = EDG_FEO_missions_event_3_flag_2 #希腊路线
 	}
 }
 
@@ -116,50 +140,7 @@ country_event = {#4克里米亚联婚
 	is_triggered_only = yes 
 	option = {
 		name = EDG_FEO_missions_event.4.a 
-		add_stability = 1
-		add_treasury = 200
-		add_mil_power = 100
-		define_consort = {
-			country_of_origin = ROOT
-			culture = crimean
-			adm = 5
-			dip = 4
-			mil = 5
-			female = yes 
-		}
-		create_unit_forcelimit_percentage = {
-			type = infantry
-			special_unit_category = cossacks
-			force_limit_percentage = 0.8
-		}
 		add_accepted_culture = crimean
-		set_country_flag = feo_expand_cossack_regiments_buff_flag
-		custom_tooltip = FEO_GRANT_COSSACK_FL_FOR_EXPAND_COSSACK_REGIMENTS
-		hidden_effect = {
-			country_event = {
-				id = EDG_FEO_missions_event.5
-				days = 720
-			}
-		}
-	}
-	option = {
-		name = EDG_FEO_missions_event.4.b 
-		add_stability = 2
-	}
-}
-
-country_event = {#5与鞑靼人融为一体
-	id = EDG_FEO_missions_event.5
-	title = EDG_FEO_missions_event.5.t 
-	desc = EDG_FEO_missions_event.5.d
-	is_triggered_only = yes 
-	picture = COSSACK_ESTATE_eventPicture
-	option = {
-		name = EDG_FEO_missions_event.5.a
-		EDG_FEO_add_heir = yes 
-		add_mil_power = 50
-		add_dip_power = 50
-		add_adm_power = 50
 		feo_integrate_cossacks_event_opt_2 = yes
 		unlock_merc_company = {
 			merc_company = merc_tatar_vanguard
@@ -168,7 +149,42 @@ country_event = {#5与鞑靼人融为一体
 	}
 }
 
-country_event = {#6哥特重生
+country_event = {#5年幼的曼努埃尔 重要分支决定灾难走向
+	id = EDG_FEO_missions_event.5
+	title = EDG_FEO_missions_event.5.t 
+	desc = EDG_FEO_missions_event.5.d
+	is_triggered_only = yes 
+	picture = COSSACK_ESTATE_eventPicture
+	immediate = {
+		hidden_effect = {
+			set_country_flag = EDG_FEO_missions_event_5_flag
+		}
+	}
+	option = {#哈吉·格莱已经抢先一步了
+		name = EDG_FEO_missions_event.5.a
+		EDG_FEO_ruler_1 = YES
+		add_stability = -1
+		add_prestige = -10
+		add_manpower = 5
+		add_ruler_modifier = {
+			name = EDG_FEO_missions_event_5_a_modifier
+			duration = -1
+		}
+		set_ruler_flag = EDG_FEO_missions_event_5_ruler_flag
+		set_country_flag = EDG_FEO_missions_event_5_flag_1
+		custom_tooltip = EDG_FEO_missions_event_32_tt
+	}
+	option = {#狄奥多罗的贵族辅佐
+		name = EDG_FEO_missions_event.5.b
+		EDG_FEO_ruler_3 = yes
+		add_stability = 1
+		add_prestige = 10
+		set_country_flag = EDG_FEO_missions_event_5_flag_2
+		custom_tooltip = EDG_FEO_missions_event_32_tt
+	}
+}
+
+country_event = {#6哥特重生-罗马帝国
 	id = EDG_FEO_missions_event.6
 	title = EDG_FEO_missions_event.6.t 
 	desc = EDG_FEO_missions_event.6.d
@@ -176,9 +192,27 @@ country_event = {#6哥特重生
 	is_triggered_only = yes 
 	option = {
 		name = EDG_FEO_missions_event.6.a
-		custom_tooltip = FEO_UNLOCK_GOTHIC_INVASION_CB
-		set_country_flag = enable_gothic_invasion_cb_flag
-
+		#change_tag = ROM
+		restore_country_name = yes
+		if = {
+			limit = { religion_group = muslim }
+			change_tag = RMH
+		}
+		else = {
+			change_tag = ROM
+			country_event = {
+				id = ideagroups.1
+			}
+		}
+		swap_free_idea_group = yes
+		change_adm = 1
+		change_dip = 1
+		change_mil = 1
+		add_adm_power = 100
+		add_dip_power = 100
+		add_mil_power = 100
+		
+		
 	}
 }
 
@@ -188,27 +222,13 @@ country_event = {#7我们的信仰
 	desc = EDG_FEO_missions_event.7.d 
 	picture = DIPLOMACY_eventPicture
 	is_triggered_only = yes 
-	option = {#让拉丁商人带上这份给教宗的信
+	option = {#聂斯托利之光不曾熄灭
 		name = EDG_FEO_missions_event.7.a
-		change_religion = catholic
-		hidden_effect = {
-			unlock_estate = {
-				estate = estate_cossacks
-			}
-		}
-	}
-	option = {#和鞑靼人一起和平相处吧
-		name = EDG_FEO_missions_event.7.b
-		change_religion = sunni
-		hidden_effect = {
-			unlock_estate = {
-				estate = estate_cossacks
-			}
-		}
-	}
-	option = {#新兴的萨法维教团是个不错的选择
-		name = EDG_FEO_missions_event.7.c
-		change_religion = shiite
+		change_religion = EDG_Nestorianism
+		set_country_flag = EDG_FEO_religion_1_flag
+		clr_country_flag = EDG_FEO_religion_2_flag
+		clr_country_flag = EDG_FEO_religion_3_flag
+		swap_non_generic_missions = yes
 		hidden_effect = {
 			unlock_estate = {
 				estate = estate_cossacks
@@ -216,9 +236,39 @@ country_event = {#7我们的信仰
 		}
 	}
 	option = {#罗马正教最后的守护人
-		name = EDG_FEO_missions_event.7.e
+		name = EDG_FEO_missions_event.7.b
 		change_religion = orthodox
-		add_prestige = 10
+		set_country_flag = EDG_FEO_religion_2_flag
+		clr_country_flag = EDG_FEO_religion_1_flag
+		clr_country_flag = EDG_FEO_religion_3_flag
+		swap_non_generic_missions = yes
+		hidden_effect = {
+			unlock_estate = {
+				estate = estate_cossacks
+			}
+		}
+	}
+	option = {#顺应草原的信仰
+		name = EDG_FEO_missions_event.7.c
+		set_country_flag = EDG_FEO_religion_3_flag
+		clr_country_flag = EDG_FEO_religion_2_flag
+		clr_country_flag = EDG_FEO_religion_1_flag
+		swap_non_generic_missions = yes
+		change_religion = sunni
+		unlock_estate = {
+			estate = estate_cossacks
+		}
+	}
+	option = {#追随阿里的脚步
+		name = EDG_FEO_missions_event.7.e
+		set_country_flag = EDG_FEO_religion_3_flag
+		clr_country_flag = EDG_FEO_religion_2_flag
+		clr_country_flag = EDG_FEO_religion_1_flag
+		swap_non_generic_missions = yes
+		change_religion = shiite
+		unlock_estate = {
+			estate = estate_cossacks
+		}
 	}
 }
 
@@ -231,12 +281,10 @@ country_event = {#8关于贸易公司领及其城邦的讨论
 	option = {#扩大规模
 		name = EDG_FEO_missions_event.8.a
 		trigger = {
-			not = {
-				has_country_flag = EDG_FEO_trade_subject_type_create_flag
-			}
+			always = no
 		}
-		custom_tooltip = EDG_FEO_trade_subject_type_create_flag_tooltip
-		set_country_flag = EDG_FEO_trade_subject_type_create_flag
+		
+		
 	}
 	option = {#上缴贡品
 		name = EDG_FEO_missions_event.8.b
@@ -270,11 +318,11 @@ country_event = {#9加强掌控哥特军团
 		custom_tooltip = EDG_FEO_B4_1_tooltip
 		trigger = {
 			not = {
-				has_country_flag = EDG_FEO_annexationaction_10_flag 
+				has_country_flag = EDG_FEO_annexationaction_5_flag 
 			}
 		}
-		custom_tooltip = EDG_FEO_annexationaction_10_flag_tooltip
-		set_country_flag = EDG_FEO_annexationaction_10_flag 
+		custom_tooltip = EDG_FEO_annexationaction_5_flag_tooltip
+		set_country_flag = EDG_FEO_annexationaction_5_flag 
 	}
 	option = {#不占关系
 		name = EDG_FEO_missions_event.9.b
@@ -297,40 +345,6 @@ country_event = {#9加强掌控哥特军团
 		custom_tooltip = EDG_FEO_B4_1_tooltip
 		custom_tooltip = EDG_FEO_static_modifiers_B2_tooltip
 		set_country_flag = EDG_FEO_static_modifiers_B2_flag
-	}
-	option = {#加宗主人力
-		name = EDG_FEO_missions_event.9.e
-		trigger = {
-			not = {
-				has_country_flag = EDG_FEO_static_modifiers_B4_flag
-			}
-		}
-		custom_tooltip = EDG_FEO_B4_1_tooltip
-		custom_tooltip = EDG_FEO_static_modifiers_B4_tooltip
-		set_country_flag = EDG_FEO_static_modifiers_B4_flag
-	}
-	option = {#加宗主恢复
-		name = EDG_FEO_missions_event.9.f
-		trigger = {
-			not = {
-				has_country_flag = EDG_FEO_static_modifiers_B5_flag
-			}
-		}
-		custom_tooltip = EDG_FEO_B4_1_tooltip
-		custom_tooltip = EDG_FEO_static_modifiers_B5_tooltip
-		set_country_flag = EDG_FEO_static_modifiers_B5_flag
-	}
-	option = {#晋升属国军官
-		name = EDG_FEO_missions_event.9.g
-		trigger = {
-			has_country_flag = EDG_FEO_B4_3_flag
-		}
-		add_treasury = 200
-		add_mil_power = 100
-		add_country_modifier = {
-			name = EDG_FEO_B4_1_modifier_2
-			duration = 3650
-		}
 	}
 }
 
@@ -362,50 +376,17 @@ country_event = {#10授予哥特军团特权
 		custom_tooltip = EDG_FEO_static_modifiers_A3_tooltip
 		set_country_flag = EDG_FEO_static_modifiers_A3_flag
 	}
-	option = {#加宗主传统
-		name = EDG_FEO_missions_event.10.c
-		trigger = {
-			not = {
-				has_country_flag = EDG_FEO_static_modifiers_B3_flag
-			}
-		}
-		custom_tooltip = EDG_FEO_B4_1_tooltip
-		custom_tooltip = EDG_FEO_static_modifiers_B3_tooltip
-		set_country_flag = EDG_FEO_static_modifiers_B3_flag
-	}
-	option = {#加宗主增援
-		name = EDG_FEO_missions_event.10.e
-		trigger = {
-			not = {
-				has_country_flag = EDG_FEO_static_modifiers_B6_flag
-			}
-		}
-		custom_tooltip = EDG_FEO_B4_1_tooltip
-		custom_tooltip = EDG_FEO_static_modifiers_B6_tooltip
-		set_country_flag = EDG_FEO_static_modifiers_B6_flag
-	}
-	option = {#减少稳定花费
+	
+	option = {#减少点数花费
 		name = EDG_FEO_missions_event.10.f 
 		trigger = {
 			not = {
-				has_country_flag = EDG_FEO_annexationaction_stability_flag
+				has_country_flag = EDG_FEO_annexationaction_stability_6_flag
 			}
 		}
 		custom_tooltip = EDG_FEO_B4_1_tooltip
 		custom_tooltip = EDG_FEO_annexationaction_stability_flag_tooltip
-		set_country_flag = EDG_FEO_annexationaction_stability_flag
-	}
-	option = {#征召属国兵源
-		name = EDG_FEO_missions_event.10.g
-		trigger = {
-			has_country_flag = EDG_FEO_A4_2_flag
-		}
-		add_treasury = 200
-		add_mil_power = 100
-		add_country_modifier = {
-			name = EDG_FEO_B4_1_modifier_1
-			duration = 3650
-		}
+		set_country_flag = EDG_FEO_annexationaction_stability_6_flag
 	}
 }
 
@@ -414,20 +395,10 @@ country_event = {#11国家焦点侧重方针
 	title = EDG_BAH_missions_event.24.t
 	desc = EDG_BAH_missions_event.24.d 
 	picture = DIPLOMACY_SIGNING_eventPicture
-	trigger = {
-		or = {
-			tag = FEO
-		    was_tag = FEO
-		}
-		has_country_flag = EDG_FEO_D4_1_flag
-		not = { has_ruler_flag = EDG_BAH_missions_event_24_flag }
-	}
-	mean_time_to_happen = {
-		days = 20
-	}
+	is_triggered_only = yes
 	option = {
 		name = EDG_BAH_missions_event.24.a
-		set_ruler_flag = EDG_BAH_missions_event_24_flag
+		#set_ruler_flag = EDG_BAH_missions_event_24_flag
 		if = {
 			limit = {
 				adm = 6
@@ -437,10 +408,16 @@ country_event = {#11国家焦点侧重方针
 		else = {
 			change_adm = 1 
 		}
+		if = {
+			limit = {
+				has_country_flag = EDG_RMG_C1_6_flag
+			}
+			add_ruler_personality = EDG_the_August
+		}
 	}
 	option = {
 		name = EDG_BAH_missions_event.24.b
-		set_ruler_flag = EDG_BAH_missions_event_24_flag
+		#set_ruler_flag = EDG_BAH_missions_event_24_flag
 		if = {
 			limit = {
 				dip = 6
@@ -450,10 +427,16 @@ country_event = {#11国家焦点侧重方针
 		else = {
 			change_dip = 1 
 		}
+		if = {
+			limit = {
+				has_country_flag = EDG_RMG_C1_6_flag
+			}
+			add_ruler_personality = EDG_the_August
+		}
 	}
 	option = {
 		name = EDG_BAH_missions_event.24.c
-		set_ruler_flag = EDG_BAH_missions_event_24_flag
+		#set_ruler_flag = EDG_BAH_missions_event_24_flag
 		if = {
 			limit = {
 				mil = 6
@@ -463,13 +446,19 @@ country_event = {#11国家焦点侧重方针
 		else = {
 			change_mil = 1 
 		}
+		if = {
+			limit = {
+				has_country_flag = EDG_RMG_C1_6_flag
+			}
+			add_ruler_personality = EDG_the_August
+		}
 	}
 }
 
 country_event = {#12最高议会室
 	id = EDG_FEO_missions_event.12
 	title = EDG_BAH_missions_event.23.t
-	desc = EDG_BAH_missions_event.23.d 
+	desc = EDG_FEO_missions_event.12.d 
 	picture = PROTESTANT_CATHOLIC_DEBATE_eventPicture
 	trigger = {
 		has_country_flag = EDG_FEO_D4_2_flag
@@ -526,14 +515,45 @@ country_event = {#12最高议会室
 	}
 }
 
-country_event = {#13成吉思可汗的降伏
+country_event = {#13驱逐伪汗-东归-分支灾难走向
 	id = EDG_FEO_missions_event.13
 	title = EDG_FEO_missions_event.13.t 
 	desc = EDG_FEO_missions_event.13.d
 	is_triggered_only = yes 
 	picture = DIPLOMACY_eventPicture 
-	option = {
+	option = {#鞑靼
 		name = EDG_FEO_missions_event.13.a
+		white_peace = GOL 
+		astrakhan_area = {
+			limit = {
+				country_or_non_sovereign_subject_holds = GOL
+			}
+			cede_province = CRI
+			add_core = CRI
+		}
+		lower_don_area = {
+			limit = {
+				country_or_non_sovereign_subject_holds = GOL
+			}
+			cede_province = CRI
+			add_core = CRI
+		}
+		create_subject = {
+			subject_type = EDG_FEO_trade_subject_type
+			subject = CRI
+		}
+		CRI = {
+			EDG_FEO_ruler_2 = YES 
+			change_religion = root 
+			add_tariff_value = 1
+			add_liberty_desire = -75
+		}
+		give_claims = { region = central_asia_region }
+		set_country_flag = EDG_FEO_missions_event_13_flag_1
+		custom_tooltip = EDG_FEO_missions_event_32_tt
+	}
+	option = {#希腊
+		name = EDG_FEO_missions_event.13.b
 		add_accepted_culture = mishary
 		astrakhan_area = {
 			add_core = root
@@ -541,429 +561,3205 @@ country_event = {#13成吉思可汗的降伏
 		lower_don_area = {
 			add_core = root
 		}
+		give_claims = { region = central_asia_region }
+		set_country_flag = EDG_FEO_missions_event_13_flag_2
+		custom_tooltip = EDG_FEO_missions_event_32_tt
 	}
 }
-#希腊化
-country_event = {#14第一次迁移运动
+
+country_event = {#14蚍蜉撼树
 	id = EDG_FEO_missions_event.14
 	title = EDG_FEO_missions_event.14.t 
-	desc = EDG_FEO_missions_event.14.d 
-	picture = FARMING_eventPicture
+	desc = EDG_FEO_missions_event.14.d
+	picture = BATTLE_eventPicture
 	is_triggered_only = yes 
-	option = {#很有成效
-		name = EDG_FEO_missions_event.14.a 
-		trigger = {
-			or = {
-				any_owned_province = {
-					not = { culture_group = byzantine }
-				}
-				any_subject_country = {
-					any_owned_province = {
-						not = { culture_group = byzantine }
-					}
-				}
-			}
+	option = {
+		name = EDG_FEO_missions_event.14.a
+		country_event = {
+			id = EDG_FEO_missions_event.18
 		}
-		 random_owned_province = {
-			limit = {
-				not = { culture_group = byzantine }
-			}
-			change_culture = goths
-		 }
-		  random_subject_country = {
-			random_owned_province = {
-				limit = {
-					not = { culture_group = byzantine }
-				}
-				change_culture = goths
-			 }
-		  }
-	}
-	option = {#获得收益
-		name = EDG_FEO_missions_event.14.b
-		add_treasury = 100
-		add_dip_power = 10
-		add_adm_power = 10
-		add_mil_power = 10
+		set_country_flag = EDG_FEO_event_oa_flag
+		set_heir_flag = EDG_FEO_missions_event_5_flag_1
+		set_ruler_flag = EDG_FEO_missions_event_5_flag_2
+		
 	}
 }
 
-country_event = {#15第二次迁移运动
+country_event = {#15命运的十字路口-母亲与女王2分支会跳过日耳曼路线
 	id = EDG_FEO_missions_event.15
 	title = EDG_FEO_missions_event.15.t 
-	desc = EDG_FEO_missions_event.15.d 
-	picture = FARMING_eventPicture
+	desc = EDG_FEO_missions_event.15.d
+	picture = REVOLUTION_eventPicture
 	is_triggered_only = yes 
-	option = {#很有成效
-		name = EDG_FEO_missions_event.15.a
-		random_owned_province = {
-			limit = {
-				not = { culture_group = byzantine }
+	immediate = {
+		hidden_effect = {
+			add_country_modifier = {
+				name = EDG_FEO_C1_1_modifier_1
+				duration = 91
 			}
-			change_culture = pontic_greek
-		 }
-		  random_subject_country = {
-			random_owned_province = {
-				limit = {
-					not = { culture_group = byzantine }
-				}
-				change_culture = pontic_greek
-			 }
-		  }
+		}
 	}
-	option = {#获得收益
+	option = {#帮助格莱
+		name = EDG_FEO_missions_event.15.a
+		trigger = {
+			ai = no
+		}
+		random_province = { 
+			limit = { province_id = 284 }
+			spawn_rebels = {
+				type = cossack_rebels
+				size = 0.001
+		    } 
+		}
+		country_event = {
+			id = EDG_FEO_missions_event.16
+			days = 20
+		}
+		EDG_FEO_event_3_effect_1 = YES
+		set_country_flag = EDG_FEO_missions_event_15_flag
+		custom_tooltip = " "
+		custom_tooltip = EDG_FEO_missions_event_15_tt_2
+		custom_tooltip = EDG_FEO_missions_event_32_tt #鞑靼路线
+	}
+	option = {#拒绝
 		name = EDG_FEO_missions_event.15.b
-		add_treasury = 100
-		add_dip_power = 10
-		add_adm_power = 10
-		add_mil_power = 10
+		add_prestige = 10
+		custom_tooltip = FEO_FORMING_BYZANTIUM_GIVES_US_RULER_STATS_1
+		set_country_flag = EDG_FEO_missions_event_1_flag_1
+		set_country_flag = EDG_FEO_D1_4_flag_1
+		set_country_flag = EDG_FEO_D1_4_flag_1_a
+		clr_country_flag = EDG_FEO_D1_4_flag_2
+		clr_country_flag = EDG_FEO_D1_4_flag_2_a
+		swap_non_generic_missions = yes
+		custom_tooltip = ITA_unlock_roman_ambition
+		set_country_flag = ITA_unlock_roman_ambition_flag
+		set_country_flag = EDG_FEO_missions_event_1_flag_a
+		swap_free_idea_group = yes 
+		custom_tooltip = " "
+		custom_tooltip = EDG_FEO_missions_event_15_tt_2
+		custom_tooltip = EDG_FEO_missions_event_32_tt #直接跳过鞑靼路线和日耳曼路线
+		ai_chance = {
+			factor = 1000
+		}
+	}
+	after = {
+		remove_country_modifier = EDG_FEO_C1_1_modifier_1
 	}
 }
 
-country_event = {#16第三次迁移运动
+country_event = {#16扎波罗热内部叛乱
 	id = EDG_FEO_missions_event.16
 	title = EDG_FEO_missions_event.16.t 
-	desc = EDG_FEO_missions_event.16.d 
-	picture = FARMING_eventPicture
-	is_triggered_only = yes
+	desc = EDG_FEO_missions_event.16.d
+	picture = CIVIL_WAR_eventPicture
+	is_triggered_only = yes 
 	option = {
-		name = EDG_FEO_missions_event.16.a 
-		random_owned_province = {
-			limit = {
-				not = { culture_group = byzantine }
+		name = EDG_FEO_missions_event.16.a
+		ZAZ = {
+			declare_war_with_cb = {
+    			who = FEO
+   				casus_belli = cb_support_rebels
 			}
-			change_culture = greek
-		 }
-		 random_subject_country = {
-			random_owned_province = {
-				limit = {
-					not = { culture_group = byzantine }
-				}
-				change_culture = greek
-			 }
-		  }
-	}
-	option = {
-		name = EDG_FEO_missions_event.16.b 
-		add_treasury = 100
-		add_dip_power = 10
-		add_adm_power = 10
-		add_mil_power = 10
-	}
+		}
+	}	
 }
 
-country_event = {#17迁移运动
+country_event = {#17哈吉格莱重回汗位#分支3不影响灾难-十字路口
 	id = EDG_FEO_missions_event.17
-	title = EDG_FEO_missions_event.17.t 
-	desc = EDG_FEO_missions_event.17.d 
-	picture = FARMING_eventPicture
-	trigger = {
-		tag = FEO 
-		has_country_flag = EDG_FEO_missions_event_1_flag_1
-		or = {
-			any_owned_province = {
-				not = { culture_group = byzantine }
-			}
-			any_subject_country = {
-				any_owned_province = {
-					not = { culture_group = byzantine }
-				}
-			}
-		}	
-	}
-	mean_time_to_happen = {
-		months = 60
-		modifier = {
-			factor = 0.9
-			has_country_flag = EDG_FEO_missions_event_1_flag_1
-			
+	title = EDG_FEO_missions_event.17.t
+	desc = EDG_FEO_missions_event.17.d
+	picture = LAND_MILITARY_eventPicture
+	is_triggered_only = yes 
+	option = {
+		name = EDG_FEO_missions_event.17.a #鞑靼路线和日耳曼路线
+		white_peace = ZAZ
+		create_march = ZAZ
+		EDG_FEO_event_3_effect_1 = yes
+		set_country_flag = EDG_FEO_D1_4_flag_2
+		swap_non_generic_missions = yes
+		ZAZ = {
+			change_government_to_monarchy = yes
+			EDG_FEO_ruler_2 = YES 
+			change_religion = root 
+			add_historical_friend = ROOT
 		}
-		modifier = {
-			factor = 0.85
-			stability = 2
+		add_historical_friend = ZAZ
+		zaporizhia_area = {
+			cede_province = root 
+			add_core = root
 		}
-		modifier = {
-			factor = 0.75
-			stability = 3
+		yedisan_area = {
+			cede_province = root 
+			add_core = root
 		}
-		modifier = {
-			factor = 0.75
-			has_country_flag = EDG_FEO_E2_2_flag
-		}
-		modifier = {
-			factor = 0.5
-			has_country_flag = EDG_FEO_E2_3_flag
-		}
+		custom_tooltip = EDG_FEO_missions_event_32_tt
 	}
 	option = {
-		name = EDG_FEO_missions_event.17.a
-		 random_owned_province = {
-			limit = {
-				not = { culture_group = byzantine }
-			}
-			change_culture = goths
-		 }
-		  random_subject_country = {
-			random_owned_province = {
-				limit = {
-					not = { culture_group = byzantine }
-				}
-				change_culture = goths
-			 }
-		  }
+		name = EDG_FEO_missions_event.17.b #希腊路线
+		inherit = ZAZ
+		add_prestige = 10
+		EDG_FEO_event_3_effect_1 = yes
+		add_prestige = 10
+		custom_tooltip = FEO_FORMING_BYZANTIUM_GIVES_US_RULER_STATS_1
+		set_country_flag = EDG_FEO_missions_event_1_flag_1
+		set_country_flag = EDG_FEO_D1_4_flag_1
+		set_country_flag = EDG_FEO_D1_4_flag_1_a
+		clr_country_flag = EDG_FEO_D1_4_flag_2
+		clr_country_flag = EDG_FEO_D1_4_flag_2_a
+		swap_non_generic_missions = yes
+		custom_tooltip = ITA_unlock_roman_ambition
+		set_country_flag = ITA_unlock_roman_ambition_flag
+		set_country_flag = EDG_FEO_missions_event_1_flag_a
+		swap_free_idea_group = yes 
+		custom_tooltip = " "
+		custom_tooltip = EDG_FEO_missions_event_15_tt_2
+		custom_tooltip = EDG_FEO_missions_event_32_tt 
 	}
 }
-#日耳曼化
-country_event = {#18邀请同胞
+
+country_event = {#18杜卡斯、巴列奥略和加夫拉斯
 	id = EDG_FEO_missions_event.18
-	title = EDG_FEO_missions_event.18.t 
-	desc = EDG_FEO_missions_event.18.d 
-	picture = FARMING_eventPicture
-	trigger = {
-		tag = FEO 
-		has_country_flag = EDG_FEO_missions_event_1_flag_2
-		or = {
-			any_owned_province = {
-				OR = {
-					not = { culture_group = east_slavic }
-				    not = { culture_group = south_slavic }
-				    not = { culture_group = west_slavic }
-				    not = { culture_group = germanic }
-				}
-				
-			}
-			any_subject_country = {
-				any_owned_province = {
-					OR = {
-						not = { culture_group = east_slavic }
-						not = { culture_group = south_slavic }
-						not = { culture_group = west_slavic }
-						not = { culture_group = germanic }
-					}
-				}
-			}
-		}	
-	}
-	mean_time_to_happen = {
-		months = 60
-		modifier = {
-			factor = 0.9
-			has_country_flag = EDG_FEO_missions_event_1_flag_2
-			
-		}
-		modifier = {
-			factor = 0.85
-			stability = 2
-		}
-		modifier = {
-			factor = 0.75
-			stability = 3
-		}
-		modifier = {
-			factor = 0.75
-			has_country_flag = EDG_FEO_E2_2_flag
-		}
-		modifier = {
-			factor = 0.5
-			has_country_flag = EDG_FEO_E2_3_flag
-		}
-	}
-	option = {
+	title = EDG_FEO_missions_event.18.t
+	desc = EDG_FEO_missions_event.18.d
+	picture = CITY_VIEW_eventPicture
+	is_triggered_only = yes
+	option = {#联合
 		name = EDG_FEO_missions_event.18.a
-		random_owned_province = {
-			limit = {
-				not = { culture_group = germanic }
-			}
-			change_culture = gothic_ger
-		 }
-		 random_subject_country = {
-			random_owned_province = {
-				limit = {
-					not = { culture_group = germanic }
-				}
-				change_culture = gothic_ger
-			 }
-		  }
+		custom_tooltip = "EDG_FEO_missions_event_18_tt"
+		custom_tooltip = " "
+		remove_rival = AZO
+		AZO = {
+			remove_rival = ROOT
+			add_historical_friend = ROOT
+		}
+		create_alliance = AZO 
+		add_historical_friend = AZO
+		add_trust = {
+			who = AZO
+			value = 25
+			mutual = yes
+		}
+		set_country_flag = EDG_FEO_missions_event_18
+	}
+	option = {#拒绝
+		name = EDG_FEO_missions_event.18.b
+		add_casus_belli = {
+			target = AZO
+			type = cb_annex
+			months = 60
+		}
 	}
 }
 
-country_event = {#19第一次邀请运动
+country_event = {#19掌控基辅罗斯1
 	id = EDG_FEO_missions_event.19
-	title = EDG_FEO_missions_event.19.t 
+	title = EDG_FEO_missions_event.19.t
 	desc = EDG_FEO_missions_event.19.d
-	picture = FARMING_eventPicture
+	picture = WESTERNISATION_eventPicture
 	is_triggered_only = yes 
-	option = {
+	option = {#全给
 		name = EDG_FEO_missions_event.19.a
-		random_owned_province = {
-			limit = {
-				not = { culture_group = germanic  }
+		ruthenia_region = {
+			limit = { country_or_non_sovereign_subject_holds = root }
+			add_core = L05
+			cede_province = L05
+		}
+		create_subject = {
+			subject_type = EDG_FEO_trade_subject_type
+			subject = L05
+		}
+		L05 = {
+			change_religion = ROOT 
+			ruthenia_region = {
+				add_permanent_claim = L05
 			}
-			change_culture = gothic_ger
-		 }
-		 random_subject_country = {
-			random_owned_province = {
-				limit = {
-					not = { culture_group = germanic }
+			add_tariff_value = 0.5
+			add_liberty_desire = -100
+		}
+		280 = {
+			change_religion = ROOT 
+			add_core = ROOT
+			cede_province = ROOT
+			remove_core = L05 
+		}
+		if = {
+			limit = {
+				275 = {
+					country_or_non_sovereign_subject_holds = root
 				}
-				change_culture = gothic_ger
-			 }
-		  }
-	}
-	option = {
-		name = EDG_FEO_missions_event.19.b
-		add_treasury = 100
-		add_dip_power = 10
-		add_adm_power = 10
-		add_mil_power = 10
+			}
+			275 = {
+				add_core = L05
+				cede_province = L05
+			}
+		}
+		if = {
+			limit = {
+				4116 = {
+					country_or_non_sovereign_subject_holds = root
+				}
+			}
+			275 = {
+				add_core = L05
+				cede_province = L05
+			}
+		}
+		if = {
+			limit = {
+				has_country_flag = EDG_FEO_missions_event_32_flag_1
+			}
+			EDG_FEO_event_3_effect_1 = YES
+			L05 = {
+				add_tariff_value = 0.15
+			}
+			add_prestige = -15
+		}
+		else_if = {
+			limit = {
+				has_country_flag = EDG_FEO_missions_event_32_flag_2
+			}
+			L05 = {
+				define_ruler = {
+					religion = FEO
+					culture = ruthenian
+				}
+			}
+		}
 	}
 }
 
-country_event = {#20第二次邀请运动
+country_event = {#20选择学派
 	id = EDG_FEO_missions_event.20
-	title = EDG_FEO_missions_event.20.t 
-	desc = EDG_FEO_missions_event.20.d 
-	picture = FARMING_eventPicture
+	title = EDG_FEO_missions_event.20.t
+	desc = EDG_FEO_missions_event.20.d
+	picture = ADVISOR_eventPicture
 	is_triggered_only = yes 
-	option = {
+	option = {#罕百里
 		name = EDG_FEO_missions_event.20.a
-		random_owned_province = {
-			limit = {
-				not = { culture_group = germanic  }
-			}
-			change_culture = EDG_Volga_Germany
-		 }
-		 random_subject_country = {
-			random_owned_province = {
-				limit = {
-					not = { culture_group = germanic }
-				}
-				change_culture = EDG_Volga_Germany
-			 }
-		  }
+		set_religious_school = {
+			group = muslim
+			school = hanbali_school
+		}
 	}
-	option = {
+	option = {#马利克
 		name = EDG_FEO_missions_event.20.b
-		add_treasury = 100
-		add_dip_power = 10
-		add_adm_power = 10
-		add_mil_power = 10
+		set_religious_school = {
+			group = muslim
+			school = maliki_school
+		}
+	}
+	option = {#宰德派
+		name = EDG_FEO_missions_event.20.c
+		set_religious_school = {
+				group = muslim
+				school = zaidi_school
+			}
+	}
+	option = {#贾法里
+		name = EDG_FEO_missions_event.20.e
+		set_religious_school = {
+			group = muslim
+			school = jafari_school
+		}
+	}
+	option = {#不必了
+		name = EDG_FEO_missions_event.20.f
+		remove_country_modifier = EDG_FEO_missions_event_20_modifier
 	}
 }
 
-country_event = {#21第三次邀请运动
+country_event = {#21邀请学者
 	id = EDG_FEO_missions_event.21
-	title = EDG_FEO_missions_event.21.t 
-	desc = EDG_FEO_missions_event.21.d 
-	picture = FARMING_eventPicture
-	is_triggered_only = yes 
-	option = {
+	title = muslim_school_events.24.t
+	desc = muslim_school_events.24.d
+	is_triggered_only = yes
+	picture = ADVISOR_eventPicture
+	option = {#罕百里
 		name = EDG_FEO_missions_event.21.a
-		random_owned_province = {
-			limit = {
-				not = { culture_group = germanic  }
-			}
-			change_culture = EDG_east_german
-		 }
-		 random_subject_country = {
-			random_owned_province = {
-				limit = {
-					not = { culture_group = germanic }
-				}
-				change_culture = EDG_east_german
-			 }
-		  }
+		add_country_modifier = {
+			name = hanbali_scholar_modifier
+			duration = 7300
+		}
 	}
-	option = {
+	option = {#马利克
 		name = EDG_FEO_missions_event.21.b
-		add_treasury = 100
-		add_dip_power = 10
-		add_adm_power = 10
-		add_mil_power = 10
+		add_country_modifier = {
+			name = maliki_scholar_modifier
+			duration = 7300
+		}
+	}
+	option = {#宰德派
+		name = EDG_FEO_missions_event.21.c
+		add_country_modifier = {
+			name = zaidi_scholar_modifier
+			duration = 7300
+		}
+	}
+	option = {#贾法里
+		name = EDG_FEO_missions_event.21.e
+		add_country_modifier = {
+			name = jafari_scholar_modifier
+			duration = 7300
+		}
+	}
+	option = {#穆瓦希德
+		name = EDG_FEO_missions_event.21.f
+		add_country_modifier = {
+			name = muwashid_school_modifier
+			duration = 7300
+		}
+	}
+	option = {#不必了
+		name = EDG_FEO_missions_event.21.g
 	}
 }
 
-country_event = {#22同化罗斯人
+country_event = {#22使徒阿罗本之路
 	id = EDG_FEO_missions_event.22
-	title = EDG_FEO_missions_event.22.t 
-	desc = EDG_FEO_missions_event.22.d 
-	picture = FARMING_eventPicture
-	trigger = {
-		tag = FEO 
-		has_country_flag = EDG_FEO_missions_event_1_flag_2
-		or = {
-			any_owned_province = {
-				OR = {
-					culture_group = east_slavic
-				    culture_group = south_slavic
-				    culture_group = west_slavic
-				}
-				
-				not = { culture_group = germanic }
-			}
-			
-			any_subject_country = {
-				any_owned_province = {
-					OR = {
-						culture_group = east_slavic
-						culture_group = south_slavic
-						culture_group = west_slavic
-					}
-					not = { culture_group = germanic }
-				}
-			}
-		}	
-	}
-	mean_time_to_happen = {
-		months = 60
-		modifier = {
-			factor = 0.9
-			has_country_flag = EDG_FEO_missions_event_1_flag_2
-			
-		}
-		modifier = {
-			factor = 0.85
-			stability = 2
-		}
-		modifier = {
-			factor = 0.75
-			stability = 3
-		}
-		modifier = {
-			factor = 0.75
-			has_country_flag = EDG_FEO_E2_2_flag
-		}
-		modifier = {
-			factor = 0.5
-			has_country_flag = EDG_FEO_E2_3_flag
-		}
-	}
+	title = EDG_FEO_missions_event.22.t
+	desc = EDG_FEO_missions_event.22.d
+	is_triggered_only = yes 
+	picture = CHURCH_ESTATE_1_eventPicture
 	option = {
 		name = EDG_FEO_missions_event.22.a
-		random_owned_province = {
-			limit = {
-				OR = {
-					culture_group = east_slavic
-					culture_group = south_slavic
-					culture_group = west_slavic
-				}
-				not = { culture_group = germanic }
+		446 = {
+			set_great_project_tier_1 = {
+				type = EDG_temple_4_AK2 
 			}
-			change_culture = EDG_rusland
-		 }
-		 random_subject_country = {
+		}
+		459 = {
+			set_great_project_tier_1 = {
+				type = EDG_temple_2_AK2 
+			}
+		}
+		add_adm_power = 50
+		add_prestige_or_monarch_power = { amount = 20 }
+		set_country_flag = EDG_FEO_missions_event_22_flag
+		custom_tooltip = " "
+		custom_tooltip = EDG_FEO_E1_R1_1_tooltip
+	}
+}
+
+
+#事件链：祭祀王的传说 23-31
+country_event = {#23东方的传说
+	id = EDG_FEO_missions_event.23
+	title = EDG_FEO_missions_event.23.t
+	desc = EDG_FEO_missions_event.23.d
+	is_triggered_only = yes
+	picture = ATHENS_eventPicture
+	option = {
+		name = EDG_FEO_missions_event.23.a
+		set_country_flag = EDG_FEO_missions_event_23_flag
+		add_treasury = -1000
+		add_country_modifier = {
+			name = EDG_FEO_missions_event_23_modifier
+			duration = -1
+		}
+		custom_tooltip = " "
+		custom_tooltip = EDG_FEO_E1_R1_1_tooltip
+	}
+	option = {
+		name = EDG_FEO_missions_event.23.b
+		add_prestige_or_monarch_power = { amount = 20 }
+		add_dip_power = 50
+		add_adm_power = 50
+		add_mil_power = 50
+	}
+}
+
+country_event = {#24智慧宫中的尘封记载
+	id = EDG_FEO_missions_event.24
+	title = EDG_FEO_missions_event.24.t
+	desc = EDG_FEO_missions_event.24.d
+	is_triggered_only = yes
+	picture = COURT_eventPicture
+	option = {
+		name = EDG_FEO_missions_event.24.a
+		add_treasury = -1000
+		add_prestige = -10
+		add_country_modifier = {
+			name = EDG_FEO_missions_event_24_modifier
+			duration = -1
+		}
+		set_country_flag = EDG_FEO_missions_event_24_flag
+		custom_tooltip = " "
+		custom_tooltip = EDG_FEO_E1_R1_1_tooltip
+	}
+	option = {
+		name = EDG_FEO_missions_event.24.b
+		remove_country_modifier = EDG_FEO_missions_event_23_modifier
+		add_prestige_or_monarch_power = { amount = 20 }
+		add_dip_power = 50
+		add_adm_power = 50
+		add_mil_power = 50
+	}
+}
+
+country_event = {#25哈烈遗址的景教余晖
+	id = EDG_FEO_missions_event.25
+	title = EDG_FEO_missions_event.25.t
+	desc = EDG_FEO_missions_event.25.d
+	is_triggered_only = yes
+	picture = ACCUSATION_eventPicture
+	option = {
+		name = EDG_FEO_missions_event.25.a
+		add_manpower = 2
+		add_treasury = -1000
+		add_prestige = 10
+		add_church_power = 20
+		create_conquistador = {
+			tradition = 20
+			add_manuever = 4
+			add_siege = 1
+		}
+		custom_tooltip = " "
+		custom_tooltip = EDG_FEO_E1_R1_1_tooltip
+	}
+	option = {
+		name = EDG_FEO_missions_event.25.b
+		add_treasury = -1000
+		add_church_power = 20
+		create_conquistador = {
+			tradition = 10
+			add_manuever = 2
+			add_siege = 1
+		}
+		add_country_modifier = {
+			name = EDG_FEO_missions_event_25_modifier
+			duration = 3650
+		}
+		custom_tooltip = " "
+		custom_tooltip = EDG_FEO_E1_R1_1_tooltip
+	}
+	after = {
+		set_country_flag = EDG_FEO_missions_event_25_flag
+	}
+}
+
+country_event = {#26印度河畔的庙宇
+	id = EDG_FEO_missions_event.26
+	title = EDG_FEO_missions_event.26.t
+	desc = EDG_FEO_missions_event.26.d
+	is_triggered_only = yes
+	picture = PRAYING_eventPicture
+	option = {
+		name = EDG_FEO_missions_event.26.a
+		set_country_flag = EDG_FEO_missions_event_26_flag
+		add_treasury = -1000
+		add_church_power = 20
+		add_country_modifier = {
+			name = EDG_FEO_missions_event_26_modifier 
+			duration = -1
+		}
+		custom_tooltip = " "
+		custom_tooltip = EDG_FEO_E1_R1_1_tooltip
+	}
+	option = {
+		name = EDG_FEO_missions_event.26.b
+		remove_country_modifier = EDG_FEO_missions_event_23_modifier
+		remove_country_modifier = EDG_FEO_missions_event_24_modifier
+		add_church_power = 20
+		add_years_of_owned_provinces_production_income = {
+			years = 8
+			trigger = {
+				OR = {
+					trade_goods = cloth
+					trade_goods = silk
+				}
+			}
+			custom_tooltip = MONOPOLY_INCOME_CLOTH_SILK_DESC
+		}
+	}
+}
+
+country_event = {#27古吉拉特港的繁荣
+	id = EDG_FEO_missions_event.27
+	title = EDG_FEO_missions_event.27.t
+	desc = EDG_FEO_missions_event.27.d
+	is_triggered_only = yes
+	picture = SHIP_SAILING_eventPicture
+	option = {
+		name = EDG_FEO_missions_event.27.a
+		set_country_flag = EDG_FEO_missions_event_27_flag
+		add_country_modifier = {
+			name = EDG_FEO_missions_event_27_modifier
+			duration = -1
+		}
+		add_treasury = -1000
+		add_church_power = 10
+		custom_tooltip = " "
+		custom_tooltip = EDG_FEO_E1_R1_1_tooltip
+	}
+	option = {
+		name = EDG_FEO_missions_event.27.b
+		add_church_power = 20
+		add_years_of_owned_provinces_production_income = {
+			years = 8
+			trigger = {
+				OR = {
+					trade_goods = cloth
+					trade_goods = silk
+				}
+			}
+			custom_tooltip = MONOPOLY_INCOME_CLOTH_SILK_DESC
+		}
+		remove_country_modifier = EDG_FEO_missions_event_23_modifier
+		remove_country_modifier = EDG_FEO_missions_event_24_modifier
+		remove_country_modifier = EDG_FEO_missions_event_26_modifier
+	}
+}
+
+country_event = {#28⻢拉巴尔的景教城邦
+	id = EDG_FEO_missions_event.28
+	title = EDG_FEO_missions_event.28.t
+	desc = EDG_FEO_missions_event.28.d
+	is_triggered_only = yes
+	picture = SHIP_SAILING_eventPicture
+	option = {
+		name = EDG_FEO_missions_event.28.a
+		add_church_power = 100
+		add_country_modifier = {
+			name = EDG_FEO_missions_event_28_modifier
+			duration = -1
+		}
+		add_years_of_owned_provinces_production_income = {
+			years = 8
+			trigger = {
+				OR = {
+					trade_goods = cloth
+					trade_goods = silk
+				}
+			}
+			custom_tooltip = MONOPOLY_INCOME_CLOTH_SILK_DESC
+		}
+		remove_country_modifier = EDG_FEO_missions_event_23_modifier
+		remove_country_modifier = EDG_FEO_missions_event_24_modifier
+		remove_country_modifier = EDG_FEO_missions_event_26_modifier
+		remove_country_modifier = EDG_FEO_missions_event_27_modifier
+		set_country_flag = EDG_FEO_missions_event_28_flag
+		custom_tooltip = " "
+		custom_tooltip = EDG_FEO_E1_R1_1_tooltip
+	}
+	
+}
+
+country_event = {#29罗⻢城的尘封秘辛
+	id = EDG_FEO_missions_event.29
+	title = EDG_FEO_missions_event.29.t
+	desc = EDG_FEO_missions_event.29.d
+	is_triggered_only = yes
+	picture = PAY_POPE_eventPicture
+	option = {
+		name = EDG_FEO_missions_event.29.a
+		add_prestige_or_monarch_power = { amount = 20 }
+		add_dip_power = 50
+		add_adm_power = 50
+		add_mil_power = 50
+		add_power_projection = { 
+			type = mission_rewards_power_projection 
+			amount = 10 
+		} 
+
+	}
+}
+
+country_event = {#30怛罗斯的传说余韵
+	id = EDG_FEO_missions_event.30
+	title = EDG_FEO_missions_event.30.t
+	desc = EDG_FEO_missions_event.30.d
+	is_triggered_only = yes
+	picture = RUNESTONE_eventPicture
+	option = {
+		name = EDG_FEO_missions_event.30.a
+		459 = {
+			EDG_building_give_temple_or_upgrate_effect = yes
+			set_great_project_tier_1 = {
+				type = EDG_temple_2_AK2 
+			}
+		}
+		add_prestige_or_monarch_power = { amount = 20 }
+		set_country_flag = EDG_FEO_missions_event_30_flag
+		custom_tooltip = " "
+		custom_tooltip = EDG_FEO_E1_R1_1_tooltip
+	}
+}
+
+country_event = {#31藏经阁的秘史
+	id = EDG_FEO_missions_event.31
+	title = EDG_FEO_missions_event.31.t
+	desc = EDG_FEO_missions_event.31.d
+	is_triggered_only = yes
+	picture = eunuch_estate_eventpicture
+	option = {
+		name = EDG_FEO_missions_event.31.a
+		capital_scope = {
+			add_permanent_province_modifier = {
+				name = EDG_FEO_missions_event_31_modifier
+				duration = -1
+			}
+		}
+		add_prestige_or_monarch_power = { amount = 20 }
+	}
+}
+
+
+
+
+country_event = {#32掌控基辅罗斯2，分支4
+	id = EDG_FEO_missions_event.32
+	title = EDG_FEO_missions_event.19.t
+	desc = EDG_FEO_missions_event.19.d
+	is_triggered_only = yes
+	picture = WESTERNISATION_eventPicture
+	option = {
+		name = EDG_FEO_missions_event.32.a #鞑靼路线
+		set_country_flag = EDG_FEO_missions_event_32_flag_1
+		custom_tooltip = EDG_FEO_missions_event_32_tt
+	}
+	option = {
+		name = EDG_FEO_missions_event.32.b #希腊路线
+		set_country_flag = EDG_FEO_missions_event_32_flag_2
+		custom_tooltip = EDG_FEO_missions_event_32_tt
+	}
+	after = {
+		country_event = {
+			id = EDG_FEO_missions_event.19
+		}
+	}
+}
+
+country_event = {#33哥特帝国
+	id = EDG_FEO_missions_event.33
+	title = EDG_FEO_missions_event.33.t
+	desc = EDG_FEO_missions_event.33.d
+	is_triggered_only = yes
+	picture = CITY_VIEW_eventPicture
+	immediate = {
+		hidden_effect = {
+			set_country_flag = EDG_FEO_missions_event_1_flag_b
+			set_country_flag = EDG_FEO_empire_1_flag
+			swap_free_idea_group = yes
+		}
+	}
+	option = {
+		name = EDG_FEO_missions_event.33.a
+		custom_tooltip = EDG_FEO_empire_1_tooltip
+		custom_tooltip = EDG_BAH_B2_3_tool
+		set_country_flag = EDG_FEO_missions_event_1_flag_b
+		set_country_flag = EDG_FEO_empire_1_flag
+		if = {
+			limit = { has_had_golden_age = yes } 
+			reset_golden_age = yes 
+		}
+		else_if = {
+			limit = { in_golden_age = yes } 
+			extend_golden_age = 600
+		}
+		add_dip_power = 100
+		add_adm_power = 100	 
+		add_mil_power = 100
+		hidden_effect = {
+			override_country_name = EDG_FEO_empire_1
+			
+		}
+		swap_free_idea_group = yes
+			
+	}
+}
+
+country_event = {#34宣称东帝国
+	id = EDG_FEO_missions_event.34
+	title = EDG_FEO_missions_event.34.t
+	desc = EDG_FEO_missions_event.34.d
+	is_triggered_only = yes
+	picture = CITY_VIEW_eventPicture
+	option = {
+		name = EDG_FEO_missions_event.34.a
+		override_country_name = EDG_FEO_A1_1_name
+		change_adm = 1
+		change_dip = 1
+		change_mil = 1
+	}
+}
+
+#灾难1-狂猎
+country_event = {#35风暴之灵
+	id = EDG_FEO_missions_event.35
+	title = EDG_FEO_missions_event.35.t
+	desc = EDG_FEO_missions_event.35.d
+	is_triggered_only = yes
+	immediate = {
+		if = {
+			limit = {
+				has_ruler_flag = EDG_FEO_missions_event_5_ruler_flag
+			}
+			hidden_effect = {
+				random_province = { 
+					limit = { region = crimea_region }
+					spawn_rebels = {
+						type = noble_rebels
+						size = 0.005
+					} 
+				}
+			}
+		}
+		else = {
+			hidden_effect = {
+				random_province = { 
+					limit = { region = crimea_region }
+					spawn_rebels = {
+						type = cossack_rebels
+						size = 0.005
+					} 
+				}
+			}
+		}
+		
+	}
+	option = {#哈吉格莱
+		trigger = {
+			has_country_flag = EDG_FEO_missions_event_5_flag_1
+			has_country_modifier = EDG_FEO_missions_event_5_a_modifier
+		}
+		name = EDG_FEO_missions_event.35.a
+		custom_tooltip = EDG_FEO_exploison_1_end_tooltip
+		country_event = {
+			id = EDG_FEO_missions_event.43
+		}
+	}
+	option = {#正常
+		trigger = {
+			not = {
+				has_country_flag = EDG_FEO_missions_event_5_flag_1
+			}
+		}
+		name = EDG_FEO_missions_event.35.b
+		custom_tooltip = EDG_FEO_exploison_1_end_tooltip
+		country_event = {
+			id = EDG_FEO_missions_event.37
+		}
+		
+	}
+	option = {
+		trigger = {
+			has_country_flag = EDG_FEO_missions_event_5_flag_1
+			not = {
+				has_country_modifier = EDG_FEO_missions_event_5_a_modifier
+			}
+		}
+		name = EDG_FEO_missions_event.35.c
+		custom_tooltip = EDG_FEO_exploison_1_end_tooltip
+		country_event = {
+			id = EDG_FEO_missions_event.46
+		}
+		set_country_flag = EDG_FEO_exploison_1_end_flag_1
+		clr_country_flag = EDG_FEO_D1_4_flag 
+	}
+}
+
+country_event = {#36衰为其刑-希腊结局1-普通结局
+	id = EDG_FEO_missions_event.36
+	title = EDG_FEO_missions_event.36.t
+	desc = EDG_FEO_missions_event.36.d
+	is_triggered_only = yes
+	option = {
+		name = EDG_FEO_missions_event.36.a
+		set_country_flag = EDG_FEO_exploison_1_end_flag_1
+		add_stability = 6
+		add_prestige_or_monarch_power = { amount = 15 }
+		add_country_modifier = {
+			name = EDG_FEO_missions_event_36_modifier
+			duration = -1
+		}
+		clr_country_flag = EDG_FEO_D1_4_flag 
+		country_event = {
+			id = EDG_FEO_missions_event.1
+		}
+	}
+}
+
+country_event = {#37对峙
+	id = EDG_FEO_missions_event.37
+	title = EDG_FEO_missions_event.37.t
+	desc = EDG_FEO_missions_event.37.d
+	is_triggered_only = yes
+	option = {
+		name = EDG_FEO_missions_event.37.a
+		if = {#在两次重要割地事件不选择给予鞑靼人则直接跳过灾难
+			limit = {
+				#has_country_flag = EDG_FEO_missions_event_3_flag_2
+				has_country_flag = EDG_FEO_missions_event_32_flag_2
+				has_country_flag = EDG_FEO_missions_event_13_flag_2
+			}
+			country_event = {
+				id = EDG_FEO_missions_event.36
+			}
+		}
+		else = {
+			country_event = {
+				id = EDG_FEO_missions_event.38
+			}
+		}
+	}
+	after = {
+		random_province = { 
+			limit = { region = crimea_region }
+			spawn_rebels = {
+				type = cossack_rebels
+				size = 0.005
+		    } 
+		}
+	}
+}
+
+country_event = {#38仇恨-基辅的归属决定难度
+	id = EDG_FEO_missions_event.38
+	title = EDG_FEO_missions_event.38.t
+	desc = {
+		trigger = {
+			or = {
+				has_country_flag = EDG_FEO_missions_event_32_flag_1
+				has_country_flag = EDG_FEO_missions_event_32_flag_2
+			}
+			not = { 
+				has_ruler_flag = EDG_FEO_missions_event_5_ruler_flag
+			}
+		}
+		desc = EDG_FEO_missions_event.38.d.1
+	}
+	desc = {
+		trigger = {
+			has_country_flag = EDG_FEO_missions_event_32_flag_1
+			has_ruler_flag = EDG_FEO_missions_event_5_ruler_flag
+		}
+		desc = EDG_FEO_missions_event.38.d.2
+	}
+	desc = {
+		trigger = {	
+			has_country_flag = EDG_FEO_missions_event_32_flag_2
+			has_ruler_flag = EDG_FEO_missions_event_5_ruler_flag
+		}
+		desc = EDG_FEO_missions_event.38.d.3
+	}
+	is_triggered_only = yes
+	immediate = {
+		hidden_effect = {
+			country_event = {
+				id = EDG_FEO_missions_event.39
+				days = 60
+			}
+		}
+	}
+	option = {#鞑靼控制
+		trigger = {
+			has_country_flag = EDG_FEO_missions_event_32_flag_1
+		}
+		name = EDG_FEO_missions_event.38.a
+		if = {
+			limit = {
+				not = {
+					has_ruler_flag = EDG_FEO_missions_event_5_ruler_flag
+				}
+			}
+			EDG_FEO_exploison_1_effect = yes
+		}
+		else_if = {
+			limit = {
+				has_ruler_flag = EDG_FEO_missions_event_5_ruler_flag
+			}
+			add_treasury = 100
+			add_manpower = 3
+		}
+		set_country_flag = EDG_FEO_missions_event_38_flag_a
+	}
+	option = {#常规
+		trigger = {
+			has_country_flag = EDG_FEO_missions_event_32_flag_2
+		}
+		name = EDG_FEO_missions_event.38.b
+		if = {
+			limit = {
+				has_ruler_flag = EDG_FEO_missions_event_5_ruler_flag
+			}
+			EDG_FEO_exploison_1_effect = yes
+		}
+		else_if = {
+			limit = {
+				not = {
+					has_ruler_flag = EDG_FEO_missions_event_5_ruler_flag
+				}
+			}
+			add_treasury = 100
+			add_manpower = 3
+		}
+		set_country_flag = EDG_FEO_missions_event_38_flag_b
+	}
+}
+
+country_event = {#39死斗-克里米亚归属
+	id = EDG_FEO_missions_event.39
+	title = EDG_FEO_missions_event.39.t
+	desc = {
+		trigger = {
+			has_country_flag = EDG_FEO_missions_event_32_flag_1
+			not = { 
+				has_ruler_flag = EDG_FEO_missions_event_5_ruler_flag
+			}
+		}
+		desc = EDG_FEO_missions_event.39.d.1
+	}
+	desc = {
+		trigger = {
+			has_country_flag = EDG_FEO_missions_event_32_flag_2
+			not = { 
+				has_ruler_flag = EDG_FEO_missions_event_5_ruler_flag
+			}
+		}
+		desc = EDG_FEO_missions_event.39.d.2
+	}
+	desc = {
+		trigger = {
+			has_country_flag = EDG_FEO_missions_event_32_flag_1
+			has_ruler_flag = EDG_FEO_missions_event_5_ruler_flag
+		}
+		desc = EDG_FEO_missions_event.39.d.3
+	}
+	desc = {
+		trigger = {	
+			has_country_flag = EDG_FEO_missions_event_32_flag_2
+			has_ruler_flag = EDG_FEO_missions_event_5_ruler_flag
+		}
+		desc = EDG_FEO_missions_event.39.d.4
+	}
+	is_triggered_only = yes
+	option = {#属于鞑靼
+		trigger = {
+			has_country_flag = EDG_FEO_missions_event_13_flag_1
+		}
+		name = EDG_FEO_missions_event.39.a
+		if = {
+			limit = {
+				has_ruler_flag = EDG_FEO_missions_event_5_ruler_flag
+			}
+			inherit = CRI
+		}
+		else_if = {
+			limit = { 
+				not = {
+					has_ruler_flag = EDG_FEO_missions_event_5_ruler_flag
+				}
+			}
+			EDG_FEO_exploison_2_effect = yes
+		}
+		set_country_flag = EDG_FEO_missions_event_39_flag_a
+	}
+	option = {#常规
+		name = EDG_FEO_missions_event.39.b
+		trigger = {
+			has_country_flag = EDG_FEO_missions_event_13_flag_2
+		}
+		if = {
+			limit = {
+				has_ruler_flag = EDG_FEO_missions_event_5_ruler_flag
+			}
+			EDG_FEO_exploison_3_effect = yes
+		}
+		else_if = {
+			limit = { 
+				not = {
+					has_ruler_flag = EDG_FEO_missions_event_5_ruler_flag
+				}
+			}
+			add_treasury = 100
+			add_manpower = 3
+		}
+		set_country_flag = EDG_FEO_missions_event_39_flag_b
+	}
+}
+
+country_event = {#40平定基辅
+	id = EDG_FEO_missions_event.40
+	title = EDG_FEO_missions_event.40.t
+	desc = {
+		trigger = {
+			not = { has_ruler_flag = EDG_FEO_missions_event_5_ruler_flag }
+		}
+		desc = EDG_FEO_missions_event.40.d.1
+	}
+	desc = {
+		trigger = {
+			has_ruler_flag = EDG_FEO_missions_event_5_ruler_flag
+		}
+		desc = EDG_FEO_missions_event.40.d.2
+	}
+	is_triggered_only = yes
+	option = {#另立基辅大公
+		name = EDG_FEO_missions_event.40.a
+		ruthenia_region = {
+			limit = { country_or_non_sovereign_subject_holds = root }
+			add_core = L05
+			cede_province = L05
+			remove_province_modifier = EDG_RUS_landowners_burghers_province_modifier
+			remove_province_modifier = EDG_RUS_landowners_church_province_modifier
+			remove_province_modifier = EDG_RUS_landowners_noble_province_modifier 
+		}
+		create_subject = {
+			subject_type = EDG_FEO_trade_subject_type
+			subject = L05
+		}
+		L05 = {
+			change_religion = ROOT 
+			ruthenia_region = {
+				add_permanent_claim = L05
+			}
+			add_tariff_value = 1
+			add_liberty_desire = -100
+			add_country_modifier = {
+				name = EDG_FEO_missions_event_40_modifier
+				duration = -1
+			}
+		}
+		280 = {
+			change_religion = ROOT 
+			add_core = ROOT
+			cede_province = ROOT
+			remove_core = L05 
+		}
+		if = {
+			limit = {
+				275 = {
+					country_or_non_sovereign_subject_holds = root
+				}
+			}
+			275 = {
+				add_core = L05
+				cede_province = L05
+			}
+		}
+		if = {
+			limit = {
+				4116 = {
+					country_or_non_sovereign_subject_holds = root
+				}
+			}
+			275 = {
+				add_core = L05
+				cede_province = L05
+			}
+		}
+	}
+	option = {
+		name = EDG_FEO_missions_event.40.b
+		add_prestige_or_monarch_power = { amount = 20 }
+		add_country_modifier = {
+			name = EDG_FEO_missions_event_40_modifier_1
+			duration = 5475
+		}
+	}
+	after = {
+		set_country_flag = EDG_FEO_exploison_1_end_flag_2
+	}
+}
+
+country_event = {#41平定萨莱
+	id = EDG_FEO_missions_event.41
+	title = EDG_FEO_missions_event.41.t
+	desc = EDG_FEO_missions_event.41.d
+	is_triggered_only = yes
+	option = {
+		name = EDG_FEO_missions_event.41.a
+		add_treasury = 200
+		add_prestige = 10
+	}
+	after = {
+		set_country_flag = EDG_FEO_exploison_1_end_flag_3
+	}
+}
+
+country_event = {#42平定亚速
+	id = EDG_FEO_missions_event.42
+	title = EDG_FEO_missions_event.42.t
+	desc = EDG_FEO_missions_event.42.d
+	is_triggered_only = yes
+	option = {
+		name = EDG_FEO_missions_event.42.a
+		add_treasury = 200
+		add_prestige = 10
+	}
+	after = {
+		set_country_flag = EDG_FEO_exploison_1_end_flag_3
+	}
+}
+
+country_event = {#43暗流
+	id = EDG_FEO_missions_event.43
+	title = EDG_FEO_missions_event.43.t
+	desc = EDG_FEO_missions_event.43.d
+	is_triggered_only = yes
+	option = {
+		name = EDG_FEO_missions_event.43.a
+		if = {
+			limit = {#哈吉格莱摄政且全部选有利于鞑靼的选项则直接跳过灾难
+				has_country_flag = EDG_FEO_missions_event_32_flag_1
+				has_country_flag = EDG_FEO_missions_event_13_flag_1
+			}
+			country_event = {
+				id = EDG_FEO_missions_event.44
+			}
+			random_province = { 
+				limit = { region = crimea_region }
+				spawn_rebels = {
+					type = noble_rebels
+					size = 0.005
+				} 
+				spawn_rebels = {
+					type = tribal_rebels
+					size = 0.005
+				} 
+			}
+		}
+		else = {
+			country_event = {
+				id = EDG_FEO_missions_event.38
+			}
+		}
+	}
+}
+
+country_event = {#44暗流未息-结局2鞑靼普通结局
+	id = EDG_FEO_missions_event.44
+	title = EDG_FEO_missions_event.44.t
+	desc = EDG_FEO_missions_event.44.d
+	is_triggered_only = yes
+	option = {
+		name = EDG_FEO_missions_event.44.a
+		set_country_flag = EDG_FEO_exploison_1_end_flag_1
+		add_country_modifier = {
+			name = EDG_FEO_missions_event_44_modifier
+			duration = -1
+		}
+		clr_country_flag = EDG_FEO_D1_4_flag 
+		change_tag = GLH
+		swap_non_generic_missions = yes
+		set_country_flag = EDG_FEO_missions_event_44_flag
+		add_government_reform = EDG_RMG_reform_1
+		swap_free_idea_group = yes
+		
+		EDG_FEO_heir_1 = yes
+		swap_free_idea_group = yes
+		hidden_effect = {
+			change_primary_culture = crimean
+			set_ruler_culture = crimean
+			set_heir_culture = crimean
+		}
+	}
+}
+
+country_event = {#45死为其名-结局3鞑靼完美结局
+	id = EDG_FEO_missions_event.45
+	title = EDG_FEO_missions_event.45.t
+	desc = EDG_FEO_missions_event.45.d
+	is_triggered_only = yes
+	option = {
+		name = EDG_FEO_missions_event.45.a
+		set_country_flag = EDG_FEO_missions_event_45_flag
+		if = {
+			limit = {#真结局
+				has_country_flag = EDG_FEO_missions_event_38_flag_b
+				has_country_flag = EDG_FEO_missions_event_39_flag_b
+				has_country_flag = EDG_FEO_exploison_1_end_flag_2
+				has_country_flag = EDG_FEO_exploison_1_end_flag_3
+			}
+			add_country_modifier = {
+				name = EDG_FEO_missions_event_45_modifier_1
+				duration = -1
+			}
+			add_country_modifier = {
+				name = EDG_FEO_missions_event_45_modifier_2
+				duration = -1
+			}
+		}
+		add_country_modifier = {
+			name = EDG_FEO_missions_event_45_modifier_3
+			duration = -1
+		}
+		clr_country_flag = EDG_FEO_D1_4_flag 
+		change_tag = GLH
+		swap_non_generic_missions = yes
+		
+		add_government_reform = EDG_RMG_reform_1
+		
+		set_country_flag = EDG_FEO_missions_event_44_flag
+		swap_free_idea_group = yes
+		EDG_FEO_heir_1 = yes
+		swap_free_idea_group = yes
+		hidden_effect = {
+			change_primary_culture = crimean
+			set_ruler_culture = crimean
+			set_heir_culture = crimean
+		}
+	}
+}
+
+country_event = {#46继业之人-结局4希腊完美结局
+	id = EDG_FEO_missions_event.46
+	title = EDG_FEO_missions_event.46.t
+	desc = EDG_FEO_missions_event.46.d
+	is_triggered_only = yes
+	option = {
+		name = EDG_FEO_missions_event.46.a
+		set_country_flag = EDG_FEO_missions_event_46_flag
+		if = {
+			limit = {#真结局
+				has_country_flag = EDG_FEO_missions_event_38_flag_a
+				has_country_flag = EDG_FEO_missions_event_39_flag_a
+				has_country_flag = EDG_FEO_exploison_1_end_flag_2
+				has_country_flag = EDG_FEO_exploison_1_end_flag_3
+			}
+			add_country_modifier = {
+				name = EDG_FEO_missions_event_46_modifier_1
+				duration = -1
+			}
+			add_country_modifier = {
+				name = EDG_FEO_missions_event_46_modifier_2
+				duration = -1
+			}
+		}
+		add_country_modifier = {
+			name = EDG_FEO_missions_event_46_modifier_3
+			duration = -1
+		}
+		clr_country_flag = EDG_FEO_D1_4_flag 
+		country_event = {
+			id = EDG_FEO_missions_event.1
+		}
+	}
+}
+
+country_event = {#47灾难结算
+	id = EDG_FEO_missions_event.47
+	title = EDG_FEO_missions_event.47.t
+	desc = EDG_FEO_missions_event.47.d
+	is_triggered_only = yes
+	immediate = {
+		hidden_effect = {
+			clr_country_flag = EDG_FEO_D1_4_flag 
+			set_country_flag = EDG_FEO_missions_event_47_flag
+		}
+	}
+	option = {
+		name = EDG_FEO_missions_event.47.a
+		add_stability = 5
+		add_treasury = 200
+		add_prestige = 10
+		if = {
+			limit = {#希腊完美结局1-真
+				tag = FEO
+				has_country_flag = EDG_FEO_missions_event_38_flag_a
+				has_country_flag = EDG_FEO_missions_event_39_flag_a
+				has_country_flag = EDG_FEO_exploison_1_end_flag_2
+				has_country_flag = EDG_FEO_exploison_1_end_flag_3
+				not = {
+					has_country_flag = EDG_FEO_missions_event_45_flag
+				}
+			}
+			FEO = {
+				country_event = {
+					id = EDG_FEO_missions_event.46
+				}
+			}
+		}
+		else_if = {
+			limit = {#希腊完美结局2
+				tag = FEO
+				has_country_flag = EDG_FEO_missions_event_38_flag_a
+				has_country_flag = EDG_FEO_missions_event_39_flag_b
+				has_country_flag = EDG_FEO_exploison_1_end_flag_2
+				not = {
+					has_country_flag = EDG_FEO_missions_event_45_flag
+				}
+			}
+			FEO = {
+				country_event = {
+					id = EDG_FEO_missions_event.46
+				}
+			}
+		}
+		else_if = {
+			limit = {#希腊完美结局3
+				tag = FEO
+				has_country_flag = EDG_FEO_missions_event_38_flag_b
+				has_country_flag = EDG_FEO_missions_event_39_flag_a
+				has_country_flag = EDG_FEO_exploison_1_end_flag_3
+				not = {
+					has_country_flag = EDG_FEO_missions_event_45_flag
+				}
+			}
+			FEO = {
+				country_event = {
+					id = EDG_FEO_missions_event.46
+				}
+			}
+		}
+		else_if = {
+			limit = {#鞑靼完美结局1
+				tag = FEO
+				has_country_flag = EDG_FEO_missions_event_38_flag_a
+				has_country_flag = EDG_FEO_missions_event_39_flag_b
+				has_country_flag = EDG_FEO_exploison_1_end_flag_3
+				not = {
+					has_country_flag = EDG_FEO_missions_event_46_flag
+				}
+			}
+			FEO = {
+				country_event = {
+					id = EDG_FEO_missions_event.45
+				}
+			}
+		}
+		else_if = {
+			limit = {#鞑靼完美结局2
+				tag = FEO
+				has_country_flag = EDG_FEO_missions_event_38_flag_b
+				has_country_flag = EDG_FEO_missions_event_39_flag_a
+				has_country_flag = EDG_FEO_exploison_1_end_flag_2
+				not = {
+					has_country_flag = EDG_FEO_missions_event_46_flag
+				}
+			}
+			FEO = {
+				country_event = {
+					id = EDG_FEO_missions_event.45
+				}
+			}
+		}
+		else_if = {
+			limit = {#鞑靼完美结局3-真
+				tag = FEO
+				has_country_flag = EDG_FEO_missions_event_38_flag_b
+				has_country_flag = EDG_FEO_missions_event_39_flag_b
+				has_country_flag = EDG_FEO_exploison_1_end_flag_2
+				has_country_flag = EDG_FEO_exploison_1_end_flag_3
+				not = {
+					has_country_flag = EDG_FEO_missions_event_46_flag
+				}
+			}
+			FEO = {
+				country_event = {
+					id = EDG_FEO_missions_event.45
+				}
+			}
+		}
+	}
+}
+
+country_event = {#48克里姆林宫之巅
+	id = EDG_FEO_missions_event.48
+	title = "flavor_feo.9.t"
+	desc = {
+		trigger = {
+			NOT = { tag = GLH }
+		}
+		desc = "flavor_feo.9.d"
+	}
+	desc = {
+		trigger = {
+			tag = GLH 
+		}
+		desc = EDG_FEO_missions_event.48.d
+	}
+	picture = GREAT_BUILDING_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = flavor_feo.9.a
+		if = {
+			limit = {
+				has_country_modifier = EDG_FEO_missions_event_40_modifier_1
+			}
+			remove_country_modifier = EDG_FEO_missions_event_40_modifier_1
+		}
+		add_country_modifier = {
+			name = EDG_FEO_missions_event_40_modifier_1
+			duration = 9125
+		}
+	}
+	option = {
+		name = flavor_feo.9.b
+		trigger = {
+			not = { tag = GLH }
+		}
+		russia_region = {
+			limit = { country_or_non_sovereign_subject_holds = root }
+			add_core = L07
+			cede_province = L07
+			remove_province_modifier = EDG_RUS_landowners_burghers_province_modifier
+			remove_province_modifier = EDG_RUS_landowners_church_province_modifier
+			remove_province_modifier = EDG_RUS_landowners_noble_province_modifier 
+		}
+		create_subject = {
+			subject_type = EDG_FEO_trade_subject_type
+			subject = L07
+		}
+		L07 = {
+			change_religion = ROOT 
+			russia_region = {
+				add_permanent_claim = L07
+			}
+			add_tariff_value = 0.5
+			add_liberty_desire = -100
+			add_country_modifier = {
+				name = EDG_FEO_missions_event_40_modifier
+				duration = -1
+			}
+		}
+	}
+	option = {
+		name = EDG_FEO_missions_event.48.a
+		trigger = {
+			or = {
+				tag = GLH
+				was_tag = GLH
+			}
+		}
+		russia_region = {
+			limit = { country_or_non_sovereign_subject_holds = root }
+			add_core = TAA
+			cede_province = TAA
+			remove_province_modifier = EDG_RUS_landowners_burghers_province_modifier
+			remove_province_modifier = EDG_RUS_landowners_church_province_modifier
+			remove_province_modifier = EDG_RUS_landowners_noble_province_modifier 
+		}
+		create_subject = {
+			subject_type = EDG_FEO_trade_subject_type
+			subject = TAA
+		}
+		TAA = {
+			change_religion = ROOT 
+			russia_region = {
+				add_permanent_claim = TAA
+			}
+			add_tariff_value = 0.25
+			add_liberty_desire = -100
+			add_country_modifier = {
+				name = EDG_FEO_missions_event_40_modifier
+				duration = -1
+			}
+		}
+	}
+}
+
+country_event = {#49罗马第一雄关
+	id = EDG_FEO_missions_event.49
+	desc = EDG_FEO_missions_event.49.d
+	title = EDG_FEO_missions_event.49.t
+	is_triggered_only = yes
+	picture = CONSTANTINOPLE_eventPicture
+	option = {
+		name = EDG_FEO_missions_event.49.a
+		151 = {
+			change_religion = root
+			change_culture = root
+			add_core = root
+			remove_core = BYZ
+			move_capital_effect = yes
+			EDG_FEO_missions_event_49_effect = yes
+			add_permanent_province_modifier = {
+				name = EDG_FEO_missions_event_49_modifier
+				duration = -1
+			}
+		}
+		custom_tooltip = ITA_unlock_roman_ambition
+		set_country_flag = ITA_unlock_roman_ambition_flag
+		add_government_power = {
+            mechanic_type = EDG_RMG_mechanic_1
+            power_type = EDG_RMG_mechanic_2_power
+            value = 10
+        }
+	}
+}
+
+country_event = {#50雪耻大马士革
+	id = EDG_FEO_missions_event.50
+	title = EDG_FEO_missions_event.50.t
+	desc = EDG_FEO_missions_event.50.d
+	picture = JERUSALEM_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = EDG_FEO_missions_event.50.a
+		add_country_modifier = {
+			name = EDG_FEO_missions_event_50_modifier 
+			duration = 3650
+		}
+		add_government_power = {
+            mechanic_type = EDG_RMG_mechanic_1
+            power_type = EDG_RMG_mechanic_2_power
+            value = 5
+        }
+	}
+}
+
+country_event = {#51大国？
+	id = EDG_FEO_missions_event.51
+	title = EDG_FEO_missions_event.51.t
+	desc = EDG_FEO_missions_event.51.d
+	picture = EDG_RMG_event_2
+	is_triggered_only = yes
+	option = {
+		name = EDG_FEO_missions_event.51.a
+		custom_tooltip = "EDG_RMG_C1_3_flag_tt"
+		set_country_flag = EDG_RMG_C1_3_flag_1
+		swap_free_idea_group = yes
+		add_power_projection = { 
+			type = 10_permanent_power_projection
+			amount = 10
+		}
+		change_adm = 1
+		change_dip = 1
+		change_mil = 1
+		add_prestige_or_monarch_power = { amount = 50 }
+		swap_free_idea_group = yes
+		add_government_power = {
+            mechanic_type = EDG_RMG_mechanic_1
+            power_type = EDG_RMG_mechanic_2_power
+            value = 25
+        }
+		
+		add_ruler_personality = legendary_conqueror_personality
+	}
+}
+
+country_event = {#52将死
+	id = EDG_FEO_missions_event.52
+	title = EDG_FEO_missions_event.52.t
+	desc = EDG_FEO_missions_event.52.d
+	picture = EDG_RMG_event_2
+	is_triggered_only = yes
+	option = {#西征
+		name = EDG_FEO_missions_event.52.a
+		set_country_flag = EDG_RMG_C1_1_flag_1
+		add_country_modifier = {
+			name = EDG_RMG_C1_1_modifier_2
+			duration = 7200
+		}
+		custom_tooltip = EDG_RMG_C1_1_tt_1
+		add_government_power = {
+            mechanic_type = EDG_RMG_mechanic_1
+            power_type = EDG_RMG_mechanic_2_power
+            value = 25
+        }
+	}
+	option = {#东征
+		name = EDG_FEO_missions_event.52.b
+		set_country_flag = EDG_RMG_C1_1_flag_2
+		add_country_modifier = {
+			name = EDG_RMG_C1_1_modifier_2
+			duration = 7200
+		}
+		custom_tooltip = EDG_RMG_C1_1_tt_2
+		add_government_power = {
+            mechanic_type = EDG_RMG_mechanic_1
+            power_type = EDG_RMG_mechanic_2_power
+            value = 25
+        }
+	}
+}
+
+country_event = {#53行政制度改革
+	id = EDG_FEO_missions_event.53
+	title = EDG_FEO_missions_event.53.t
+	desc = EDG_FEO_missions_event.53.d
+	picture = ADVISOR_eventPicture
+	is_triggered_only = yes
+	option = {#减轻属国行政负担
+		name = EDG_FEO_missions_event.53.a
+		trigger = {
+			not = { has_country_flag = EDG_FEO_missions_event_53_flag_a }
+		}
+		set_country_flag = EDG_FEO_missions_event_53_flag_a
+		custom_tooltip = EDG_FEO_missions_event_53_flag_a_tt
+		add_government_power = {
+			mechanic_type = EDG_RMG_mechanic_1
+			power_type = EDG_RMG_mechanic_2_power
+			value = -10
+		}
+	}
+	option = {#注重城市发展
+		name = EDG_FEO_missions_event.53.b
+		trigger = {
+			not = { has_country_flag = EDG_FEO_missions_event_53_flag_b }
+		}
+		set_country_flag = EDG_FEO_missions_event_53_flag_b
+		add_country_modifier = {
+			name = EDG_FEO_missions_event_53_b_modifier
+			duration = -1
+		}
+		add_government_power = {
+			mechanic_type = EDG_RMG_mechanic_1
+			power_type = EDG_RMG_mechanic_2_power
+			value = -50
+		}
+	}
+	option = {#改革行政制度
+		name = EDG_FEO_missions_event.53.c
+		trigger = {
+			not = { has_country_flag = EDG_FEO_missions_event_53_flag_c }
+		}
+		set_country_flag = EDG_FEO_missions_event_53_flag_c
+		custom_tooltip = EDG_FEO_missions_event_53_flag_c_tt
+		add_government_power = {
+			mechanic_type = EDG_RMG_mechanic_1
+			power_type = EDG_RMG_mechanic_2_power
+			value = -25
+		}
+	}
+	option = {#减少行政冗余
+		name = EDG_FEO_missions_event.53.e
+		trigger = {
+			has_country_flag = EDG_FEO_missions_event_53_flag_a
+			has_country_flag = EDG_FEO_missions_event_53_flag_b
+			has_country_flag = EDG_FEO_missions_event_53_flag_c
+		}
+		add_country_modifier = {
+			name = EDG_FEO_missions_event_53_e_modifier 
+			duration = 1825
+		}
+		custom_tooltip = EDG_FEO_missions_event_53_e_modifier_tt
+	}
+}
+
+country_event = {#54经济制度改革
+	id = EDG_FEO_missions_event.54
+	title = EDG_FEO_missions_event.54.t
+	desc = EDG_FEO_missions_event.54.d
+	picture = DECLARATION_INDEPENDENCE_eventPicture
+	is_triggered_only = yes
+	option = {#经济强化1
+		name = EDG_FEO_missions_event.54.a
+		trigger = {
+			not = { has_country_flag = EDG_FEO_missions_event_54_flag_a }
+		}
+		set_country_flag = EDG_FEO_missions_event_54_flag_a
+		add_country_modifier = {
+			name = EDG_FEO_missions_event_54_flag_a_modifier
+			duration = -1
+		}
+		add_government_power = {
+			mechanic_type = EDG_RMG_mechanic_1
+			power_type = EDG_RMG_mechanic_2_power
+			value = -15
+		}
+	}
+	option = {#经济强化2
+		name = EDG_FEO_missions_event.54.b
+		trigger = {
+			not = { has_country_flag = EDG_FEO_missions_event_54_flag_b }
+		}
+		set_country_flag = EDG_FEO_missions_event_54_flag_b
+		custom_tooltip = EDG_FEO_missions_event_54_flag_b_tt
+		add_government_power = {
+			mechanic_type = EDG_RMG_mechanic_1
+			power_type = EDG_RMG_mechanic_2_power
+			value = -50
+		}
+	}
+	option = {#经济强化3
+		name = EDG_FEO_missions_event.54.c
+		trigger = {
+			not = { has_country_flag = EDG_FEO_missions_event_54_flag_c }
+		}
+		set_country_flag = EDG_FEO_missions_event_54_flag_c
+		add_country_modifier = {
+			name = EDG_FEO_missions_event_54_flag_c_modifier
+			duration = -1
+		}
+		add_government_power = {
+			mechanic_type = EDG_RMG_mechanic_1
+			power_type = EDG_RMG_mechanic_2_power
+			value = -50
+		}
+	}
+	option = {#经济强化4
+		name = EDG_FEO_missions_event.54.e
+		trigger = {
+			has_country_flag = EDG_FEO_missions_event_54_flag_c
+			has_country_flag = EDG_FEO_missions_event_54_flag_b
+			has_country_flag = EDG_FEO_missions_event_54_flag_a
+		}
+		add_country_modifier = {
+			name = EDG_FEO_missions_event_54_e_modifier
+			duration = 1825
+		}
+	}
+}
+
+country_event = {#55军事制度改革
+	id = EDG_FEO_missions_event.55
+	title = EDG_FEO_missions_event.55.t
+	desc = EDG_FEO_missions_event.55.d
+	picture = MONGOL_BANNERS_eventPicture
+	is_triggered_only = yes
+	option = {#军事强化1
+		name = EDG_FEO_missions_event.55.a
+		trigger = {
+			not = { has_country_flag = EDG_FEO_missions_event_55_flag_a }
+		}
+		set_country_flag = EDG_FEO_missions_event_55_flag_a
+		custom_tooltip = EDG_FEO_missions_event_55_flag_a_tt
+		add_government_power = {
+			mechanic_type = EDG_RMG_mechanic_1
+			power_type = EDG_RMG_mechanic_2_power
+			value = -25
+		}
+	}
+	option = {#军事强化2
+		name = EDG_FEO_missions_event.55.b
+		trigger = {
+			not = { has_country_flag = EDG_FEO_missions_event_55_flag_b }
+		}
+		set_country_flag = EDG_FEO_missions_event_55_flag_b
+		custom_tooltip = EDG_FEO_missions_event_55_flag_b_tt
+		add_government_power = {
+			mechanic_type = EDG_RMG_mechanic_1
+			power_type = EDG_RMG_mechanic_2_power
+			value = -15
+		}
+	}
+	option = {#军事强化3
+		name = EDG_FEO_missions_event.55.c
+		trigger = {
+			not = { has_country_flag = EDG_FEO_missions_event_55_flag_c }
+		}
+		set_country_flag = EDG_FEO_missions_event_55_flag_c
+		custom_tooltip = EDG_FEO_missions_event_55_flag_c_tt
+		add_government_power = {
+			mechanic_type = EDG_RMG_mechanic_1
+			power_type = EDG_RMG_mechanic_2_power
+			value = -10
+		}
+	}
+	option = {#军事强化4
+		name = EDG_FEO_missions_event.55.e
+		trigger = {
+			has_country_flag = EDG_FEO_missions_event_55_flag_a
+			has_country_flag = EDG_FEO_missions_event_55_flag_b
+			has_country_flag = EDG_FEO_missions_event_55_flag_c
+		}
+		#add_yearly_manpower = 2
+		add_country_modifier = {
+			name = EDG_FEO_missions_event_55_e_modifier
+			duration = 1825
+		}
+	}
+}
+
+country_event = {#56复兴伊利汗国
+	id = EDG_FEO_missions_event.56
+	title = EDG_FEO_missions_event.56.t
+	desc = EDG_FEO_missions_event.56.d
+	picture = MONGOL_BANNERS_eventPicture
+	is_triggered_only = yes
+	option = {#任命一个下属汗。
+		name = EDG_FEO_missions_event.56.a
+		persia_region = {
+			limit = {
+				owned_by = ROOT
+			}
+			add_core = ILK
+			if = {
+				limit = { is_core = ROOT }
+				remove_core = ROOT
+			}
+		}
+		release = ILK
+		create_subject = {
+			subject_type = EDG_FEO_trade_subject_type
+			subject = ILK
+		}
+		ILK = {
+			change_government = monarchy
+			#set_legacy_government = despotic_monarchy
+			change_primary_culture = ROOT
+			change_religion = ROOT
+			define_ruler = {
+				dynasty = ROOT
+				culture = ROOT
+				religion = ROOT
+			}
+		}
+		if = {
+			limit = {
+				has_country_modifier = EDG_RMG_D1_2_modifier
+			}
+			remove_country_modifier = EDG_RMG_D1_2_modifier
+			add_country_modifier = {
+				name = EDG_RMG_D1_2_modifier
+				duration = -1
+			}
+		}
+	}
+	option = {#我们可以自己统治波斯。
+		name = EDG_FEO_missions_event.56.b
+		4338 = {
+			add_base_tax = 2
+			add_base_manpower = 2
+			add_base_production = 2
+		}
+		if = {
+			limit = {
+				has_country_modifier = EDG_RMG_D1_2_modifier
+			}
+			remove_country_modifier = EDG_RMG_D1_2_modifier
+			add_country_modifier = {
+				name = EDG_RMG_D1_2_modifier
+				duration = -1
+			}
+		}
+	}
+}
+
+country_event = {#57蒙古帝国治下的和平
+	id = EDG_FEO_missions_event.57
+	title = EDG_FEO_missions_event.57.t
+	desc = EDG_FEO_missions_event.57.d
+	is_triggered_only = yes
+	picture = EDG_RMG_event_2
+	option = {
+		name = EDG_FEO_missions_event.57.a
+		add_country_modifier = {
+			name = EDG_RMG_C1_7_modifier
+			duration = -1
+		}
+		change_tag = MGE
+		change_adm = 1
+		change_dip = 1
+		change_mil = 1
+		add_ruler_personality = legendary_conqueror_personality
+	}
+	option = {
+		name = EDG_FEO_missions_event.57.b
+		add_country_modifier = {
+			name = EDG_RMG_C1_7_modifier
+			duration = -1
+		}
+		#change_tag = MGE
+		change_adm = 1
+		change_dip = 1
+		change_mil = 1
+		add_ruler_personality = legendary_conqueror_personality
+	}
+}
+
+country_event = {#58罗马兀鲁斯
+	id = EDG_FEO_missions_event.58
+	title = EDG_FEO_missions_event.58.t
+	desc = EDG_FEO_missions_event.58.d
+	is_triggered_only = yes
+	picture = BYZANTINE_EMPEROR_eventPicture
+	option = {
+		name = EDG_FEO_missions_event.58.a
+		change_tag = RMG
+		add_stability_or_adm_power = yes
+		if = {
+			limit = { has_country_modifier = EDG_RMG_A1_2_modifier }
+			remove_country_modifier = EDG_RMG_A1_2_modifier
+		}
+		add_country_modifier = {
+			name = EDG_RMG_A1_2_modifier
+			duration = -1
+		}
+		add_power_projection = { 
+			type = 10_permanent_power_projection
+			amount = 10
+		}
+		add_government_power = {
+			mechanic_type = EDG_RMG_mechanic_1
+			power_type = EDG_RMG_mechanic_2_power
+			value = 25
+		}
+		add_ruler_personality = EDG_the_August
+		add_heir_personality = EDG_the_August
+		change_primary_culture = EDG_RMG_altaic
+		
+		118 = {
+			change_culture = EDG_RMG_altaic
+		}
+		custom_tooltip = EDG_FEO_missions_event_58_a_tt
+		hidden_effect = {
+			set_ruler_culture = EDG_RMG_altaic
+			set_heir_culture = EDG_RMG_altaic
+			set_consort_culture = EDG_RMG_altaic
+			every_owned_province = {
+				limit = {
+					culture_group = ROOT
+				}
+				change_culture = EDG_RMG_altaic
+			}
+			every_province = {
+				limit = {
+					or ={
+						owner = {
+							tag = root
+						}
+						owner = {
+							is_subject_of = root
+						}
+					}
+					culture_group = tartar
+				}
+				change_culture = EDG_RMG_altaic
+			}
+			every_province = {
+				limit = {
+					or ={
+						owner = {
+							tag = root
+						}
+						owner = {
+							is_subject_of = root
+						}
+					}
+					culture_group = altaic
+					not = { culture = EDG_RMG_altaic }
+				}
+				change_culture = EDG_RMG_altaic
+			}
+			every_province = {
+				limit = {
+					or ={
+						owner = {
+							tag = root
+						}
+						owner = {
+							is_subject_of = root
+						}
+					}
+					culture_group = byzantine
+				}
+				change_culture = EDG_RMG_altaic
+			}
+
+		}
+	}
+}
+
+#继承危机事件组
+country_event = {#59风暴之命-哈吉格莱之死
+	id = EDG_FEO_missions_event.59
+	title = EDG_FEO_missions_event.59.t
+	desc = EDG_FEO_missions_event.59.d
+	is_triggered_only = yes
+	option = {
+		name = EDG_FEO_missions_event.59.a
+		EDG_FEO_ruler_4 = yes
+		set_ruler_flag = EDG_FEO_ruler_4_flag
+		set_country_flag = EDG_FEO_missions_event_59_flag
+		add_government_power = {
+			mechanic_type = EDG_RMG_mechanic_1
+			power_type = EDG_RMG_mechanic_2_power
+			value = -200
+		}
+		add_stability = -1
+		country_event = {
+			id = EDG_FEO_missions_event.60
+		}
+	}
+}
+
+country_event = {#60忽里勒台大会认定的汗王
+	id = EDG_FEO_missions_event.60
+	title = EDG_FEO_missions_event.60.t
+	desc = EDG_FEO_missions_event.60.d
+	is_triggered_only = yes
+	option = {
+		name = EDG_FEO_missions_event.60.a
+		change_adm = 1
+		change_dip = 1
+		change_mil = 1
+		add_ruler_personality = conqueror_personality
+		add_government_power = {
+			mechanic_type = EDG_RMG_mechanic_1
+			power_type = EDG_RMG_mechanic_2_power
+			value = 50
+		}
+		add_stability = 1
+		hidden_effect = {
+			country_event = {
+				id = EDG_FEO_missions_event.61
+				days = 30
+			}
+		}
+	}
+}
+
+country_event = {#61质疑大汗的权威
+	id = EDG_FEO_missions_event.61
+	title = EDG_FEO_missions_event.61.t
+	desc = EDG_FEO_missions_event.61.d
+	is_triggered_only = yes
+	option = {
+		name = EDG_FEO_missions_event.61.a
+		add_prestige = -20
+		random_province = { 
+			limit = { owned_by = root }
+			spawn_rebels = {
+				type = pretender_rebels
+				size = 1
+		    } 
+	    }
+		random_province  = {
+			limit = { owned_by = root }
+			spawn_rebels = {
+				type = noble_rebels
+				size = 1
+		    }
+		}
+		hidden_effect = {
+			country_event = {
+				id = EDG_FEO_missions_event.62
+				days = 30
+			}
+		}
+	}
+}
+
+country_event = {#62叛军势力逐渐衰落
+	id = EDG_FEO_missions_event.62
+	title = EDG_FEO_missions_event.62.t
+	desc = EDG_FEO_missions_event.62.d
+	is_triggered_only = yes
+	option = {
+		name = EDG_FEO_missions_event.62.a
+		change_adm = 1
+		change_dip = 1
+		change_mil = 1
+		hidden_effect = {
+			country_event = {
+				id = EDG_FEO_missions_event.63
+				days = 30
+			}
+		}
+	}
+}
+
+country_event = {#63明里格莱质疑汗位
+	id = EDG_FEO_missions_event.63
+	title = EDG_FEO_missions_event.63.t
+	desc = EDG_FEO_missions_event.63.d
+	is_triggered_only = yes
+	option = {
+		name = EDG_FEO_missions_event.63.a
+		EDG_FEO_rebels_1 = yes
+		add_stability = -1
+		add_prestige = -20
+		hidden_effect = {
+			country_event = {
+				id = EDG_FEO_missions_event.64
+				days = 60
+			}
+		}
+	}
+}
+
+country_event = {#64明里格莱势力衰落
+	id = EDG_FEO_missions_event.64
+	title = EDG_FEO_missions_event.64.t
+	desc = EDG_FEO_missions_event.64.d
+	is_triggered_only = yes
+	option = {
+		name = EDG_FEO_missions_event.64.a
+		change_adm = 1
+		change_dip = 1
+		hidden_effect = {
+			country_event = {
+				id = EDG_FEO_missions_event.65
+				days = 60
+			}
+		}
+	}
+}
+
+country_event = {#65明里格莱卷土重来
+	id = EDG_FEO_missions_event.65
+	title = EDG_FEO_missions_event.65.t
+	desc = EDG_FEO_missions_event.65.d
+	is_triggered_only = yes
+	immediate = {
+		EDG_FEO_rebels_1 = yes
+		add_stability = -1
+		add_prestige = -20
+	}
+	option = {
+		name = EDG_FEO_missions_event.65.a
+		add_stability = 1
+		hidden_effect = {
+			country_event = {
+				id = EDG_FEO_missions_event.66
+				days = 60
+			}
+		}
+	}
+	option = {
+		name = EDG_FEO_missions_event.65.b
+		clear_rebels = yes 
+		EDG_FEO_ruler_5 = yes
+		hidden_effect = {
+			country_event = {
+				id = EDG_FEO_missions_event.67
+				days = 30
+			}
+		}
+	}
+}
+#结局1
+country_event = {#66彻底击溃明里格莱
+	id = EDG_FEO_missions_event.66
+	title = EDG_FEO_missions_event.66.t
+	desc = EDG_FEO_missions_event.66.d
+	is_triggered_only = yes
+	option = {
+		name = EDG_FEO_missions_event.66.a
+		change_mil = 1
+		add_stability = 6
+		add_prestige = 50
+		add_ruler_modifier = {
+			name = EDG_FEO_missions_event_66_modifier
+			duration = -1
+		}
+		add_government_power = {
+			mechanic_type = EDG_RMG_mechanic_1
+			power_type = EDG_RMG_mechanic_2_power
+			value = 100
+		}
+		set_country_flag = EDG_RMG_A1_1_flag
+	}
+}
+
+#结局2
+country_event = {#67努儿 道剌特·格莱的反扑
+	id = EDG_FEO_missions_event.67
+	title = EDG_FEO_missions_event.67.t
+	desc = EDG_FEO_missions_event.67.d
+	is_triggered_only = yes
+	option = {
+		name = EDG_FEO_missions_event.67.a
+		EDG_FEO_rebels_3 = yes
+		hidden_effect = {
+			country_event = {
+				id = EDG_FEO_missions_event.68
+				days = 15
+			}
+		}
+	}
+}
+
+country_event = {#68海达尔·格莱叛乱
+	id = EDG_FEO_missions_event.68
+	title = EDG_FEO_missions_event.68.t
+	desc = EDG_FEO_missions_event.68.d
+	is_triggered_only = yes
+	option = {
+		name = EDG_FEO_missions_event.68.a
+		EDG_FEO_rebels_4 = yes
+		hidden_effect = {
+			country_event = {
+				id = EDG_FEO_missions_event.69
+				days = 60
+			}
+		}
+	}
+}
+
+country_event = {#69微风
+	id = EDG_FEO_missions_event.69
+	title = EDG_FEO_missions_event.69.t
+	desc = EDG_FEO_missions_event.69.d
+	is_triggered_only = yes
+	option = {
+		name = EDG_FEO_missions_event.69.a
+		add_stability = 6
+		add_prestige = 50
+		add_ruler_modifier = {
+			name = EDG_FEO_missions_event_66_modifier
+			duration = -1
+		}
+		custom_tooltip = EDG_FEO_missions_event_66_modifier_desc
+		add_government_power = {
+			mechanic_type = EDG_RMG_mechanic_1
+			power_type = EDG_RMG_mechanic_2_power
+			value = 100
+		}
+		country_event = {
+			id = EDG_FEO_missions_event.70
+		}
+	}
+}
+
+country_event = {#70登上汗位
+	id = EDG_FEO_missions_event.70
+	title = EDG_FEO_missions_event.70.t
+	desc = EDG_FEO_missions_event.70.d
+	is_triggered_only = yes
+	option = {
+		name = EDG_FEO_missions_event.70.a
+		add_ruler_personality = legendary_conqueror_personality
+		add_government_power = {
+			mechanic_type = EDG_RMG_mechanic_1
+			power_type = EDG_RMG_mechanic_2_power
+			value = 50
+		}
+		set_country_flag = EDG_RMG_A1_1_flag
+	}
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+country_event = {#98外交点收购国家
+	id = EDG_FEO_missions_event.98
+	title = EDG_FEO_missions_event.98.t
+	picture = BANKRUPTCY_eventPicture
+	desc = {
+		trigger = {
+			NOT = {
+				has_country_flag = EDG_FEO_annexationaction_stability_6_flag
+			}
+		}
+		desc =EDG_FEO_missions_event.98.d
+	}
+	desc = {
+		trigger = {
+			has_country_flag = EDG_FEO_annexationaction_stability_6_flag
+		}
+		desc = EDG_FEO_missions_event.98.d.t
+	}
+	is_triggered_only = yes 
+	immediate = {
+		set_country_flag = EDG_FEO_test_flag_1
+		hidden_effect = {
+			event_target:EDG_FEO_test_target = {
+				set_variable = {
+					which = EDG_FEO_total_development_var
+					value = 0
+				}
+				export_to_variable = {
+					which = EDG_FEO_total_development_var
+					value = trigger_value:total_development
+				}
+				set_variable = {
+					which = EDG_FEO_total_development_var_use
+					which = EDG_FEO_total_development_var
+				}
+				multiply_variable = {
+					which = EDG_FEO_total_development_var_use
+					value = 1
+				}
+				
+				if = {
+					limit = {
+						#has_country_flag = EDG_FEO_annexationaction_stability_flag
+						has_country_flag = EDG_FEO_annexationaction_stability_6_flag
+					}
+					multiply_variable = {
+						which = EDG_FEO_total_development_var_use
+						value = 6
+					}
+				}
+				else = {
+					multiply_variable = {
+						which = EDG_FEO_total_development_var_use
+						value = 8
+					}
+				}
+				set_variable = {
+					which = EDG_FEO_total_var 
+					which = EDG_FEO_total_development_var_use
+				}
+				root = {
+					set_variable = {
+						which = EDG_FEO_total_var 
+						which = prev
+					}
+					set_variable = {
+						which = EDG_FEO_total_development_var
+						which = prev
+					}
+				}
+			}
+			set_variable = {
+				which = EDG_FEO_diplomatic_annexation_cost
+				value = 0
+			}
+			set_variable = {
+				which = EDG_FEO_diplomatic_annexation_cost_var
+				value = 0
+			}
+			set_variable = {
+				which = EDG_FEO_administrative_efficiency
+				value = 0
+			}
+			set_variable = {
+				which = EDG_FEO_annexation_cost_var
+				value = 0
+			}
+			set_variable = {
+				which = EDG_FEO_total_var_cost
+				value = 0
+			}
+			set_variable = {
+				which = EDG_FEO_dip_power_cost_var
+				value = 0
+			}
+			set_variable = {
+				which = EDG_FEO_power_var
+				value = 0
+			}
+			set_variable = {
+				which = EDG_FEO_all_power_cost
+				value = 0
+			}
+			root = {
+				export_to_variable = {
+					which = EDG_FEO_diplomatic_annexation_cost
+					value = modifier:diplomatic_annexation_cost
+				}
+				export_to_variable = {
+					which = EDG_FEO_administrative_efficiency
+					value = modifier:administrative_efficiency
+				}
+				export_to_variable = {
+					which = EDG_FEO_all_power_cost
+					value = modifier:all_power_cost
+				}
+				export_to_variable = {
+					which = EDG_FEO_power_var
+					value = trigger_value:dip_power
+				}
+				export_to_variable = {
+					which = EDG_FEO_dip_power_cost_var
+					value = trigger_value:dip_power
+				}
+				if = {
+					limit = {
+						adm_tech = 17
+					}
+					change_variable = {
+						which = EDG_FEO_administrative_efficiency
+						value = 0.1
+					}
+				}
+				if = {
+					limit = {
+						adm_tech = 23
+					}
+					change_variable = {
+						which = EDG_FEO_administrative_efficiency
+						value = 0.1
+					}
+				}
+				if = {
+					limit = {
+						adm_tech = 27
+					}
+					change_variable = {
+						which = EDG_FEO_administrative_efficiency
+						value = 0.1
+					}
+				}
+				set_variable = {
+					which = EDG_FEO_diplomatic_annexation_cost_var
+					which = EDG_FEO_diplomatic_annexation_cost
+				}
+				change_variable = {
+					which = EDG_FEO_diplomatic_annexation_cost_var
+					which = EDG_FEO_all_power_cost
+				}
+				change_variable = {
+					which = EDG_FEO_diplomatic_annexation_cost_var
+					value = 1
+				}
+				subtract_variable = {
+					which = EDG_FEO_diplomatic_annexation_cost_var
+					which = EDG_FEO_administrative_efficiency
+				}
+				set_variable = {
+					which = EDG_FEO_annexation_cost_var
+					which = EDG_FEO_diplomatic_annexation_cost_var
+				}
+				if = {
+					limit = {
+						NOT = {
+							check_variable = {
+								which = EDG_FEO_annexation_cost_var
+								value = 0.015
+							}
+						}
+						
+					}
+					set_variable = {
+						which = EDG_FEO_annexation_cost_var
+						value = 0.015
+					}
+				}
+				multiply_variable = {
+					which = EDG_FEO_total_var 
+					which = EDG_FEO_annexation_cost_var
+				}
+				if = {
+					limit = {
+						has_country_flag = EDG_FEO_annexationaction_stability_flag
+						check_variable = {
+							which = EDG_FEO_total_var
+							value = 150
+						}
+					}
+					subtract_variable = {
+						which = EDG_FEO_total_var
+						value = 100
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = EDG_FEO_annexationaction_stability_flag
+						check_variable = {
+							which = EDG_FEO_total_var
+							value = 100
+						}
+					 }
+					 subtract_variable = {
+						which = EDG_FEO_total_var
+						value = 50
+					}
+				}
+				set_variable = {
+					which = EDG_FEO_total_var_cost
+					which = EDG_FEO_total_var
+				}
+				subtract_variable = {
+					which = EDG_FEO_power_var
+					which = EDG_FEO_total_var_cost
+				}
+				
+			}
+		}
+		#custom_tooltip = EDG_FEO_test_tt
+	}
+	option = {
+		name = EDG_FEO_missions_event.98.a
+		trigger = {
+			check_variable = {
+				which = EDG_FEO_power_var
+				value = -998
+			}	
+		}
+		custom_tooltip = EDG_FEO_test_tt
+		hidden_effect = {
+			if = {
+				limit = {
+					not = {
+						check_variable = {
+							which = EDG_FEO_total_var_cost
+							value = 1
+						}
+					}
+				}
+				set_variable = {
+					which = EDG_FEO_total_var_cost
+					value = 1
+				}
+			}
+			while = {
+				limit = { 
+					check_variable = {
+						which = EDG_FEO_total_var_cost 
+						value = 1
+					}
+				}
+				subtract_variable = {
+					which = EDG_FEO_total_var_cost
+					value = 1
+				}
+				add_dip_power = -1
+			}
+		}
+		inherit = event_target:EDG_FEO_test_target
+		if = {
+			limit = {
+				has_country_flag = EDG_FEO_annexationaction_plus_flag_1
+			}
+			clr_country_flag = EDG_FEO_annexationaction_plus_flag_1
+			adm_power_cost = 100
+		}
+		if = {
+			limit = {
+				has_country_flag = EDG_FEO_annexationaction_plus_flag_2
+			}
+			adm_power_cost = 50
+			clr_country_flag = EDG_FEO_annexationaction_plus_flag_2
+			add_country_modifier = {
+				name = EDG_FEO_annexationaction_plus_modifier
+				duration = 1825
+			}
+		}
+	}
+	option = {
+		name = EDG_FEO_missions_event.98.b
+		if = {
+			limit = {
+				has_country_flag = EDG_FEO_annexationaction_plus_flag_1
+			}
+			clr_country_flag = EDG_FEO_annexationaction_plus_flag_1
+		}
+	}
+	
+	after = {
+		clr_country_flag = EDG_FEO_test_flag_1
+	}
+}
+
+country_event = {#99测试刷新任务
+	id = EDG_FEO_missions_event.99
+	title = EDG_FEO_missions_event.99.t
+	desc = EDG_FEO_missions_event.99.t
+	is_triggered_only = yes 
+	option = {
+		name = EDG_FEO_missions_event.99.a 
+		set_country_flag = EDG_FEO_D1_4_flag_1
+		clr_country_flag = EDG_FEO_D1_4_flag_2
+		swap_non_generic_missions = yes
+	}
+	option = {
+		name = EDG_FEO_missions_event.99.b
+		set_country_flag = EDG_FEO_D1_4_flag_2
+		clr_country_flag = EDG_FEO_D1_4_flag_1
+		swap_non_generic_missions = yes
+	}
+	option = {
+		name = EDG_FEO_missions_event.99.c
+		set_country_flag = EDG_FEO_D1_4_flag_1
+		set_country_flag = EDG_FEO_D1_4_flag_1_a
+		clr_country_flag = EDG_FEO_D1_4_flag_2
+		clr_country_flag = EDG_FEO_D1_4_flag_2_a
+		swap_non_generic_missions = yes
+	}
+	option = {
+		name = EDG_FEO_missions_event.99.d
+		set_country_flag = EDG_FEO_D1_4_flag_2
+		set_country_flag = EDG_FEO_D1_4_flag_2_a
+		clr_country_flag = EDG_FEO_D1_4_flag_1_a
+		set_country_flag = EDG_FEO_D1_4_flag_1
+		swap_non_generic_missions = yes
+	}
+	option = {
+		name = EDG_FEO_missions_event.99.f
+		change_tag = GLH
+		swap_non_generic_missions = yes
+	}
+}
+
+country_event = {#100测试吞东欧
+	id = EDG_FEO_missions_event.100
+	is_triggered_only = yes
+	option = {
+		name = EDG_FEO_missions_event.100.a
+		eastern_europe_superregion = {
+			cede_province = root 
+			add_core = root
+		}
+	}
+}
+
+#同化事件
+#希腊
+country_event = {#传播希腊认同
+	id = EDG_FEO_missions_event.101
+	desc = EDG_FEO_missions_event.101.d
+	title = EDG_FEO_missions_event.101.t
+	is_triggered_only = yes
+	picture = FARMING_eventPicture
+	trigger = {
+		any_owned_province = {
+			not = { culture = goths }
+		}
+	}
+	option = {
+		name = EDG_FEO_missions_event.101.a
+		if = {
+			limit = {
+				has_country_flag = EDG_FEO_B1_c_6_flag_1
+			}
+			random_owned_area = {
+				limit = {
+					not = { culture = goths }
+				}
+				change_culture = goths
+			}
+		}
+		else_if = {
+			limit = { has_country_flag = EDG_FEO_E1_b_3_flag }
 			random_owned_province = {
 				limit = {
-					OR = {
-						culture_group = east_slavic
-						culture_group = south_slavic
-						culture_group = west_slavic
-					}
-					not = { culture_group = germanic }
+					not = { culture = goths }
 				}
-				change_culture = EDG_rusland
-			 }
-		  }
+				change_culture = goths
+			}
+			random_owned_province = {
+				limit = {
+					not = { culture = goths }
+				}
+				change_culture = goths
+			}
+		}
+		else = {
+			random_owned_province = {
+				limit = {
+					not = { culture = goths }
+				}
+				change_culture = goths
+			}
+		}
+	}
+}
+
+country_event = {#迁徙运动
+	id = EDG_FEO_missions_event.102
+	desc = EDG_FEO_missions_event.102.d
+	title = EDG_FEO_missions_event.102.t
+	is_triggered_only = yes
+	picture = FARMING_eventPicture
+	trigger = {
+		any_subject_country = {
+			any_owned_province = {
+				not = { culture = goths }
+			}
+		}
+	}
+	option = {
+		name = EDG_FEO_missions_event.102.a
+		if = {
+			limit = {
+				has_country_flag = EDG_FEO_B1_b_6_flag_1
+			}
+			random_subject_country = {
+				random_owned_area = {
+					limit = {
+						not = { culture = goths }
+					}
+					change_culture = goths
+				}
+			}
+		}
+		else_if = {
+			limit = { has_country_flag = EDG_FEO_E1_b_3_flag }
+			random_subject_country = {
+				random_owned_province = {
+					limit = {
+						not = { culture = goths }
+					}
+					change_culture = goths
+				}
+			}
+			random_subject_country = {
+				random_owned_province = {
+					limit = {
+						not = { culture = goths }
+					}
+					change_culture = goths
+				}
+			}
+		}
+		else = {
+			random_subject_country = {
+				random_owned_province = {
+					limit = {
+						not = { culture = goths }
+					}
+					change_culture = goths
+				}
+			}
+		}
+	}
+}
+
+#日耳曼
+country_event = {#传播哥特认同
+	id = EDG_FEO_missions_event.103
+	desc = EDG_FEO_missions_event.103.d
+	title = EDG_FEO_missions_event.103.t
+	is_triggered_only = yes
+	picture = FARMING_eventPicture
+	trigger = {
+		any_owned_province = {
+			not = { culture = goths }
+		}
+	}
+	option = {
+		name = EDG_FEO_missions_event.103.a
+		random_owned_province = {
+			limit = {
+				not = { culture = gothic_ger }
+			}
+			change_culture = gothic_ger
+		}
+		if = {
+			limit = {
+				has_country_flag = EDG_FEO_B1_c_6_flag_1
+			}
+			random_owned_area = {
+				limit = {
+					not = { culture = gothic_ger }
+				}
+				change_culture = gothic_ger
+			}
+			
+		}
+		else_if = {
+			limit = { has_country_flag = EDG_FEO_D1_c_4_flag }
+			random_owned_province = {
+				limit = {
+					not = { culture = gothic_ger }
+				}
+				change_culture = gothic_ger
+			}
+			random_owned_province = {
+				limit = {
+					not = { culture = gothic_ger }
+				}
+				change_culture = gothic_ger
+			}
+			
+		}
+		else = {
+			random_owned_province = {
+				limit = {
+					not = { culture = gothic_ger }
+				}
+				change_culture = gothic_ger
+			}
+			
+		}
+	}
+}
+
+country_event = {#为属国传播哥特认同
+	id = EDG_FEO_missions_event.104
+	desc = EDG_FEO_missions_event.104.d
+	title = EDG_FEO_missions_event.104.t
+	is_triggered_only = yes
+	picture = FARMING_eventPicture
+	trigger = {
+		any_subject_country = {
+			any_owned_province = {
+				not = { culture = gothic_ger }
+			}
+		}
+	}
+	option = {
+		name = EDG_FEO_missions_event.104.a
+		if = {
+			limit = {
+				has_country_flag = EDG_FEO_B1_c_6_flag_1
+			}
+			random_subject_country = {
+				random_owned_area = {
+					limit = {
+						not = { culture = gothic_ger }
+					}
+					change_culture = gothic_ger
+				}
+			}
+		}
+		else_if = {
+			limit = { has_country_flag = EDG_FEO_D1_c_4_flag }
+			random_subject_country = {
+				random_owned_province = {
+					limit = {
+						not = { culture = gothic_ger }
+					}
+					change_culture = gothic_ger
+				}
+			}
+			random_subject_country = {
+				random_owned_province = {
+					limit = {
+						not = { culture = gothic_ger }
+					}
+					change_culture = gothic_ger
+				}
+			}
+		}
+		else = {
+			random_subject_country = {
+				random_owned_province = {
+					limit = {
+						not = { culture = gothic_ger }
+					}
+					change_culture = gothic_ger
+				}
+			}
+		}
+		
+	}
+}
+
+#蒙古
+
+
+country_event = {#105行政点收购国家
+	id = EDG_FEO_missions_event.105
+	title = EDG_FEO_missions_event.105.t
+	picture = BANKRUPTCY_eventPicture
+
+	desc = EDG_FEO_missions_event.105.d
+	
+	
+	is_triggered_only = yes 
+	immediate = {
+		set_country_flag = EDG_FEO_test_flag_1
+		hidden_effect = {
+			event_target:EDG_FEO_test_target = {
+				set_variable = {
+					which = EDG_FEO_total_development_var
+					value = 0
+				}
+				export_to_variable = {
+					which = EDG_FEO_total_development_var
+					value = trigger_value:total_development
+				}
+				set_variable = {
+					which = EDG_FEO_total_development_var_use
+					which = EDG_FEO_total_development_var
+				}
+				multiply_variable = {
+					which = EDG_FEO_total_development_var_use
+					value = 1
+				}
+				
+				multiply_variable = {
+					which = EDG_FEO_total_development_var_use
+					value = 5
+				}
+				set_variable = {
+					which = EDG_FEO_total_var 
+					which = EDG_FEO_total_development_var_use
+				}
+				root = {
+					set_variable = {
+						which = EDG_FEO_total_var 
+						which = prev
+					}
+					set_variable = {
+						which = EDG_FEO_total_development_var
+						which = prev
+					}
+				}
+			}
+			set_variable = {
+				which = EDG_FEO_core_creation
+				value = 0
+			}
+			set_variable = {
+				which = EDG_FEO_core_creation_var
+				value = 0
+			}
+			set_variable = {
+				which = EDG_FEO_administrative_efficiency
+				value = 0
+			}
+			set_variable = {
+				which = EDG_FEO_annexation_cost_var
+				value = 0
+			}
+			set_variable = {
+				which = EDG_FEO_total_var_cost
+				value = 0
+			}
+			set_variable = {
+				which = EDG_FEO_adm_power_cost_var
+				value = 0
+			}
+			set_variable = {
+				which = EDG_FEO_power_var
+				value = 0
+			}
+			set_variable = {
+				which = EDG_FEO_all_power_cost
+				value = 0
+			}
+			set_variable = {
+				which = EDG_FEO_treasury_cost
+				value = 0
+			}
+			root = {
+				export_to_variable = {
+					which = EDG_FEO_core_creation
+					value = modifier:core_creation
+				}
+				export_to_variable = {
+					which = EDG_FEO_administrative_efficiency
+					value = modifier:administrative_efficiency
+				}
+				export_to_variable = {
+					which = EDG_FEO_all_power_cost
+					value = modifier:all_power_cost
+				}
+				export_to_variable = {
+					which = EDG_FEO_power_var
+					value = trigger_value:adm_power
+				}
+				export_to_variable = {
+					which = EDG_FEO_adm_power_cost_var
+					value = trigger_value:adm_power
+				}
+				if = {
+					limit = {
+						adm_tech = 17
+					}
+					change_variable = {
+						which = EDG_FEO_administrative_efficiency
+						value = 0.1
+					}
+				}
+				if = {
+					limit = {
+						adm_tech = 23
+					}
+					change_variable = {
+						which = EDG_FEO_administrative_efficiency
+						value = 0.1
+					}
+				}
+				if = {
+					limit = {
+						adm_tech = 27
+					}
+					change_variable = {
+						which = EDG_FEO_administrative_efficiency
+						value = 0.1
+					}
+				}
+				set_variable = {
+					which = EDG_FEO_core_creation_var
+					which = EDG_FEO_core_creation
+				}
+				change_variable = {
+					which = EDG_FEO_core_creation_var
+					which = EDG_FEO_all_power_cost
+				}
+				change_variable = {
+					which = EDG_FEO_core_creation_var
+					value = 1
+				}
+				subtract_variable = {
+					which = EDG_FEO_core_creation_var
+					which = EDG_FEO_administrative_efficiency
+				}
+				set_variable = {
+					which = EDG_FEO_annexation_cost_var
+					which = EDG_FEO_core_creation_var
+				}
+				if = {
+					limit = {
+						NOT = {
+							check_variable = {
+								which = EDG_FEO_annexation_cost_var
+								value = 0.125
+							}
+						}
+						
+					}
+					set_variable = {
+						which = EDG_FEO_annexation_cost_var
+						value = 0.125
+					}
+				}
+				multiply_variable = {
+					which = EDG_FEO_total_var 
+					which = EDG_FEO_annexation_cost_var
+				}
+				if = {
+					limit = {
+						has_country_flag = EDG_FEO_annexationaction_stability_flag
+						check_variable = {
+							which = EDG_FEO_total_var
+							value = 150
+						}
+					}
+					subtract_variable = {
+						which = EDG_FEO_total_var
+						value = 100
+					}
+				}
+				else_if = {
+					limit = {
+						has_country_flag = EDG_FEO_annexationaction_stability_flag
+						check_variable = {
+							which = EDG_FEO_total_var
+							value = 100
+						}
+					 }
+					 subtract_variable = {
+						which = EDG_FEO_total_var
+						value = 50
+					}
+				}
+				set_variable = {
+					which = EDG_FEO_treasury_cost
+					which = EDG_FEO_total_development_var
+				}
+				multiply_variable = {
+					which = EDG_FEO_treasury_cost
+					value = 10
+				}
+				set_variable = {
+					which = EDG_FEO_total_var_cost
+					which = EDG_FEO_total_var
+				}
+				subtract_variable = {
+					which = EDG_FEO_power_var
+					which = EDG_FEO_total_var_cost
+				}
+				
+			}
+		}
+		#custom_tooltip = EDG_FEO_test_tt
+	}
+	option = {
+		name = EDG_FEO_missions_event.105.a
+		trigger = {
+			check_variable = {
+				which = EDG_FEO_power_var
+				value = -998
+			}	
+		}
+		custom_tooltip = EDG_FEO_test_tt_1
+		hidden_effect = {
+			if = {
+				limit = {
+					not = {
+						check_variable = {
+							which = EDG_FEO_total_var_cost
+							value = 1
+						}
+					}
+				}
+				set_variable = {
+					which = EDG_FEO_total_var_cost
+					value = 1
+				}
+			}
+			while = {
+				limit = { 
+					check_variable = {
+						which = EDG_FEO_total_var_cost 
+						value = 1
+					}
+				}
+				subtract_variable = {
+					which = EDG_FEO_total_var_cost
+					value = 1
+				}
+				add_adm_power = -1
+			}
+		}
+		event_target:EDG_FEO_test_target = {
+			every_owned_province = {
+				limit = {
+					owner = {
+						tag = event_target:EDG_FEO_test_target
+					}
+				}
+				cede_province = root
+				add_territorial_core = root
+			}
+		}
+	}
+	option = {
+		name = EDG_FEO_missions_event.105.b
+		trigger = {
+			has_country_flag = EDG_RMG_C1_3_flag_1
+		}
+		adm_power_cost = 100
+		if = {
+			limit = {
+				has_country_flag = EDG_RMG_B1_4_flag
+			}
+			add_adm_power = 50
+		}
+		custom_tooltip = EDG_FEO_test_tt_2
+		hidden_effect = {
+			if = {
+				limit = {
+					not = {
+						check_variable = {
+							which = EDG_FEO_total_var_cost
+							value = 1
+						}
+					}
+				}
+				set_variable = {
+					which = EDG_FEO_total_var_cost
+					value = 1
+				}
+			}
+			while = {
+				limit = { 
+					check_variable = {
+						which = EDG_FEO_total_var_cost 
+						value = 1
+					}
+				}
+				subtract_variable = {
+					which = EDG_FEO_total_var_cost
+					value = 1
+				}
+				if = {
+					limit = {
+						has_country_flag = EDG_FEO_missions_event_53_flag_a
+					}
+					add_treasury = -2
+				}
+				else = {
+					add_treasury = -4
+				}
+				
+			}
+		}
+		event_target:EDG_FEO_test_target = {
+			every_owned_province = {
+				limit = {
+					owner = {
+						tag = event_target:EDG_FEO_test_target
+					}
+				}
+				cede_province = root
+				#add_territorial_core = root
+			}
+		}
+	}
+	option = {
+		name = EDG_FEO_missions_event.98.b
+		if = {
+			limit = {
+				has_country_flag = EDG_FEO_annexationaction_plus_flag_1
+			}
+			clr_country_flag = EDG_FEO_annexationaction_plus_flag_1
+		}
+	}
+	
+	after = {
+		clr_country_flag = EDG_FEO_test_flag_1
 	}
 }
 

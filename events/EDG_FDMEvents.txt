@@ -816,6 +816,26 @@ country_event = {
 		name = EDG_FDMEvents.29.a
 		custom_tooltip = EDG_FDMEvents.106.tt
 		custom_tooltip = EDG_FDMEvents.29.a_tt
+		change_variable = {
+			which = EDG_shiite_Caliph_authority_var
+			value = 100
+		}
+		add_prestige_or_monarch_power = {
+			amount = 100
+		}
+		add_adm_power = 100
+		add_dip_power = 100
+		add_mil_power = 100
+		custom_tooltip = EDG_sunni_Caliph_interaction_button_3_effect_tt
+		set_country_flag = EDG_has_deposed_sunni_caliph_flag
+		every_province = {
+			limit = {
+				has_province_modifier = EDG_Abbasid_Caliphate_province_modifier
+			}
+			remove_province_modifier = EDG_Abbasid_Caliphate_province_modifier
+		}
+		clear_global_event_target = EDG_sunni_Caliph_target
+		clr_global_flag = EDG_sunni_Caliph_moving_global_flag
 		add_ruler_modifier = {
 			name = EDG_FDMEvents_29_modifier_1
 		}
@@ -837,20 +857,6 @@ country_event = {
 		}
 	}
 	fire_only_once = yes
-	immediate = {
-		hidden_effect = {
-			custom_tooltip = EDG_sunni_Caliph_interaction_button_3_effect_tt
-			set_country_flag = EDG_has_deposed_sunni_caliph_flag
-			every_province = {
-				limit = {
-					has_province_modifier = EDG_Abbasid_Caliphate_province_modifier
-				}
-				remove_province_modifier = EDG_Abbasid_Caliphate_province_modifier
-			}
-			clear_global_event_target = EDG_sunni_Caliph_target
-			clr_global_flag = EDG_sunni_Caliph_moving_global_flag
-		}
-	}
 	option = {
 		name = EDG_FDMEvents.30.a
 		custom_tooltip = EDG_FDMEvents.106.tt
@@ -858,28 +864,6 @@ country_event = {
 		add_country_modifier = {
 			name = EDG_FDMEvents_30_modifier
 			duration = -1
-		}
-		change_variable = {
-			which = EDG_shiite_Caliph_authority_var
-			value = 100
-		}
-		add_prestige_or_monarch_power = {
-			amount = 100
-		}
-		add_adm_power = 100
-		add_dip_power = 100
-		add_mil_power = 100
-		tooltip = {
-			custom_tooltip = EDG_sunni_Caliph_interaction_button_3_effect_tt
-			set_country_flag = EDG_has_deposed_sunni_caliph_flag
-			every_province = {
-				limit = {
-					has_province_modifier = EDG_Abbasid_Caliphate_province_modifier
-				}
-				remove_province_modifier = EDG_Abbasid_Caliphate_province_modifier
-			}
-			clear_global_event_target = EDG_sunni_Caliph_target
-			clr_global_flag = EDG_sunni_Caliph_moving_global_flag
 		}
 	}
 }
@@ -2681,11 +2665,9 @@ country_event = {
 	picture = DIPLOMACY_eventPicture
 	fire_only_once = yes
 	is_triggered_only = yes
-	option = {
-		name = EDG_FDMEvents.72.a
-		custom_tooltip = EDG_FDMEvents.111.tt
-		custom_tooltip = EDG_FDMEvents.72.a_tt
-		custom_tooltip = EDG_SPACE_TT
+	immediate = {
+		hidden_effect = {
+
 		egypt_region = {
 			add_devastation = 75
 			add_province_modifier = {
@@ -2693,6 +2675,24 @@ country_event = {
 				duration = -1
 				desc = EDG_FDMEvents.72.a_tt_2
 			}
+		}
+		}
+	}
+	option = {
+		name = EDG_FDMEvents.72.a
+		custom_tooltip = EDG_FDMEvents.111.tt
+		custom_tooltip = EDG_FDMEvents.72.a_tt
+		custom_tooltip = EDG_SPACE_TT
+		tooltip = {
+
+		egypt_region = {
+			add_devastation = 75
+			add_province_modifier = {
+				name = EDG_FDMEvents_72_modifier
+				duration = -1
+				desc = EDG_FDMEvents.72.a_tt_2
+			}
+		}
 		}
 	}
 }

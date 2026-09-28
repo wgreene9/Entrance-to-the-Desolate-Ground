@@ -296,7 +296,8 @@ monarchy = {
 				EDG_BYZ_province_military_reform
 				EDG_BYZ_roman_empire_reform
 				#狄奥多罗
-				EDG_merchant_aristocracy_reform
+				EDG_merchant_aristocracy_reform #哥特集权商业帝国
+				EDG_RMG_reform_1 #封建化兀鲁斯
 				##阿基坦
 				GUY_occitania_monarchy
 				#HUN
@@ -880,6 +881,8 @@ monarchy = {
 				EDG_BAV_artists_politics
 				#法蒂玛
 				EDG_FDM_diwan_centralization_reform		#法蒂玛迪万中央集权
+				#狄奥多罗
+				EDG_RMG_reform_2 #制度变革
 			}
 		}
 		state_and_religion = {#国家与宗教

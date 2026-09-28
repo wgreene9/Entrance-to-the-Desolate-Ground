@@ -1,0 +1,567 @@
+custom_window = {
+	name = EDG_Krstjani_GUI_province_ability_window
+	potential = {
+		from = {
+			ai = no
+			religion = EDG_Krstjani
+		}
+	}
+}
+
+custom_button = {
+	name = EDG_Krstjani_province_1_button
+	tooltip = EDG_Krstjani_1_button_tt	#建造隐修院
+	potential = {
+		owned_by = from
+	}
+	trigger = {
+		from = {
+			has_country_modifier = EDG_Krstjani_1_modifier			#规范化隐修院
+			treasury = 20
+		}
+		religion = from
+		has_tax_building_trigger = yes
+		NOT = {
+			has_province_modifier = EDG_Krstjani_1_pro_modifier			#隐修院得到修缮
+		}
+	}
+	effect = {
+		from = {
+			add_treasury = -20
+			add_corruption = -0.05
+		}
+		add_province_modifier = {
+			name = EDG_Krstjani_1_pro_modifier
+			duration = 1825
+		}
+		if = {
+			limit = {
+				OR = {
+					trade_goods = wine
+					trade_goods = grain
+				}
+				has_building = farm_estate
+				NOT = {
+					has_province_modifier = grain_bonus_prod
+				}
+			}
+			custom_tooltip = EDG_Krstjani_provinceicon_1_yes_tt			#省份产物为酒类或谷物，并建有农场，且没有修道院酿酒厂修正
+			add_province_modifier = {
+				name = grain_bonus_prod
+				duration = -1
+			}
+			add_base_production = 1
+		}
+		else = {
+			custom_tooltip = EDG_Krstjani_provinceicon_1_no_tt			#省份产物为酒类或谷物，并建有农场，且没有修道院酿酒厂修正
+			tooltip = {
+				add_province_modifier = {
+					name = grain_bonus_prod
+					duration = -1
+				}
+				add_base_production = 1
+			}
+		}
+		if = {
+			limit = {
+				from = {
+					num_of_active_blessings = 2
+				}
+			}
+			custom_tooltip = EDG_Krstjani_provinceicon_common_1_yes_tt			#已解锁2种神赐
+			add_splendor = 5
+		}
+		else = {
+			custom_tooltip = EDG_Krstjani_provinceicon_common_1_no_tt			#已解锁2种神赐		
+			tooltip = {
+				add_splendor = 5
+			}
+		}
+		if = {
+			limit = {
+				from = {
+					num_of_active_blessings = 4
+				}
+			}
+			custom_tooltip = EDG_Krstjani_provinceicon_common_4_yes_tt			#已解锁4种神赐
+			add_local_autonomy = -5
+		}
+		else = {
+			custom_tooltip = EDG_Krstjani_provinceicon_common_4_no_tt			#已解锁4种神赐		
+			tooltip = {
+				add_local_autonomy = -5
+			}
+		}
+		if = {
+			limit = {
+				from = {
+					num_of_active_blessings = 6
+				}
+			}
+			custom_tooltip = EDG_Krstjani_provinceicon_common_2_yes_tt			#已解锁6种神赐
+			add_construction_progress = -0.05
+		}
+		else = {
+			custom_tooltip = EDG_Krstjani_provinceicon_common_2_no_tt			#已解锁6种神赐		
+			tooltip = {
+				add_construction_progress = -0.05
+			}
+		}
+	}
+}
+
+custom_button = {
+	name = EDG_Krstjani_province_2_button
+	tooltip = EDG_Krstjani_2_button_tt	#庇护流浪修士
+	potential = {
+		owned_by = from
+	}
+	trigger = {
+		from = {
+			has_country_modifier = EDG_Krstjani_2_modifier			#制度化戈斯蒂	
+			treasury = 20
+		}
+		NOT = {
+			has_province_modifier = EDG_Krstjani_2_pro_modifier			#传播福音
+		}
+	}
+	effect = {
+		from = {
+			add_treasury = -20
+		}
+		add_unrest = -3
+		add_province_modifier = {
+			name = EDG_Krstjani_2_pro_modifier
+			duration = 1825
+		}
+		if = {
+			limit = {
+				from = {
+					innovativeness = 20
+				}
+				OR = {
+					trade_goods = livestock
+					trade_goods = wool
+				}
+				NOT = {
+					has_province_modifier = EDG_Krstjani_2_pro_2_modifier					#代主牧羊
+				}
+			}
+			custom_tooltip = EDG_Krstjani_provinceicon_2_yes_tt			#国家创新度超过20，省份产物为羊毛或牲畜，且没有省份修正代主牧羊
+			add_province_modifier = {
+				name = EDG_Krstjani_2_pro_2_modifier				#代主牧羊
+				duration = -1
+			}
+			add_base_production = 1
+		}
+		else = {
+			custom_tooltip = EDG_Krstjani_provinceicon_2_no_tt			#国家创新度超过20，省份产物为羊毛或牲畜，且没有省份修正代主牧羊
+			tooltip = {
+				add_province_modifier = {
+					name = EDG_Krstjani_2_pro_2_modifier					#代主牧羊
+					duration = -1
+				}
+				add_base_production = 1
+			}
+		}
+		if = {
+			limit = {
+				from = {
+					num_of_active_blessings = 2
+				}
+			}
+			custom_tooltip = EDG_Krstjani_provinceicon_common_1_yes_tt			#已解锁2种神赐
+			add_splendor = 5
+		}
+		else = {
+			custom_tooltip = EDG_Krstjani_provinceicon_common_1_no_tt			#已解锁2种神赐		
+			tooltip = {
+				add_splendor = 5
+			}
+		}
+		if = {
+			limit = {
+				from = {
+					num_of_active_blessings = 4
+				}
+			}
+			custom_tooltip = EDG_Krstjani_provinceicon_common_4_yes_tt			#已解锁4种神赐
+			add_local_autonomy = -5
+		}
+		else = {
+			custom_tooltip = EDG_Krstjani_provinceicon_common_4_no_tt			#已解锁4种神赐		
+			tooltip = {
+				add_local_autonomy = -5
+			}
+		}
+		if = {
+			limit = {
+				from = {
+					num_of_active_blessings = 6
+				}
+			}
+			custom_tooltip = EDG_Krstjani_provinceicon_common_2_yes_tt			#已解锁6种神赐
+			add_construction_progress = -0.05
+		}
+		else = {
+			custom_tooltip = EDG_Krstjani_provinceicon_common_2_no_tt			#已解锁6种神赐		
+			tooltip = {
+				add_construction_progress = -0.05
+			}
+		}
+	}
+}
+
+custom_button = {
+	name = EDG_Krstjani_province_3_button
+	tooltip = EDG_Krstjani_3_button_tt	#推广修会教育
+	potential = {
+		owned_by = from
+	}
+	trigger = {
+		from = {
+			has_country_modifier = EDG_Krstjani_3_modifier			#统一宗教礼仪
+			treasury = 20
+		}
+		religion = from
+		NOT = {
+			unrest = 1
+		}
+		NOT = {
+			has_province_modifier = EDG_Krstjani_3_pro_modifier			#识字率提升
+		}
+	}
+	effect = {
+		from = {
+			add_treasury = -20
+		}
+		add_prosperity = 5
+		add_province_modifier = {
+			name = EDG_Krstjani_3_pro_modifier
+			duration = 1825
+		}
+		if = {
+			limit = {
+				from = {
+					is_lacking_institutions = yes
+				}
+			}
+			custom_tooltip = EDG_Krstjani_provinceicon_3_yes_tt			#有未接纳的思潮
+			add_next_institution_embracement = 10
+		}
+		else = {
+			custom_tooltip = EDG_Krstjani_provinceicon_3_no_tt			#有未接纳的思潮
+			tooltip = {
+				add_next_institution_embracement = 10
+			}
+		}
+		if = {
+			limit = {
+				from = {
+					num_of_active_blessings = 2
+				}
+			}
+			custom_tooltip = EDG_Krstjani_provinceicon_common_1_yes_tt			#已解锁2种神赐
+			add_splendor = 5
+		}
+		else = {
+			custom_tooltip = EDG_Krstjani_provinceicon_common_1_no_tt			#已解锁2种神赐		
+			tooltip = {
+				add_splendor = 5
+			}
+		}
+		if = {
+			limit = {
+				from = {
+					num_of_active_blessings = 4
+				}
+			}
+			custom_tooltip = EDG_Krstjani_provinceicon_common_4_yes_tt			#已解锁4种神赐
+			add_local_autonomy = -5
+		}
+		else = {
+			custom_tooltip = EDG_Krstjani_provinceicon_common_4_no_tt			#已解锁4种神赐		
+			tooltip = {
+				add_local_autonomy = -5
+			}
+		}
+		if = {
+			limit = {
+				from = {
+					num_of_active_blessings = 6
+				}
+			}
+			custom_tooltip = EDG_Krstjani_provinceicon_common_2_yes_tt			#已解锁6种神赐
+			add_construction_progress = -0.05
+		}
+		else = {
+			custom_tooltip = EDG_Krstjani_provinceicon_common_2_no_tt			#已解锁6种神赐		
+			tooltip = {
+				add_construction_progress = -0.05
+			}
+		}
+	}
+}
+
+custom_button = {
+	name = EDG_Krstjani_province_4_button
+	tooltip = EDG_Krstjani_4_button_tt	#促进民族和解
+	potential = {
+		owned_by = from
+	}
+	trigger = {
+		religion = from
+		from = {
+			treasury = 20
+			has_country_modifier = EDG_Krstjani_4_modifier			#世俗化教会
+		}
+		NOT = {
+			has_province_modifier = EDG_Krstjani_4_pro_modifier			#加强凝聚力	
+		}
+	}
+	effect = {
+		from = {
+			add_treasury = -20
+		}
+		add_nationalism = -5
+		add_province_modifier = {
+			name = EDG_Krstjani_4_pro_modifier
+			duration = 1825
+		}
+		if = {
+			limit = {
+				from = {
+					num_accepted_cultures = 5
+				}
+				development = 30
+			}
+			custom_tooltip = EDG_Krstjani_provinceicon_4_yes_tt			#已接纳5种文化，且省份发展度超过30
+			add_scaled_local_dip_power = 1
+		}
+		else = {
+			custom_tooltip = EDG_Krstjani_provinceicon_4_no_tt
+			tooltip = {
+				add_scaled_local_dip_power = 1
+			}
+		}
+		if = {
+			limit = {
+				from = {
+					num_of_active_blessings = 2
+				}
+			}
+			custom_tooltip = EDG_Krstjani_provinceicon_common_1_yes_tt			#已解锁2种神赐
+			add_splendor = 5
+		}
+		else = {
+			custom_tooltip = EDG_Krstjani_provinceicon_common_1_no_tt			#已解锁2种神赐		
+			tooltip = {
+				add_splendor = 5
+			}
+		}
+		if = {
+			limit = {
+				from = {
+					num_of_active_blessings = 4
+				}
+			}
+			custom_tooltip = EDG_Krstjani_provinceicon_common_4_yes_tt			#已解锁4种神赐
+			add_local_autonomy = -5
+		}
+		else = {
+			custom_tooltip = EDG_Krstjani_provinceicon_common_4_no_tt			#已解锁4种神赐		
+			tooltip = {
+				add_local_autonomy = -5
+			}
+		}
+		if = {
+			limit = {
+				from = {
+					num_of_active_blessings = 6
+				}
+			}
+			custom_tooltip = EDG_Krstjani_provinceicon_common_2_yes_tt			#已解锁6种神赐
+			add_construction_progress = -0.05
+		}
+		else = {
+			custom_tooltip = EDG_Krstjani_provinceicon_common_2_no_tt			#已解锁6种神赐		
+			tooltip = {
+				add_construction_progress = -0.05
+			}
+		}
+	}
+}
+
+custom_button = {
+	name = EDG_Krstjani_province_5_button
+	tooltip = EDG_Krstjani_5_button_tt	#组织热忱志愿军
+	potential = {
+		owned_by = from
+	}
+	trigger = {
+		religion = from
+		is_core = from
+		from = {
+			treasury = 20
+			has_country_modifier = EDG_Krstjani_5_modifier			#提高德捷影响力
+		}
+		NOT = {
+			has_province_modifier = EDG_Krstjani_5_pro_modifier			#祝圣民兵
+		}
+	}
+	effect = {
+		from = {
+			add_manpower = 0.5
+			add_treasury = -20
+		}
+		add_province_modifier = {
+			name = EDG_Krstjani_5_pro_modifier
+			duration = 1825
+		}
+		if = {
+			limit = {
+				has_building = soldier_households
+			}
+			custom_tooltip = EDG_Krstjani_provinceicon_5_yes_tt			#省份有士兵之家建筑
+			add_army_professionalism = 0.01
+		}
+		else = {
+			custom_tooltip = EDG_Krstjani_provinceicon_5_no_tt			#省份有士兵之家建筑
+			tooltip = {
+				add_army_professionalism = 0.01
+			}
+		}
+		if = {
+			limit = {
+				from = {
+					num_of_active_blessings = 2
+				}
+			}
+			custom_tooltip = EDG_Krstjani_provinceicon_common_1_yes_tt			#已解锁2种神赐
+			add_splendor = 5
+		}
+		else = {
+			custom_tooltip = EDG_Krstjani_provinceicon_common_1_no_tt			#已解锁2种神赐		
+			tooltip = {
+				add_splendor = 5
+			}
+		}
+		if = {
+			limit = {
+				from = {
+					num_of_active_blessings = 4
+				}
+			}
+			custom_tooltip = EDG_Krstjani_provinceicon_common_4_yes_tt			#已解锁4种神赐
+			add_local_autonomy = -5
+		}
+		else = {
+			custom_tooltip = EDG_Krstjani_provinceicon_common_4_no_tt			#已解锁4种神赐		
+			tooltip = {
+				add_local_autonomy = -5
+			}
+		}
+		if = {
+			limit = {
+				from = {
+					num_of_active_blessings = 6
+				}
+			}
+			custom_tooltip = EDG_Krstjani_provinceicon_common_2_yes_tt			#已解锁6种神赐
+			add_construction_progress = -0.05
+		}
+		else = {
+			custom_tooltip = EDG_Krstjani_provinceicon_common_2_no_tt			#已解锁6种神赐		
+			tooltip = {
+				add_construction_progress = -0.05
+			}
+		}
+	}
+}
+
+custom_button = {
+	name = EDG_Krstjani_province_6_button
+	tooltip = EDG_Krstjani_6_button_tt	#影响地方议会
+	potential = {
+		owned_by = from
+	}
+	trigger = {
+		religion = from
+		from = {
+			has_country_modifier = EDG_Krstjani_6_modifier			#完善斯特罗尼奇
+			has_reform = EDG_Krstjani_strojnici			#斯特罗尼奇
+			treasury = 20
+		}
+		NOT = {
+			has_province_modifier = EDG_Krstjani_6_pro_modifier			#施压议会
+		}
+	}
+	effect = {
+		from = {
+			add_treasury = -20
+			change_government_reform_progress = 5
+		}
+		add_province_modifier = {
+			name = EDG_Krstjani_6_pro_modifier
+			duration = 1825
+		}
+		if = {
+			limit = {
+				has_building = state_house
+			}
+			custom_tooltip = EDG_Krstjani_provinceicon_6_yes_tt			#省份有州议会建筑
+			add_scaled_local_adm_power = 1
+		}
+		else = {
+			custom_tooltip = EDG_Krstjani_provinceicon_6_no_tt			#省份州议会建筑
+			tooltip = {
+				add_scaled_local_adm_power = 1
+			}
+		}
+		if = {
+			limit = {
+				from = {
+					num_of_active_blessings = 2
+				}
+			}
+			custom_tooltip = EDG_Krstjani_provinceicon_common_1_yes_tt			#已解锁2种神赐
+			add_splendor = 5
+		}
+		else = {
+			custom_tooltip = EDG_Krstjani_provinceicon_common_1_no_tt			#已解锁2种神赐		
+			tooltip = {
+				add_splendor = 5
+			}
+		}
+		if = {
+			limit = {
+				from = {
+					num_of_active_blessings = 4
+				}
+			}
+			custom_tooltip = EDG_Krstjani_provinceicon_common_4_yes_tt			#已解锁4种神赐
+			add_local_autonomy = -5
+		}
+		else = {
+			custom_tooltip = EDG_Krstjani_provinceicon_common_4_no_tt			#已解锁4种神赐		
+			tooltip = {
+				add_local_autonomy = -5
+			}
+		}
+		if = {
+			limit = {
+				from = {
+					num_of_active_blessings = 6
+				}
+			}
+			custom_tooltip = EDG_Krstjani_provinceicon_common_2_yes_tt			#已解锁6种神赐
+			add_construction_progress = -0.05
+		}
+		else = {
+			custom_tooltip = EDG_Krstjani_provinceicon_common_2_no_tt			#已解锁6种神赐		
+			tooltip = {
+				add_construction_progress = -0.05
+			}
+		}
+	}
+}

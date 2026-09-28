@@ -1,478 +1,4 @@
 germanic = {
-	EDG_Volga_Germany = { #OS R·Va×V
-		male_names = {
-			"ZSäS¯eæt+Y"  # Boguslaw
-			"ôTS<SÆY"  # Barnim
-			"eYTX"  # Ota
-			"ÃW^tKQ"  # Eryk
-			"òƒ)Rnf"  # Filip
-			"VgPŸGkKQ"  # Franciszek
-			"lb"  # Jan
-			"VÌ‘·VÌ‘KQ"  # Fryderyk
-			"<heYS<h"  # Georg
-			"ÃW…Q¯eyr"  # Ernest
-			"bS·VôuKQ"  # Ludwik
-			"?–S^÷–^yr"  # Albrecht
-			"?–i`yr"  # Arnt
-			"eYäS¯eyr"  # August
-			"=Oi`ÈT·V"  # Bernhard
-			"ZSY"  # Bodo
-			"aSS"  # Carl
-			"ÃWs|S"  # Emil
-			"VÌ‘(ƒ"  # Fritz
-			"<hÈT·V"  # Gerhard
-			"äS¯eTX+Y"  # Gustav
-			"ÈTÉbS·V"  # Harald
-			"¨N·VÌ‘KQ"  # Hendryk
-			"k=Oyr"  # Herbert
-			"kSüf"  # Hermann
-			"¦ukÆY"  # Jochem
-			"lšKQ‰s|)R‰R"  # Maximiliam
-			"±ƒàV—S·V"  # Reinhold
-			"PŸ<hVÌ‘·V"  # Siegfried
-			"ƒlSyr"  # Walter
-			"ZÉ^"  # Wilhelm
-			"šN†SqS'Y"  # Alexander
-			"‰RpgO"  # Andrzej
-			"‰RN<S"  # Antoni
-			"‰RN<SªR¯e"  # Antoninus
-			"šN&O"  # Aron
-			"ôTSXbÀN"  # Bartosz
-			"ôT^Xm*¯e"  # Bartolomeus
-			"·VÌ‘k"  # Bedrich
-			"V÷–·VÌ‘KQ"  # Frederick
-			"Übnf1mFz"  # Bezprzym
-			"^ÉbýlO"  # Blazej
-			"^±ƒýl"  # Blaise
-			"ZS	T¯eÉb+Y"  # Bogislaw
-			"ZSk9N"  # Bohdan
-			"ZS<h9N"  # Bogdan
-			"=Oáws|S"  # Bohumir
-			"ZS±ƒ¯eæt+Y"  # Boleslaw
-			"ZS±ƒ¯eÉb+Y"  # Boleslav
-			"ZSÌ‘ƒl"  # Boriwoj
-			"ZSåe¦u+Y"  # Borijov
-			"ZSPŸ¾S"  # Bozydar
-			"ðleY¾yr"  # Theodat
-			"^Éb<Ss|S"  # Branimir
-			"^Éb<S¯eÉb+Y"  # Branislav
-			"^ípcR¯eÉb+Y"  # Bretislav
-			"^÷–cR¯e³R¯e"  # Bretislaus
-			"aS‰s|S"  # Casimir
-			"cRyQZSS"  # Ctibor
-			"cRyQZSS"  # Ctibor
-			"Y+R¯eæt+Y"  # Dobieslaw
-			"·V^ms|S"  # Dobromil
-			"·VWÏ‚KQ"  # Drosuk
-			"êyrÌ‘KQ"  # Dytryk
-			"‚„ÃWÌ‘"  # Thierry
-			"VgPŸGkKQ"  # Frantisek
-			"Vg‰¯e"  # Francis
-			" Ræ—S"  # Gawel
-			"<hípbåe"  # Grzegorz
-			"<h÷–bÌ‘"  # Gregory
-			"ÈTôuS"  # Havel
-			" RbS¯e"  # Gallus
-			"šN©‚‚„"  # Jacenty
-			"wm„Sîh¯e"  # Hyacinth
-			"Å–T^"  # Jakub
-			"Å–“^ÀN"  # Jakusz
-			"Å–T=O"  # Jacob
-			"Å–ªRÀN"  # Janusz
-			"¦uð"  # John
-			"Å–Wlš"  # Jaromar
-			"šNWs|S"  # Jaromil
-			"šNWs|S"  # Jaromir
-			"Å–W¯eÉb+Y"  # Jaroslav
-			"6wpg"  # Jedrzej
-			"àV·Våek"  # Jindrich
-			"¨N)R"  # Henry
-			"Oåe"  # Jirí
-			"TN»l"  # George
-			"¦umt+Y"  # Jozef
-			"¦umt+Y"  # Joseph
-			"2S)RLNÀN"  # Juliusz
-			"2S)R‰R"  # Julian
-			"aS6wfW"  # Kajetan
-			"aSs|S"  # Kamil
-			"aSs|bS¯e"  # Camillus
-			"aS÷–S"  # Karel
-			"ågt"  # Charles
-			"aS¯eÀs"  # Kasper
-			"aSPŸs|åe"  # Kazimierz
-			"KQ)Ryr"  # Kliment
-			"KQ±ƒè•yr"  # Clement
-			"ÑySüf"  # Kolman
-			"Ñymüf"  # Koloman
-			"Ñy…QS"  # Kornel
-			"Ñy<S)RLN¯e"  # Cornelius
-			"KQ÷–^s|S"  # Kresimir
-			"KQíp¯eÉb+Y"  # Krzeslaw
-			"KQåeÀNXb+Y"  # Krzysztof
-			"KQÌ‘¯eXbV"  # Christopher
-			"Rk"  # Lech
-			"±ƒ0ŒKQ"  # Leszek
-			"bSZSs|S"  # Lubomir
-			"bS(ƒlb"  # Lucjan
-			"bSîO¯e"  # Lucius
-			"bS·VôuKQ"  # Ludvik
-			"ïf"  # Louis
-			"lš÷–KQ"  # Marek
-			"lš“^¯e"  # Marcus
-			"lšÌ‘‰R"  # Marian
-			"lšÌ‘LN¯e"  # Marius
-			"lšN"  # Martin
-			"lšyrLNÀN"  # Mateusz
-			"lšîO"  # Matthew
-			"…hÀNÑy"  # Mieszko
-			"s|ÑyÉbÀN"  # Mikolás
-			"<SäSÉb¯e"  # Nicholas
-			"s|W¯eÉb+Y"  # Miloslaw
-			"s|mÀN"  # Milosz
-			"s|W¯eÉb+Y"  # Miroslaw
-			"ÆY¯ePŸ¯eÉb+Y"  # Mscislaw
-			"ÆY¯ecR¯eÉb+Y"  # Mstislav
-			"ÆY¯ePŸƒlO"  # Msciwoj
-			"eYS·VÌ‘^"  # Oldrich
-			"LNSÌ‘^"  # Ulrich
-			"Á·V÷–"  # Ondrej
-			"‰R·Vœ"  # Andrew
-			"eYXbaSS"  # Otokar
-			"^yr÷–KQ"  # Patryk
-			"^yrÌ‘KQ"  # Patrick
-			"^ôuS"  # Pawel
-			"ÝOW"  # Paul
-			"|V—V"  # Piotr
-			"|V—V"  # Peter
-			"nf&OYTX"  # Prendota
-			"nfíp…h^S"  # Przemysl
-			"nfíp…h^S"  # Premysl
-			"nfåe¯eÉb+Y"  # Przybyslaw
-			"ÉbYs|S"  # Radomil
-			"ÉbYs|S"  # Radomir
-			"ÉbY¯eÉb+Y"  # Radoslav
-			"W¯eÐc¯eÉb+Y"  # Rostislav
-			"÷–™lS·V"  # Ryszard
-			"tåg·V"  # Richard
-			"QhZS"  # Sambor
-			"0t+R¯eÉb+Y"  # Sobieslav
-			"0t¯e³R¯e"  # Sobeslaus
-			"¯efW<S¯eæt+Y"  # Stanislaw
-			"¯eTXyQ"  # Strasz
-			"¯eôuXbKQ"  # Swietopelk
-			"¯eætXbnfbSKQ"  # Svatopluk
-			"^)nXb¯eæt+Y"  # Swietoslaw
-			"¯eôušNXb¯eÉb+Y"  # Sviatoslav
-			"ÀNRXo"  # Szczepan
-			"¯e‚„¬‚"  # Stephen
-			"ÀN4t¯e…Q"  # Szczesny
-			"‰™„"  # Szymon
-			"TX·VLNÀN"  # Tadeusz
-			"ðleYYS"  # Theodore
-			"XblšÀN"  # Tomasz
-			"Xblš"  # Thomas
-			"LN¾SÌ‘^"  # Udalrich
-			"LNSšNÀN"  # Urjasz
-			"ƒlOyrk"  # Vojtech
-			"?–Syr"  # Albert
-			"æt(ƒÉb+Y"  # Waclaw
-			"æt&O‚„"  # Walenty
-			"æt&ON"  # Valentin
-			"VÉbê¯eÉb+Y"  # Wratislaw
-			"VÉbcR¯eÉb+Y"  # Vratislav
-			"æt+Yåe…m(ƒ"  # Wawrzyniec
-			"³R&O¯e"  # Laurence
-			"‡eÇ‘¯eÉb+Y"  # Wenceslaw
-			"æt(ƒÉb+Y"  # Vaclav
-			"‡e‘S‚„"  # Wincenty
-			"‡eîhyr"  # Vincent
-			"ôuyQÉb"  # Wizlaw
-			"ætê¯eæt+Y"  # Wladyslaw
-			"ƒl·VKQ"  # Wlodek
-			"ƒlmyQs|SyQ"  # Wlodzimierz
-			"ƒlPŸ¯eæt+Y"  # Wlodzislaw
-			"VÉbê¯eÉb+Y"  # Wratislaw
-			"yQÔk<h…m+Y"  # Zbigniew
-			"yQ…QKQ"  # Zbynek
-			"yQpg…QKQ"  # Zdenek
-			"úW¯eÉb+Y"  # Zdislav
-			"PŸ<h™„yr"  # Zygmunt
-			"‰<h™„·V"  # Sigmund
-		  }
-		  female_names = {
-			" R^Ì‘ÃW±ƒ"  # Gabriela
-			"wm&OZ"  # Helena
-			"Å–<SZ"  # Janina
-			"?–<h…mÀNaS"  # Agnieszka
-			"?–<h…mN"  # Agnes
-			"?–SyQTX"  # Alzbeta
-			"‰R·VÉb"  # Andela
-			"‰RZ"  # Anna
-			"STX"  # Berta
-			"ZSáw¯eÉbZ"  # Bohuslava
-			"ZSípZ"  # Bozena
-			"^Éb<S¯eÉbZ"  # Branislava
-			"¾<h›s"  # Dagmar
-			"¾ªRTX"  # Danuta
-			"Y^Éb‡…"  # Dobravy
-			"Y^W…m R"  # Dobroniega
-			"YWTX"  # Dorota
-			"Y„‰"  # Dorothy
-			"·VÉbbs|Éb"  # Dragomira
-			"ÃWêTX"  # Edyta
-			"ÃWZ"  # Ewa
-			"ÖvÉb"  # Geira
-			"<hSyr2—¾"  # Gertruda
-			"<hyr2—·V"  # Gertrude
-			"<hÉbPŸZ"  # Gracja
-			"<hÉbPŸZ"  # Grazyna
-			"ÈT)RZ"  # Halina
-			"IlZ"  # Hanna
-			"OŒ…Z"  # Irena
-			"OŽƒÉb"  # Izabela
-			"Å–·Vôu	V"  # Jadwiga
-			"Å–SaS"  # Jarka
-			"ZSs|Éb"  # Jarmila
-			"¦upQTX"  # Jolanta
-			"2S‚„TX"  # Judyta
-			"1gêN"  # Judith
-			"aSs|Éb"  # Kamila
-			"aSTX3tZ"  # Katarina
-			"ïQmt3t"  # Catherine
-			"¯wZ"  # Kenna
-			"ïgSHY‰ƒšN"  # Kornelia
-			"KQ÷–¯e‚„Z"  # Krystyna
-			"KQÌ‘¯e‚„Z"  # Christina
-			"KQ^X<SšN"  # Ksenia
-			"‰ƒêšN"  # Lidia
-			"bS·Vs|Éb"  # Ludmila
-			"›s<h¾"  # Magda
-			"›s<h¾±ƒZ"  # Magdalena
-			"›s<h¾±ƒZ"  # Magdalena
-			"›s<h¾±ƒZ"  # Magdalena
-			"›sS<hNbTX"  # Malgorzata
-			"lš^X)RZ"  # Marcelina
-			"›s)RšN"  # Maria
-			"›sSïQTX"  # Markéta
-			"lšNZ"  # Martyna
-			"›swcZ"  # Mateja
-			"›s‚„S¾"  # Matylda
-			"›s‚„S¾"  # Matilda
-			"s|R±"  # Milena
-			"s|m¯eÉbZ"  # Miroslava
-			"iOkZ"  # Pechna
-			"WŽƒ"  # Róza
-			"ÉbYs|Éb"  # Radomila
-			"ÉbYs|Éb"  # Radomira
-			"ÉbY¯eÉbZ"  # Radoslava
-			"÷–Z"  # Raina
-			"áwpg3t¾"  # Regelinda
-			"Œ…kNb"  # Rycheza
-			"(„m…hZ"  # Salomea
-			"^…hkZ"  # Smiechna
-			"¯efW<S¯eÉbZ"  # Stanislava
-			"¯eyráQ³u"  # Stefana
-			"¯e‚„¬‚®Y"  # Stephania
-			"¯eôuyrÉbZ"  # Svetlana
-			"LNS‚Éb"  # Urszula
-			"æt(ƒÉbZ"  # Václava
-			"VÉbê¯eÉbZ"  # Vladislava
-			"‡…Éb"  # Wera
-			"ƒlO¯eætZ"  # Wojslawa
-			"yQ·V<SaS"  # Zdenka
-			"0tòƒZ"  # Zofia
-			"yQôu<S¯eætZ"  # Zwinislawa
-		  }
-		  dynasty_names = {
-			"¯Q KQ—gÑy+Y"  # von Klinckow
-			"¯Q nfyraSØž"  # von Puttkamer
-			"¯Q ôT…QÑy+Y"  # von Barnekow
-			"¯Q ËeyrpQ(ƒ"  # von Strantz
-			"<hÌ‘¬‚"  # Gryf
-			"ôuyQÉbôu"  # Wizlawid
-			"¯Q KQÉb0t+Y"  # von Krassow
-			"¯Q ·V pQ¯w"  # von der Lancken
-			"¯Q ËeÌ‘¬‚"  # von Schlieffen
-			"¯Q ÀN*g—g"  # von Schwerin
-			"¯Q ‚R"  # von Schöning
-			"¯Q Ï‚ÆY"  # von Suhm
-			"¯Q lšSp"  # von Maltzahn
-			"¯Q m+Y"  # von Below
-			"¯Q ^)RKQîh"  # von Blixen
-			"¯Q ZSSKQ"  # von Borcke
-			"¯Q ^9hÈT9h"  # von Buggenhagen
-			"¯Q üfN–òƒS"  # von Manteuffel
-			"¯Q Ñy¯eNyr"  # von Corswant
-			"¯Q ¯eyrÉb&OwmÆY"  # von Stralenheim
-			"¯Q ·Vôu(ƒ"  # von Dewitz
-			"¯Q nf&O"  # von Preen
-			"¯Q âl·VôuS¯e"  # von Podewils
-			"¯Q V±ƒf"  # von Flemming
-			"¯Q nfÉbÕn"  # von Platen
-			"¯Q ú‹Oi`úWtQ"  # von Neuenkirchen
-			"¯Q byr<h"  # von Gottberg
-			"¯Q ÈTKQôu(ƒ"  # von Hackewitz
-			"¯Q ¨N<S^¯e"  # von Hennigs
-			"yrpQÀs"  # Trampe
-			"¯Q k(ƒ<h"  # von Hertzberg
-			"¯Q wm‰v"  # von Heyden
-			"¯Q aS…hKQ"  # von Kameke
-			"¯Q KQ±ƒ¯eyr"  # von Kleist
-			"³u(ƒØž"  # Natzmer
-			"¯Q PŸnf—g"  # von Zepelin
-			"¯Q b¯eXb+Y¯eúW"  # von Gostowski
-			"¯Q æt¯w<S(ƒ"  # von Wakenitz
-			"¯Q LNýlYÆY"  # von Usedom
-			"þVi`"  # Thun
-			"¯Q TX‰v"  # von Thadden
-			"<hÌ‘òƒTX"  # Gryfita
-			"yQ âl«ƒ^t"  # z Pomorza
-			"<håelšÉb"  # Grzymala
-			"šN¯eyrípÔkGY"  # Jastrzebiec
-			"œÔk(ƒ"  # Lubicz
-			"³u±ƒ(ƒ"  # Nalecz
-			"¯eÉbZaS"  # Slaweka
-			"ýl ¯efknf¯eKQ"  # ze Slupska
-			"<h…mƒlÀN"  # Gniewosz
-		}
-		female_names = {
-			" R^Ì‘ÃWÉb" 	# Gabriela
-			"wm&OZ" 	# Helena
-			"Å–<SZ" 	# Janina
-			"?–<h…mÀNaS" 	# Agnieszka
-			"?–<h…mN" 	# Agnes
-			"?–SyQTX" 	# Alzbeta
-			"‰R·VÉb" 	# Andela
-			"‰RZ" 	# Anna
-			"STX" 	# Berta
-			"ZSáw¯eÉbZ" 	# Bohuslava
-			"ZSípZ" 	# Bozena
-			"^Éb<S¯eÉbZ" 	# Branislava
-			"¾<h›s" 	# Dagmar
-			"¾ªRTX" 	# Danuta
-			"Y^Éb‡…" 	# Dobravy
-			"Y^W…m R" 	# Dobroniega
-			"YWTX" 	# Dorota
-			"Y„‰" 	# Dorothy
-			"·VÉbbs|Éb" 	# Dragomira
-			"ÃWêTX" 	# Edyta
-			"ÃWZ" 	# Ewa
-			"ÖvÉb" 	# Geira
-			"<hSyr2—¾" 	# Gertruda
-			"<hyr2—·V" 	# Gertrude
-			"<hÉbPŸZ" 	# Gracja
-			"<hÉbPŸZ" 	# Grazyna
-			"ÈT)RZ" 	# Halina
-			"IlZ" 	# Hanna
-			"OŒ…Z" 	# Irena
-			"OŽƒÉb" 	# Izabela
-			"Å–·Vôu	V" 	# Jadwiga
-			"Å–SaS" 	# Jarka
-			"ZSs|Éb" 	# Jarmila
-			"¦upQTX" 	# Jolanta
-			"2S‚„TX" 	# Judyta
-			"1gêN" 	# Judith
-			"aSs|Éb" 	# Kamila
-			"aSTX3tZ" 	# Katarina
-			"ïQmt3t" 	# Catherine
-			"¯wZ" 	# Kenna
-			"ïgSHY‰ƒšN" 	# Kornelia
-			"KQ÷–¯e‚„Z" 	# Krystyna
-			"KQÌ‘¯e‚„Z" 	# Christina
-			"KQ^X<SšN" 	# Ksenia
-			"‰ƒêšN" 	# Lidia
-			"bS·Vs|Éb" 	# Ludmila
-			"›s<h¾" 	# Magda
-			"›s<h¾±ƒZ" 	# Magdalena
-			"›s<h¾±ƒZ" 	# Magdalena
-			"›s<h¾±ƒZ" 	# Magdalena
-			"›sS<hNbTX" 	# Malgorzata
-			"lš^X)RZ" 	# Marcelina
-			"›s)RšN" 	# Maria
-			"›sSïQTX" 	# Markéta
-			"lšNZ" 	# Martyna
-			"›swcZ" 	# Mateja
-			"›s‚„S¾" 	# Matylda
-			"›s‚„S¾" 	# Matilda
-			"s|R±" 	# Milena
-			"s|m¯eÉbZ" 	# Miroslava
-			"iOkZ" 	# Pechna
-			"WŽƒ" 	# Róza
-			"ÉbYs|Éb" 	# Radomila
-			"ÉbYs|Éb" 	# Radomira
-			"ÉbY¯eÉbZ" 	# Radoslava
-			"÷–Z" 	# Raina
-			"áwpg3t¾" 	# Regelinda
-			"Œ…kNb" 	# Rycheza
-			"(„m…hZ" 	# Salomea
-			"^…hkZ" 	# Smiechna
-			"¯efW<S¯eÉbZ" 	# Stanislava
-			"¯eyráQ³u" 	# Stefana
-			"¯e‚„¬‚®Y" 	# Stephania
-			"¯eôuyrÉbZ" 	# Svetlana
-			"LNS‚Éb" 	# Urszula
-			"æt(ƒÉbZ" 	# Václava
-			"VÉbê¯eÉbZ" 	# Vladislava
-			"‡…Éb" 	# Wera
-			"ƒlO¯eætZ" 	# Wojslawa
-			"yQ·V<SaS" 	# Zdenka
-			"0tòƒZ" 	# Zofia
-			"yQôu<S¯eætZ" 	# Zwinislawa
-		}
-		dynasty_names = {
-			"¯Q KQ—gÑy+Y" 	# von Klinckow
-			"¯Q nfyraSØž" 	# von Puttkamer
-			"¯Q ôT…QÑy+Y" 	# von Barnekow
-			"¯Q ËeyrpQ(ƒ" 	# von Strantz
-			"<hÌ‘¬‚" 	# Gryf
-			"ôuyQÉbôu" 	# Wizlawid
-			"¯Q KQÉb0t+Y" 	# von Krassow
-			"¯Q ·V pQ¯w" 	# von der Lancken
-			"¯Q ËeÌ‘¬‚" 	# von Schlieffen
-			"¯Q ÀN*g—g" 	# von Schwerin
-			"¯Q ‚R" 	# von Schöning
-			"¯Q Ï‚ÆY" 	# von Suhm
-			"¯Q lšSp" 	# von Maltzahn
-			"¯Q m+Y" 	# von Below
-			"¯Q ^)RKQîh" 	# von Blixen
-			"¯Q ZSSKQ" 	# von Borcke
-			"¯Q ^9hÈT9h" 	# von Buggenhagen
-			"¯Q üfN–òƒS" 	# von Manteuffel
-			"¯Q Ñy¯eNyr" 	# von Corswant
-			"¯Q ¯eyrÉb&OwmÆY" 	# von Stralenheim
-			"¯Q ·Vôu(ƒ" 	# von Dewitz
-			"¯Q nf&O" 	# von Preen
-			"¯Q âl·VôuS¯e" 	# von Podewils
-			"¯Q V±ƒf" 	# von Flemming
-			"¯Q nfÉbÕn" 	# von Platen
-			"¯Q ú‹Oi`úWtQ" 	# von Neuenkirchen
-			"¯Q byr<h" 	# von Gottberg
-			"¯Q ÈTKQôu(ƒ" 	# von Hackewitz
-			"¯Q ¨N<S^¯e" 	# von Hennigs
-			"yrpQÀs" 	# Trampe
-			"¯Q k(ƒ<h" 	# von Hertzberg
-			"¯Q wm‰v" 	# von Heyden
-			"¯Q aS…hKQ" 	# von Kameke
-			"¯Q KQ±ƒ¯eyr" 	# von Kleist
-			"³u(ƒØž" 	# Natzmer
-			"¯Q PŸnf—g" 	# von Zepelin
-			"¯Q b¯eXb+Y¯eúW" 	# von Gostowski
-			"¯Q æt¯w<S(ƒ" 	# von Wakenitz
-			"¯Q LNýlYÆY" 	# von Usedom
-			"þVi`" 	# Thun
-			"¯Q TX‰v" 	# von Thadden 	# CKII
-			"<hÌ‘òƒTX" 	# Gryfita
-			"yQ âl«ƒ^t" 	# z Pomorza
-			"<håelšÉb" 	# Grzymala
-			"šN¯eyrípÔkGY" 	# Jastrzebiec
-			"œÔk(ƒ" 	# Lubicz
-			"³u±ƒ(ƒ" 	# Nalecz
-			"¯eÉbZaS" 	# Slaweka
-			"ýl ¯efknf¯eKQ" 	# ze Slupska
-			"<h…mƒlÀN" 	# Gniewosz
-		}
-	}
-
 	gothic_ger = { #åTyr
 		primary = FEO
 		dynasty_names = {
@@ -722,685 +248,238 @@ germanic = {
 			"^Xú‹ôuZ" 	# Zenobia
 		  }
 	}  
+}
 
-	EDG_east_german = { #N¹e·Va×V
+altaic = {
+	EDG_RMG_altaic = {#¡eWÆY
+		primary = EDG_RMG_altaic
+		dynasty_names = {
+			" R+YÉb¯e"
+			"ÑyFzR"
+			"‰RN<SeY"
+			"ågëXN<S"
+			"ÖvLN¯e"
+			"KQ³RÄr"
+			".gd" 	# Jochid
+			"ßRTðS" 	# Chagatayid
+			"iR?QêS²e" 	# Borjigin
+			"KQÈp" 	# Kereyid
+			"<h±ƒ"
+			"Ôbý"
+			"ôTReYeu" 	# Palaiologos
+			"TëXfWN" 	# Konstantinakes
+			"ïQ’d" 	# Kaisar
+			"lšvQ˜" 	# Makedon
+			"KS'YôušN" 	# Octavia
+			"2S)RLN¯e"
+			"‰RN<SšN" 	# Antonia
+			"KQ³RÄrLN¯e"
+		}
 		male_names = {
-			"ZSäS¯eæt+Y"  # Boguslaw
-			"ôTS<SÆY"  # Barnim
-			"eYTX"  # Ota
-			"ÃW^tKQ"  # Eryk
-			"òƒ)Rnf"  # Filip
-			"VgPŸGkKQ"  # Franciszek
-			"lb"  # Jan
-			"VÌ‘·VÌ‘KQ"  # Fryderyk
-			"<heYS<h"  # Georg
-			"ÃW…Q¯eyr"  # Ernest
-			"bS·VôuKQ"  # Ludwik
-			"?–S^÷–^yr"  # Albrecht
-			"?–i`yr"  # Arnt
-			"eYäS¯eyr"  # August
-			"=Oi`ÈT·V"  # Bernhard
-			"ZSY"  # Bodo
-			"aSS"  # Carl
-			"ÃWs|S"  # Emil
-			"VÌ‘(ƒ"  # Fritz
-			"<hÈT·V"  # Gerhard
-			"äS¯eTX+Y"  # Gustav
-			"ÈTÉbS·V"  # Harald
-			"¨N·VÌ‘KQ"  # Hendryk
-			"k=Oyr"  # Herbert
-			"kSüf"  # Hermann
-			"¦ukÆY"  # Jochem
-			"lšKQ‰s|)R‰R"  # Maximiliam
-			"±ƒàV—S·V"  # Reinhold
-			"PŸ<hVÌ‘·V"  # Siegfried
-			"ƒlSyr"  # Walter
-			"ZÉ^"  # Wilhelm
-			"šN†SqS'Y"  # Alexander
-			"‰RpgO"  # Andrzej
-			"‰RN<S"  # Antoni
-			"‰RN<SªR¯e"  # Antoninus
-			"šN&O"  # Aron
-			"ôTSXbÀN"  # Bartosz
-			"ôT^Xm*¯e"  # Bartolomeus
-			"·VÌ‘k"  # Bedrich
-			"V÷–·VÌ‘KQ"  # Frederick
-			"Übnf1mFz"  # Bezprzym
-			"^ÉbýlO"  # Blazej
-			"^±ƒýl"  # Blaise
-			"ZS	T¯eÉb+Y"  # Bogislaw
-			"ZSk9N"  # Bohdan
-			"ZS<h9N"  # Bogdan
-			"=Oáws|S"  # Bohumir
-			"ZS±ƒ¯eæt+Y"  # Boleslaw
-			"ZS±ƒ¯eÉb+Y"  # Boleslav
-			"ZSÌ‘ƒl"  # Boriwoj
-			"ZSåe¦u+Y"  # Borijov
-			"ZSPŸ¾S"  # Bozydar
-			"ðleY¾yr"  # Theodat
-			"^Éb<Ss|S"  # Branimir
-			"^Éb<S¯eÉb+Y"  # Branislav
-			"^ípcR¯eÉb+Y"  # Bretislav
-			"^÷–cR¯e³R¯e"  # Bretislaus
-			"aS‰s|S"  # Casimir
-			"cRyQZSS"  # Ctibor
-			"cRyQZSS"  # Ctibor
-			"Y+R¯eæt+Y"  # Dobieslaw
-			"·V^ms|S"  # Dobromil
-			"·VWÏ‚KQ"  # Drosuk
-			"êyrÌ‘KQ"  # Dytryk
-			"‚„ÃWÌ‘"  # Thierry
-			"VgPŸGkKQ"  # Frantisek
-			"Vg‰¯e"  # Francis
-			" Ræ—S"  # Gawel
-			"<hípbåe"  # Grzegorz
-			"<h÷–bÌ‘"  # Gregory
-			"ÈTôuS"  # Havel
-			" RbS¯e"  # Gallus
-			"šN©‚‚„"  # Jacenty
-			"wm„Sîh¯e"  # Hyacinth
-			"Å–T^"  # Jakub
-			"Å–“^ÀN"  # Jakusz
-			"Å–T=O"  # Jacob
-			"Å–ªRÀN"  # Janusz
-			"¦uð"  # John
-			"Å–Wlš"  # Jaromar
-			"šNWs|S"  # Jaromil
-			"šNWs|S"  # Jaromir
-			"Å–W¯eÉb+Y"  # Jaroslav
-			"6wpg"  # Jedrzej
-			"àV·Våek"  # Jindrich
-			"¨N)R"  # Henry
-			"Oåe"  # Jirí
-			"TN»l"  # George
-			"¦umt+Y"  # Jozef
-			"¦umt+Y"  # Joseph
-			"2S)RLNÀN"  # Juliusz
-			"2S)R‰R"  # Julian
-			"aS6wfW"  # Kajetan
-			"aSs|S"  # Kamil
-			"aSs|bS¯e"  # Camillus
-			"aS÷–S"  # Karel
-			"ågt"  # Charles
-			"aS¯eÀs"  # Kasper
-			"aSPŸs|åe"  # Kazimierz
-			"KQ)Ryr"  # Kliment
-			"KQ±ƒè•yr"  # Clement
-			"ÑySüf"  # Kolman
-			"Ñymüf"  # Koloman
-			"Ñy…QS"  # Kornel
-			"Ñy<S)RLN¯e"  # Cornelius
-			"KQ÷–^s|S"  # Kresimir
-			"KQíp¯eÉb+Y"  # Krzeslaw
-			"KQåeÀNXb+Y"  # Krzysztof
-			"KQÌ‘¯eXbV"  # Christopher
-			"Rk"  # Lech
-			"±ƒ0ŒKQ"  # Leszek
-			"bSZSs|S"  # Lubomir
-			"bS(ƒlb"  # Lucjan
-			"bSîO¯e"  # Lucius
-			"bS·VôuKQ"  # Ludvik
-			"ïf"  # Louis
-			"lš÷–KQ"  # Marek
-			"lš“^¯e"  # Marcus
-			"lšÌ‘‰R"  # Marian
-			"lšÌ‘LN¯e"  # Marius
-			"lšN"  # Martin
-			"lšyrLNÀN"  # Mateusz
-			"lšîO"  # Matthew
-			"…hÀNÑy"  # Mieszko
-			"s|ÑyÉbÀN"  # Mikolás
-			"<SäSÉb¯e"  # Nicholas
-			"s|W¯eÉb+Y"  # Miloslaw
-			"s|mÀN"  # Milosz
-			"s|W¯eÉb+Y"  # Miroslaw
-			"ÆY¯ePŸ¯eÉb+Y"  # Mscislaw
-			"ÆY¯ecR¯eÉb+Y"  # Mstislav
-			"ÆY¯ePŸƒlO"  # Msciwoj
-			"eYS·VÌ‘^"  # Oldrich
-			"LNSÌ‘^"  # Ulrich
-			"Á·V÷–"  # Ondrej
-			"‰R·Vœ"  # Andrew
-			"eYXbaSS"  # Otokar
-			"^yr÷–KQ"  # Patryk
-			"^yrÌ‘KQ"  # Patrick
-			"^ôuS"  # Pawel
-			"ÝOW"  # Paul
-			"|V—V"  # Piotr
-			"|V—V"  # Peter
-			"nf&OYTX"  # Prendota
-			"nfíp…h^S"  # Przemysl
-			"nfíp…h^S"  # Premysl
-			"nfåe¯eÉb+Y"  # Przybyslaw
-			"ÉbYs|S"  # Radomil
-			"ÉbYs|S"  # Radomir
-			"ÉbY¯eÉb+Y"  # Radoslav
-			"W¯eÐc¯eÉb+Y"  # Rostislav
-			"÷–™lS·V"  # Ryszard
-			"tåg·V"  # Richard
-			"QhZS"  # Sambor
-			"0t+R¯eÉb+Y"  # Sobieslav
-			"0t¯e³R¯e"  # Sobeslaus
-			"¯efW<S¯eæt+Y"  # Stanislaw
-			"¯eTXyQ"  # Strasz
-			"¯eôuXbKQ"  # Swietopelk
-			"¯eætXbnfbSKQ"  # Svatopluk
-			"^)nXb¯eæt+Y"  # Swietoslaw
-			"¯eôušNXb¯eÉb+Y"  # Sviatoslav
-			"ÀNRXo"  # Szczepan
-			"¯e‚„¬‚"  # Stephen
-			"ÀN4t¯e…Q"  # Szczesny
-			"‰™„"  # Szymon
-			"TX·VLNÀN"  # Tadeusz
-			"ðleYYS"  # Theodore
-			"XblšÀN"  # Tomasz
-			"Xblš"  # Thomas
-			"LN¾SÌ‘^"  # Udalrich
-			"LNSšNÀN"  # Urjasz
-			"ƒlOyrk"  # Vojtech
-			"?–Syr"  # Albert
-			"æt(ƒÉb+Y"  # Waclaw
-			"æt&O‚„"  # Walenty
-			"æt&ON"  # Valentin
-			"VÉbê¯eÉb+Y"  # Wratislaw
-			"VÉbcR¯eÉb+Y"  # Vratislav
-			"æt+Yåe…m(ƒ"  # Wawrzyniec
-			"³R&O¯e"  # Laurence
-			"‡eÇ‘¯eÉb+Y"  # Wenceslaw
-			"æt(ƒÉb+Y"  # Vaclav
-			"‡e‘S‚„"  # Wincenty
-			"‡eîhyr"  # Vincent
-			"ôuyQÉb"  # Wizlaw
-			"ætê¯eæt+Y"  # Wladyslaw
-			"ƒl·VKQ"  # Wlodek
-			"ƒlmyQs|SyQ"  # Wlodzimierz
-			"ƒlPŸ¯eæt+Y"  # Wlodzislaw
-			"VÉbê¯eÉb+Y"  # Wratislaw
-			"yQÔk<h…m+Y"  # Zbigniew
-			"yQ…QKQ"  # Zbynek
-			"yQpg…QKQ"  # Zdenek
-			"úW¯eÉb+Y"  # Zdislav
-			"PŸ<h™„yr"  # Zygmunt
-			"‰<h™„·V"  # Sigmund
+			"?–ÑžôT?QêS" 	# Agbarjin
+			"?–±S" 	# Adai
+			"úOTr" 	# Altan
+			"?–	TkQ" 	# Arigaba
+			"?–œðS" 	# Arugtai
+			"1r²wÎžÔb›RkQ¾" 	# Ayurparibhadra
+			"ZSê" 	# Bodi
+			"+RKQ" 	# Bek
+			"ôTÈT(g" 	# Bahamu
+			"ôT?Q¯e" 	# Bars
+			"^ö^" 	# Buyan
+			"ÅVÌ‘KQþV" 	# Biligtü
+			"¾ö^" 	# Dayan
+			"TrÌ‘ôT" 	# Delbeg
+			"˜òT" 	# Ejei
+			"˜ÒR=OKQ" 	# Elbeg
+			"i`KQ" 	# Engke
+			"51u" 	# Güyük
+			"dW" 	# Gün
+			"<››Rd" 	# Gulichi
+			"ÿa˜t(ís" 	# Irinchibal
+			"SSÌ‘KQþV" 	# Jorightu
+			"ýVÅVÈp" 	# Kublai
+			"––" 	# Köke
+			"—g9N" 	# Ligdan
+			"lš?QäS?Q	T`" 	# Markörgis
+			"™„åT" 	# Möngke
+			"ánýœ" 	# Manduulun
+			"ŒRw" 	# Öljei
+			"NQ÷–" 	# Örüg
+			"¡e¦NLRyk" 	# Oyiradai
+			"z–ðS" 	# Ögödei
+			"wmqS" 	# Qayshan
+			"ŒTNLR" 	# Qoshila
+			"ió—" 	# Sayn
+			"Ux·VkQLR" 	# Suddhipala
+			"±SI`" 	# Tayisung
+			"Á”(gw" 	# Temujin
+			"^(g?Q" 	# Temür
+			"10k" 	# Toghun
+			"Öb÷–" 	# Tolui
+			"Ãy±‚" 	# Toq
+			"LN(„ÈTÒR" 	# Uskhal
+			"mNYR" 	# Yesün
+			"?–Ì‘" 	# Ariq
+			"Ôbý" 	# Batu
+			"˜ÒRêS	Tyk" 	# Eljigidei
+			".gd" 	# Joichi
+			"SbegYR" 	# Darayisung
+			"þVè•" 	# Tümen
+			"ïQ’d"
+			"?–·VÌ‘šNú‹¯e" 	# Adrianos
+			"?–aSúWeY¯e" 	# Akakios
+			"šN†SqS·VW¯e" 	# Alexandros
+			"?–±ƒKQîO¯e" 	# Alexios
+			"?–³u¯eTXîO¯e" 	# Anastasios
+			"‰R³uXbÌ‘eY¯e" 	# Anatolios
+			"‰R·VÈpšN¯e" 	# Andreas
+			"‰R·Vm<SÑy¯e" 	# Andronikos
+			"‰R·Vs|eY¯e" 	# Anthemios
+			"‰RÐc«ƒ¯e" 	# Anthimos
+			"‰R‚„eY—¯e" 	# Antiokhos
+			"‰RN<SeY¯e" 	# Antonios
+			"?–âlW<SeY¯e" 	# Apollonios
+			"?–^X<SeY¯e" 	# Arsenios
+			"?–SÒVs|ÄO¯e" 	# Artemios
+			"?–TX³uîO¯e" 	# Athanasios
+			"ôT¾¯e" 	# Bardas
+			"ôTYWpN" 	# Bartholomaios
+			"ôT‰S" 	# Basileios
+			")R(„Yu¯e" 	# Belisarios
+			"ZSOÄr'k¯e" 	# Boethios
+			"ZS¯eâlÌ‘eY¯e" 	# Bosporios
+			"kÌ‘¯eXbyW¯e" 	# Khristophoros
+			"úWQhXb" 	# Khrysanthos
+			"KQÌ‘0täSªR¯e" 	# Khrysogonos
+			"¾s|šNú‹¯e" 	# Damianos
+			"¾<SS" 	# Daniel
+			"'YkS" 	# David
+			"cRs|yrÌ‘eY¯e" 	# Demetrios
+			",r'k9h<S" 	# Diogenes
+			"ÄreY<SîO¯e" 	# Dionysios
+			"YWîO¯e" 	# Dorotheos
+			"ÃWS÷–HYeY¯e" 	# Eirenaios
+			"2SYKQîO¯e" 	# Eudoxios
+			"2S¯eyrÉbÐcLN¯e" 	# Eustratios
+			"'k9h<SeY¯e" 	# Eugenios
+			"2Sòƒs|eY¯e" 	# Euphemios
+			"'k^XÔkeY¯e" 	# Eusebios
+			"2S¯eTX‰LN¯e" 	# Eustathios
+			"ÃWN6wm¯e" 	# Evangelos
+			" R^Ì‘ÃWS" 	# Gabriel
+			"ö^³uêeY¯e" 	# Gennadios
+			"TN»leY¯e" 	# Georgios
+			"<hÉb‰«ƒ¯e" 	# Gerasimos
+			"6wSlšú‹¯e" 	# Germanos
+			"<h÷–bÉb¯e" 	# Gregoras
+			"<hÌ‘Øš)R" 	# Gregorios
+			"kKQXbÌ‘eY¯e" 	# Hektorios
+			"kÌ‘šN¯e" 	# Helias
+			"^ÉbKQeu" 	# Herakleios
+			"^WîO¯e" 	# Hierotheos
+			"^…hÌ‘eY¯e" 	# Himerios
+			"TëXfWN" 	# Konstantinos
+			"^+Ym¯e" 	# Pavlos
+			"<SÑy³R¯e" 	# Nikolaos
+			"ÃW…m?–¯e" 	# Aineias
+			"?–±ƒKQîO¯e" 	# Alexeios
+			"‰R^W‰eY¯e" 	# Ambrosios
+			"ÄrÄO<S0t¯e" 	# Dionysos
+			"ÃWS®vêeY¯e" 	# Elpidios
+			"kKQXb" 	# Hektor
+			"aS¯eXb3w" 	# Kastor
+			"üfªRÃWS" 	# Manouel
+			"lš*YeY¯e" 	# Matthaios
+			"…m¯eXb3w" 	# Nestor
+			"<SÑy…h¾¯e" 	# Nikomedes
+			"eY÷–¯eyr¯e" 	# Orestes
+			"^±ƒ™„" 	# Palaimon
+			"iOÉb	TeY¯e" 	# Pelagios
+			"iOyrW¯e" 	# Petros
+			"òƒ)R™„" 	# Philemon
+			"òƒ)Râl¯e" 	# Philippos
+			"¯eNW¾Ì‘eY¯e" 	# Skantarios
+			"¯eyráQú‹¯e" 	# Stefanos
+			"ÄreYYW¯e" 	# Theodoros
+			"Xblš¯e" 	# Thomas
+			"nfWÑy®veY¯e" 	# Prokopios
+			"¦u‰R<S¯e" 	# Ioannes
+			"O?–‹R" 	# Iason
 		}
 		female_names = {
-			" R^Ì‘ÃWÉb" 	# Gabriela
-			"wm&OZ" 	# Helena
-			"Å–<SZ" 	# Janina
-			"?–<h…mÀNaS" 	# Agnieszka
+			 "^(gÑN" 	# Temülen
+			"iR?Q^" 	# Börte
+			"ánýwm" 	# Mandukhai
+			"(„lšS" 	# Samar
+			"’dLN„U" 	# Zaufishan
+			"id&O" 	# Mulan
+			"?–	T˜" 	# Aigiarn
+			"iR?Q^" 	# Borte
+			"ßRÅV" 	# Chabi
+			"–ßRÈT" 	# Conchaka
+			"1äS` ïSfe" 	# Doquez-khatum
+			"Ã‹pQ" 	# Goland
+			"Ã‹˜ÑN" 	# Ho'elun
+			"ýVœþVÑN" 	# Khultulun
+			"ïSŽUã" 	# Kokachin
+			"šN†SqS·VÉb" 	# Alexandra
+			"?–·VÌ‘‰R®Y" 	# Adriane
+			"?– Ryr" 	# Agathe
+			"?–<h…m" 	# Agne
 			"?–<h…mN" 	# Agnes
-			"?–SyQTX" 	# Alzbeta
-			"‰R·VÉb" 	# Andela
+			"ÃWaSyr—g" 	# Aikaterine
+			"?–RKQ0ŒZ" 	# Alexeia
+			"‰RZ¯eTX‰Z" 	# Anastasia
 			"‰RZ" 	# Anna
-			"STX" 	# Berta
-			"ZSáw¯eÉbZ" 	# Bohuslava
-			"ZSípZ" 	# Bozena
-			"^Éb<S¯eÉbZ" 	# Branislava
-			"¾<h›s" 	# Dagmar
-			"¾ªRTX" 	# Danuta
-			"Y^Éb‡…" 	# Dobravy
-			"Y^W…m R" 	# Dobroniega
-			"YWTX" 	# Dorota
-			"Y„‰" 	# Dorothy
-			"·VÉbbs|Éb" 	# Dragomira
-			"ÃWêTX" 	# Edyta
-			"ÃWZ" 	# Ewa
-			"ÖvÉb" 	# Geira
-			"<hSyr2—¾" 	# Gertruda
-			"<hyr2—·V" 	# Gertrude
-			"<hÉbPŸZ" 	# Gracja
-			"<hÉbPŸZ" 	# Grazyna
-			"ÈT)RZ" 	# Halina
-			"IlZ" 	# Hanna
-			"OŒ…Z" 	# Irena
-			"OŽƒÉb" 	# Izabela
-			"Å–·Vôu	V" 	# Jadwiga
-			"Å–SaS" 	# Jarka
-			"ZSs|Éb" 	# Jarmila
-			"¦upQTX" 	# Jolanta
-			"2S‚„TX" 	# Judyta
-			"1gêN" 	# Judith
-			"aSs|Éb" 	# Kamila
-			"aSTX3tZ" 	# Katarina
-			"ïQmt3t" 	# Catherine
-			"¯wZ" 	# Kenna
-			"ïgSHY‰ƒšN" 	# Kornelia
-			"KQ÷–¯e‚„Z" 	# Krystyna
-			"KQÌ‘¯e‚„Z" 	# Christina
-			"KQ^X<SšN" 	# Ksenia
-			"‰ƒêšN" 	# Lidia
-			"bS·Vs|Éb" 	# Ludmila
-			"›s<h¾" 	# Magda
-			"›s<h¾±ƒZ" 	# Magdalena
-			"›s<h¾±ƒZ" 	# Magdalena
-			"›s<h¾±ƒZ" 	# Magdalena
-			"›sS<hNbTX" 	# Malgorzata
-			"lš^X)RZ" 	# Marcelina
-			"›s)RšN" 	# Maria
-			"›sSïQTX" 	# Markéta
-			"lšNZ" 	# Martyna
-			"›swcZ" 	# Mateja
-			"›s‚„S¾" 	# Matylda
-			"›s‚„S¾" 	# Matilda
-			"s|R±" 	# Milena
-			"s|m¯eÉbZ" 	# Miroslava
-			"iOkZ" 	# Pechna
-			"WŽƒ" 	# Róza
-			"ÉbYs|Éb" 	# Radomila
-			"ÉbYs|Éb" 	# Radomira
-			"ÉbY¯eÉbZ" 	# Radoslava
-			"÷–Z" 	# Raina
-			"áwpg3t¾" 	# Regelinda
-			"Œ…kNb" 	# Rycheza
-			"(„m…hZ" 	# Salomea
-			"^…hkZ" 	# Smiechna
-			"¯efW<S¯eÉbZ" 	# Stanislava
-			"¯eyráQ³u" 	# Stefana
-			"¯e‚„¬‚®Y" 	# Stephania
-			"¯eôuyrÉbZ" 	# Svetlana
-			"LNS‚Éb" 	# Urszula
-			"æt(ƒÉbZ" 	# Václava
-			"VÉbê¯eÉbZ" 	# Vladislava
-			"‡…Éb" 	# Wera
-			"ƒlO¯eætZ" 	# Wojslawa
-			"yQ·V<SaS" 	# Zdenka
-			"0tòƒZ" 	# Zofia
-			"yQôu<S¯eætZ" 	# Zwinislawa
-		}
-		dynasty_names = {
-			"¯Q KQ—gÑy+Y" 	# von Klinckow
-			"¯Q nfyraSØž" 	# von Puttkamer
-			"¯Q ôT…QÑy+Y" 	# von Barnekow
-			"¯Q ËeyrpQ(ƒ" 	# von Strantz
-			"<hÌ‘¬‚" 	# Gryf
-			"ôuyQÉbôu" 	# Wizlawid
-			"¯Q KQÉb0t+Y" 	# von Krassow
-			"¯Q ·V pQ¯w" 	# von der Lancken
-			"¯Q ËeÌ‘¬‚" 	# von Schlieffen
-			"¯Q ÀN*g—g" 	# von Schwerin
-			"¯Q ‚R" 	# von Schöning
-			"¯Q Ï‚ÆY" 	# von Suhm
-			"¯Q lšSp" 	# von Maltzahn
-			"¯Q m+Y" 	# von Below
-			"¯Q ^)RKQîh" 	# von Blixen
-			"¯Q ZSSKQ" 	# von Borcke
-			"¯Q ^9hÈT9h" 	# von Buggenhagen
-			"¯Q üfN–òƒS" 	# von Manteuffel
-			"¯Q Ñy¯eNyr" 	# von Corswant
-			"¯Q ¯eyrÉb&OwmÆY" 	# von Stralenheim
-			"¯Q ·Vôu(ƒ" 	# von Dewitz
-			"¯Q nf&O" 	# von Preen
-			"¯Q âl·VôuS¯e" 	# von Podewils
-			"¯Q V±ƒf" 	# von Flemming
-			"¯Q nfÉbÕn" 	# von Platen
-			"¯Q ú‹Oi`úWtQ" 	# von Neuenkirchen
-			"¯Q byr<h" 	# von Gottberg
-			"¯Q ÈTKQôu(ƒ" 	# von Hackewitz
-			"¯Q ¨N<S^¯e" 	# von Hennigs
-			"yrpQÀs" 	# Trampe
-			"¯Q k(ƒ<h" 	# von Hertzberg
-			"¯Q wm‰v" 	# von Heyden
-			"¯Q aS…hKQ" 	# von Kameke
-			"¯Q KQ±ƒ¯eyr" 	# von Kleist
-			"³u(ƒØž" 	# Natzmer
-			"¯Q PŸnf—g" 	# von Zepelin
-			"¯Q b¯eXb+Y¯eúW" 	# von Gostowski
-			"¯Q æt¯w<S(ƒ" 	# von Wakenitz
-			"¯Q LNýlYÆY" 	# von Usedom
-			"þVi`" 	# Thun
-			"¯Q TX‰v" 	# von Thadden 	# CKII
-			"<hÌ‘òƒTX" 	# Gryfita
-			"yQ âl«ƒ^t" 	# z Pomorza
-			"<håelšÉb" 	# Grzymala
-			"šN¯eyrípÔkGY" 	# Jastrzebiec
-			"œÔk(ƒ" 	# Lubicz
-			"³u±ƒ(ƒ" 	# Nalecz
-			"¯eÉbZaS" 	# Slaweka
-			"ýl ¯efknf¯eKQ" 	# ze Slupska
-			"<h…mƒlÀN" 	# Gniewosz
-		}
-	}
-	
-	EDG_rusland = { #W¯epQ
-		male_names = {
-			"ZSäS¯eæt+Y"  # Boguslaw
-			"ôTS<SÆY"  # Barnim
-			"eYTX"  # Ota
-			"ÃW^tKQ"  # Eryk
-			"òƒ)Rnf"  # Filip
-			"VgPŸGkKQ"  # Franciszek
-			"lb"  # Jan
-			"VÌ‘·VÌ‘KQ"  # Fryderyk
-			"<heYS<h"  # Georg
-			"ÃW…Q¯eyr"  # Ernest
-			"bS·VôuKQ"  # Ludwik
-			"?–S^÷–^yr"  # Albrecht
-			"?–i`yr"  # Arnt
-			"eYäS¯eyr"  # August
-			"=Oi`ÈT·V"  # Bernhard
-			"ZSY"  # Bodo
-			"aSS"  # Carl
-			"ÃWs|S"  # Emil
-			"VÌ‘(ƒ"  # Fritz
-			"<hÈT·V"  # Gerhard
-			"äS¯eTX+Y"  # Gustav
-			"ÈTÉbS·V"  # Harald
-			"¨N·VÌ‘KQ"  # Hendryk
-			"k=Oyr"  # Herbert
-			"kSüf"  # Hermann
-			"¦ukÆY"  # Jochem
-			"lšKQ‰s|)R‰R"  # Maximiliam
-			"±ƒàV—S·V"  # Reinhold
-			"PŸ<hVÌ‘·V"  # Siegfried
-			"ƒlSyr"  # Walter
-			"ZÉ^"  # Wilhelm
-			"šN†SqS'Y"  # Alexander
-			"‰RpgO"  # Andrzej
-			"‰RN<S"  # Antoni
-			"‰RN<SªR¯e"  # Antoninus
-			"šN&O"  # Aron
-			"ôTSXbÀN"  # Bartosz
-			"ôT^Xm*¯e"  # Bartolomeus
-			"·VÌ‘k"  # Bedrich
-			"V÷–·VÌ‘KQ"  # Frederick
-			"Übnf1mFz"  # Bezprzym
-			"^ÉbýlO"  # Blazej
-			"^±ƒýl"  # Blaise
-			"ZS	T¯eÉb+Y"  # Bogislaw
-			"ZSk9N"  # Bohdan
-			"ZS<h9N"  # Bogdan
-			"=Oáws|S"  # Bohumir
-			"ZS±ƒ¯eæt+Y"  # Boleslaw
-			"ZS±ƒ¯eÉb+Y"  # Boleslav
-			"ZSÌ‘ƒl"  # Boriwoj
-			"ZSåe¦u+Y"  # Borijov
-			"ZSPŸ¾S"  # Bozydar
-			"ðleY¾yr"  # Theodat
-			"^Éb<Ss|S"  # Branimir
-			"^Éb<S¯eÉb+Y"  # Branislav
-			"^ípcR¯eÉb+Y"  # Bretislav
-			"^÷–cR¯e³R¯e"  # Bretislaus
-			"aS‰s|S"  # Casimir
-			"cRyQZSS"  # Ctibor
-			"cRyQZSS"  # Ctibor
-			"Y+R¯eæt+Y"  # Dobieslaw
-			"·V^ms|S"  # Dobromil
-			"·VWÏ‚KQ"  # Drosuk
-			"êyrÌ‘KQ"  # Dytryk
-			"‚„ÃWÌ‘"  # Thierry
-			"VgPŸGkKQ"  # Frantisek
-			"Vg‰¯e"  # Francis
-			" Ræ—S"  # Gawel
-			"<hípbåe"  # Grzegorz
-			"<h÷–bÌ‘"  # Gregory
-			"ÈTôuS"  # Havel
-			" RbS¯e"  # Gallus
-			"šN©‚‚„"  # Jacenty
-			"wm„Sîh¯e"  # Hyacinth
-			"Å–T^"  # Jakub
-			"Å–“^ÀN"  # Jakusz
-			"Å–T=O"  # Jacob
-			"Å–ªRÀN"  # Janusz
-			"¦uð"  # John
-			"Å–Wlš"  # Jaromar
-			"šNWs|S"  # Jaromil
-			"šNWs|S"  # Jaromir
-			"Å–W¯eÉb+Y"  # Jaroslav
-			"6wpg"  # Jedrzej
-			"àV·Våek"  # Jindrich
-			"¨N)R"  # Henry
-			"Oåe"  # Jirí
-			"TN»l"  # George
-			"¦umt+Y"  # Jozef
-			"¦umt+Y"  # Joseph
-			"2S)RLNÀN"  # Juliusz
-			"2S)R‰R"  # Julian
-			"aS6wfW"  # Kajetan
-			"aSs|S"  # Kamil
-			"aSs|bS¯e"  # Camillus
-			"aS÷–S"  # Karel
-			"ågt"  # Charles
-			"aS¯eÀs"  # Kasper
-			"aSPŸs|åe"  # Kazimierz
-			"KQ)Ryr"  # Kliment
-			"KQ±ƒè•yr"  # Clement
-			"ÑySüf"  # Kolman
-			"Ñymüf"  # Koloman
-			"Ñy…QS"  # Kornel
-			"Ñy<S)RLN¯e"  # Cornelius
-			"KQ÷–^s|S"  # Kresimir
-			"KQíp¯eÉb+Y"  # Krzeslaw
-			"KQåeÀNXb+Y"  # Krzysztof
-			"KQÌ‘¯eXbV"  # Christopher
-			"Rk"  # Lech
-			"±ƒ0ŒKQ"  # Leszek
-			"bSZSs|S"  # Lubomir
-			"bS(ƒlb"  # Lucjan
-			"bSîO¯e"  # Lucius
-			"bS·VôuKQ"  # Ludvik
-			"ïf"  # Louis
-			"lš÷–KQ"  # Marek
-			"lš“^¯e"  # Marcus
-			"lšÌ‘‰R"  # Marian
-			"lšÌ‘LN¯e"  # Marius
-			"lšN"  # Martin
-			"lšyrLNÀN"  # Mateusz
-			"lšîO"  # Matthew
-			"…hÀNÑy"  # Mieszko
-			"s|ÑyÉbÀN"  # Mikolás
-			"<SäSÉb¯e"  # Nicholas
-			"s|W¯eÉb+Y"  # Miloslaw
-			"s|mÀN"  # Milosz
-			"s|W¯eÉb+Y"  # Miroslaw
-			"ÆY¯ePŸ¯eÉb+Y"  # Mscislaw
-			"ÆY¯ecR¯eÉb+Y"  # Mstislav
-			"ÆY¯ePŸƒlO"  # Msciwoj
-			"eYS·VÌ‘^"  # Oldrich
-			"LNSÌ‘^"  # Ulrich
-			"Á·V÷–"  # Ondrej
-			"‰R·Vœ"  # Andrew
-			"eYXbaSS"  # Otokar
-			"^yr÷–KQ"  # Patryk
-			"^yrÌ‘KQ"  # Patrick
-			"^ôuS"  # Pawel
-			"ÝOW"  # Paul
-			"|V—V"  # Piotr
-			"|V—V"  # Peter
-			"nf&OYTX"  # Prendota
-			"nfíp…h^S"  # Przemysl
-			"nfíp…h^S"  # Premysl
-			"nfåe¯eÉb+Y"  # Przybyslaw
-			"ÉbYs|S"  # Radomil
-			"ÉbYs|S"  # Radomir
-			"ÉbY¯eÉb+Y"  # Radoslav
-			"W¯eÐc¯eÉb+Y"  # Rostislav
-			"÷–™lS·V"  # Ryszard
-			"tåg·V"  # Richard
-			"QhZS"  # Sambor
-			"0t+R¯eÉb+Y"  # Sobieslav
-			"0t¯e³R¯e"  # Sobeslaus
-			"¯efW<S¯eæt+Y"  # Stanislaw
-			"¯eTXyQ"  # Strasz
-			"¯eôuXbKQ"  # Swietopelk
-			"¯eætXbnfbSKQ"  # Svatopluk
-			"^)nXb¯eæt+Y"  # Swietoslaw
-			"¯eôušNXb¯eÉb+Y"  # Sviatoslav
-			"ÀNRXo"  # Szczepan
-			"¯e‚„¬‚"  # Stephen
-			"ÀN4t¯e…Q"  # Szczesny
-			"‰™„"  # Szymon
-			"TX·VLNÀN"  # Tadeusz
-			"ðleYYS"  # Theodore
-			"XblšÀN"  # Tomasz
-			"Xblš"  # Thomas
-			"LN¾SÌ‘^"  # Udalrich
-			"LNSšNÀN"  # Urjasz
-			"ƒlOyrk"  # Vojtech
-			"?–Syr"  # Albert
-			"æt(ƒÉb+Y"  # Waclaw
-			"æt&O‚„"  # Walenty
-			"æt&ON"  # Valentin
-			"VÉbê¯eÉb+Y"  # Wratislaw
-			"VÉbcR¯eÉb+Y"  # Vratislav
-			"æt+Yåe…m(ƒ"  # Wawrzyniec
-			"³R&O¯e"  # Laurence
-			"‡eÇ‘¯eÉb+Y"  # Wenceslaw
-			"æt(ƒÉb+Y"  # Vaclav
-			"‡e‘S‚„"  # Wincenty
-			"‡eîhyr"  # Vincent
-			"ôuyQÉb"  # Wizlaw
-			"ætê¯eæt+Y"  # Wladyslaw
-			"ƒl·VKQ"  # Wlodek
-			"ƒlmyQs|SyQ"  # Wlodzimierz
-			"ƒlPŸ¯eæt+Y"  # Wlodzislaw
-			"VÉbê¯eÉb+Y"  # Wratislaw
-			"yQÔk<h…m+Y"  # Zbigniew
-			"yQ…QKQ"  # Zbynek
-			"yQpg…QKQ"  # Zdenek
-			"úW¯eÉb+Y"  # Zdislav
-			"PŸ<h™„yr"  # Zygmunt
-			"‰<h™„·V"  # Sigmund
-		}
-		female_names = {
-			" R^Ì‘ÃWÉb" 	# Gabriela
-			"wm&OZ" 	# Helena
-			"Å–<SZ" 	# Janina
-			"?–<h…mÀNaS" 	# Agnieszka
-			"?–<h…mN" 	# Agnes
-			"?–SyQTX" 	# Alzbeta
-			"‰R·VÉb" 	# Andela
-			"‰RZ" 	# Anna
-			"STX" 	# Berta
-			"ZSáw¯eÉbZ" 	# Bohuslava
-			"ZSípZ" 	# Bozena
-			"^Éb<S¯eÉbZ" 	# Branislava
-			"¾<h›s" 	# Dagmar
-			"¾ªRTX" 	# Danuta
-			"Y^Éb‡…" 	# Dobravy
-			"Y^W…m R" 	# Dobroniega
-			"YWTX" 	# Dorota
-			"Y„‰" 	# Dorothy
-			"·VÉbbs|Éb" 	# Dragomira
-			"ÃWêTX" 	# Edyta
-			"ÃWZ" 	# Ewa
-			"ÖvÉb" 	# Geira
-			"<hSyr2—¾" 	# Gertruda
-			"<hyr2—·V" 	# Gertrude
-			"<hÉbPŸZ" 	# Gracja
-			"<hÉbPŸZ" 	# Grazyna
-			"ÈT)RZ" 	# Halina
-			"IlZ" 	# Hanna
-			"OŒ…Z" 	# Irena
-			"OŽƒÉb" 	# Izabela
-			"Å–·Vôu	V" 	# Jadwiga
-			"Å–SaS" 	# Jarka
-			"ZSs|Éb" 	# Jarmila
-			"¦upQTX" 	# Jolanta
-			"2S‚„TX" 	# Judyta
-			"1gêN" 	# Judith
-			"aSs|Éb" 	# Kamila
-			"aSTX3tZ" 	# Katarina
-			"ïQmt3t" 	# Catherine
-			"¯wZ" 	# Kenna
-			"ïgSHY‰ƒšN" 	# Kornelia
-			"KQ÷–¯e‚„Z" 	# Krystyna
-			"KQÌ‘¯e‚„Z" 	# Christina
-			"KQ^X<SšN" 	# Ksenia
-			"‰ƒêšN" 	# Lidia
-			"bS·Vs|Éb" 	# Ludmila
-			"›s<h¾" 	# Magda
-			"›s<h¾±ƒZ" 	# Magdalena
-			"›s<h¾±ƒZ" 	# Magdalena
-			"›s<h¾±ƒZ" 	# Magdalena
-			"›sS<hNbTX" 	# Malgorzata
-			"lš^X)RZ" 	# Marcelina
-			"›s)RšN" 	# Maria
-			"›sSïQTX" 	# Markéta
-			"lšNZ" 	# Martyna
-			"›swcZ" 	# Mateja
-			"›s‚„S¾" 	# Matylda
-			"›s‚„S¾" 	# Matilda
-			"s|R±" 	# Milena
-			"s|m¯eÉbZ" 	# Miroslava
-			"iOkZ" 	# Pechna
-			"WŽƒ" 	# Róza
-			"ÉbYs|Éb" 	# Radomila
-			"ÉbYs|Éb" 	# Radomira
-			"ÉbY¯eÉbZ" 	# Radoslava
-			"÷–Z" 	# Raina
-			"áwpg3t¾" 	# Regelinda
-			"Œ…kNb" 	# Rycheza
-			"(„m…hZ" 	# Salomea
-			"^…hkZ" 	# Smiechna
-			"¯efW<S¯eÉbZ" 	# Stanislava
-			"¯eyráQ³u" 	# Stefana
-			"¯e‚„¬‚®Y" 	# Stephania
-			"¯eôuyrÉbZ" 	# Svetlana
-			"LNS‚Éb" 	# Urszula
-			"æt(ƒÉbZ" 	# Václava
-			"VÉbê¯eÉbZ" 	# Vladislava
-			"‡…Éb" 	# Wera
-			"ƒlO¯eætZ" 	# Wojslawa
-			"yQ·V<SaS" 	# Zdenka
-			"0tòƒZ" 	# Zofia
-			"yQôu<S¯eætZ" 	# Zwinislawa
-		}
-		dynasty_names = {
-			"¯Q KQ—gÑy+Y" 	# von Klinckow
-			"¯Q nfyraSØž" 	# von Puttkamer
-			"¯Q ôT…QÑy+Y" 	# von Barnekow
-			"¯Q ËeyrpQ(ƒ" 	# von Strantz
-			"<hÌ‘¬‚" 	# Gryf
-			"ôuyQÉbôu" 	# Wizlawid
-			"¯Q KQÉb0t+Y" 	# von Krassow
-			"¯Q ·V pQ¯w" 	# von der Lancken
-			"¯Q ËeÌ‘¬‚" 	# von Schlieffen
-			"¯Q ÀN*g—g" 	# von Schwerin
-			"¯Q ‚R" 	# von Schöning
-			"¯Q Ï‚ÆY" 	# von Suhm
-			"¯Q lšSp" 	# von Maltzahn
-			"¯Q m+Y" 	# von Below
-			"¯Q ^)RKQîh" 	# von Blixen
-			"¯Q ZSSKQ" 	# von Borcke
-			"¯Q ^9hÈT9h" 	# von Buggenhagen
-			"¯Q üfN–òƒS" 	# von Manteuffel
-			"¯Q Ñy¯eNyr" 	# von Corswant
-			"¯Q ¯eyrÉb&OwmÆY" 	# von Stralenheim
-			"¯Q ·Vôu(ƒ" 	# von Dewitz
-			"¯Q nf&O" 	# von Preen
-			"¯Q âl·VôuS¯e" 	# von Podewils
-			"¯Q V±ƒf" 	# von Flemming
-			"¯Q nfÉbÕn" 	# von Platen
-			"¯Q ú‹Oi`úWtQ" 	# von Neuenkirchen
-			"¯Q byr<h" 	# von Gottberg
-			"¯Q ÈTKQôu(ƒ" 	# von Hackewitz
-			"¯Q ¨N<S^¯e" 	# von Hennigs
-			"yrpQÀs" 	# Trampe
-			"¯Q k(ƒ<h" 	# von Hertzberg
-			"¯Q wm‰v" 	# von Heyden
-			"¯Q aS…hKQ" 	# von Kameke
-			"¯Q KQ±ƒ¯eyr" 	# von Kleist
-			"³u(ƒØž" 	# Natzmer
-			"¯Q PŸnf—g" 	# von Zepelin
-			"¯Q b¯eXb+Y¯eúW" 	# von Gostowski
-			"¯Q æt¯w<S(ƒ" 	# von Wakenitz
-			"¯Q LNýlYÆY" 	# von Usedom
-			"þVi`" 	# Thun
-			"¯Q TX‰v" 	# von Thadden 	# CKII
-			"<hÌ‘òƒTX" 	# Gryfita
-			"yQ âl«ƒ^t" 	# z Pomorza
-			"<håelšÉb" 	# Grzymala
-			"šN¯eyrípÔkGY" 	# Jastrzebiec
-			"œÔk(ƒ" 	# Lubicz
-			"³u±ƒ(ƒ" 	# Nalecz
-			"¯eÉbZaS" 	# Slaweka
-			"ýl ¯efknf¯eKQ" 	# ze Slupska
-			"<h…mƒlÀN" 	# Gniewosz
+			"‰Rƒ" 	# Anthe
+			"‰RÏ‚(„" 	# Anthousa
+			"‰RÐc^yrÉb" 	# Antipatra
+			"‰RN®YZ" 	# Antonia
+			"?–âlm®YZ" 	# Apollonia
+			"‰RTXZƒZ" 	# Athanasia
+			"­‚­‚Éb" 	# Barbara
+			"ôT^S±ƒKQ" 	# Basillike
+			"KQÌ‘0tLk®Y" 	# Chrysogone
+			"¾s|‰R®Y" 	# Damiane
+			"·Vs|yrÉb" 	# Demetra
+			"ÄreY®YƒZ" 	# Dionysia
+			"Y„‰Z" 	# Dorothea
+			"1r	TêÅ–" 	# Aigidia
+			"O3tZ" 	# Eirene
+			"ÃW±ƒeYYÉb" 	# Elaiodora
+			"ÃW®vÕl®YZ" 	# Epiphania
+			"Œ‚™‚Y	TZ" 	# Eudokia
+			"'kY‰Z" 	# Eudoxia
+			"'kÑ‘<SZ" 	# Eugenia
+			"2SÉb‰ƒZ" 	# Eulalia
+			"'k®YïS" 	# Eunike
+			"2Sòƒs|Z" 	# Euphemia
+			"Œ‚™‚ÉbƒZ" 	# Euphrasia
+			"'kiOmêu…m" 	# Euphrosyne
+			"'knfŒ…‰Z" 	# Eupraxia
+			"2S^XÔkZ" 	# Eusebia
+			"2S¯eTXƒZ" 	# Eustathia
+			"OáQêÅ–" 	# Evanthia
+			" R+YŒ…‰ƒZ" 	# Gabrielia
+			"	VKNÕl‰ƒZ" 	# Garyphallia
+			"<hœ	TšN" 	# Georgia
+			"<hŒ…Lk‰ƒZ" 	# Gregoria
+			"wm&O®Y" 	# Helene
+			"¦u‰RZ" 	# Ioanna
+			"2S)RZ" 	# Ioulia
+			"1g)R‰RZ" 	# Iouliana
+			"2SNNlZ" 	# Ioustina
+			"ïQÒR" 	# Kale
+			"·^¯efWÐcšN" 	# Konstantia
+			"TëXfWN" 	# Konstantine
+			"ïQÉb" 	# Kyra
+			"^)RŒ…	T" 	# Kyriake
+			"^^‚„Z" 	# Hypatia
+			"POO" 	# Zoe
 		}
 	}
 }
-
-
 
 
 

@@ -9,12 +9,12 @@ EDG_FEO_pronoia_subject_type = {#哥特军团
 	takes_diplo_slot = YES 
 	can_be_integrated = NO 
 	place_relative_on_throne = no
-	base_liberty_desire = 25.0
+	base_liberty_desire = 15.0
 	pays_overlord = 0
-	forcelimit_to_overlord = 0.1
+	forcelimit_to_overlord = 0.15
 	naval_forcelimit_to_overlord = 0.1	
-	manpower_to_overlord = 0.2		    
-	sailors_to_overlord = 0.2
+	manpower_to_overlord = 0.25		    
+	sailors_to_overlord = 0.25
 	military_focus = 0.5
 	subsidize_armies = yes
 	scutage = no
@@ -29,7 +29,7 @@ EDG_FEO_pronoia_subject_type = {#哥特军团
 	enforce_culture = YES 
 	enforce_religion = yes
 	relative_power_class = 1
-	liberty_desire_development_ratio = 0.1
+	liberty_desire_development_ratio = 0.05
 	overlord_can_fabricate_for = yes
 	can_send_missionary_to_subject = yes
 	can_transfer_in_peace = yes
@@ -45,6 +45,8 @@ EDG_FEO_pronoia_subject_type = {#哥特军团
 	placate_rulers = yes
 	bestow_gifts = yes 
 	can_be_annexed = yes 
+	seize_territory = yes
+	gets_help_with_rebels = yes
 	#面向宗主
 	modifier_overlord = {#扣3上限
 		modifier = EDG_FEO_static_modifiers_B1
@@ -62,7 +64,7 @@ EDG_FEO_pronoia_subject_type = {#哥特军团
 			
 		}
 	}
-	modifier_overlord = {#传统
+	modifier_overlord = {#未参战士气
 		modifier = EDG_FEO_static_modifiers_B3
 		trigger = {
 			custom_trigger_tooltip = {
@@ -118,6 +120,38 @@ EDG_FEO_pronoia_subject_type = {#哥特军团
 			}
 		}
 	}
+	modifier_overlord = {#1训
+		modifier = EDG_FEO_static_modifiers_B8
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = EDG_FEO_static_modifiers_A3_tooltip
+				overlord = {
+					has_country_flag = EDG_FEO_static_modifiers_A3_flag
+				}
+				
+			}
+		}
+	}
+	modifier_overlord = {#冲防
+		modifier = EDG_FEO_static_modifiers_B9
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = EDG_FEO_static_modifiers_A1_tooltip
+				overlord = {
+					has_country_flag = EDG_FEO_static_modifiers_A1_flag
+				}
+				
+			}
+		}
+	}
+	modifier_overlord = {#5骑战
+		trigger = {
+			overlord = {
+				has_country_flag = EDG_FEO_missions_event_55_flag_a
+			}
+		}
+		modifier = EDG_FEO_static_modifiers_B10
+	}
 	#面向属国
 	modifier_subject = {#属国基础修正
 		modifier = EDG_FEO_static_modifiers_A2
@@ -146,7 +180,7 @@ EDG_FEO_pronoia_subject_type = {#哥特军团
 	}
 }
 
-EDG_FEO_trade_subject_type = {#贸易城邦
+EDG_FEO_trade_subject_type = {#赐封领地
 	copy_from = default
 		# Graphics:
 		sprite = GFX_icon_EDG_FEO_2_subject_type
@@ -168,27 +202,68 @@ EDG_FEO_trade_subject_type = {#贸易城邦
 		can_send_missionary_to_subject = yes
 		upgrade_subject_type = yes
 		overlord_can_fabricate_for = yes
-		liberty_desire_development_ratio = 0.0
+		seize_territory = yes
+		liberty_desire_development_ratio = 0.03
+		#base_liberty_desire = 25
+		forcelimit_to_overlord = 0.15
+		naval_forcelimit_to_overlord = 0.1	
+		manpower_to_overlord = 0.25	    
+		sailors_to_overlord = 0.25
 		relative_power_class = 0
 		support_loyalists = yes
 		subsidize_armies = yes 
 		enforce_religion = yes
-		grant_province = no
+		grant_province = YES
 		enforce_culture = yes
 		fortify_march = yes 
-		military_focus = 0.2
+		military_focus = 0.1
 		takeondebt = yes
 		bestow_gifts = yes
 		knowledge_sharing = yes
 		has_colonial_parent = yes
+		gets_help_with_rebels = yes
+		relative_power_class = 1
 		#面向宗主
 		modifier_overlord = {
-			modifier = EDG_FEO_static_modifiers_D1
+			modifier = EDG_FEO_static_modifiers_D3
+			trigger = {
+				num_of_cities = 5
+			}
 		}
-
+		modifier_overlord = {
+			modifier = EDG_FEO_static_modifiers_D1
+			trigger = {
+				not = { num_of_cities = 5 }
+			}
+		}
+		modifier_overlord = {#1火防，-1.5冲伤
+			modifier = EDG_FEO_static_modifiers_D5
+			trigger = {
+				overlord = {
+					has_country_flag = EDG_FEO_missions_event_55_flag_b
+				}
+			}
+		}
+		modifier_overlord = {
+			modifier = EDG_FEO_static_modifiers_D6
+			trigger = {
+				overlord = {
+					has_country_flag = EDG_FEO_missions_event_55_flag_c
+				}
+			}
+		}
 		#面向属国
 		modifier_subject = {
 			modifier = EDG_FEO_static_modifiers_C2 
+			trigger = {
+				not = { num_of_cities = 5 }
+			}
+		}
+		modifier_subject = {
+			modifier = EDG_FEO_static_modifiers_C4
+			trigger = {
+				num_of_cities = 5 
+			}
 		}
 		modifier_subject = {
 			modifier = EDG_FEO_static_modifiers_C1
@@ -196,10 +271,26 @@ EDG_FEO_trade_subject_type = {#贸易城邦
 				overlord = {
 					has_country_flag = EDG_FEO_trade_subject_type_1_flag
 				}
-				
 			}
-			
 		}
+		modifier_subject = {#大英的加强产出
+			modifier = gbr_colonial_investment
+			trigger = {
+				overlord = { has_country_modifier = gbr_new_world_dominance }
+			}
+		}
+		modifier_subject = {#减少独立
+			modifier = EDG_FEO_static_modifiers_A1
+			trigger = {
+				custom_trigger_tooltip = {
+					tooltip = EDG_FEO_static_modifiers_A1_tooltip
+					overlord = {
+						has_country_flag = EDG_FEO_static_modifiers_A1_flag
+					}
+				}
+			}
+		}
+		
 }
 
 EDG_FEO_trade_plus_subject_type = {#贸易公司领
@@ -219,9 +310,16 @@ EDG_FEO_trade_plus_subject_type = {#贸易公司领
 		separatists_become_subjects = yes
 		can_send_missionary_to_subject = yes
 		upgrade_subject_type = yes
+		seize_territory = yes
 		overlord_can_fabricate_for = yes
-		liberty_desire_development_ratio = 0.0
+		liberty_desire_development_ratio = 0.025
+		base_liberty_desire = 10.0
+		forcelimit_to_overlord = 0.1
+		naval_forcelimit_to_overlord = 0.1	
+		manpower_to_overlord = 0.2   
+		sailors_to_overlord = 0.2
 		relative_power_class = 0
+		
 		support_loyalists = yes
 		subsidize_armies = yes 
 		send_officers = yes 
@@ -239,6 +337,8 @@ EDG_FEO_trade_plus_subject_type = {#贸易公司领
 		uses_tariffs = yes
 		increase_tariffs = yes
 		decrease_tariffs = yes
+		gets_help_with_rebels = yes
+		relative_power_class = 1
 		#面向宗主
 		modifier_overlord = {
 			modifier = EDG_FEO_static_modifiers_D2
@@ -252,9 +352,13 @@ EDG_FEO_trade_plus_subject_type = {#贸易公司领
 				not = { num_of_cities = 10 }
 			}
 		}
+		modifier_overlord = {
+			modifier = EDG_FEO_static_modifiers_D4
+		}
 		#面向属国
 		modifier_subject = {
 			modifier = EDG_FEO_static_modifiers_C3
+
 		}
 		modifier_subject = {
 			modifier = EDG_FEO_static_modifiers_C1
@@ -265,6 +369,12 @@ EDG_FEO_trade_plus_subject_type = {#贸易公司领
 				
 			}
 			
+		}
+		modifier_subject = {#大英的加强产出
+			modifier = gbr_colonial_investment
+			trigger = {
+				overlord = { has_country_modifier = gbr_new_world_dominance }
+			}
 		}
 }
 

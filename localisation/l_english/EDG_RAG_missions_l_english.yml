@@ -1,0 +1,237 @@
+﻿l_english:
+ EDG_RAG_1_2_mission_title:0 "圣劳伦斯要塞"
+ EDG_RAG_1_2_mission_desc:0 "圣劳伦斯要塞是拉古萨西城墙外的一个堡垒。它建于十一世纪，是拉古萨共和国抵抗威尼斯的重要防御工事。它位于海平面以上37米的悬崖上，俯瞰着城市的海路和陆路两个入口。"
+
+ EDG_RAG_1_4_mission_title:0 "独立军械库"
+ EDG_RAG_1_4_mission_desc:0 "威尼斯军械库的军力更庞大、可畏，而我们的海军与陆军相似，是在其之外独立行动的实体。我们与威尼斯人签订过协议，以免沿岸遭海盗侵袭，但如今我们从共和国取得了自治权。我们不但必须自力更生，防卫沿海，还要影响整个亚得里亚海，甚至更远的地方！"
+ EDG_RAG_1_4_effect_tt:0 "解锁政府改革§Y大军械库§!"
+
+ EDG_RAG_1_6_mission_title:0 "支配亚得里亚海岸"
+ EDG_RAG_1_6_mission_desc:0 "我们应该控制亚得里亚海的浩瀚的贸易。重申我们在亚得里亚海的地位将需要武力，但如果我们成功，我们将繁荣昌盛。"
+
+ EDG_RAG_1_8_mission_title:0 "驱逐威尼斯人"
+ EDG_RAG_1_8_mission_desc:0 "亚得里亚海和爱琴海上泛滥着在巴尔干发国难财的威尼斯商人。我们必须将这些奸商驱逐出这些地方并扩展我们的领土。"
+ EDG_RAG_1_8_effect_yes_tt:0 "£yes£已接纳威尼斯文化"
+ EDG_RAG_1_8_effect_tt:0 "解锁地方组织§O大会团§!"				
+ EDG_RAG_1_8_effect_no_tt:0 "£no£已接纳威尼斯文化"
+
+ EDG_RAG_1_10_mission_title:0 "新罗马时代"
+ EDG_RAG_1_10_mission_desc:0 "意大利应当统一，而且，唯一的方式就是由我们所统一。"
+ EDG_RAG_1_10_effect_tt:0 "§O贸易吸引力§!追加:\n在最大值时§T+5行政效率§!"
+
+ EDG_RAG_2_2_mission_title:0 "收复达尔马提亚"
+ EDG_RAG_2_2_mission_desc:0 "威尼斯的机会主义商人控制了亚得里亚海海岸。我们必须为[Root.GetName]收回达尔马提亚。"
+
+ EDG_RAG_2_3_mission_title:0 "完成军事整合"
+ EDG_RAG_2_3_mission_desc:0 "即便在威尼斯占领时期，我们的军政仍旧独立，且一直是威尼斯军队重要组成。如今政府也已从威尼斯人手中独立，我们应将松散的地方公国军队集结为一支联合部队。"
+
+ EDG_RAG_2_4_mission_title:0 "群狼之宴"
+ EDG_RAG_2_4_mission_desc:0 "当巴尔干陷入血腥争斗之时，安纳托利亚的突厥贝伊也在暗中等待出手的机会，宛如群狼，窥探着这片富饶的土地。但我们已凭借出色的外交手段取得了他们的支持，是时候大闹一场了。"
+ EDG_RAG_2_4_effect_yes_tt:0 "£yes£@MHM鲁米利亚或@TUR奥斯曼是我们的盟友" 
+ EDG_RAG_2_4_effect_no_tt:0 "£no£@MHM鲁米利亚或@TUR奥斯曼是我们的盟友" 
+
+ EDG_RAG_2_6_mission_title:0 "特许贸易"
+ EDG_RAG_2_6_mission_desc:0 "我们不仅被赋予了境内减税优惠，还获得了许多商业特权，被许可派船只到黑海的克里米亚等地进行贸易。由于先前的热那亚人已经在多年前遭驱逐，拉古萨商人也就成为少数能进入当地的欧洲团体。"
+ EDG_RAG_2_6_trigger_tt:0 "完成决议：与阿赫兄弟会合流"
+ EDG_RAG_3_6_effect_tt:0 "获得一点贸易容量，当前为§Y[Root.EDG_RAG_TRADE_var.GetValue]§!。"			
+
+ EDG_RAG_2_7_mission_title:0 "亚得里亚的明珠"
+ EDG_RAG_2_7_mission_desc:0 "在城市财力与出色外交技巧的支持下，我们的城市发展到了一个不寻常的高度。我们手工工场生产以加工呢绒、颜料、肥皂、金银首饰和皮革为主，还铸造自己的铜币和银币。与此同时出现了商业组织和行会组织。"
+
+ EDG_RAG_2_9_mission_title:0 "归乡旅人"
+ EDG_RAG_2_9_mission_desc:0 "原先诺曼的公爵们屡屡发动战争来控制拉古萨，但是这些战争只是徒劳无功。如今形式逆转，而我们必须粉碎他们的抵抗。"
+
+ EDG_RAG_3_1_mission_title:0 "卑微的最初"
+ EDG_RAG_3_1_mission_desc:0 "1358年，日益壮大的匈牙利人南下，通过1358年6月27日的扎达尔条约签订，逼迫威尼斯当局让出对拉古萨的管辖权。这也是当地首次同大陆强权所绑定，从而给城市的菁英们以更多战略考量。尝到甜头的他们，随即在短时间内同塞尔维亚、波斯尼亚等新进势力合作，将自己变为对方追求航运发展的不二人选。由于威尼斯共和国的领地已几乎覆盖了整片区域，甚至向东延伸至克里特岛和爱琴海。拉古萨又幸运地成为了突破口，为中欧或巴尔干的内陆强权充当海运枢纽。"
+
+ EDG_RAG_3_3_mission_title:0 "务实外交"
+ EDG_RAG_3_3_mission_desc:0 "土耳其人自小亚细亚半岛蜂拥而至，再次营造出极端不利于拉古萨发展的恶劣局面。原本还是多方争雄的战场，迅速演变成威尼斯海权与奥斯曼陆权间的终极搏杀。前者努力维持自己的东地中海航运体系，力图从外线锁死对手的发展空间。后者则不断在陆上兼并更多区域，以更加直接的方式朝亚得里亚海岸袭来。无论哪方最终得手，都容易让处在夹缝中的拉古萨损失惨重。"
+ EDG_RAG_3_3_trigger_tt:0 "不存在主流文化为土耳其的穆斯林国家"
+ EDG_RAG_3_3_effect_tt:0 "可对异端异教国家使用§Y经济类§!外交行动§T「成为贸易伙伴」§!"	
+ EDG_RAG_3_3_effect_yes_tt:0 "£yes£通过交好@MHM鲁米利亚或@TUR奥斯曼完成任务"
+ EDG_RAG_3_3_effect_no_tt:0 "£no£通过交好@MHM鲁米利亚或@TUR奥斯曼完成任务"	
+ EDG_RAG_3_3_effect_2_yes_tt:0 "£yes£不存在主流文化为土耳其的穆斯林国家"	
+ EDG_RAG_3_3_effect_2_no_tt:0 "£no£不存在主流文化为土耳其的穆斯林国家"
+ EDG_RAG_mission_event_1_qz_tt:0 "§G事件前瞻：§!\n与@RAG拉古萨结盟（变身不影响事件正常触发）"							
+
+ EDG_RAG_3_5_mission_title:0 "帕迪沙之窗"
+ EDG_RAG_3_5_mission_desc:0 "作为必然的回报，城市本身也沦为突厥人吸纳欧洲技术的重要窗口。"
+ EDG_RAG_mission_event_2_qz_tt:0 "§G事件前瞻：§!\n将@RAG拉古萨变为自身的贸易保护国（变身不影响事件正常触发）"
+
+ EDG_RAG_3_6_mission_title:0 "修复关系"
+ EDG_RAG_3_6_mission_desc:0 "拉古萨需要维持欧式体制，继续同整个西欧保持联系，才能更好地彰显自身价值。这也是我们修复与天主教世界关系的宝贵机会。"
+
+ EDG_RAG_3_7_mission_title:0 "灯下黑"
+ EDG_RAG_3_7_mission_desc:0 "任何一位虔诚的基督徒都不会允许奥斯曼对基督徒土地的觊觎，即使这群突厥人是我们的宗主。在决裂之前，我们总得做些什么。"
+ EDG_RAG_3_7_effect_else_tt:0 "减少对应国家30间谍网规模"
+ EDG_RAG_3_7_effect_tt:0 "解锁决议：腐化军团\n解锁决议：贿赂官员\n解锁决议：扶持地方势力\n§Y仅在@TUR奥斯曼存在时生效§!"
+
+ EDG_RAG_3_8_mission_title:0 "诀别之日"
+ EDG_RAG_3_8_mission_desc:0 "是时候同我们的宗主开战了。这意味着一场圣战的开始，它将巴尔干地区的人民团结起来以对抗我们共同的敌人。"
+ EDG_RAG_TUR_disater_start_flag:0 "已触发灾难：§R分道扬镳§!"
+ EDG_RAG_3_8_effect_tt:0 "解锁决议：鼓励倒戈\n解锁决议：支持叛军\n解锁决议：寻找城防漏洞\n§Y仅在@TUR奥斯曼存在时生效§!"
+ EDG_RAG_remove_d_tt:0 "在灾难结束时移除该修正"
+ EDG_RAG_mission_event_3_qz_tt:0 "§G事件前瞻：§!\n对@TUR奥斯曼宣战。若在事件触发前完成决议鼓励倒戈/支持叛军/寻找城防漏洞将提供额外奖励。"
+
+ EDG_RAG_3_9_mission_title:0 "自由胜过黄金"
+ EDG_RAG_3_9_mission_desc:0 "我们等待这新生之日已久，正如拉古萨的格言：“自由胜过黄金。”"
+ EDG_RAG_TUR_disater_end_flag:0 "已结束灾难：§R分道扬镳§!"
+ EDG_RAG_mission_event_4_qz_tt:0 "§G事件前瞻：§!\n获得辉煌点数并切换2级政府改革§Y土地理事会§!"		
+
+ EDG_RAG_3_10_mission_title:0 "地中海之梦"
+ EDG_RAG_3_10_mission_desc:0 "地中海也许还不是我们的鸭塘，但我们可以作为一个贸易帝国来统治它。这条航线为我们的贸易帝国提供了新鲜血液，必须确保没有人能够挑战我们对地中海的控制。"
+ EDG_RAG_3_10_effect_tt:0 "允许我们在不是意大利的时候成立地中海联邦"			
+ EDG_RAG_3_10_effect_yes_tt:0 "£yes£当我们拥有国家修正§Y扩建贸易城镇§!时"	
+ EDG_RAG_3_10_effect_no_tt:0 "£no£当我们拥有国家修正§Y扩建贸易城镇§!时"							
+
+ EDG_RAG_4_2_mission_title:0 "保全波斯尼亚"
+ EDG_RAG_4_2_mission_desc:0 "波斯尼亚需要指引，而我们将成为那个指引者。"
+
+ EDG_RAG_4_3_mission_title:0 "组建联合教会"
+ EDG_RAG_4_3_mission_desc:0 "波斯尼亚高地上的基督教会长久以来同时被天主教和东正教遗忘，他们比同胞更宽容，但缺乏正式的架构。他们保留了基督教的古老元素，常常被同教人轻蔑对待，如果真的有人记得他们的话。"
+ EDG_RAG_4_3_effect_tt:0 "所有§Y波斯尼亚§!文化省份§G-100§!的地方自制度并减少§G-20§!年分离主义"			
+ EDG_RAG_mission_event_5_qz_tt:0 "§G事件前瞻：§!\n确立共和国的教会归属，继续追随教宗还是建立自主教会，并根据选择获得不同奖励。"
+
+ EDG_RAG_4_4_mission_title:0 "古老者的遗泽"
+ EDG_RAG_4_4_mission_desc:0 "波斯尼亚教会最出名的著作是1404年的《哈瓦的手稿》，全篇由波斯尼亚西里尔字母和格拉哥里字母写成，是重要的格拉哥里语研究资料，手稿中的神学象征与正统教会有着很大区别。"
+ EDG_RAG_4_3_effect_yes_tt:0 "£no£当我们主流信仰为§Y克里斯蒂亚尼§!时"
+
+ EDG_RAG_4_6_mission_title:0 "获取投资"
+ EDG_RAG_4_6_mission_desc:0 "我们会将船队抵达欧洲各大港口寻找市场，从盟友与宗主手里赚取报酬来投资我们的城市。"
+
+ EDG_RAG_4_7_mission_title:0 "巴尔干强国"
+ EDG_RAG_4_7_mission_desc:0 "就算不考虑我们那令人畏惧的宗主，达尔马提亚人也已经是巴尔干半岛不可忽视的强权。"
+  EDG_RAG_4_7_effect_tt:0 "§O贸易吸引力§!追加:\n在最大值时§T+10%陆军上限§!"
+
+ EDG_RAG_4_9_mission_title:0 "削弱帝国"
+ EDG_RAG_4_9_mission_desc:0 "与神罗的和平不可能维持太久，他们一定在觊觎着我们诱人的土地。神圣罗马帝国一日不除，我们永无安宁之日。"
+ EDG_RAG_4_9_effect_tt:0 "每个被我们控制且未被我们拥有的属于§y+10%神圣罗马帝国§!的省份，将会获得§R25点荒废度§!，并为我们提供本地§Y永久宣称§!以及§T2§!点§Y威望§!。每一点溢出的威望将会转化为一点君主点数。"
+
+ EDG_RAG_5_2_mission_title:0 "趁火打劫"
+ EDG_RAG_5_2_mission_desc:0 "曾不可一世的塞尔维亚帝国已陷入前所未有的危机。我们将夺取他们仅有的海岸线，终结这群狂徒的野心。"
+ EDG_RAG_mission_event_6_qz_tt:0 "§G事件前瞻：§!\n与拉古萨签订和平协议并释放@MON黑山，@MON黑山将会成为@RAG拉古萨的贸易联盟成员（变身不影响效果）。"
+
+ EDG_RAG_5_4_mission_title:0 "扩大教会影响力"
+ EDG_RAG_5_4_mission_desc:0 "我们对共和国的政治和文化的影响力很强，但我们在宗教领域严重缺乏影响力。无论我们选择建立自主教会还是与教宗修复关系都应该聚集力量，这样我们就能影响我们人民生活的各个方面，同时提高我们的国际地位。"
+ EDG_RAG_5_4_effect_tt:0 "所有满足条件的省份+2基础税收，并升级教堂建筑"			
+
+ EDG_RAG_5_6_mission_title:0 "确保萨瓦河"
+ EDG_RAG_5_6_mission_desc:0 "萨瓦河流经斯洛文尼亚、克罗地亚，在贝尔格莱德和多瑙河汇流。它是巴尔干地区最重要的水路之一，仅次于多瑙河本身。我们不能把这条重要的军队和贸易路线留给敌人。我们必须亲自确保它的安全！"
+
+ EDG_RAG_5_8_mission_title:0 "战胜日耳曼人"
+ EDG_RAG_5_8_mission_desc:0 "日耳曼人长时间威胁着我们的土地。他们那所谓的「帝国」又再一次干涉起来了巴尔干的事务，而他们的国王、公爵与伯爵们正觊觎着我们的土地。到此为止了！我们应该把他们赶回家，告诉他们达尔马提亚人可不是好惹的。"
+ EDG_RAG_5_8_effect_tt:0 "我们获得神圣罗马帝国所有位于巴尔干地区的省份核心，每个省份为我们提供10行政点"			
+
+ EDG_RAG_5_10_mission_title:0 "伪帝的陨落"
+ EDG_RAG_5_10_mission_desc:0 "神圣罗马帝国，它既不神圣，也不罗马，更非帝国，这样一个跳梁小丑一般的存在，却自诩继承了罗马的荣光。这群强盗的野蛮行径时时刻刻在玷污罗马人高贵的传统。这种伪朝，怎配存活于世，沐猴而冠呢？"
+ EDG_RAG_5_10_effect_tt:0 "解锁决议：修订《多瑙河章程》"			
+
+ EDG_RAG_1_11_mission_title:0 "征服突尼斯"
+ EDG_RAG_1_11_mission_desc:0 ""
+
+ EDG_RAG_1_12_mission_title:0 "直布罗陀的贪婪"
+ EDG_RAG_1_12_mission_desc:0 ""
+
+ EDG_RAG_1_13_mission_title:0 "大西洋野望"
+ EDG_RAG_1_13_mission_desc:0 ""
+
+ EDG_RAG_1_14_mission_title:0 "航向更远方"
+ EDG_RAG_1_14_mission_desc:0 ""
+
+ EDG_RAG_1_16_mission_title:0 "变革之风"
+ EDG_RAG_1_16_mission_desc:0 ""
+
+ EDG_RAG_1_17_mission_title:0 "酒业帝国"
+ EDG_RAG_1_17_mission_desc:0 ""
+
+ EDG_RAG_1_19_mission_title:0 "拉丁黎明"
+ EDG_RAG_1_19_mission_desc:0 ""
+
+ EDG_RAG_2_11_mission_title:0 "地中海诸岛"
+ EDG_RAG_2_11_mission_desc:0 ""
+
+ EDG_RAG_2_12_mission_title:0 "蓝色海岸"
+ EDG_RAG_2_12_mission_desc:0 ""
+
+ EDG_RAG_2_13_mission_title:0 "地中海的落日"
+ EDG_RAG_2_13_mission_desc:0 ""
+
+ EDG_RAG_2_15_mission_title:0 "西方的财富"
+ EDG_RAG_2_15_mission_desc:0 ""
+
+ EDG_RAG_2_16_mission_title:0 "糖与香辛料"
+ EDG_RAG_2_16_mission_desc:0 ""
+
+ EDG_RAG_2_17_mission_title:0 "黄金世纪"
+ EDG_RAG_2_17_mission_desc:0 ""
+
+ EDG_RAG_2_18_mission_title:0 "闪耀于沙"
+ EDG_RAG_2_18_mission_desc:0 ""
+
+ EDG_RAG_3_11_mission_title:0 "巩固海岸"
+ EDG_RAG_3_11_mission_desc:0 ""
+
+ EDG_RAG_3_13_mission_title:0 "地中海的群星"
+ EDG_RAG_3_13_mission_desc:0 ""
+
+ EDG_RAG_3_14_mission_title:0 "我们的海"
+ EDG_RAG_3_14_mission_desc:0 ""
+
+ EDG_RAG_3_15_mission_title:0 "由海向陆"
+ EDG_RAG_3_15_mission_desc:0 ""
+
+ EDG_RAG_3_17_mission_title:0 "创形于无"
+ EDG_RAG_3_17_mission_desc:0 ""
+
+ EDG_RAG_3_18_mission_title:0 "神圣道路"
+ EDG_RAG_3_18_mission_desc:0 ""
+
+ EDG_RAG_3_19_mission_title:0 "赋命于形"
+ EDG_RAG_3_19_mission_desc:0 ""
+
+ EDG_RAG_3_20_mission_title:0 "归心于命"
+ EDG_RAG_3_20_mission_desc:0 ""
+
+ EDG_RAG_4_11_mission_title:0 "亚历山大贸易争端"
+ EDG_RAG_4_11_mission_desc:0 ""
+
+ EDG_RAG_4_12_mission_title:0 "控制黎凡特"
+ EDG_RAG_4_12_mission_desc:0 ""
+
+ EDG_RAG_4_13_mission_title:0 "地中海的朝阳"
+ EDG_RAG_4_13_mission_desc:0 ""
+
+ EDG_RAG_4_15_mission_title:0 "东方的财富"
+ EDG_RAG_4_15_mission_desc:0 ""
+
+ EDG_RAG_4_16_mission_title:0 "建立尼罗河粮仓"
+ EDG_RAG_4_16_mission_desc:0 ""
+
+ EDG_RAG_4_17_mission_title:0 "骐骥再现"
+ EDG_RAG_4_17_mission_desc:0 ""
+
+ EDG_RAG_4_18_mission_title:0 "哺育人民"
+ EDG_RAG_4_18_mission_desc:0 ""
+
+ EDG_RAG_5_11_mission_title:0 "掌控希腊"
+ EDG_RAG_5_11_mission_desc:0 ""
+
+ EDG_RAG_5_12_mission_title:0 "收复拉丁遗产"
+ EDG_RAG_5_12_mission_desc:0 ""
+
+ EDG_RAG_5_13_mission_title:0 "黑海野望"
+ EDG_RAG_5_13_mission_desc:0 ""
+
+ EDG_RAG_5_14_mission_title:0 "瓦希之路的复兴"
+ EDG_RAG_5_14_mission_desc:0 ""
+
+ EDG_RAG_5_16_mission_title:0 "恢复黎凡特"
+ EDG_RAG_5_16_mission_desc:0 ""
+
+ EDG_RAG_5_17_mission_title:0 "挺进波斯"
+ EDG_RAG_5_17_mission_desc:0 ""
+
+ EDG_RAG_5_19_mission_title:0 "丝路复兴"
+ EDG_RAG_5_19_mission_desc:0 ""
+
+

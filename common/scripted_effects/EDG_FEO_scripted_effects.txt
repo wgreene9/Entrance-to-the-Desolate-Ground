@@ -1,43 +1,152 @@
-EDG_FEO_add_heir = {
-	define_heir = {
-		female = yes
-		dynasty = ROOT
-		name = "öSaSwc3tZ ?–RKQ0Œ6w™‚Z"
-		claim = 100
-		age = 1
-		adm = 6
-		dip = 5
-		mil = 6
-	}
-	add_heir_personality = legendary_conqueror_personality
-}
-EDG_FEO_general = {
+EDG_FEO_general = {#ÈT	T·<h±ƒS›Q
 	define_general = {
-	name = "ÍuOäS iR?QêS²e"
-	
-			shock = 5
-			fire = 0
-			manuever = 3
-			siege = 3
-			trait = defensive_planner_personality
+		name = "ÈT	T·<h±ƒ"
+		fire = 0
+		shock = 5
+		manuever = 2
+		siege = 3
+		trait = defensive_planner_personality
 	}
-
 }
 
+EDG_FEO_ruler_1 = {#ÈT	T·<h±ƒTIN
+	define_ruler = {
+		name = "ÈT	T"
+		dynasty = "<h±ƒ"
+		adm = 4
+		dip = 4
+		mil = 4
+		#birth_date = 1397.1.1
+		age = 49
+		claim = 70
+		culture = crimean
+	}
+	add_ruler_personality = careful_personality
+	add_ruler_personality = bold_fighter_personality
+}
 
+EDG_FEO_ruler_2 = {#ªR?Q SLRyr·<h±ƒTIN
+	define_ruler = {
+		name = "ªR?Q SLRyr"
+		dynasty = "<h±ƒ"
+		adm = 0
+		dip = 0
+		mil = 2
+		age = 28
+		culture = crimean
+		claim = 70
+	}
+}
 
+EDG_FEO_ruler_3 = {#O(„KQ²N‹s
+	define_ruler = {
+		name = "O(„KQ"
+		adm = 3
+		dip = 3
+		mil = 4
+		age = 48
+		male = yes
+		dynasty = root
+		religion = ROOT
+		culture = ROOT
+	}
+}
 
+EDG_FEO_heir_1 = {#ªR?Q SLRyr·<h±ƒTIN
+	define_heir = {
+		name = "ªR?Q SLRyr"
+		dynasty = "<h±ƒ"
+		adm = 0
+		dip = 0
+		mil = 3
+		age = 36
+		culture = crimean
+		claim = 100
+	}
+}
 
+EDG_FEO_ruler_4 = {#ªR?Q SLRyr·<h±ƒTIN
+	define_ruler = {
+		name = "ªR?Q SLRyr"
+		dynasty = "<h±ƒ"
+		adm = 0
+		dip = 0
+		mil = 3
+		age = 38
+		culture = crimean
+		claim = 100
+	}
+}
 
+EDG_FEO_ruler_5 = {#fÌ‘·<h±ƒTIN
+	define_ruler = {
+		name = "fÌ‘"
+		dynasty = "<h±ƒ"
+		adm = 4
+		dip = 4
+		mil = 5
+		age = 24
+		culture = crimean
+		claim = 80
+	}
+}
 
+EDG_FEO_rebels_1 = {#fÌ‘·<h±ƒÛS›Q
+	capital_scope = {
+		spawn_rebels = {
+			type = pretender_rebels
+			size = 2
+			win = yes
+			unrest = 5
+			leader = "fÌ‘"
+			leader_dynasty = "<h±ƒ"
+		}
+	}
+}
 
+EDG_FEO_rebels_2 = {#fÌ‘·<h±ƒÛS›Q
+	capital_scope = {
+		spawn_rebels = {
+			type = pretender_rebels
+			size = 3
+			win = yes
+			unrest = 5
+			leader = "fÌ‘"
+			leader_dynasty = "<h±ƒ"
+		}
+	}
+}
 
+EDG_FEO_rebels_3 = {#ªR?Q SLRyr·<h±ƒÛS›Q
+	random_owned_province = {
+		limit = {
+			owner = { tag = root }
+		}
+		spawn_rebels = {
+			type = pretender_rebels
+			size = 1
+			
+			unrest = 5
+			leader = "ªR?Q SLRyr"
+			leader_dynasty = "<h±ƒ"
+		}
+	}
+}
 
-
-
-
-
-
-
+EDG_FEO_rebels_4 = {#wm¾S·<h±ƒÛS›Q
+	random_owned_province = {
+		limit = {
+			owner = { tag = root }
+		}
+		spawn_rebels = {
+			type = pretender_rebels
+			size = 1
+			
+			unrest = 5
+			leader = "wm¾S"
+			leader_dynasty = "<h±ƒ"
+		}
+	}
+}
 
 

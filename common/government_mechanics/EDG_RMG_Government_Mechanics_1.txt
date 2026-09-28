@@ -1,0 +1,503 @@
+
+EDG_RMG_mechanic_1 = {#征途之旅
+	alert_icon_gfx = GFX_alerticons_government_mechanics
+	alert_icon_index = 9
+	powers = {#行政值
+		RMG_adm_power = {#行政值
+			max = 150
+			min = 0
+			monarch_power = adm
+			base_monthly_growth = 0.1
+			development_scaled_monthly_growth = 0.05
+			scaled_modifier = {
+				modifier = { 
+					reform_progress_growth = 0.1
+					advisor_cost = -0.1
+					monthly_EDG_RMG_mechanic_2_power = 0.05
+				}
+			}
+			range_modifier = {
+				trigger = {
+					has_country_flag = EDG_RMG_B1_2_flag
+				}
+				modifier = { 
+					nobles_privilege_slots = 1
+
+				}
+			}
+			scaled_modifier = {
+				trigger = {
+					has_country_flag = EDG_RMG_B1_4_flag
+				}
+				modifier = { 
+					core_creation = -0.1
+				}
+			}
+			range_modifier = {
+				trigger = {
+					has_country_flag = EDG_RMG_D1_3_flag
+				}
+				modifier = { 
+					governing_capacity_modifier = 0.1
+				}
+			}
+			range_modifier = {
+				trigger = {
+					has_country_modifier = RMG_adm_power_mechanic_modifier
+				}
+				modifier = {
+					monthly_RMG_adm_power = 0.5
+				}
+			}
+		}
+	}
+	powers = {#外交值
+		RMG_dip_power = {#外交值
+			max = 150
+			min = 0
+			monarch_power = dip
+			base_monthly_growth = 0.1
+			development_scaled_monthly_growth = 0.05
+			scaled_modifier = {
+				modifier = { 
+					global_tariffs = 0.1
+					ae_impact = -0.1
+					monthly_EDG_RMG_mechanic_2_power = 0.05
+				}
+			}
+			scaled_modifier = {
+				trigger = {
+					has_country_flag = EDG_RMG_D1_3_flag
+				}
+				modifier = {
+					province_warscore_cost = -0.1
+				} 
+			}
+			range_modifier = {
+				trigger = {
+					has_country_modifier = RMG_dip_power_mechanic_modifier
+				}
+				modifier = {
+					monthly_RMG_dip_power = 0.5
+				}
+			}
+		}
+	}
+	powers = {#军事值
+		RMG_mil_power = {#军事值
+			max = 150
+			min = 0
+			monarch_power = mil
+			base_monthly_growth = 0.1
+			development_scaled_monthly_growth = 0.05
+			scaled_modifier = {
+				modifier = { 
+					cavalry_power = 0.1 
+					cavalry_cost = -0.1 
+					monthly_EDG_RMG_mechanic_2_power = 0.05
+				}
+			}
+			scaled_modifier = {
+				trigger = {
+					has_country_flag = EDG_FEO_E4_1_flag
+				}
+				modifier = { 
+					drill_decay_modifier = -0.2
+					drill_gain_modifier = 0.15
+				}
+			}
+			range_modifier = {
+				trigger = {
+					has_country_flag = EDG_RMG_A1_3_flag
+				}
+				modifier = {
+					culture_conversion_time = -0.15
+					culture_conversion_cost = -0.15
+				}
+			}
+			range_modifier = {
+				trigger = {
+					has_country_modifier = RMG_mil_power_mechanic_modifier
+				}
+				modifier = {
+					monthly_RMG_mil_power = 0.5
+				}
+			}
+		}
+	}
+	powers = {#权威值
+		EDG_RMG_mechanic_2_power = {#权威值
+			gui = "EDG_RMG_mechanic_power_gui"
+			max = 100
+			min = -100
+			base_monthly_growth = -0.5
+			scaled_modifier = {
+				modifier = { 
+					land_morale = -0.2
+					discipline = -0.1
+					global_unrest = 2
+					global_regiment_cost = 0.25
+					global_tariffs = -0.25
+					monthly_EDG_RMG_mechanic_2_power = 0.5
+				}
+				start_value = -1
+				end_value = -100
+			}
+			scaled_modifier = {
+				modifier = { 
+					global_unrest = -2
+					global_regiment_cost = -0.25
+					global_tariffs = 0.25
+					raze_power_gain = 0.25
+					
+					monthly_EDG_RMG_mechanic_2_power = -0.25
+				}
+				start_value = 0
+				end_value = 100
+			}
+			range_modifier = {
+				modifier = { 
+					monthly_EDG_RMG_mechanic_2_power = -0.25
+				}
+				start_value = -100
+				end_value = 100
+				trigger = {
+					is_at_war = no
+				}
+			}
+			range_modifier = {
+				modifier = { 
+					monthly_EDG_RMG_mechanic_2_power = 0.25
+				}
+				start_value = -100
+				end_value = 100
+				trigger = {
+					is_at_war = yes
+				}
+			}
+			scaled_modifier = {
+				trigger = {
+					has_country_flag = EDG_FEO_missions_event_53_flag_c
+				}
+				modifier = { 
+					advisor_cost = -0.15
+					state_maintenance_modifier = -0.25
+					state_governing_cost = -0.1
+					max_absolutism_effect = 0.25
+					monthly_EDG_RMG_mechanic_2_power = 0.25
+				}
+				start_value = -100
+				end_value = 100
+			}
+			range_modifier = {
+				trigger = {
+					has_country_modifier = EDG_RMG_C1_7_modifier 
+				}
+				modifier = {
+					monthly_EDG_RMG_mechanic_2_power = 1
+				 }
+				start_value = -100
+				end_value = 100
+			}
+			range_modifier = {
+				trigger = {
+					has_country_modifier = EDG_RMG_E1_2_modifier
+				}
+				modifier = { 
+					monthly_EDG_RMG_mechanic_2_power = 0.5
+				}
+				start_value = -100
+				end_value = 100
+			}
+			range_modifier = {
+				trigger = {
+					has_country_modifier = EDG_FEO_missions_event_66_modifier 	
+				}
+				modifier = {
+					monthly_EDG_RMG_mechanic_2_power = 0.25
+				 }
+				start_value = -100
+				end_value = 100
+			}
+			range_modifier = {
+				trigger = {
+					has_country_modifier = RMG_adm_power_mechanic_modifier
+				}
+				modifier = { 
+					monthly_EDG_RMG_mechanic_2_power = 0.1
+				}
+				start_value = -100
+				end_value = 100
+			}
+
+			range_modifier = {
+				trigger = {
+					has_country_modifier = RMG_dip_power_mechanic_modifier
+				}
+				modifier = { 
+					monthly_EDG_RMG_mechanic_2_power = 0.1
+				}
+				start_value = -100
+				end_value = 100
+			}
+			range_modifier = {
+				trigger = {
+					has_country_modifier = RMG_mil_power_mechanic_modifier
+				}
+				modifier = { 
+					monthly_EDG_RMG_mechanic_2_power = 0.1
+				}
+				start_value = -100
+				end_value = 100
+			}
+			range_modifier = {
+				trigger = {
+					has_country_modifier = EDG_FEO_missions_event_53_e_modifier
+				}
+				modifier = { 
+					monthly_EDG_RMG_mechanic_2_power = 0.25
+				}
+				start_value = -100
+				end_value = 100
+			}
+			range_modifier = {
+				trigger = {
+					has_country_modifier = EDG_RMG_C1_1_modifier
+				}
+				modifier = {
+					monthly_EDG_RMG_mechanic_2_power = 0.1
+				 }
+				start_value = -100
+				end_value = 100
+			}
+		}
+	}
+	interactions = {
+		RMG_adm_power_mechanic = {#行政集权
+			icon = GFX_EDG_RMG_adm_power
+			cost_type = RMG_adm_power
+			cost = 50
+			trigger = {
+				
+			}
+			effect = {
+				custom_tooltip = EDG_RMG_mechanic_1_A_tt
+				custom_tooltip = " "
+				custom_tooltip = FEO_dip_power_mechanic_tooltip
+				hidden_effect = {
+					root = {
+						every_subject_country = {
+							add_tariff_value = 0.1 
+						}
+					}
+				}
+				if = {
+					limit = {
+						has_country_flag = EDG_RMG_D1_4_flag
+					}
+					custom_tooltip = enforce_absolute_rule_tt
+					hidden_effect = {
+						if = {
+							limit = {
+								has_parliament = yes
+								has_active_debate = yes
+							}
+							end_current_debate = yes
+						}
+						auto_complete_estate_agenda = {
+							estate = all
+						}
+					}
+					add_stability_or_adm_power = yes
+					change_innovativeness = 1
+					add_government_power = {
+						mechanic_type = EDG_RMG_mechanic_1
+						power_type = EDG_RMG_mechanic_2_power
+						value = 10
+					}
+				} 
+				if = {
+					limit = {
+						has_country_modifier = RMG_adm_power_mechanic_modifier
+					}
+					remove_country_modifier = RMG_adm_power_mechanic_modifier
+				}
+				add_country_modifier = {
+					name = RMG_adm_power_mechanic_modifier
+					duration = 3650
+				}
+			}
+			cooldown_years = 5
+		}
+		RMG_dip_power_mechanic = {#商贸策略
+			icon = GFX_EDG_RMG_dip_power
+			cost_type = RMG_dip_power
+			cost = 50
+			trigger = {
+				
+			}
+			effect = {
+				custom_tooltip = FEO_dip_power_mechanic_tooltip
+				hidden_effect = {
+					root = {
+						every_subject_country = {
+							add_tariff_value = 0.1 
+						}
+					}
+				}
+				if = {
+					limit = {
+						has_country_flag = EDG_RMG_E1_3_flag
+					}
+					add_liberty_desire = -15
+					add_years_of_income = 1
+					change_government_reform_progress = 25
+					change_innovativeness = 1
+					add_government_power = {
+						mechanic_type = EDG_RMG_mechanic_1
+						power_type = EDG_RMG_mechanic_2_power
+						value = 10
+					}
+				}
+				if = {
+					limit = {
+						has_country_modifier = RMG_dip_power_mechanic_modifier
+					}
+					remove_country_modifier = RMG_dip_power_mechanic_modifier
+				}
+				add_country_modifier = {
+					name = RMG_dip_power_mechanic_modifier
+					duration = 3650
+				}
+			}
+			cooldown_years = 5
+		}
+		RMG_mil_power_mechanic = {#整顿军备
+			icon = GFX_EDG_RMG_mil_power
+			cost_type = RMG_mil_power
+			cost = 50
+			trigger = {
+				
+			}
+			effect = {
+				custom_tooltip = FEO_dip_power_mechanic_tooltip
+				hidden_effect = {
+					root = {
+						every_subject_country = {
+							add_tariff_value = 0.1 
+						}
+					}
+				}
+				if = {
+					limit = {
+						has_country_flag = EDG_RMG_E1_1_flag
+					}
+					add_war_exhaustion = -1
+					add_army_tradition_or_mil_power = {	amount = 10	}
+					add_army_professionalism = 0.05 
+					change_estate_land_share = {
+						estate = all
+						share = -5
+					}
+					add_government_power = {
+						mechanic_type = EDG_RMG_mechanic_1
+						power_type = EDG_RMG_mechanic_2_power
+						value = 10
+					}
+				}
+				if = {
+					limit = {
+						has_country_modifier = RMG_mil_power_mechanic_modifier
+					}
+					remove_country_modifier = RMG_mil_power_mechanic_modifier
+				}
+				add_country_modifier = {
+					name = RMG_mil_power_mechanic_modifier
+					duration = 3650
+				}
+			}
+			cooldown_years = 5
+		}
+	}
+}
+
+
+
+EDG_RMG_mechanic_2 = {#制度变革
+	alert_icon_gfx = GFX_alerticons_government_mechanics
+	alert_icon_index = 19
+	interactions = {
+		RMG_adm_power_mechanic_1 = {#行政改革
+			icon = GFX_mechanic_EDG_FRN_construction_attainments_interactions_2
+			#cost_type = EDG_RMG_mechanic_2_power
+			#cost = 50
+			trigger = {
+				has_government_power = { 
+					mechanic_type = EDG_RMG_mechanic_1
+					power_type = EDG_RMG_mechanic_2_power
+					value = 10
+				}
+				not = { has_country_modifier = EDG_FEO_missions_event_53_e_modifier }
+			}
+			effect = {
+				add_government_power = {
+					mechanic_type = EDG_RMG_mechanic_1
+					power_type = EDG_RMG_mechanic_2_power
+					value = -50
+				}
+				country_event = {
+					id = EDG_FEO_missions_event.53
+				}
+			}
+			
+		}
+		RMG_dip_power_mechanic_1 = {#经济改革
+			icon = GFX_mechanic_EDG_GEN_george_house_interactions_1
+			#cost_type = EDG_RMG_mechanic_2_power
+			#cost = 50
+			trigger = {
+				has_government_power = { 
+					mechanic_type = EDG_RMG_mechanic_1
+					power_type = EDG_RMG_mechanic_2_power
+					value = 10
+				}
+				not = { has_country_modifier = EDG_FEO_missions_event_54_e_modifier }
+			}
+			effect = {
+				add_government_power = {
+					mechanic_type = EDG_RMG_mechanic_1
+					power_type = EDG_RMG_mechanic_2_power
+					value = -50
+				}
+				country_event = {
+					id = EDG_FEO_missions_event.54
+				}
+			}
+			
+		}
+		RMG_mil_power_mechanic_1 = {#军事改革
+			icon = GFX_mechanic_EDG_LIT_government_3
+			#cost_type = EDG_RMG_mechanic_2_power
+			#cost = 50
+			trigger = {
+				has_government_power = { 
+					mechanic_type = EDG_RMG_mechanic_1
+					power_type = EDG_RMG_mechanic_2_power
+					value = 10
+				}
+				not = { has_country_modifier = EDG_FEO_missions_event_55_e_modifier }
+			}
+			effect = {
+				add_government_power = {
+					mechanic_type = EDG_RMG_mechanic_1
+					power_type = EDG_RMG_mechanic_2_power
+					value = -50
+				}
+				country_event = {
+					id = EDG_FEO_missions_event.55
+				}
+			}
+			
+		}
+	}
+}

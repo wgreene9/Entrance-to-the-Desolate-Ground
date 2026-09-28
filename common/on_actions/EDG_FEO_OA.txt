@@ -1,0 +1,213 @@
+on_startup = {
+	if = {
+		limit = {
+			tag = FEO
+			not = {
+				has_country_flag = EDG_FEO_event_oa_flag
+			}
+		}
+		country_event = {
+			id = EDG_FEO_missions_event.14
+		}
+	}
+	
+}
+
+on_bi_yearly_pulse = {
+	if = {
+		limit = {
+			tag = FEO
+			is_year = 1450
+			has_ruler_flag = EDG_FEO_missions_event_5_flag_2
+			not = {
+				has_country_flag = EDG_FEO_missions_event_5_flag
+			}
+		}
+		FEO = {
+			kill_ruler = yes
+		}
+	}
+	if = {
+		limit = {
+			tag = FEO
+			is_year = 1459
+			not = {
+				has_ruler_flag = EDG_FEO_missions_event_5_flag_2
+			}
+			has_heir_flag = EDG_FEO_missions_event_5_flag_1
+			not = {
+				has_ruler_flag = EDG_FEO_missions_event_5_ruler_flag
+			}
+		}
+		FEO = {
+			kill_ruler = yes
+		}
+	}
+}
+
+on_regent = {
+	if = {
+		limit = {
+			tag = FEO
+			is_year = 1445
+			not = {
+				has_country_flag = EDG_FEO_missions_event_5_flag
+			}
+			has_heir_flag = EDG_FEO_missions_event_5_flag_1
+		}
+		country_event = {
+			id = EDG_FEO_missions_event.5
+		}
+	}
+	
+}
+
+on_new_monarch = {
+	if = {
+		limit = {
+			or = {
+				tag = FEO
+				was_tag = FEO
+			}
+			has_country_flag = EDG_FEO_D4_1_flag
+		}
+		country_event = {
+			id = EDG_FEO_missions_event.11
+		}
+		
+	}
+}
+
+on_new_monarch = {
+	if = {
+		limit = {
+			or = {
+				tag = FEO
+				was_tag = FEO
+			}
+			has_country_flag = EDG_FEO_D4_2_flag
+		}
+		country_event = {
+			id = EDG_FEO_missions_event.12
+		}
+		
+	}
+}
+
+on_new_monarch = {
+	if = {
+		limit = {
+			was_tag = FEO
+			tag = GLH
+			not = { has_ruler_flag = EDG_FEO_missions_event_5_ruler_flag }
+			not = { has_country_flag = EDG_FEO_missions_event_59_flag }
+		}
+		country_event = {
+			id = EDG_FEO_missions_event.59
+		}
+	}
+}
+
+
+#洗文化
+#希腊
+on_monthly_pulse = {
+	if = {
+		limit = {
+			has_country_flag = EDG_FEO_C1_b_3_flag_1
+			or = {
+				tag = FEO
+				was_tag = FEO
+			}
+			any_owned_province = {
+				not = { culture = goths }
+			}
+		}
+		random_list = {
+			10 = {
+				country_event = {
+					id = EDG_FEO_missions_event.101
+				}
+			}
+			10 = {
+				country_event = {
+					id = EDG_FEO_missions_event.102
+				}
+			}
+			80 = { }
+		}
+	}
+	if = {
+		limit = {
+			has_country_flag = EDG_FEO_missions_event_1_b_flag
+			or = {
+				tag = FEO
+				was_tag = FEO
+			}
+			any_owned_province = {
+				not = { culture = gothic_ger }
+			}
+		}
+		random_list = {
+			10 = {
+				country_event = {
+					id = EDG_FEO_missions_event.103
+				}
+			}
+			10 = {
+				country_event = {
+					id = EDG_FEO_missions_event.104
+				}
+			}
+			80 = { }
+		}
+	}
+}
+
+#烧地
+on_raze = {
+	if = {
+		limit = {
+			owner = { has_country_flag = EDG_RMG_D1_1_flag }
+		}
+		add_nationalism = -10
+		owner = {
+			add_government_power = {
+				mechanic_type = EDG_RMG_mechanic_1
+				power_type = EDG_RMG_mechanic_2_power
+				value = 1
+			}
+		}
+	}
+	
+}
+洗文化
+on_province_culture_converted = {
+	if = {
+		limit = {
+			owner = { has_country_flag = EDG_RMG_A1_2_flag }
+			root = {
+				culture = root
+			}
+		}
+		random_list = {
+			1 = {
+				add_base_tax = 1
+			}
+			1 = {
+				add_base_production = 1
+			}
+			1 = {
+				add_base_manpower = 1
+			}
+		}
+		owner = {
+			add_government_power = {
+				mechanic_type = EDG_RMG_mechanic_1
+				power_type = EDG_RMG_mechanic_2_power
+				value = 1
+			}
+		}
+	}
+}
+

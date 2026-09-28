@@ -1666,7 +1666,10 @@ country_decisions = {
 			mil_power = 200
 			num_of_owned_provinces_with = {
 				value = 25
-				culture_group = iranian
+				OR = {
+				    culture_group = iranian
+					culture = EDG_semitic_persian
+				}
 			}
 			NOT = {
 				exists = ARL
@@ -2460,7 +2463,7 @@ country_decisions = {
 			}
 		}
 		allow = {
-			stability = 2
+			stability = 3
 			OR = {
 				piety = 0.75
 				NOT = {
@@ -2469,7 +2472,7 @@ country_decisions = {
 			}
 		}
 		effect = {
-			add_stability = -2
+			add_stability = -3
 			custom_tooltip = EDG_FDM_reverse_piety_decision_tt
 			if = {
 				limit = {
@@ -2636,13 +2639,13 @@ country_decisions = {
 			has_disaster = EDG_FDM_tear_of_iset_disaster
 		}
 		allow = {
-			years_of_income = 1
+			years_of_income = 1.5
 			NOT = {
 				has_country_modifier = EDG_FDM_tear_of_iset_emergency_relief_decision_modifier
 			}
 		}
 		effect = {
-			add_years_of_income = -1
+			add_years_of_income = -1.5
 			change_variable = {
 				which = EDG_shiite_Caliph_authority_var
 				value = 25
@@ -2800,7 +2803,7 @@ country_decisions = {
 			}
 		}
 		effect = {
-			add_years_of_income = 2
+			add_years_of_income = 1
 			add_country_modifier = {
 				name = EDG_FDM_tear_of_iset_increase_tax_decision_modifier
 				duration = 365
@@ -2827,10 +2830,15 @@ country_decisions = {
 		}
 		effect = {
 			egypt_region = {
-				add_base_manpower = -1
-				add_base_production = 2
+			    if = {
+					limit = {
+					    base_manpower = 2
+					}
+					add_base_manpower = -1
+					add_base_production = 1
+				}
 			}
-			add_years_of_income = 1
+			add_years_of_income = 0.5
 			add_country_modifier = {
 				name = EDG_FDM_tear_of_iset_conscript_fields_decision_modifier
 				duration = 365

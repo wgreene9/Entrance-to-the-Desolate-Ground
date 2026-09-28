@@ -1,15 +1,23 @@
 country_decisions = {
-
-	EDG_HAB_decision_capital_134 = {#迁都维也纳
+	EDG_HAB_decision_capital_134 = {
+		#迁都维也纳
 		major = yes
-		color = { 255 255 255 }
+		color = {
+			255
+			255
+			255
+		}
 		provinces_to_highlight = {
 			province_id = 134
 		}
 		potential = {
-			NOT = { has_country_flag = has_EDG_HAB_decision_capital_134_flag }
+			NOT = {
+				has_country_flag = has_EDG_HAB_decision_capital_134_flag
+			}
 			has_country_flag = EDG_HAB_flag
-			NOT = { capital = 134 }
+			NOT = {
+				capital = 134
+			}
 			owns = 134
 			primary_culture = austrian
 		}
@@ -18,10 +26,12 @@ country_decisions = {
 			stability = 1
 			is_at_war = no
 			primary_culture = austrian
-			NOT = { capital = 134 }
+			NOT = {
+				capital = 134
+			}
 			134 = {
 				owned_by = ROOT
-			  	is_state = yes
+				is_state = yes
 			}
 		}
 		effect = {
@@ -30,36 +40,42 @@ country_decisions = {
 			set_country_flag = has_EDG_HAB_decision_capital_134_flag
 			add_core = 134
 			134 = {
-			  move_capital_effect = yes
-			  add_base_tax = 1
-			  add_base_production = 2
+				move_capital_effect = yes
+				add_base_tax = 1
+				add_base_production = 2
 			}
 		}
 		ai_will_do = {
 			factor = 1
 			modifier = {
-			  factor = 0
-			  capital = 134
+				factor = 0
+				capital = 134
 			}
 		}
 	}
-
-	EDG_HAB_decision_Steiermark_Fortification = {#修缮施泰尔马克要塞
+	EDG_HAB_decision_Steiermark_Fortification = {
+		#修缮施泰尔马克要塞
 		major = yes
-		color = { 255 255 255 }
+		color = {
+			255
+			255
+			255
+		}
 		provinces_to_highlight = {
 			province_id = 132
 		}
 		potential = {
 			primary_culture = austrian
-			NOT = { has_country_flag = has_EDG_HAB_decision_Steiermark_Fortification_flag }
+			NOT = {
+				has_country_flag = has_EDG_HAB_decision_Steiermark_Fortification_flag
+			}
 		}
 		allow = {
 			primary_culture = austrian
 			132 = {
 				owned_by = ROOT
-			  	is_state = yes
-				has_fort_building_trigger = yes 
+				is_state = yes
+				has_fort_building_trigger = yes
 				base_manpower = 5
 			}
 			treasury = 200
@@ -69,8 +85,8 @@ country_decisions = {
 			add_treasury = -200
 			132 = {
 				add_permanent_province_modifier = {
-				  name = EDG_HAB_decision_Steiermark_Fortification_province_modifier
-				  duration = -1
+					name = EDG_HAB_decision_Steiermark_Fortification_province_modifier
+					duration = -1
 				}
 			}
 		}
@@ -78,19 +94,29 @@ country_decisions = {
 			factor = 1
 		}
 	}
-
-	EDG_HAB_decision_austria_proper_manufactory = {#奥地利本部工业化
+	EDG_HAB_decision_austria_proper_manufactory = {
+		#奥地利本部工业化
 		major = yes
-		color = { 255 255 255 }
+		color = {
+			255
+			255
+			255
+		}
 		provinces_to_highlight = {
 			area = austria_proper_area
-			NOT = { has_manufactory_trigger = yes }
-			NOT = { owned_by = Root }
+			NOT = {
+				has_manufactory_trigger = yes
+			}
+			NOT = {
+				owned_by = Root
+			}
 		}
 		potential = {
 			primary_culture = austrian
 			has_country_flag = EDG_HAB_mission_2_13_decision_ENABLE_flag
-			NOT = { has_country_flag = has_EDG_HAB_decision_austria_proper_manufactory_flag }
+			NOT = {
+				has_country_flag = has_EDG_HAB_decision_austria_proper_manufactory_flag
+			}
 		}
 		allow = {
 			austria_proper_area = {
@@ -114,8 +140,8 @@ country_decisions = {
 			austria_proper_area = {
 				add_base_production = 1
 				add_permanent_province_modifier = {
-				  name = EDG_HAB_decision_austria_manufactory_province_modifier
-				  duration = -1
+					name = EDG_HAB_decision_austria_manufactory_province_modifier
+					duration = -1
 				}
 			}
 		}
@@ -123,19 +149,29 @@ country_decisions = {
 			factor = 1
 		}
 	}
-
-	EDG_HAB_decision_inner_austria_manufactory = {#内奥地利工业化
+	EDG_HAB_decision_inner_austria_manufactory = {
+		#内奥地利工业化
 		major = yes
-		color = { 255 255 255 }
+		color = {
+			255
+			255
+			255
+		}
 		provinces_to_highlight = {
 			area = inner_austria_area
-			NOT = { has_manufactory_trigger = yes }
-			NOT = { owned_by = Root }
+			NOT = {
+				has_manufactory_trigger = yes
+			}
+			NOT = {
+				owned_by = Root
+			}
 		}
 		potential = {
 			primary_culture = austrian
 			has_country_flag = EDG_HAB_mission_2_13_decision_ENABLE_flag
-			NOT = { has_country_flag = has_EDG_HAB_decision_inner_austria_manufactory_flag }
+			NOT = {
+				has_country_flag = has_EDG_HAB_decision_inner_austria_manufactory_flag
+			}
 		}
 		allow = {
 			inner_austria_area = {
@@ -159,8 +195,8 @@ country_decisions = {
 			inner_austria_area = {
 				add_base_production = 1
 				add_permanent_province_modifier = {
-				  name = EDG_HAB_decision_austria_manufactory_province_modifier
-				  duration = -1
+					name = EDG_HAB_decision_austria_manufactory_province_modifier
+					duration = -1
 				}
 			}
 		}
@@ -168,18 +204,29 @@ country_decisions = {
 			factor = 1
 		}
 	}
-	EDG_HAB_decision_tirol_manufactory = {#蒂罗尔工业化
+	EDG_HAB_decision_tirol_manufactory = {
+		#蒂罗尔工业化
 		major = yes
-		color = { 255 255 255 }
+		color = {
+			255
+			255
+			255
+		}
 		provinces_to_highlight = {
 			area = tirol_area
-			NOT = { has_manufactory_trigger = yes }
-			NOT = { owned_by = Root }
+			NOT = {
+				has_manufactory_trigger = yes
+			}
+			NOT = {
+				owned_by = Root
+			}
 		}
 		potential = {
 			primary_culture = austrian
 			has_country_flag = EDG_HAB_mission_2_13_decision_ENABLE_flag
-			NOT = { has_country_flag = has_EDG_HAB_decision_tirol_manufactory_flag }
+			NOT = {
+				has_country_flag = has_EDG_HAB_decision_tirol_manufactory_flag
+			}
 		}
 		allow = {
 			tirol_area = {
@@ -204,8 +251,8 @@ country_decisions = {
 			tirol_area = {
 				add_base_production = 1
 				add_permanent_province_modifier = {
-				  name = EDG_HAB_decision_austria_manufactory_province_modifier
-				  duration = -1
+					name = EDG_HAB_decision_austria_manufactory_province_modifier
+					duration = -1
 				}
 			}
 		}
@@ -213,7 +260,8 @@ country_decisions = {
 			factor = 1
 		}
 	}
-	EDG_decision_Donaucharta = {#修订《多瑙河章程》
+	EDG_decision_Donaucharta = {
+		#修订《多瑙河章程》
 		major = yes
 		#color = { 255 255 255 }
 		provinces_to_highlight = {
@@ -229,24 +277,31 @@ country_decisions = {
 				area = moravia_area
 				region = carpathia_region
 			}
-			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+			NOT = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
 		}
 		potential = {
-			capital_scope = {
-				OR = {
-					area = upper_rhineland_area
-					area = lower_swabia_area
-					area = upper_swabia_area
-					area = upper_bavaria_area
-					area = lower_bavaria_area
-					area = east_bavaria_area
-					area = austria_proper_area
-					area = slavonia_area
-					area = moravia_area
-					region = carpathia_region
+			OR = {
+				mission_completed = EDG_RAG_5_10_mission
+				capital_scope = {
+					OR = {
+						area = upper_rhineland_area
+						area = lower_swabia_area
+						area = upper_swabia_area
+						area = upper_bavaria_area
+						area = lower_bavaria_area
+						area = east_bavaria_area
+						area = austria_proper_area
+						area = slavonia_area
+						area = moravia_area
+						region = carpathia_region
+					}
 				}
 			}
-			NOT = { has_country_flag = has_EDG_decision_Donaucharta_flag }
+			NOT = {
+				has_country_flag = has_EDG_decision_Donaucharta_flag
+			}
 		}
 		allow = {
 			adm_tech = 10
@@ -254,16 +309,46 @@ country_decisions = {
 			adm_power = 100
 			custom_trigger_tooltip = {
 				tooltip = EDG_decision_Donaucharta_trigger_tt
-				upper_rhineland_area = { type = all country_or_non_sovereign_subject_holds = ROOT }
-				lower_swabia_area = { type = all country_or_non_sovereign_subject_holds = ROOT }
-				upper_swabia_area = { type = all country_or_non_sovereign_subject_holds = ROOT }
-				upper_bavaria_area = { type = all country_or_non_sovereign_subject_holds = ROOT }
-				lower_bavaria_area = { type = all country_or_non_sovereign_subject_holds = ROOT }
-				east_bavaria_area = { type = all country_or_non_sovereign_subject_holds = ROOT }
-				austria_proper_area = { type = all country_or_non_sovereign_subject_holds = ROOT }
-				slavonia_area = { type = all country_or_non_sovereign_subject_holds = ROOT }
-				moravia_area = { type = all country_or_non_sovereign_subject_holds = ROOT }
-				carpathia_region = { type = all country_or_non_sovereign_subject_holds = ROOT }
+				upper_rhineland_area = {
+					type = all
+					country_or_non_sovereign_subject_holds = ROOT
+				}
+				lower_swabia_area = {
+					type = all
+					country_or_non_sovereign_subject_holds = ROOT
+				}
+				upper_swabia_area = {
+					type = all
+					country_or_non_sovereign_subject_holds = ROOT
+				}
+				upper_bavaria_area = {
+					type = all
+					country_or_non_sovereign_subject_holds = ROOT
+				}
+				lower_bavaria_area = {
+					type = all
+					country_or_non_sovereign_subject_holds = ROOT
+				}
+				east_bavaria_area = {
+					type = all
+					country_or_non_sovereign_subject_holds = ROOT
+				}
+				austria_proper_area = {
+					type = all
+					country_or_non_sovereign_subject_holds = ROOT
+				}
+				slavonia_area = {
+					type = all
+					country_or_non_sovereign_subject_holds = ROOT
+				}
+				moravia_area = {
+					type = all
+					country_or_non_sovereign_subject_holds = ROOT
+				}
+				carpathia_region = {
+					type = all
+					country_or_non_sovereign_subject_holds = ROOT
+				}
 			}
 		}
 		effect = {
@@ -273,8 +358,8 @@ country_decisions = {
 			custom_tooltip = give_all_province_the_modifier_tooltip
 			tooltip = {
 				add_permanent_province_modifier = {
-				  name = EDG_decision_Donaucharta_province_modifier
-				  duration = -1
+					name = EDG_decision_Donaucharta_province_modifier
+					duration = -1
 				}
 			}
 			hidden_effect = {
@@ -294,8 +379,8 @@ country_decisions = {
 						}
 					}
 					add_permanent_province_modifier = {
-					  name = EDG_decision_Donaucharta_province_modifier
-					  duration = -1
+						name = EDG_decision_Donaucharta_province_modifier
+						duration = -1
 					}
 				}
 			}
@@ -304,8 +389,8 @@ country_decisions = {
 			factor = 0
 		}
 	}
-	
-	EDG_decision_form_Donaureich = {#建立多瑙联邦
+	EDG_decision_form_Donaureich = {
+		#建立多瑙联邦
 		major = yes
 		#color = { 255 255 255 }
 		provinces_to_highlight = {
@@ -321,12 +406,18 @@ country_decisions = {
 				area = moravia_area
 				region = carpathia_region
 			}
-			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+			NOT = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
 		}
 		potential = {
 			normal_or_historical_nations = yes
-			NOT = { has_country_flag = EDG_formed_Donaureich_flag }
-			NOT = { has_country_flag = EDG_HAB_Imperial_Route_flag }
+			NOT = {
+				has_country_flag = EDG_formed_Donaureich_flag
+			}
+			NOT = {
+				has_country_flag = EDG_HAB_Imperial_Route_flag
+			}
 			#was_never_end_game_tag_trigger = yes
 			OR = {
 				ai = no
@@ -336,10 +427,18 @@ country_decisions = {
 				is_free_or_tributary_trigger = yes
 				ai = no
 			}
-			NOT = { exists = H06 }
-			NOT = { tag = PAP }
-			NOT = { tag = HLR }
-			NOT = { tag = GBR }
+			NOT = {
+				exists = H06
+			}
+			NOT = {
+				tag = PAP
+			}
+			NOT = {
+				tag = HLR
+			}
+			NOT = {
+				tag = GBR
+			}
 			OR = {
 				ai = no
 				AND = {
@@ -382,7 +481,7 @@ country_decisions = {
 			is_nomad = no
 			is_at_war = no
 			if = {
-				limit = { 
+				limit = {
 					NOT = {
 						has_country_flag = EDG_enable_change_tag_h06_early_flag
 					}
@@ -417,12 +516,15 @@ country_decisions = {
 		}
 		effect = {
 			set_country_flag = EDG_formed_Donaureich_flag
-			
 			if = {
-				limit = { tag = HAB }
+				limit = {
+					tag = HAB
+				}
 				override_country_name = EDG_Donaureich_NAME
 				if = {
-					limit = { is_emperor = no }
+					limit = {
+						is_emperor = no
+					}
 					remove_non_electors_emperors_from_empire_effect = yes
 				}
 			}
@@ -435,29 +537,65 @@ country_decisions = {
 			if = {
 				limit = {
 					culture_group = carpathian
-					NOT = { primary_culture = hungarian }
-					NOT = { primary_culture = romanian }
+					NOT = {
+						primary_culture = hungarian
+					}
+					NOT = {
+						primary_culture = romanian
+					}
 				}
-				change_country_color = { color = { 226  218  197 } }
+				change_country_color = {
+					color = {
+						226
+						218
+						197
+					}
+				}
 			}
 			if = {
 				limit = {
 					culture_group = south_slavic
-					NOT = { primary_culture = bulgarian }
+					NOT = {
+						primary_culture = bulgarian
+					}
 				}
-				change_country_color = { color = { 229  38  31 } }
-			}
-			if = {
-				limit = { primary_culture = hungarian }
-				change_country_color = { color = { 170  63  60 } }
-			}
-			if = {
-				limit = { primary_culture = bulgarian }
-				change_country_color = { color = { 106  132  154 } }
+				change_country_color = {
+					color = {
+						229
+						38
+						31
+					}
+				}
 			}
 			if = {
 				limit = {
-					NOT = { government_rank = 3 }
+					primary_culture = hungarian
+				}
+				change_country_color = {
+					color = {
+						170
+						63
+						60
+					}
+				}
+			}
+			if = {
+				limit = {
+					primary_culture = bulgarian
+				}
+				change_country_color = {
+					color = {
+						106
+						132
+						154
+					}
+				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						government_rank = 3
+					}
 				}
 				set_government_rank = 3
 			}
@@ -474,23 +612,98 @@ country_decisions = {
 			# 	}
 			# 	swap_non_generic_missions = yes
 			# }
-			upper_rhineland_area = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = Root }
-			lower_swabia_area = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = Root }
-			upper_swabia_area = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = Root }
-			upper_bavaria_area = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = Root }
-			lower_bavaria_area = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = Root }
-			east_bavaria_area = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = Root }
-			austria_proper_area = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = Root }
-			slavonia_area = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = Root }
-			moravia_area = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = Root }
-			carpathia_region = { limit = { NOT = { owned_by = ROOT } } add_permanent_claim = Root }
+			upper_rhineland_area = {
+				limit = {
+					NOT = {
+						owned_by = ROOT
+					}
+				}
+				add_permanent_claim = Root
+			}
+			lower_swabia_area = {
+				limit = {
+					NOT = {
+						owned_by = ROOT
+					}
+				}
+				add_permanent_claim = Root
+			}
+			upper_swabia_area = {
+				limit = {
+					NOT = {
+						owned_by = ROOT
+					}
+				}
+				add_permanent_claim = Root
+			}
+			upper_bavaria_area = {
+				limit = {
+					NOT = {
+						owned_by = ROOT
+					}
+				}
+				add_permanent_claim = Root
+			}
+			lower_bavaria_area = {
+				limit = {
+					NOT = {
+						owned_by = ROOT
+					}
+				}
+				add_permanent_claim = Root
+			}
+			east_bavaria_area = {
+				limit = {
+					NOT = {
+						owned_by = ROOT
+					}
+				}
+				add_permanent_claim = Root
+			}
+			austria_proper_area = {
+				limit = {
+					NOT = {
+						owned_by = ROOT
+					}
+				}
+				add_permanent_claim = Root
+			}
+			slavonia_area = {
+				limit = {
+					NOT = {
+						owned_by = ROOT
+					}
+				}
+				add_permanent_claim = Root
+			}
+			moravia_area = {
+				limit = {
+					NOT = {
+						owned_by = ROOT
+					}
+				}
+				add_permanent_claim = Root
+			}
+			carpathia_region = {
+				limit = {
+					NOT = {
+						owned_by = ROOT
+					}
+				}
+				add_permanent_claim = Root
+			}
 			if = {
 				limit = {
 					has_custom_ideas = no
 				}
-				country_event = { id = ideagroups.1 } #Swap Ideas
+				country_event = {
+					id = ideagroups.1
+				}
+				#Swap Ideas
 			}
-			add_prestige_or_monarch_power = { amount = 25}
+			add_prestige_or_monarch_power = {
+				amount = 25
+			}
 			add_country_modifier = {
 				name = "centralization_modifier"
 				duration = 7300
@@ -500,22 +713,32 @@ country_decisions = {
 			factor = 0
 		}
 	}
-
-	
-	EDG_HAB_mission_1_2_decision = {#羁縻施瓦本各邦
+	EDG_HAB_mission_1_2_decision = {
+		#羁縻施瓦本各邦
 		major = yes
-		color = { 255 255 255 }
+		color = {
+			255
+			255
+			255
+		}
 		provinces_to_highlight = {
 			OR = {
 				area = lower_swabia_area
 				area = upper_swabia_area
 			}
-			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+			NOT = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
 			owner = {
 				OR = {
-					NOT = { trust = { who = ROOT value = 75 } }
+					NOT = {
+						trust = {
+							who = ROOT
+							value = 75
+						}
+					}
 					is_subject = no
-					NOT = { 
+					NOT = {
 						has_opinion = {
 							who = ROOT
 							value = 180
@@ -526,7 +749,9 @@ country_decisions = {
 		}
 		potential = {
 			has_country_flag = EDG_HAB_mission_1_2_decision_unlock_flag
-			NOT = { has_country_flag = EDG_HAB_mission_1_2_decision_finished_flag }
+			NOT = {
+				has_country_flag = EDG_HAB_mission_1_2_decision_finished_flag
+			}
 			any_country = {
 				culture = swabian
 				is_subject = no
@@ -541,13 +766,15 @@ country_decisions = {
 					who = ROOT
 					value = 180
 				}
-				trust = { who = ROOT value = 75 }
+				trust = {
+					who = ROOT
+					value = 75
+				}
 			}
 		}
 		effect = {
 			set_country_flag = EDG_HAB_mission_1_2_decision_finished_flag
 			custom_tooltip = EDG_HAB_mission_1_2_decision_tt
-			
 			every_country = {
 				limit = {
 					culture = swabian
@@ -555,12 +782,16 @@ country_decisions = {
 						who = ROOT
 						value = 180
 					}
-					trust = { who = ROOT value = 75 }
+					trust = {
+						who = ROOT
+						value = 75
+					}
 				}
 				custom_tooltip = EDG_HAB_mission_1_2_decision_tt_2
-				
 				hidden_effect = {
-					country_event = { id = EDG_flavorHAB_mission.4 }
+					country_event = {
+						id = EDG_flavorHAB_mission.4
+					}
 				}
 			}
 		}
@@ -568,22 +799,33 @@ country_decisions = {
 			factor = 0
 		}
 	}
-	EDG_HAB_mission_Herzog_von_Schwaben_decision = {#加冕施瓦本公爵
+	EDG_HAB_mission_Herzog_von_Schwaben_decision = {
+		#加冕施瓦本公爵
 		major = yes
-		color = { 255 255 255 }
+		color = {
+			255
+			255
+			255
+		}
 		provinces_to_highlight = {
 			OR = {
 				area = lower_swabia_area
 				area = upper_swabia_area
 			}
-			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+			NOT = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
 		}
 		potential = {
 			has_country_flag = EDG_HAB_mission_Herzog_von_Schwaben_decision_unlock_flag
-			NOT = { has_country_flag = EDG_HAB_mission_Herzog_von_Schwaben_decision_finished_flag }
+			NOT = {
+				has_country_flag = EDG_HAB_mission_Herzog_von_Schwaben_decision_finished_flag
+			}
 		}
 		allow = {
-			NOT = { exists = SWA }
+			NOT = {
+				exists = SWA
+			}
 			lower_swabia_area = {
 				type = all
 				country_or_non_sovereign_subject_holds = ROOT
@@ -599,39 +841,57 @@ country_decisions = {
 						AND = {
 							culture = swabian
 							is_subject_of = ROOT
-							NOT = { liberty_desire = 1 }
+							NOT = {
+								liberty_desire = 1
+							}
 						}
-						NOT = { culture = swabian }
-						NOT = { is_subject_of = ROOT }
+						NOT = {
+							culture = swabian
+						}
+						NOT = {
+							is_subject_of = ROOT
+						}
 					}
 				}
 			}
 		}
 		effect = {
 			set_country_flag = EDG_HAB_mission_Herzog_von_Schwaben_decision_finished_flag
-			country_event = { id = EDG_flavorHAB_mission.5 }
-
+			country_event = {
+				id = EDG_flavorHAB_mission.5
+			}
 		}
 		ai_will_do = {
 			factor = 0
 		}
 	}
-	EDG_HAB_Freisetzung_Schwaben_decision = {#释放施瓦本公国
+	EDG_HAB_Freisetzung_Schwaben_decision = {
+		#释放施瓦本公国
 		major = yes
-		color = { 255 255 255 }
+		color = {
+			255
+			255
+			255
+		}
 		provinces_to_highlight = {
 			OR = {
 				area = lower_swabia_area
 				area = upper_swabia_area
 			}
-			NOT = { owned_by = ROOT }
+			NOT = {
+				owned_by = ROOT
+			}
 		}
 		potential = {
 			has_country_flag = EDG_HAB_Freisetzung_Schwaben_decision_unlock_flag
-			NOT = { has_country_flag = EDG_HAB_Freisetzung_Schwaben_decision_finished_flag }
+			NOT = {
+				has_country_flag = EDG_HAB_Freisetzung_Schwaben_decision_finished_flag
+			}
 		}
 		allow = {
-			NOT = { exists = SWA }
+			NOT = {
+				exists = SWA
+			}
 			lower_swabia_area = {
 				type = all
 				owned_by = ROOT
@@ -645,8 +905,12 @@ country_decisions = {
 			set_country_flag = EDG_HAB_Freisetzung_Schwaben_decision_finished_flag
 			tooltip = {
 				SWA = {
-					lower_swabia_area = { add_core = PREV }
-					upper_swabia_area = { add_core = PREV }
+					lower_swabia_area = {
+						add_core = PREV
+					}
+					upper_swabia_area = {
+						add_core = PREV
+					}
 				}
 			}
 			hidden_effect = {
@@ -657,11 +921,14 @@ country_decisions = {
 							area = upper_swabia_area
 						}
 					}
-					add_core = SWA 
-				} 
+					add_core = SWA
+				}
 				release = SWA
 			}
-			create_subject = { subject_type = vassal subject = SWA } 
+			create_subject = {
+				subject_type = vassal
+				subject = SWA
+			}
 			#add_historical_friend = SWA
 			SWA = {
 				#override_country_name = EDG_german_LT_province
@@ -670,11 +937,11 @@ country_decisions = {
 					who = ROOT
 					value = 50
 					mutual = yes
-				} 
+				}
 				hidden_effect = {
 					define_ruler = {
 						dynasty = ROOT
-					  	claim = 100
+						claim = 100
 					}
 					change_government = monarchy
 					add_treasury = 500
@@ -684,35 +951,58 @@ country_decisions = {
 					add_dip_power = 200
 					add_mil_power = 200
 					if = {
-						limit = { ROOT = { tag = HAB } }
-						change_country_color = { color = { 250  250  250 } }
+						limit = {
+							ROOT = {
+								tag = HAB
+							}
+						}
+						change_country_color = {
+							color = {
+								250
+								250
+								250
+							}
+						}
 					}
 					change_religion = ROOT
-					country_event = { id = EDG_flavorHAB.17 }
+					country_event = {
+						id = EDG_flavorHAB.17
+					}
 				}
-			} 
+			}
 		}
 		ai_will_do = {
 			factor = 0
 		}
 	}
-	EDG_HAB_Freisetzung_Bavaria_decision = {#释放巴伐利亚公国
+	EDG_HAB_Freisetzung_Bavaria_decision = {
+		#释放巴伐利亚公国
 		major = yes
-		color = { 255 255 255 }
+		color = {
+			255
+			255
+			255
+		}
 		provinces_to_highlight = {
 			OR = {
 				area = lower_bavaria_area
 				area = upper_bavaria_area
 				area = east_bavaria_area
 			}
-			NOT = { owned_by = ROOT }
+			NOT = {
+				owned_by = ROOT
+			}
 		}
 		potential = {
 			has_country_flag = EDG_HAB_Freisetzung_Bavaria_decision_unlock_flag
-			NOT = { has_country_flag = EDG_HAB_Freisetzung_Bavaria_decision_finished_flag }
+			NOT = {
+				has_country_flag = EDG_HAB_Freisetzung_Bavaria_decision_finished_flag
+			}
 		}
 		allow = {
-			NOT = { exists = BAV }
+			NOT = {
+				exists = BAV
+			}
 			lower_bavaria_area = {
 				type = all
 				owned_by = ROOT
@@ -730,9 +1020,15 @@ country_decisions = {
 			set_country_flag = EDG_HAB_Freisetzung_Bavaria_decision_finished_flag
 			tooltip = {
 				BAV = {
-					lower_bavaria_area = { add_core = PREV }
-					upper_bavaria_area = { add_core = PREV }
-					east_bavaria_area = { add_core = PREV }
+					lower_bavaria_area = {
+						add_core = PREV
+					}
+					upper_bavaria_area = {
+						add_core = PREV
+					}
+					east_bavaria_area = {
+						add_core = PREV
+					}
 				}
 			}
 			hidden_effect = {
@@ -744,11 +1040,14 @@ country_decisions = {
 							area = east_bavaria_area
 						}
 					}
-					add_core = BAV 
-				} 
+					add_core = BAV
+				}
 				release = BAV
 			}
-			create_subject = { subject_type = vassal subject = BAV } 
+			create_subject = {
+				subject_type = vassal
+				subject = BAV
+			}
 			#add_historical_friend = BAV
 			BAV = {
 				#override_country_name = EDG_german_LT_province
@@ -757,11 +1056,11 @@ country_decisions = {
 					who = ROOT
 					value = 50
 					mutual = yes
-				} 
+				}
 				hidden_effect = {
 					define_ruler = {
 						dynasty = ROOT
-					  	claim = 100
+						claim = 100
 					}
 					change_government = monarchy
 					add_treasury = 500
@@ -771,35 +1070,60 @@ country_decisions = {
 					add_dip_power = 200
 					add_mil_power = 200
 					if = {
-						limit = { ROOT = { tag = HAB } }
-						change_country_color = { color = { 250  250  250 } }
+						limit = {
+							ROOT = {
+								tag = HAB
+							}
+						}
+						change_country_color = {
+							color = {
+								250
+								250
+								250
+							}
+						}
 					}
 					change_religion = ROOT
-					country_event = { id = EDG_flavorHAB.17 }
+					country_event = {
+						id = EDG_flavorHAB.17
+					}
 				}
-			} 
+			}
 		}
 		ai_will_do = {
 			factor = 0
 		}
 	}
-	EDG_HAB_Freisetzung_West_Slavic_decision = {#释放西斯拉夫帝国
+	EDG_HAB_Freisetzung_West_Slavic_decision = {
+		#释放西斯拉夫帝国
 		major = yes
-		color = { 255 255 255 }
+		color = {
+			255
+			255
+			255
+		}
 		provinces_to_highlight = {
 			culture_group = west_slavic
-			NOT = { owned_by = ROOT }
+			NOT = {
+				owned_by = ROOT
+			}
 		}
 		potential = {
 			has_country_flag = EDG_HAB_Freisetzung_West_Slavic_decision_unlock_flag
 			#NOT = { has_country_flag = EDG_HAB_Freisetzung_West_Slavic_decision_finished_flag }
-			NOT = { exists = WSF }
+			NOT = {
+				exists = WSF
+			}
 		}
 		allow = {
-			NOT = { exists = WSF }
+			NOT = {
+				exists = WSF
+			}
 			all_province = {
 				OR = {
-					NOT = { culture_group = west_slavic }
+					NOT = {
+						culture_group = west_slavic
+					}
 					AND = {
 						culture_group = west_slavic
 						owned_by = ROOT
@@ -809,24 +1133,24 @@ country_decisions = {
 		}
 		effect = {
 			#set_country_flag = EDG_HAB_Freisetzung_West_Slavic_decision_finished_flag
-
 			add_country_modifier = {
 				name = EDG_HAB_Freisetzung_West_Slavic_decision_modifier
 				duration = -1
 			}
-
 			custom_tooltip = EDG_SPACE_TT
-			
 			hidden_effect = {
 				every_owned_province = {
 					limit = {
 						culture_group = west_slavic
 					}
-					add_core = WSF 
-				} 
+					add_core = WSF
+				}
 				release = WSF
 			}
-			create_subject = { subject_type = vassal subject = WSF } 
+			create_subject = {
+				subject_type = vassal
+				subject = WSF
+			}
 			#add_historical_friend = WSF
 			WSF = {
 				#override_country_name = EDG_german_LT_province
@@ -835,11 +1159,11 @@ country_decisions = {
 					who = ROOT
 					value = 50
 					mutual = yes
-				} 
+				}
 				hidden_effect = {
 					define_ruler = {
 						dynasty = ROOT
-					  	claim = 100
+						claim = 100
 					}
 					change_government = monarchy
 					add_treasury = 500
@@ -849,35 +1173,60 @@ country_decisions = {
 					add_dip_power = 200
 					add_mil_power = 200
 					if = {
-						limit = { ROOT = { tag = HAB } }
-						change_country_color = { color = { 250  250  250 } }
+						limit = {
+							ROOT = {
+								tag = HAB
+							}
+						}
+						change_country_color = {
+							color = {
+								250
+								250
+								250
+							}
+						}
 					}
 					change_religion = ROOT
-					country_event = { id = EDG_flavorHAB.17 }
+					country_event = {
+						id = EDG_flavorHAB.17
+					}
 				}
-			} 
+			}
 		}
 		ai_will_do = {
 			factor = 0
 		}
 	}
-	EDG_HAB_Freisetzung_Yugoslavia_decision = {#释放南斯拉夫帝国
+	EDG_HAB_Freisetzung_Yugoslavia_decision = {
+		#释放南斯拉夫帝国
 		major = yes
-		color = { 255 255 255 }
+		color = {
+			255
+			255
+			255
+		}
 		provinces_to_highlight = {
 			culture_group = south_slavic
-			NOT = { owned_by = ROOT }
+			NOT = {
+				owned_by = ROOT
+			}
 		}
 		potential = {
 			has_country_flag = EDG_HAB_Freisetzung_Yugoslavia_decision_unlock_flag
 			#NOT = { has_country_flag = EDG_HAB_Freisetzung_Yugoslavia_decision_finished_flag }
-			NOT = { exists = NSF }
+			NOT = {
+				exists = NSF
+			}
 		}
 		allow = {
-			NOT = { exists = NSF }
+			NOT = {
+				exists = NSF
+			}
 			all_province = {
 				OR = {
-					NOT = { culture_group = south_slavic }
+					NOT = {
+						culture_group = south_slavic
+					}
 					AND = {
 						culture_group = south_slavic
 						owned_by = ROOT
@@ -887,24 +1236,24 @@ country_decisions = {
 		}
 		effect = {
 			#set_country_flag = EDG_HAB_Freisetzung_Yugoslavia_decision_finished_flag
-
 			add_country_modifier = {
 				name = EDG_HAB_Freisetzung_Yugoslavia_decision_modifier
 				duration = -1
 			}
-
 			custom_tooltip = EDG_SPACE_TT
-			
 			hidden_effect = {
 				every_owned_province = {
 					limit = {
 						culture_group = south_slavic
 					}
-					add_core = NSF 
-				} 
+					add_core = NSF
+				}
 				release = NSF
 			}
-			create_subject = { subject_type = vassal subject = NSF } 
+			create_subject = {
+				subject_type = vassal
+				subject = NSF
+			}
 			#add_historical_friend = NSF
 			NSF = {
 				#override_country_name = EDG_german_LT_province
@@ -913,11 +1262,11 @@ country_decisions = {
 					who = ROOT
 					value = 50
 					mutual = yes
-				} 
+				}
 				hidden_effect = {
 					define_ruler = {
 						dynasty = ROOT
-					  	claim = 100
+						claim = 100
 					}
 					change_government = monarchy
 					add_treasury = 500
@@ -927,21 +1276,38 @@ country_decisions = {
 					add_dip_power = 200
 					add_mil_power = 200
 					if = {
-						limit = { ROOT = { tag = HAB } }
-						change_country_color = { color = { 250  250  250 } }
+						limit = {
+							ROOT = {
+								tag = HAB
+							}
+						}
+						change_country_color = {
+							color = {
+								250
+								250
+								250
+							}
+						}
 					}
 					change_religion = ROOT
-					country_event = { id = EDG_flavorHAB.17 }
+					country_event = {
+						id = EDG_flavorHAB.17
+					}
 				}
-			} 
+			}
 		}
 		ai_will_do = {
 			factor = 1
 		}
 	}
-	EDG_Depose_pope_decision = {#废黜教宗
+	EDG_Depose_pope_decision = {
+		#废黜教宗
 		major = yes
-		color = { 255 255 255 }
+		color = {
+			255
+			255
+			255
+		}
 		provinces_to_highlight = {
 			owned_by = PAP
 		}
@@ -952,17 +1318,21 @@ country_decisions = {
 		allow = {
 			religion = catholic
 			if = {
-				limit = { 
+				limit = {
 					exists = PAP
 				}
 				PAP = {
 					is_subject_of = ROOT
-					NOT = { liberty_desire = 50 }
+					NOT = {
+						liberty_desire = 50
+					}
 				}
 			}
 			else = {
 				owns = 118
-				NOT = { exists = PAP }
+				NOT = {
+					exists = PAP
+				}
 			}
 		}
 		effect = {
@@ -975,16 +1345,20 @@ country_decisions = {
 					who = ROOT
 					modifier = EDG_Depose_pope_decision_opinion
 				}
-				
 			}
 		}
 		ai_will_do = {
 			factor = 0
 		}
 	}
-	EDG_Changing_the_Type_of_Elector_decision_HAB = {#改变选帝侯的属国类型
+	EDG_Changing_the_Type_of_Elector_decision_HAB = {
+		#改变选帝侯的属国类型
 		major = yes
-		color = { 255 255 255 }
+		color = {
+			255
+			255
+			255
+		}
 		provinces_to_highlight = {
 		}
 		potential = {
@@ -999,22 +1373,29 @@ country_decisions = {
 			}
 		}
 		effect = {
-			every_country ={
+			every_country = {
 				limit = {
 					is_subject_of = ROOT
 					is_subject_of_type = vassal
 					is_elector = yes
 				}
-				country_event = { id = EDG_flavorHAB.17 }
+				country_event = {
+					id = EDG_flavorHAB.17
+				}
 			}
 		}
 		ai_will_do = {
 			factor = 1
 		}
 	}
-	EDG_Obtain_support_from_Hungarian_nobles_decision_HAB = {#获取匈牙利贵族的支持
+	EDG_Obtain_support_from_Hungarian_nobles_decision_HAB = {
+		#获取匈牙利贵族的支持
 		major = yes
-		color = { 255 255 255 }
+		color = {
+			255
+			255
+			255
+		}
 		provinces_to_highlight = {
 			culture = hungarian
 			owned_by = ROOT
@@ -1039,7 +1420,6 @@ country_decisions = {
 				estate = estate_nobles
 				loyalty = -10
 			}
-			
 			custom_tooltip = EDG_SPACE_TT
 			hidden_effect = {
 				add_years_of_owned_provinces_production_income = {
@@ -1061,31 +1441,46 @@ country_decisions = {
 			factor = 0
 		}
 	}
-	EDG_claim_H02_decision_HAB = {#索取奥地利藩候爵位
+	EDG_claim_H02_decision_HAB = {
+		#索取奥地利藩候爵位
 		major = yes
-		color = { 255 255 255 }
+		color = {
+			255
+			255
+			255
+		}
 		provinces_to_highlight = {
 			owned_by = H02
 		}
 		potential = {
 			has_country_flag = EDG_HAB_flag
-			NOT = { has_global_flag = EDG_claim_H02_decision_HAB_global_flag }
-			NOT = { has_global_flag = EDG_flavorHAB_2_flag }
+			NOT = {
+				has_global_flag = EDG_claim_H02_decision_HAB_global_flag
+			}
+			NOT = {
+				has_global_flag = EDG_flavorHAB_2_flag
+			}
 			H02 = {
 				is_subject_of_type = personal_union
-				NOT = { is_subject_of = ROOT }
+				NOT = {
+					is_subject_of = ROOT
+				}
 			}
 		}
 		allow = {
 			H02 = {
 				is_subject_of_type = personal_union
-				NOT = { is_subject_of = ROOT }
+				NOT = {
+					is_subject_of = ROOT
+				}
 			}
 		}
 		effect = {
 			set_global_flag = EDG_claim_H02_decision_HAB_global_flag
 			H02 = {
-				country_event = { id = EDG_flavorHAB.2 }
+				country_event = {
+					id = EDG_flavorHAB.2
+				}
 			}
 		}
 		ai_will_do = {

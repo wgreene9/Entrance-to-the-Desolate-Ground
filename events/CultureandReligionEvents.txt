@@ -3758,6 +3758,7 @@ country_event = {
 	is_triggered_only = yes
 
 	trigger = {
+		always =  no
 		NOT = { has_ruler_flag = culture_question }
 		government = monarchy
 		NOT = { ruler_culture = ROOT }

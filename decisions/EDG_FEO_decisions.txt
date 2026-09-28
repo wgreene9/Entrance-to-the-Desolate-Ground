@@ -10,22 +10,21 @@ country_decisions = {
 			has_country_flag = EDG_FEO_trade_plus_subject_type_create
 		 }
 		allow = { 
-			treasury = 500
-			dip_power = 250
+			treasury = 200
+			dip_power = 150
 			not = {
 				has_country_modifier = EDG_FEO_B2_2_modifier
 			}
 		 }
 		effect = { 
-			add_treasury = -500
-			add_dip_power = -250
+			add_treasury = -200
+			add_dip_power = -150
 			country_event = {
 				id = EDG_FEO_missions_event.8
 			}
 		}
 	}
-
-	EDG_FEO_B4_3_decision = {#2加强掌控哥特军团
+	EDG_FEO_C1_5_decision_1 = {#2杜卡斯的命运
 		major = yes
         color={0 255 255}
 		potential = { 
@@ -33,174 +32,526 @@ country_decisions = {
 				tag = FEO
 				was_tag = FEO
 			}
-			has_country_flag = EDG_FEO_B4_3_flag
+			has_country_flag = EDG_FEO_missions_event_18
+			exists = AZO
 		 }
-		 allow = { 
-			treasury = 500
-			mil_power = 250
-			not = {
-				has_country_modifier = EDG_FEO_B4_1_modifier_2
+		allow = {
+			dip_power = 100
+			exists = AZO
+			AZO = {
+				has_opinion = {
+					who = ROOT
+					value = 175
+				}
+				historical_friend_with = ROOT
 			}
-		 }
-		 effect = {
-			add_treasury = -500
-			add_mil_power = -250
+		}
+		effect = {
+			add_dip_power = -100
 			country_event = {
-				id = EDG_FEO_missions_event.9
+				id = EDG_FEO_missions_event.2
 			}
-		 }
+		}
 	}
-	EDG_FEO_A4_2_decision = {#授予哥特军团特权
+	EDG_FEO_missions_event_20_decision = {#3选择学派
 		major = yes
         color={0 255 255}
-		potential = { 
-			or = {
-				tag = FEO
-				was_tag = FEO
-			}
-			has_country_flag = EDG_FEO_A4_2_flag
-		 }
-		 allow = { 
-			treasury = 500
-			mil_power = 250
-			not = {
-				has_country_modifier = EDG_FEO_B4_1_modifier_1
-			}
-		 }
-		 effect = {
-			add_treasury = -500
-			add_mil_power = -250
-			country_event = {
-				id = EDG_FEO_missions_event.10
-			}
-		 }
-	}
-	EDG_FEO_C1_5_decision_1 = {#哥特罗马
-		major = yes
-        color={0 255 255}
-		potential = { 
-			or = {
-				tag = FEO
-				was_tag = FEO
-			}
-			not = {
-				has_country_flag = EDG_FEO_C1_5_decision_1_flag
-			}
-			has_country_flag = EDG_FEO_missions_event_1_flag_1
-		 }
-		 provinces_to_highlight = {
-			BYZ_roman_empire_decision_trigger = yes
-			or = {
-				NOT = { owned_by = ROOT }
-				not = { country_or_non_sovereign_subject_holds = ROOT }
-			}
-			
+		potential = {
+			has_country_flag = EDG_FEO_missions_event_20_flag
 		}
 		allow = {
-			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+			stability = 1
+			not = {
+				has_country_modifier = EDG_FEO_missions_event_20_modifier
+			}
+		}
+		effect = {
+			country_event = {
+				id = EDG_FEO_missions_event.20
+			}
+			add_country_modifier = {
+				name = EDG_FEO_missions_event_20_modifier 
+				duration = 3650
+			}
+		}
+	}
+	EDG_FEO_missions_event_21_decision = {#4邀请学者
+		major = yes
+        color={0 255 255}
+		potential = {
+			has_country_flag = EDG_FEO_missions_event_21_flag
+		}
+		allow = {
+			custom_trigger_tooltip = {
+				tooltip = EDG_FEO_missions_event_21_tool
+				not = {
+					has_country_modifier = hanbali_scholar_modifier
+				}
+				not = {
+					has_country_modifier = maliki_scholar_modifier
+				}
+				not = {
+					has_country_modifier = zaidi_scholar_modifier
+				}	
+				not = {
+					has_country_modifier = jafari_scholar_modifier
+				}	
+				NOT = {
+					has_country_modifier = muwashid_school_modifier
+				}
+			}
+		}
+		effect = {
+			country_event = {
+				id = EDG_FEO_missions_event.21
+			}
+		}
+	}
+	EDG_FEO_A1_1_decision = {#成立东帝国
+		major = yes
+        color={0 255 255}
+		potential = {
+			has_country_flag = EDG_FEO_A1_1_flag
+		}
+		provinces_to_highlight = {
+			or = {
+				area = thrace_area
+				province_id = 2296
+				province_id = 317
+				province_id = 316
+			}
+			not = { country_or_non_sovereign_subject_holds = root }
+		}
+		allow = {
+			2296 = { country_or_non_sovereign_subject_holds = root }
+			317 = { country_or_non_sovereign_subject_holds = root }
+			316 = { country_or_non_sovereign_subject_holds = root }
+			thrace_area = { country_or_non_sovereign_subject_holds = root type = all }
+			not = { exists = BYZ }
+		}
+		effect = {
+			country_event = {
+				id = EDG_FEO_missions_event.34
+			}
+			clr_country_flag = EDG_FEO_A1_1_flag 
+			
+			
+		}
+	}
+	EDG_FEO_C1_R2_2_decision = {#宣称@RMH罗马哈里发国的诞生
+		major = yes
+        color = { 167 10 100 }
+		potential = {
+			#has_country_modifier = ARB_united_islam_upgraded
+			has_country_flag = EDG_FEO_C1_R2_2_flag
+			NOT = { has_country_flag = restored_rome_flag }
+			118 = {
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			religion_group = muslim
+			not = { tag = RMH }
+		}
+		provinces_to_highlight = {
+			BYZ_roman_empire_decision_trigger = yes
+			NOT = { owned_by = ROOT }
+		}
+		allow = {
+			num_of_owned_provinces_with = {
 				custom_trigger_tooltip = {
 					tooltip = BYZ_highlighted_by_decision
 					BYZ_roman_empire_decision_trigger = yes
 				}
-				value = 150
+				value = 425
+			}
+			is_at_war = no
+			is_free_or_tributary_trigger = yes
+			is_nomad = no
+			118 = {
+				is_state = yes
 			}
 		}
 		effect = {
-			change_adm = 1
-			change_dip = 1
-			change_mil = 1
-			set_country_flag = EDG_FEO_C1_5_decision_1_flag
-			override_country_name = BYZ_eastern_roman_empire
-			add_splendor = 400
-			add_prestige_or_monarch_power = { amount = 50 }
-			if = {
-				limit = {
-					religion_group = christian
+			118 = {
+				move_capital_effect = yes
+			}
+			restore_country_name = yes
+			change_tag = RMH
+			custom_tooltip = roman_culture_provinces_tooltip
+			hidden_effect = {
+				every_owned_province = {
+					limit = {
+						culture_group = ROOT
+					}
+					change_culture = roman
 				}
-				country_event_with_option_insight = {
-					id = MEE_Byzantine_Events.9
-					option_1 = "
-						add_adm_power = 100
-						custom_tooltip = \" \"
-						385 = {
-							if = {
-								limit = {
-									NOT = { has_tax_building_trigger = yes }
-								}
-								add_building = cathedral
-							}
-							else = {
-								add_or_upgrade_tax_building = yes
-							}
-						}
-						if = {
-							limit = {
-								BYZ_has_leviathan = yes
-							}
-							custom_tooltip = \" \"
-							custom_tooltip = BYZ_kaaba_but_only_gives_prestige_and_half_of_religious_unity
-						}
-					"
-					option_2 = "
-						add_dip_power = 100
-						custom_tooltip = \" \"
-						custom_tooltip = BYZ_relations
-						custom_tooltip = \" \"
-						385 = {
-							add_province_modifier = {
-								name = BYZ_masjid_local_pilgrimages
-								duration = -1
-							}
-						}
-					"
+			}
+			change_primary_culture = roman
+			custom_tooltip = restore_roman_empire_tt
+			hidden_effect = {
+				every_owned_province = {
+					limit = {
+						is_part_of_hre = yes
+					}
+					set_in_empire = no
+				}
+			}
+			set_government_rank = 3
+			add_prestige_or_monarch_power = { amount = 50 }
+			add_core = 118 # Rome
+			set_country_flag = restored_rome_flag
+		}
+	}
+
+	#事件链：祭祀王的传说
+	EDG_FEO_missions_event_23_decision = {#1智慧宫中的尘封记载
+		major = yes
+        color={0 255 255}
+		provinces_to_highlight = {
+			province_id = 410
+		}
+		potential = {
+			has_country_flag = EDG_FEO_missions_event_23_flag
+		}
+		allow = {
+			treasury = 1000
+			prestige = 10
+			or = {
+				controls = 410
+				410 = {
+					country_or_non_sovereign_subject_holds = root
 				}
 			}
 			
 		}
+		effect = {
+			country_event = {
+				id = EDG_FEO_missions_event.24
+			}
+			clr_country_flag = EDG_FEO_missions_event_23_flag
+		}
 	}
-
-	EDG_FEO_C1_5_decision_2 = {#大歌特尼亚
+	EDG_FEO_missions_event_24_decision = {#2哈烈遗址的景教余晖
 		major = yes
         color={0 255 255}
-		potential = { 
+		provinces_to_highlight = {
+			province_id = 446
+		}
+		potential = {
+			has_country_flag = EDG_FEO_missions_event_24_flag
+		}
+		allow = {
+			treasury = 1000
+			prestige = 10
+			or = {
+				446 = {
+					infantry_in_province = root
+					infantry_in_province = 3
+				}
+				controls = 446
+				446 = {
+					country_or_non_sovereign_subject_holds = root
+				}
+			}
+			
+		}
+		effect = {
+			clr_country_flag = EDG_FEO_missions_event_24_flag
+			country_event = {
+				id = EDG_FEO_missions_event.25
+			}
+		}
+	}
+	EDG_FEO_missions_event_25_decision = {#3印度河畔的庙宇
+		major = yes
+        color={0 255 255}
+		provinces_to_highlight = {
+			province_id = 504
+		}
+		potential = {
+			has_country_flag = EDG_FEO_missions_event_25_flag
+		}
+		allow = {
+			treasury = 1000
+			prestige = 10
+			or = {
+				504 = {
+					infantry_in_province = root
+					infantry_in_province = 3
+				}
+				controls = 504
+				504 = {
+					country_or_non_sovereign_subject_holds = root
+				}
+			}
+			
+		}
+		effect = {
+			country_event = {
+				id = EDG_FEO_missions_event.26
+			}
+			clr_country_flag = EDG_FEO_missions_event_25_flag
+		}
+	}
+	EDG_FEO_missions_event_26_decision = {#4古吉拉特港的繁荣
+		major = yes
+        color={0 255 255}
+		provinces_to_highlight = {
+			province_id = 4457
+		}
+		potential = {
+			has_country_flag = EDG_FEO_missions_event_26_flag
+		}
+		allow = {
+			treasury = 1000
+			prestige = 10
+			or = {
+				4457 = {
+					infantry_in_province = root
+					infantry_in_province = 3
+				}
+				controls = 4457
+				4457 = {
+					country_or_non_sovereign_subject_holds = root
+				}
+			}
+			
+		}
+		effect = {
+			country_event = {
+				id = EDG_FEO_missions_event.27
+			}
+			clr_country_flag = EDG_FEO_missions_event_26_flag
+		}
+	}
+	EDG_FEO_missions_event_27_decision = {#5⻢拉巴尔的景教城邦
+		major = yes
+        color={0 255 255}
+		provinces_to_highlight = {
+			OR = {
+				province_id = 4413
+				province_id = 534
+				province_id = 1339
+			}
+			
+		}
+		potential = {
+			has_country_flag = EDG_FEO_missions_event_27_flag
+		}
+		allow = {
+			treasury = 1000
+			prestige = 10
+			or = {
+				4413 = {
+					infantry_in_province = root
+					infantry_in_province = 3
+				}
+				controls = 4413
+				4413 = {
+					country_or_non_sovereign_subject_holds = root
+				}
+				534 = {
+					root = {
+						infantry_in_province = 3
+					}
+				}
+				controls = 534
+				534 = {
+					country_or_non_sovereign_subject_holds = root
+				}
+				1339 = {
+					root = {
+						infantry_in_province = 3
+					}
+				}
+			}
+			
+		}
+		effect = {
+			country_event = {
+				id = EDG_FEO_missions_event.28
+			}
+			clr_country_flag = EDG_FEO_missions_event_27_flag
+		}
+	}
+	EDG_FEO_missions_event_28_decision = {#罗⻢城的尘封秘辛
+		major = yes
+        color={0 255 255}
+		provinces_to_highlight = {
+			province_id = 118
+		}
+		potential = {
+			has_country_flag = EDG_FEO_missions_event_28_flag
+		}
+		allow = {		
+			owns_core_province = 118
+			118 = {
+				num_of_buildings_in_province = 3
+				religion = root
+			}
+		}
+		effect = {
+			country_event = {
+				id = EDG_FEO_missions_event.29
+			}
+			clr_country_flag = EDG_FEO_missions_event_28_flag
+		}
+	}
+	EDG_FEO_missions_event_29_decision = {#怛罗斯的传说余韵
+		major = yes
+        color={0 255 255}
+		provinces_to_highlight = {
+			province_id = 459
+		}
+		potential = {
+			has_country_flag = EDG_FEO_missions_event_22_flag
+
+		}
+		allow = {
+			has_country_modifier = EDG_FEO_missions_event_28_modifier
+			459 = {
+				EDG_has_building_temple_trigger = yes
+			}
+		}
+		effect = {
+			country_event = {
+				id = EDG_FEO_missions_event.30
+			}
+			clr_country_flag = EDG_FEO_missions_event_22_flag
+		}
+	}
+	EDG_FEO_missions_event_30_decision = {#藏经阁的秘史
+		major = yes
+        color={0 255 255}
+		provinces_to_highlight = {
+			province_id = 1816
+		}
+		potential = {
+			has_country_flag = EDG_FEO_missions_event_30_flag
+		}
+		allow = {
+			treasury = 1000
+			prestige = 10
+			or = {
+				1816 = {
+					infantry_in_province = root
+					infantry_in_province = 3
+				}
+				controls = 1816
+				1816 = {
+					country_or_non_sovereign_subject_holds = root
+				}
+			}
+		}
+		effect = {
+			country_event = {
+				id = EDG_FEO_missions_event.31
+			}
+			clr_country_flag = EDG_FEO_missions_event_30_flag
+		}
+	}
+
+	#灾难：狂猎
+	EDG_FEO_exploison_1_decision = {#平定基辅
+		major = yes
+        color={0 255 255}
+		potential = {
+			has_country_flag = EDG_FEO_exploison_1_effect_flag
+			not = {
+				has_country_flag = EDG_FEO_exploison_1_decision_flag
+			}
+		}
+		allow = {
+			or = {
+				NOT = { exists = L05 }
+				war_score_against = {
+					who = L05
+					value = 90
+				}
+			}
+		}
+		effect = {
+			inherit = L05
+			add_stability = 1
+			add_treasury = 200
+			add_prestige = 10
+			country_event = {
+				id = EDG_FEO_missions_event.40
+			}
+			set_country_flag = EDG_FEO_exploison_1_decision_flag
+		}
+	}
+
+	EDG_FEO_exploison_2_decision = {#平定萨莱
+		major = yes
+        color={0 255 255}
+		potential = {
+			has_country_flag = EDG_FEO_exploison_2_effect_flag
+			not = {
+				has_country_flag = EDG_FEO_exploison_2_decision_flag
+			}
+		}
+		allow = {
+			or = {
+				NOT = { exists = CRI }
+				war_score_against = {
+					who = CRI
+					value = 90
+				}
+			}
+		}
+		effect = {
+			inherit = CRI
+			country_event = {
+				id = EDG_FEO_missions_event.41
+			}
+			set_country_flag = EDG_FEO_exploison_2_decision_flag
+		}
+	}
+
+	EDG_FEO_exploison_3_decision = {#平定亚速
+		major = yes
+        color={0 255 255}
+		potential = {
+			has_country_flag = EDG_FEO_exploison_3_effect_flag
+			not = {
+				has_country_flag = EDG_FEO_exploison_3_decision_flag
+			}
+		}
+		allow = {
+			or = {
+				NOT = { exists = AZO }
+				war_score_against = {
+					who = AZO
+					value = 90
+				}
+			}
+		}
+		effect = {
+			inherit = AZO
+			country_event = {
+				id = EDG_FEO_missions_event.42
+			}
+			set_country_flag = EDG_FEO_exploison_3_decision_flag
+		}
+	}
+
+
+	#路线指引
+	EDG_FEO_country_decision_1 = {
+		color={139 55 207}
+		major = yes
+		potential = {
 			or = {
 				tag = FEO
 				was_tag = FEO
 			}
-			NOT = {
-				has_country_flag = EDG_FEO_C1_5_decision_2
-			}
-			
-			has_country_flag = EDG_FEO_missions_event_1_flag_2 
-		}
-		provinces_to_highlight = {
-			or = {
-				region = russia_region
-			    region = poland_region
-			    region = ruthenia_region
-			}
-			or = {
-				NOT = { owned_by = ROOT }
-				not = { country_or_non_sovereign_subject_holds = ROOT }
-			}
+			AI = NO
 		}
 		allow = {
-			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
-				or = {
-					region = russia_region
-					region = poland_region
-					region = ruthenia_region
-				}
-				value = 45
-			}
+			always = NO
 		}
 		effect = {
-			override_country_name = EDG_FEO_empire_1
-			set_country_flag = EDG_FEO_C1_5_decision_2
-			add_country_modifier = {
-				name = EDG_FEO_C1_5_decision_2_modifier
-				duration = -1
-			}
+			custom_tooltip = EDG_FEO_country_decision_1_tt
 		}
 	}
 }

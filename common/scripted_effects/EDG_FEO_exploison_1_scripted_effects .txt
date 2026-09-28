@@ -1,0 +1,147 @@
+EDG_FEO_exploison_1_effect = {#基辅叛乱
+	L05 = {
+		declare_war_with_cb = {
+			casus_belli = cb_independence_war
+			who = root
+		}
+		add_country_modifier = {
+			name = EDG_FEO_exploison_1_modifier_1
+			duration = 1825
+		}
+		if = {
+			limit = {
+				L05 = {
+					total_development = 300
+				}
+			}
+			L05 = {
+				add_treasury = 2000
+				add_manpower = 20
+				add_army_tradition = 50
+				for = {
+					amount = 30
+					effect = "
+						capital_scope = {
+							infantry = PREV
+						}
+					"
+				}
+			}
+		}
+		if = {
+			limit = {
+				L05 = {
+					not = {
+						total_development = 300
+					}
+				}
+			}
+			L05 = {
+				add_treasury = 2000
+				add_manpower = 20
+				add_army_tradition = 50
+				for = {
+					amount = 15
+					effect = "
+						capital_scope = {
+							infantry = PREV 
+						}
+					"
+				}
+			}
+		}
+	}
+	set_country_flag = EDG_FEO_exploison_1_effect_flag
+}
+
+EDG_FEO_exploison_2_effect = {#克里米亚叛乱
+	CRI = {
+		astrakhan_area = {
+			cede_province = CRI
+			add_core = CRI
+		}
+		lower_don_area = {
+			cede_province = CRI
+			add_core = CRI
+		}
+		declare_war_with_cb = {
+			casus_belli = cb_independence_war
+			who = root
+		}
+		add_country_modifier = {
+			name = EDG_FEO_exploison_1_modifier_1
+			duration = 1825
+		}
+		for = {
+			amount = 30
+			effect = "
+				capital_scope = {
+					infantry = PREV
+				}
+			"
+		}
+		add_treasury = 2000
+		add_manpower = 20
+		add_army_tradition = 50
+	}
+	set_country_flag = EDG_FEO_exploison_2_effect_flag
+}
+
+EDG_FEO_exploison_3_effect = {#亚速叛乱
+	AZO = {
+		azov_area = {
+			add_core = AZO
+			cede_province = AZO
+		}
+		astrakhan_area = {
+			cede_province = AZO
+			add_core = AZO
+		}
+		lower_don_area = {
+			cede_province = AZO
+			add_core = AZO
+		}
+		declare_war_with_cb = {
+			casus_belli = cb_independence_war
+			who = root
+		}
+		add_country_modifier = {
+			name = EDG_FEO_exploison_1_modifier_1
+			duration = 1825
+		}
+		for = {
+			amount = 30
+			effect = "
+				capital_scope = {
+					infantry = PREV
+				}
+			"
+		}
+		add_treasury = 2000
+		add_manpower = 20
+		add_army_tradition = 50
+	}
+	set_country_flag = EDG_FEO_exploison_3_effect_flag
+}
+
+EDG_FEO_infantry_15_effects = {
+	for = {
+		amount = 15
+		effect = "
+			capital_scope = {
+				infantry = PREV 
+			}
+		"
+	}
+}
+
+EDG_FEO_infantry_30_effects = {
+	for = {
+		amount = 30
+		effect = "
+			capital_scope = {
+				infantry = PREV
+			}
+		"
+	}
+}

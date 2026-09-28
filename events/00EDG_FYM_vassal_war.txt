@@ -38,6 +38,7 @@ country_event = {#
   option = {
     name = "EDG_FYM_vassal_war.2.aa"
     add_stability = 2
+    set_country_flag = EDG_FYM_vassal_war_end_flag
     hidden_effect = {
       every_country = {
         remove_country_modifier = EDG_FYM_vassal_war_3_A_modifier

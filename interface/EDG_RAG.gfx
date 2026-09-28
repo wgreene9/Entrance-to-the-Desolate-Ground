@@ -1,0 +1,30 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_great_project_EDG_Saraybosna"
+		texturefile = "gfx//interface//great_projects//great_project_EDG_Saraybosna.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_Krstjani_province_1"
+		texturefile = "gfx//interface//EDG_Krstjani_province_1.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_Krstjani_province_2"
+		texturefile = "gfx//interface//EDG_Krstjani_province_2.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_Krstjani_province_3"
+		texturefile = "gfx//interface//EDG_Krstjani_province_3.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_Krstjani_province_4"
+		texturefile = "gfx//interface//EDG_Krstjani_province_4.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_Krstjani_province_5"
+		texturefile = "gfx//interface//EDG_Krstjani_province_5.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_Krstjani_province_6"
+		texturefile = "gfx//interface//EDG_Krstjani_province_6.dds"
+	}
+}

@@ -1,0 +1,96 @@
+EDG_FEO_exploison_1 = {#狂猎
+	potential = {
+		or = {
+			tag = FEO
+			tag = FEO
+		}
+		has_country_flag = EDG_FEO_D1_4_flag 
+		
+	}
+	can_start = {
+		or = {
+			has_country_flag = EDG_FEO_D1_4_flag
+			custom_trigger_tooltip = {
+				tooltip = EDG_FEO_exploison_1_end_tooltip_1
+				has_country_flag = EDG_FEO_missions_event_5_flag_1
+				not = {
+					has_ruler_flag = EDG_FEO_missions_event_5_ruler_flag
+				}
+			}
+		}
+		is_at_war = no
+		
+	}
+	can_stop = {
+		is_at_war = yes
+		custom_trigger_tooltip = {
+			tooltip = EDG_FEO_exploison_1_end_tooltip_1
+			has_country_flag = EDG_FEO_missions_event_5_flag_1
+			not = {
+				has_ruler_flag = EDG_FEO_missions_event_5_ruler_flag
+			}
+		}
+	}
+	progress = {
+		modifier = {
+			factor = 50
+		}
+	}
+	can_end = {
+		stability = 1
+		or = {
+			not = {total_development = 20}
+			custom_trigger_tooltip = {
+				tooltip = EDG_FEO_exploison_1_end_tooltip
+				or = {
+					has_country_flag = EDG_FEO_exploison_1_end_flag_1
+					and = {
+						has_country_flag = EDG_FEO_missions_event_38_flag_a
+						has_country_flag = EDG_FEO_missions_event_39_flag_a
+						has_country_flag = EDG_FEO_exploison_1_end_flag_2
+						has_country_flag = EDG_FEO_exploison_1_end_flag_3
+					}
+					and = {
+						has_country_flag = EDG_FEO_missions_event_38_flag_a
+						has_country_flag = EDG_FEO_missions_event_39_flag_b
+						has_country_flag = EDG_FEO_exploison_1_end_flag_2
+					}
+					and = {
+						has_country_flag = EDG_FEO_missions_event_38_flag_a
+						has_country_flag = EDG_FEO_missions_event_39_flag_b
+						has_country_flag = EDG_FEO_exploison_1_end_flag_3
+					}
+					and = {
+						has_country_flag = EDG_FEO_missions_event_38_flag_b
+						has_country_flag = EDG_FEO_missions_event_39_flag_a
+						has_country_flag = EDG_FEO_exploison_1_end_flag_3
+					}
+					and = {
+						has_country_flag = EDG_FEO_missions_event_38_flag_b
+						has_country_flag = EDG_FEO_missions_event_39_flag_a
+						has_country_flag = EDG_FEO_exploison_1_end_flag_2
+					}
+					and = {
+						has_country_flag = EDG_FEO_missions_event_38_flag_b
+						has_country_flag = EDG_FEO_missions_event_39_flag_b
+						has_country_flag = EDG_FEO_exploison_1_end_flag_2
+						has_country_flag = EDG_FEO_exploison_1_end_flag_3
+					}
+				}
+			}
+		}
+	}
+	modifier = {
+		manpower_recovery_speed = -0.1
+		global_unrest = 1
+		prestige = -1
+	}
+	on_start_effect = {
+		add_stability = -1
+		add_prestige = -10
+	}
+	on_start = EDG_FEO_missions_event.35
+	on_end = EDG_FEO_missions_event.47
+		
+	
+}

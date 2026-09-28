@@ -110,6 +110,9 @@ EDG_BUL_army_reform = {#保加利亚灰军
 	modifiers = {
 		manpower_in_true_faith_provinces = 0.1
 		land_morale = 0.05
+		
+		drill_decay_modifier = -0.25
+		drill_gain_modifier = 0.25
 	}
 	ai = {
 		factor = 1000

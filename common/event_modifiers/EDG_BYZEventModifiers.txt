@@ -126,7 +126,7 @@ EDG_BYZ_early_industrialization = { #早期工业化
 }
 EDG_BYZ_rebuild_shipyard = { #海军工业
 	global_ship_cost = -0.25
-	ship_recruit_speed = -0.25
+	global_ship_recruit_speed = -0.25
 	global_ship_repair = 0.25
 }
 EDG_BYZ_classical_city = { #古典之城

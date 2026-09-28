@@ -1,6 +1,7 @@
 EDG_FDM_path_of_rebirth_disaster = {
 	#重生之路
 	potential = {
+	    ai = no
 		tag = FDM
 		NOT = {
 			has_country_flag = EDG_FDM_path_of_rebirth_disaster_ended_flag_1
@@ -301,31 +302,9 @@ EDG_FDM_plight_of_the_red_sea_disaster = {
 		NOT = {
 			has_country_flag = EDG_FDM_plight_of_the_red_sea_disaster_ended_flag
 		}
-		4316 = {
-			NOT = {
-				has_great_project = {
-					type = suez_canal
-					tier = 3
-				}
-			}
-		}
 	}
 	can_start = {
-		is_year = 1500
-		any_country = {
-			capital_scope = {
-				continent = europe
-			}
-			has_institution = new_world_i
-		}
-		4316 = {
-			NOT = {
-				has_great_project = {
-					type = suez_canal
-					tier = 3
-				}
-			}
-		}
+		europe = { owner = { has_institution = new_world_i } }
 	}
 	can_stop = {
 		always = no

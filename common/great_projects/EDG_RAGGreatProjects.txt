@@ -1,0 +1,165 @@
+EDG_Saraybosna = {
+	#萨拉伊波斯拿
+	start = 140
+	date = 1444.01.01	#1461
+	time = {
+		months = 0
+	}
+	build_cost = 0
+	can_be_moved = no
+	move_days_per_unit_distance = 1
+	starting_tier = 0
+	type = monument
+	build_trigger = {
+		OR = {
+			province_is_or_accepts_religion_group = {
+				religion_group = muslim
+			}
+			province_is_or_accepts_religion_group = {
+				religion_group = christian
+			}
+			province_is_or_accepts_religion = {
+				religion = jewish
+			}
+		}
+	}
+	on_built = {
+	}
+	on_destroyed = {
+	}
+	can_use_modifiers_trigger = {
+		OR = {
+			province_is_or_accepts_religion_group = {
+				religion_group = muslim
+			}
+			province_is_or_accepts_religion_group = {
+				religion_group = christian
+			}
+			province_is_or_accepts_religion = {
+				religion = jewish
+			}
+		}
+	}
+	can_upgrade_trigger = {
+		OR = {
+			province_is_or_accepts_religion_group = {
+				religion_group = muslim
+			}
+			province_is_or_accepts_religion_group = {
+				religion_group = christian
+			}
+			province_is_or_accepts_religion = {
+				religion = jewish
+			}
+		}
+	}
+	keep_trigger = {
+	}
+	tier_0 = {
+		upgrade_time = {
+			months = 0
+		}
+		cost_to_upgrade = {
+			factor = 0
+		}
+		province_modifiers = {
+		}
+		area_modifier = {
+		}
+		country_modifiers = {
+		}
+		on_upgraded = {
+		}
+	}
+	tier_1 = {
+		upgrade_time = {
+			months = 120
+		}
+		cost_to_upgrade = {
+			factor = 1000
+		}
+		province_modifiers = {
+			local_development_cost = -0.15
+			province_trade_power_modifier = 0.25
+			trade_goods_size_modifier = 0.25
+			trade_value = 0.25
+		}
+		area_modifier = {
+		}
+		country_modifiers = {
+		}
+		on_upgraded = {
+			add_base_tax = 1
+			add_base_production = 1
+			add_base_manpower = 1
+			center_of_trade = 1
+		}
+	}
+	tier_2 = {
+		upgrade_time = {
+			months = 240
+		}
+		cost_to_upgrade = {
+			factor = 2500
+		}
+		province_modifiers = {
+			local_development_cost = -0.2
+			province_trade_power_modifier = 0.5
+			trade_goods_size_modifier = 0.5
+			trade_value = 0.5
+		}
+		area_modifier = {
+			local_development_cost = -0.1
+		}
+		country_modifiers = {
+			religious_unity = 0.1
+		}
+		on_upgraded = {
+			add_base_tax = 1
+			add_base_production = 1
+			add_base_manpower = 1
+		}
+	}
+	tier_3 = {
+		upgrade_time = {
+			months = 480
+		}
+		cost_to_upgrade = {
+			factor = 5000
+		}
+		province_modifiers = {
+			local_development_cost = -0.25
+			province_trade_power_modifier = 1
+			trade_goods_size_modifier = 1
+			trade_value = 1
+		}
+		area_modifier = {
+		}
+		region_modifier = {
+			local_development_cost = -0.1
+		}
+		country_modifiers = {
+			monthly_splendor = 1
+			religious_unity = 0.2
+		}
+		on_upgraded = {
+			add_base_tax = 1
+			add_base_production = 1
+			add_base_manpower = 1
+			if = {
+				limit = {
+					owner = {
+						religion = EDG_Krstjani
+					}
+				}
+				custom_tooltip = EDG_Krstjani_EX_icon_yes_tt				#£yes£当我们的宗教为克尔斯蒂亚尼时，为克尔斯蒂亚尼地方教会事件提供追加奖励
+				owner = {
+					set_country_flag = EDG_Krstjani_EX_events_flag
+				}
+			}
+			else = {
+				custom_tooltip = EDG_Krstjani_EX_icon_no_tt				#£no£当我们的宗教为克尔斯蒂亚尼时，为克尔斯蒂亚尼地方教会事件提供追加奖励		
+			}
+		}
+	}
+}

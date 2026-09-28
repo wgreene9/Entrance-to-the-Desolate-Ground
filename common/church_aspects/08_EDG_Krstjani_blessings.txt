@@ -1,10 +1,11 @@
-EDG_Krstjani_blessing_1 = {#自治教会
+EDG_Krstjani_blessing_1 = {
+	#自治教会
 	is_blessing = yes
 	modifier = {
-		legitimacy = 1
-		horde_unity = 1
-		republican_tradition = 0.5
-		devotion = 1
+		# legitimacy = 1
+		# horde_unity = 1
+		# republican_tradition = 0.5
+		# devotion = 1
 		tolerance_own = 1
 	}
 	ai_will_do = {
@@ -22,12 +23,13 @@ EDG_Krstjani_blessing_1 = {#自治教会
 	}
 }
 
-EDG_Krstjani_blessing_2 = {#斯拉夫语礼拜
+EDG_Krstjani_blessing_2 = {
+	#牧灵隐修（原斯拉夫语礼拜）
 	is_blessing = yes
-
 	modifier = {
-		manpower_in_own_culture_provinces = 0.15
-		manpower_in_true_faith_provinces = 0.15
+		# manpower_in_own_culture_provinces = 0.15
+		# manpower_in_true_faith_provinces = 0.15
+		yearly_corruption = -0.1
 	}
 	ai_will_do = {
 		factor = 10
@@ -40,11 +42,11 @@ EDG_Krstjani_blessing_2 = {#斯拉夫语礼拜
 	}
 }
 
-EDG_Krstjani_blessing_3 = {#流浪教士戈斯
+EDG_Krstjani_blessing_3 = {
+	#流浪教士戈斯
 	is_blessing = yes
-
 	modifier = {
-		improve_relation_modifier = 0.2
+		# improve_relation_modifier = 0.2
 		missionaries = 1
 	}
 	ai_will_do = {
@@ -70,11 +72,11 @@ EDG_Krstjani_blessing_3 = {#流浪教士戈斯
 	}
 }
 
-EDG_Krstjani_blessing_4 = {#十二人议会
+EDG_Krstjani_blessing_4 = {
+	#十二人议会
 	is_blessing = yes
-
 	modifier = {
-		free_adm_policy = 1
+		# free_adm_policy = 1
 		advisor_cost = -0.1
 	}
 	ai_will_do = {
@@ -90,37 +92,48 @@ EDG_Krstjani_blessing_4 = {#十二人议会
 	}
 }
 
-EDG_Krstjani_blessing_5 = {#《哈瓦的手稿》
+EDG_Krstjani_blessing_5 = {
+	#《哈瓦的手稿》
 	is_blessing = yes
-
 	modifier = {
 		global_missionary_strength = 0.02
-		prestige = 1
+		# prestige = 1
 	}
 	ai_will_do = {
 		factor = 15
 	}
 }
 
-EDG_Krstjani_blessing_6 = {#号召圣战
+EDG_Krstjani_blessing_6 = {
+	#号召圣战
 	is_blessing = yes
-
 	modifier = {
 		fire_damage = 0.1
-		shock_damage = 0.1
+		# shock_damage = 0.1
 	}
 	ai_will_do = {
 		factor = 15
 	}
 }
 
-EDG_COP_blessing_6 = {#亚历山大礼
+EDG_COP_blessing_6 = {
+	#亚历山大礼
 	is_blessing = yes
-
 	modifier = {
-		# vassal_forcelimit_bonus = 0.5
+		# vassal_forcelimit_bonus = 0.5 
 		# vassal_income = 0.2
 		idea_cost = -0.1
+	}
+	ai_will_do = {
+		factor = 15
+	}
+}
+
+EDG_ZOR_blessing_6 = {
+	#阿胡拉马兹达
+	is_blessing = yes
+	modifier = {
+		tolerance_own = 1
 	}
 	ai_will_do = {
 		factor = 15

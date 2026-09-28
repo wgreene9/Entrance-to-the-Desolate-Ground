@@ -1,0 +1,86 @@
+EDG_Krstjani_1_modifier = {
+	#规范化隐修院
+	church_loyalty_modifier = 0.05
+	religion = yes
+}
+
+EDG_Krstjani_2_modifier = {
+	#制度化戈斯蒂
+	missionary_maintenance_cost = -0.1
+	religion = yes
+}
+
+EDG_Krstjani_3_modifier = {
+	#统一宗教礼仪
+	same_religion_advisor_cost = -0.1
+	religion = yes
+}
+
+EDG_Krstjani_4_modifier = {
+	#世俗化教会
+	embracement_cost = -0.1
+	religion = yes
+}
+
+EDG_Krstjani_5_modifier = {
+	#提高德捷影响力
+	diplomatic_reputation = 1
+	religion = yes
+}
+
+EDG_Krstjani_6_modifier = {
+	#完善斯特罗尼奇 
+	legitimacy = 1
+	horde_unity = 1
+	republican_tradition = 0.5
+	devotion = 1
+	religion = yes
+}
+
+EDG_Krstjani_1_pro_modifier = {
+	#隐修院得到修缮
+	local_monthly_devastation = -0.1
+	local_build_cost = -0.1
+}
+
+EDG_Krstjani_2_pro_modifier = {
+	#传播福音
+	local_institution_spread = 0.1
+	local_missionary_strength = 0.03
+}
+
+EDG_Krstjani_3_pro_modifier = {
+	#识字率提升
+	local_build_time = -0.1
+	local_production_efficiency = 0.1
+}
+
+EDG_Krstjani_4_pro_modifier = {
+	#加强凝聚力
+	local_core_creation = -0.1
+	local_prosperity_growth = 0.1
+}
+
+EDG_Krstjani_5_pro_modifier = {
+	#祝圣民兵
+	local_regiment_cost = -0.1
+	morale_damage_received = -0.01
+}
+
+EDG_Krstjani_6_pro_modifier = {
+	#施压议会
+	local_state_maintenance_modifier = -0.25
+	local_centralize_state_cost = -0.2
+}
+
+EDG_Krstjani_2_pro_2_modifier = {
+	#代主牧羊
+	local_development_cost = -0.1
+	local_governing_cost = -0.1
+}
+
+EDG_Krstjani_hvals_codex_modifier = {
+	#波斯尼亚教会复兴
+	institution_growth = 12
+	tax_income = 12
+}

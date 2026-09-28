@@ -748,6 +748,8 @@ on_yearly_pulse = {
 		add_adm_power = -800
 	}
 	events = {
+		EDG_DLC_check_event.4
+		EDG_DLC_check_event.5
 		#EDG
 		EDG_flavor_LIT.13
 		EDG_flavor_LIT.32
@@ -1512,6 +1514,7 @@ on_five_year_pulse_2 = {
 		EDG_flavor_LOT_mission.14
 		EDG_flavor_LOT_mission.33
 		EDG_flavor_LOT_mission.54
+		EDG_flavor_LOT_mission.44
 	}
 	if = {
 		limit = { tag = FYM }

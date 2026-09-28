@@ -1,0 +1,1168 @@
+00EDG_RMG_A1 = {
+	slot = 1
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		or = {
+			tag = GLH
+			tag = RMG
+		}
+		was_tag = FEO
+	} 
+
+	00EDG_RMG_A1_1 = {#确保继承制度
+		icon = mission_impaled_soldies
+		position = 1
+		provinces_to_highlight = {  } 
+
+		trigger = { 
+			custom_trigger_tooltip = {
+				tooltip = "EDG_RMG_A1_1_tt"
+				has_country_flag = EDG_RMG_A1_1_flag
+			}
+		 } 
+
+		effect = { 
+			
+			custom_tooltip = HORDES_CHILDREN_MAY_NO_LONGER_GAIN_HUNTING_ACCIDENTS
+			set_country_flag = no_more_hunting_for_heir
+			custom_tooltip = " "
+			complex_dynamic_effect = {
+				first_custom_tooltip = HORDES_IF_NO_HEIR_AND_HEIRS_ALLOWED
+				first_limit = "
+					has_heir = no
+					has_government_attribute = heir
+				"
+				first_effect = "
+					set_country_flag = unlock_lux_stella_flag
+					country_event = { id = 9469 }
+					clr_country_flag = unlock_lux_stella_flag
+				"
+			}
+		 } 
+	}
+
+	00EDG_RMG_A1_2 = {#跨越黑海
+		icon = mission_pf_map_table
+		position = 3
+		provinces_to_highlight = { 
+			area = thrace_area
+			not = { country_or_non_sovereign_subject_holds = root }
+		 } 
+
+		trigger = { 
+			thrace_area = { 
+				country_or_non_sovereign_subject_holds = root 
+				type = all 
+			}
+		 } 
+
+		effect = { 
+			add_government_power = {
+				mechanic_type = EDG_RMG_mechanic_1
+				power_type = EDG_RMG_mechanic_2_power
+				value = 10
+			}
+			add_country_modifier = {
+				name = EDG_FEO_A1_1_modifier_1
+				duration = 9125
+			}
+			EDG_RMG_A1_2_effect = yes
+			custom_tooltip = " "
+			custom_tooltip = EDG_RMG_A1_2_flag_tt
+			set_country_flag = EDG_RMG_A1_2_flag
+			give_claims = { region = anatolia_region }
+			complex_dynamic_effect = {
+				first_custom_tooltip = "EDG_RMG_A1_2_flag_tt_1"
+				first_limit = "owns = 151"
+				first_effect = "
+					country_event = { id = EDG_FEO_missions_event.49 }
+				"
+			}
+		 } 
+	}
+
+	00EDG_RMG_A1_3 = {#重铸罗姆枷锁
+		icon = geo_turkoman
+		position = 4
+		required_missions = { 00EDG_RMG_A1_2 } 
+		provinces_to_highlight = { 
+			region = anatolia_region 
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		 } 
+
+		trigger = { 
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				region = anatolia_region 
+				value = 35
+			}
+		 } 
+
+		effect = { 
+			add_government_power = {
+				mechanic_type = EDG_RMG_mechanic_1
+				power_type = EDG_RMG_mechanic_2_power
+				value = 10
+			}
+			custom_tooltip = EDG_RMG_A1_3_tt
+			set_country_flag = EDG_RMG_A1_3_flag
+			custom_tooltip = " "
+			custom_tooltip = BYZ_every_turkish_province
+			tooltip = {
+				add_nationalism = -10
+			}
+			hidden_effect = {
+				every_owned_province = {
+					limit = {
+						culture = turkish
+					}
+					add_nationalism = -10 
+				}
+			}
+			
+			create_unit_forcelimit_percentage = {
+				type = cavalry
+				special_unit_category = janissaries
+				force_limit_percentage = 0.2
+			}
+			give_claims = { region = persia_region }
+			give_claims = { region = mashriq_region }
+		 } 
+	}
+	00EDG_RMG_A1_4 = {#雪耻大马士革
+		icon = mam_reincorporate_northern_territories
+		position = 5
+		required_missions = { 00EDG_RMG_A1_3 } 
+		provinces_to_highlight = { 
+			region = mashriq_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		 } 
+
+		trigger = { 
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				region = mashriq_region
+				value = 15
+			}
+			382 = { country_or_non_sovereign_subject_holds = ROOT }
+		 } 
+
+		effect = { 
+			add_government_power = {
+				mechanic_type = EDG_RMG_mechanic_1
+				power_type = EDG_RMG_mechanic_2_power
+				value = 10
+			}
+			377 = {
+				add_trade_modifier = {
+					who = ROOT
+					duration = -1
+					power = 100
+					key = EDG_FEO_D1_b_5_tt
+				}
+			}
+			country_event = {
+				id = EDG_FEO_missions_event.50
+			}
+			give_claims = { region = egypt_region }
+			give_claims = { region = arabia_region }
+			give_claims = { region = maghreb_region }
+		 } 
+	}
+	00EDG_RMG_A1_5 = {#马穆鲁克的命运
+		icon = per_recruit_the_qizilbash
+		position = 6
+		required_missions = { 00EDG_RMG_A1_4 } 
+		provinces_to_highlight = { 
+			region = egypt_region
+			not = {
+				country_or_non_sovereign_subject_holds = root
+			}
+		 } 
+
+		trigger = { 
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 20
+				region = egypt_region
+			}
+		 } 
+
+		effect = { 
+			add_government_power = {
+				mechanic_type = EDG_RMG_mechanic_1
+				power_type = EDG_RMG_mechanic_2_power
+				value = 10
+			}
+			if = {
+				limit = {
+					has_country_modifier = EDG_FEO_missions_event_50_modifier 
+				}
+				remove_country_modifier = EDG_FEO_missions_event_50_modifier 
+			}
+			add_country_modifier = {
+				name = EDG_FEO_missions_event_50_modifier 
+				duration = -1
+			}
+			358 = {
+				add_trade_modifier = {
+					who = ROOT
+					duration = -1
+					power = 100
+					key = EDG_FEO_D1_b_5_tt
+				}
+			}
+		 } 
+	}
+}
+00EDG_RMG_B1 = {
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		or = {
+			tag = GLH
+			tag = RMG
+		}
+		was_tag = FEO
+	} 
+
+	00EDG_RMG_B1_1 = {#踏平波兰
+		icon = mission_sca_mission_lit_polish_union
+		position = 2
+		required_missions = { 00EDG_RMG_C1_1 } 
+		provinces_to_highlight = { 
+			region = poland_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		 } 
+
+		trigger = { 
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				region = poland_region
+				value = 20
+			}
+		 } 
+
+		effect = { 
+			add_government_power = {
+				mechanic_type = EDG_RMG_mechanic_1
+				power_type = EDG_RMG_mechanic_2_power
+				value = 20
+			}
+			if = {
+				limit = {
+					has_ruler_modifier = EDG_FEO_missions_event_5_a_modifier
+				}
+				remove_country_modifier = EDG_FEO_missions_event_5_a_modifier
+			}
+			add_country_modifier = {
+				name = EDG_RMG_C1_1_modifier
+				duration = 3650
+			}
+			capital_scope={
+				hussars_cavalry = ROOT
+				hussars_cavalry = ROOT
+				hussars_cavalry = ROOT
+				hussars_cavalry = ROOT
+				hussars_cavalry = ROOT
+			}
+			custom_tooltip = " "
+			complex_dynamic_effect = {
+				first_custom_tooltip = "EDG_RMG_B1_1_tt"
+				first_limit = "
+					ruthenia_region = {
+						country_or_non_sovereign_subject_holds = ROOT
+						type = all
+					}
+				"
+				first_effect = "
+					add_country_modifier = {
+						name = EDG_RMG_B1_1_modifier
+						duration = -1
+					}
+				"
+			}
+			north_german_region = {
+				add_permanent_claim = root 
+			}
+			
+		 } 
+	}
+
+	00EDG_RMG_B1_2 = {#未踏足之地
+		icon = conquer_tuscany
+		position = 4
+		required_missions = { 00EDG_RMG_A1_2 } 
+		provinces_to_highlight = { 
+			region = balkan_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		 } 
+
+		trigger = { 
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 20
+				region = balkan_region
+			}
+			
+		 } 
+
+		effect = { 
+			add_government_power = {
+				mechanic_type = EDG_RMG_mechanic_1
+				power_type = EDG_RMG_mechanic_2_power
+				value = 10
+			}
+			custom_tooltip = HAB_UPGRADE_OFFICERS_PRIVILEGE
+			set_country_flag = hab_military_reform_flag
+			custom_tooltip = " "
+			custom_tooltip = EDG_RMG_B1_2_tt
+			set_country_flag = EDG_RMG_B1_2_flag
+			EDG_RMG_A1_2_effect = yes
+		} 
+	}
+
+	00EDG_RMG_B1_3 = {#波河马场
+		icon = fixed_garrison_system
+		position = 5
+		required_missions = { 00EDG_RMG_B1_2 } 
+		provinces_to_highlight = { 
+			region = italy_region
+			not = { country_or_non_sovereign_subject_holds = ROOT }
+		 } 
+
+		trigger = { 
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 15
+				region = italy_region
+			}
+		 } 
+
+		effect = { 
+			EDG_RMG_A1_2_effect = yes
+			add_government_power = {
+				mechanic_type = EDG_RMG_mechanic_1
+				power_type = EDG_RMG_mechanic_2_power
+				value = 10
+			}
+			custom_tooltip = ITA_enable_privilege_for_military_governors
+			set_country_flag = ITA_enable_privilege_for_military_governors_flag
+			custom_tooltip = ITA_upgrade_military_governorship_with_abso
+			set_country_flag = ITA_upgrade_military_governorship_with_abso_flag
+			custom_tooltip = ITA_upgrade_military_governorship_with_autonomy_in_terr
+			set_country_flag = ITA_upgrade_military_governorship_with_autonomy_in_terr_flag
+			custom_tooltip = ITA_upgrade_military_governorship_with_army_quality
+			set_country_flag = ITA_upgrade_military_governorship_with_army_quality_flag
+			europe_superregion = {
+				add_permanent_claim = root
+			}
+		 } 
+	}
+
+	00EDG_RMG_B1_4 = {#翻越比利牛斯
+		icon = mission_reclaim_andalucia
+		position = 7
+		required_missions = { 00EDG_RMG_B1_3 } 
+		provinces_to_highlight = { 
+			region = iberia_region
+			not = { country_or_non_sovereign_subject_holds = ROOT }
+		 } 
+
+		trigger = { 
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				region = iberia_region
+				value = 35
+			}
+		 } 
+
+		effect = { 
+			add_government_power = {
+				mechanic_type = EDG_RMG_mechanic_1
+				power_type = EDG_RMG_mechanic_2_power
+				value = 10
+			}
+			set_country_flag = EDG_RMG_B1_4_flag
+			custom_tooltip = EDG_RMG_B1_4_tt
+		 } 
+	}
+}
+00EDG_RMG_C1 = {
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		or = {
+			tag = GLH
+			tag = RMG
+		}
+		was_tag = FEO
+	} 
+
+	00EDG_RMG_C1_1 = {#哈吉·格莱之梦
+		icon = mission_noble_tribes
+		position = 1
+		provinces_to_highlight = {  } 
+
+		trigger = { 
+			num_of_generals = 2
+			army_size_percentage = 0.85
+			cavalry_fraction = 0.2
+		 } 
+
+		effect = { 
+			if = {
+				limit = {
+					has_ruler_modifier = EDG_FEO_missions_event_5_a_modifier
+				}
+				remove_country_modifier = EDG_FEO_missions_event_5_a_modifier
+			}
+			add_country_modifier = {
+				name = EDG_RMG_C1_1_modifier
+				duration = 3650
+			}
+			custom_tooltip = EDG_RMG_C1_1_modifier_tt
+			custom_tooltip = " "
+			eastern_europe_superregion = {
+				add_permanent_claim = ROOT
+			}
+			country_event = {
+				id = EDG_FEO_missions_event.52
+			}
+			set_country_flag = mongol_empire_flag
+			set_country_flag = formed_MOT_flag
+			set_country_flag = restored_rome_flag
+			set_country_flag = formed_yuan_flag
+		} 
+	}
+
+	00EDG_RMG_C1_2 = {#束缚罗斯
+		icon = mission_plc_break_the_rus
+		position = 2
+		required_missions = { 00EDG_RMG_C1_1 } 
+		provinces_to_highlight = { 
+			region = russia_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT } 
+		 } 
+
+		trigger = { 
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 30
+				region = russia_region
+			}
+		 } 
+
+		effect = { 
+			add_government_power = {
+				mechanic_type = EDG_RMG_mechanic_1
+				power_type = EDG_RMG_mechanic_2_power
+				value = 10
+			}
+			if = {
+				limit = {
+					has_ruler_modifier = EDG_FEO_missions_event_5_a_modifier
+				}
+				remove_country_modifier = EDG_FEO_missions_event_5_a_modifier
+			}
+			add_country_modifier = {
+				name = EDG_RMG_C1_1_modifier
+				duration = 3650
+			}
+			
+			add_country_modifier = {
+				name = feo_dominance_in_russia_modifier
+				duration = -1
+			}
+			country_event = {
+				id = EDG_FEO_missions_event.48
+			}
+			set_country_flag = feo_buff_nobility_officer_corp_flag
+			custom_tooltip = FEO_GRANT_NOBILITY_OFFICER_CORP_BUFF
+			custom_tooltip = " "
+			add_army_tradition = 10
+			custom_tooltip = " "
+			custom_tooltip = FEO_LOWER_RUSSIAN_PROVINCES_AUTONOMY_AND_ACCEPT_RUSSIAN_CULTURE
+			hidden_effect = {
+				every_province = {
+					limit = {
+						region = russia_region
+						or = {
+							owner = { tag = root }
+							owner = { is_subject_of = root }
+						}
+					}
+					add_local_autonomy = -20
+					add_nationalism = -20
+				}
+				set_country_flag = feo_russian_accepted_cultures_flag
+				add_country_modifier = {
+					name = feo_russian_tolerance
+					duration = -1
+					hidden = yes
+				}
+				add_accepted_culture = russian
+				add_accepted_culture = novgorodian
+				add_accepted_culture = ryazanian
+				add_accepted_culture = byelorussian
+				add_accepted_culture = ruthenian
+			}
+			give_claims = { region = scandinavia_region }
+		 } 
+	}
+
+	00EDG_RMG_C1_3 = {#术赤兀鲁斯
+		icon = mission_oirat
+		position = 3
+		required_missions = {
+			00EDG_RMG_B1_1
+			00EDG_RMG_C1_2
+			00EDG_RMG_D1_1
+		}
+		provinces_to_highlight = { 
+			OR = {
+				AND = {
+					OR = {
+						NOT = { owned_by = ROOT }
+						NOT = { is_core = ROOT }
+					}
+					OR = {
+						province_id = 284 #Crimea
+						province_id = 302 #Tambov
+						province_id = 464 #Astrakhan
+						province_id = 465 #Nogai
+						province_id = 466 #Sarai
+						province_id = 476 #Kypchak
+						province_id = 1075 #Chimgi-Tura
+						province_id = 1082 #Kazan
+						province_id = 1778 #Qasim
+						province_id = 2411 #Mansur
+					}
+				}
+				AND = {
+					OR = {
+						NOT = { country_or_non_sovereign_subject_holds = ROOT }
+					}
+					OR = {
+						province_id = 294
+						province_id = 295
+						province_id = 301
+						province_id = 307
+						province_id = 308
+						province_id = 1956
+					}
+				}
+			}
+		 } 
+
+		trigger = { 
+			owns_or_non_sovereign_subject_of = 284 #Crimea
+			owns_or_non_sovereign_subject_of = 302 #Tambov
+			owns_or_non_sovereign_subject_of = 464 #Astrakhan
+			owns_or_non_sovereign_subject_of = 465 #Nogai
+			owns_or_non_sovereign_subject_of = 466 #Sarai
+			owns_or_non_sovereign_subject_of = 476 #Kypchak
+			owns_or_non_sovereign_subject_of = 1075 #Chimgi-Tura
+			owns_or_non_sovereign_subject_of = 1082 #Kazan
+			owns_or_non_sovereign_subject_of = 1778 #Qasim
+			owns_or_non_sovereign_subject_of = 2411 #Mansur
+			294 = { #Tver
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			295 = { #Moscow
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			301 = { #Ryazan
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			307 = { #Vladimir
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			308 = { #Yaroslavl
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			1956 = { #Suzdal
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			num_of_cities = 35
+			total_own_and_non_tributary_subject_development = 1500
+		 } 
+
+		effect = { 
+			if = {
+				limit = {
+					has_ruler_modifier = EDG_FEO_missions_event_5_a_modifier
+				}
+				remove_country_modifier = EDG_FEO_missions_event_5_a_modifier
+			}
+			add_country_modifier = {
+				name = EDG_RMG_C1_1_modifier
+				duration = 18250
+			}
+			custom_tooltip = EDG_RMG_C1_1_modifier_tt
+			custom_tooltip = " "
+			if = {
+				limit = {
+					#has_country_modifier = EDG_RMG_C1_1_modifier_2
+					has_country_flag = EDG_RMG_C1_1_flag_2
+				}
+				remove_country_modifier = EDG_RMG_C1_1_modifier_2
+				add_country_modifier = {
+					name = EDG_RMG_C1_1_modifier_2
+					duration = -1
+				}
+			}
+			if = {
+				limit = { NOT = { government_rank = 3 } }
+				set_government_rank = 3
+			}
+			if = {
+				limit = {
+					not = { has_reform = EDG_RMG_reform_2 }
+				}
+				add_government_reform = EDG_RMG_reform_2
+			}
+			country_event = {
+				id = EDG_FEO_missions_event.51
+			}
+			custom_tooltip = " "
+			complex_dynamic_effect = {
+				first_custom_tooltip = "00EDG_RMG_C1_3_tt"
+				first_limit = "
+					not = {
+						has_idea_group = horde_gov_ideas
+					}
+				"
+				first_effect = "
+					add_idea_group = horde_gov_ideas
+				"
+			}
+			set_country_flag = EDG_RMG_C1_3_flag
+		 } 
+	}
+
+	00EDG_RMG_C1_4 = {#回归卡帕提亚
+		icon = mission_destroy_the_hungarians
+		position = 4
+		provinces_to_highlight = { 
+			region = carpathia_region 
+			not = { country_or_non_sovereign_subject_holds = root }
+		 } 
+
+		trigger = { 
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				region = carpathia_region 
+				value = 20
+			}
+		 } 
+
+		effect = { 
+			add_government_power = {
+				mechanic_type = EDG_RMG_mechanic_1
+				power_type = EDG_RMG_mechanic_2_power
+				value = 10
+			}
+			add_prestige = 20
+			EDG_RMG_A1_2_effect = yes
+			add_country_modifier = {
+				name = EDG_FEO_A1_4_modifier
+				duration = 9125
+			}
+			south_german_region = {
+				add_permanent_claim = root
+			}
+		 } 
+	}
+
+	00EDG_RMG_C1_5 = {#这是罗马？
+		icon = end_the_habsburgs
+		position = 5
+		required_missions = { 00EDG_RMG_C1_4 } 
+		provinces_to_highlight = { 
+			OR = {
+				region = italy_region
+				region = south_german_region
+			}
+			not = { country_or_non_sovereign_subject_holds = root }
+		 } 
+		trigger = { 
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				or = {
+					region = south_german_region
+					region = italy_region
+				}
+				value = 30
+			}
+		 } 
+
+		effect = { 
+			if = {
+				limit = {
+					#has_country_modifier = EDG_RMG_C1_1_modifier_2
+					has_country_flag = EDG_RMG_C1_1_flag_1
+				}
+				remove_country_modifier = EDG_RMG_C1_1_modifier_2
+				add_country_modifier = {
+					name = EDG_RMG_C1_1_modifier_2
+					duration = -1
+				}
+			}
+			EDG_RMG_A1_2_effect = yes
+			if = {
+				limit = {
+					NOT = { has_reform = EDG_RMG_reform_2 }
+				}
+				add_government_reform = EDG_RMG_reform_2
+			}
+			
+			add_government_power = {
+				mechanic_type = EDG_RMG_mechanic_1
+				power_type = EDG_RMG_mechanic_2_power
+				value = 25
+			}
+		 } 
+	}
+
+	00EDG_RMG_C1_6 = {#加冕桂冠
+		icon = a_real_roman_empire
+		position = 6
+		required_missions = {
+			00EDG_RMG_C1_5
+			00EDG_RMG_B1_3
+		}
+		provinces_to_highlight = { 
+			region = italy_region
+			not = { country_or_non_sovereign_subject_holds = ROOT }
+		 } 
+
+		trigger = { 
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 30
+				region = italy_region
+			}
+			118 = { country_or_non_sovereign_subject_holds = ROOT }
+		 } 
+
+		effect = { 
+			custom_tooltip = EDG_RMG_C1_6_tt
+			set_country_flag = EDG_RMG_C1_6_flag
+			if = {
+				limit = {
+					has_country_modifier = EDG_RMG_C1_1_modifier
+				}
+				remove_country_modifier = EDG_RMG_C1_1_modifier
+			}
+			add_country_modifier = {
+				name = EDG_RMG_C1_1_modifier
+				duration = 18250
+			}
+			country_event = {
+				id = EDG_FEO_missions_event.58
+			}
+			add_government_power = {
+				mechanic_type = EDG_RMG_mechanic_1
+				power_type = EDG_RMG_mechanic_2_power
+				value = 25
+			}
+			add_power_projection = { 
+				type = 10_permanent_power_projection
+				amount = 10
+			}
+		 } 
+	}
+
+	00EDG_RMG_C1_7 = {#上帝之鞭
+		icon = mission_mongol_peace
+		position = 8
+		required_missions = {
+			00EDG_RMG_D1_4
+			00EDG_RMG_B1_4
+		}
+		provinces_to_highlight = { 
+			BYZ_roman_empire_decision_trigger = yes
+			or = {
+				NOT = { owned_by = ROOT }
+				not = { country_or_non_sovereign_subject_holds = ROOT }
+			}
+		 } 
+
+		trigger = { 
+			mission_completed = 00EDG_RMG_E1_3
+			mission_completed = 00EDG_RMG_E1_1
+			mission_completed = 00EDG_RMG_A1_4
+			mission_completed = 00EDG_RMG_C1_3
+			#mission_completed = 00EDG_RMG_C1_7
+			is_hegemon = yes
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				custom_trigger_tooltip = {
+					tooltip = BYZ_highlighted_by_decision
+					BYZ_roman_empire_decision_trigger = yes
+				}
+				value = 250
+			}
+		 } 
+
+		effect = { 
+			add_government_power = {
+				mechanic_type = EDG_RMG_mechanic_1
+				power_type = EDG_RMG_mechanic_2_power
+				value = 100
+			}
+			if = {
+				limit = {
+					has_country_modifier = EDG_RMG_C1_1_modifier
+				}
+				remove_country_modifier = EDG_RMG_C1_1_modifier
+			}
+			add_country_modifier = {
+				name = EDG_RMG_C1_1_modifier
+				duration = -1
+			}
+			
+			country_event = {
+				id = EDG_FEO_missions_event.57
+			}
+			custom_tooltip = EDG_RMG_C1_7_tt
+		 } 
+	}
+}
+00EDG_RMG_D1 = {
+	slot = 4
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		or = {
+			tag = GLH
+			tag = RMG
+		}
+		was_tag = FEO
+	} 
+
+	00EDG_RMG_D1_1 = {#昔班之劫
+		icon = mission_tribute_tax
+		position = 2
+		required_missions = { 00EDG_RMG_C1_1 } 
+		provinces_to_highlight = { 
+			OR = {
+				region = central_asia_region
+				region = west_siberia_region
+				region = ural_region
+			}
+		 } 
+
+		trigger = { 
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				OR = {
+					region = central_asia_region
+					region = west_siberia_region
+					region = ural_region
+				}
+				value = 35
+			}
+			
+		 } 
+
+		effect = { 
+			add_government_power = {
+				mechanic_type = EDG_RMG_mechanic_1
+				power_type = EDG_RMG_mechanic_2_power
+				value = 10
+			}
+			set_country_flag = EDG_RMG_D1_1_flag
+			custom_tooltip = EDG_RMG_D1_1_flag_tt
+			if = {
+				limit = {
+					has_ruler_modifier = EDG_FEO_missions_event_5_a_modifier
+				}
+				remove_country_modifier = EDG_FEO_missions_event_5_a_modifier
+			}
+			add_country_modifier = {
+				name = EDG_RMG_C1_1_modifier
+				duration = 3650
+			}
+		 } 
+	}
+
+	00EDG_RMG_D1_2 = {#翻越高加索
+		icon = arm_restore_armenian_cilicia
+		position = 4
+		provinces_to_highlight = { 
+			region = caucasia_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		 } 
+
+		trigger = { 
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				region = caucasia_region
+				value = 15
+			}
+		 } 
+
+		effect = { 
+			add_government_power = {
+				mechanic_type = EDG_RMG_mechanic_1
+				power_type = EDG_RMG_mechanic_2_power
+				value = 10
+			}
+			add_treasury = 200
+			add_manpower = 2
+			custom_tooltip = " "
+			custom_tooltip = FEO_GAIN_MIL_POWER_PER_FORT_MAINTAIN
+			hidden_effect = {
+				every_owned_province = {
+					limit = {
+						region = caucasia_region
+						OR = {
+							has_terrain = hills
+							has_terrain = mountain
+						}
+					}
+					owner = {
+						add_mil_power = 10
+						#add_dip_power = 5
+						#add_mil_power = 5
+					}
+				}
+			}
+			add_country_modifier = {
+				name = EDG_RMG_D1_2_modifier
+				duration = 7300
+			}
+			persia_superregion = {
+				add_permanent_claim = root 
+			}
+		 } 
+	}
+
+	00EDG_RMG_D1_3 = {#踏足易北河畔
+		icon = electorate_of_saxony
+		position = 5
+		required_missions = { 00EDG_RMG_C1_4 } 
+		provinces_to_highlight = { 
+			region = north_german_region
+			not = { country_or_non_sovereign_subject_holds = root }
+		 } 
+
+		trigger = { 
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				region = north_german_region
+				value = 25
+			}
+		 } 
+
+		effect = { 
+			custom_tooltip = EDG_RMG_D1_3_tt
+			set_country_flag = EDG_RMG_D1_3_flag
+			add_government_power = {
+				mechanic_type = EDG_RMG_mechanic_1
+				power_type = EDG_RMG_mechanic_2_power
+				value = 10
+			}
+		 } 
+	}
+
+	00EDG_RMG_D1_4 = {#牧马高卢
+		icon = french_empire
+		position = 7
+		required_missions = { 00EDG_RMG_D1_3 } 
+		provinces_to_highlight = { 
+			region = france_region
+			not = { country_or_non_sovereign_subject_holds = root }
+		 } 
+
+		trigger = { 
+			ile_de_france_area = {
+				country_or_non_sovereign_subject_holds = root
+				type = all
+			}
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				region = france_region 
+				value = 25
+			}
+		 } 
+
+		effect = { 
+			add_government_power = {
+				mechanic_type = EDG_RMG_mechanic_1
+				power_type = EDG_RMG_mechanic_2_power
+				value = 10
+			}
+			custom_tooltip = EDG_RMG_D1_4_tt
+			set_country_flag = EDG_RMG_D1_4_flag
+		 } 
+	}
+}
+00EDG_RMG_E1_R0 = {#选宗教任务
+	slot = 5
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		was_tag = FEO
+		NOT = { tag = FEO }
+		tag = GLH
+	} 
+
+	00EDG_RMG_E1_R0_1 = {#信仰的十字路口
+		icon = mission_hands_praying
+		position = 1
+		provinces_to_highlight = {  } 
+
+		trigger = { 
+			OR = {
+				advisor = theologian
+				advisor = philosopher
+				hidden_trigger = {
+					AND = {
+						ai = yes
+						is_year = 1450
+					}
+				}
+			}
+		 } 
+
+		effect = { 
+			country_event = {
+				id = EDG_FEO_missions_event.7
+			}
+		 } 
+	}
+}
+00EDG_RMG_E1 = {
+	slot = 5
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = { 
+		or = {
+			tag = GLH
+			tag = RMG
+		}
+		was_tag = FEO
+	} 
+
+	00EDG_RMG_E1_1 = {#东归
+		icon = mission_tribal_wargames
+		position = 3
+		provinces_to_highlight = { 
+			region = mongolia_region
+			not = { country_or_non_sovereign_subject_holds = root }
+		 } 
+
+		trigger = { 
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				region = mongolia_region
+				value = 15
+			}
+			owns = 4678
+		 } 
+
+		effect = { 
+			custom_tooltip = EDG_RMG_E1_1_tt
+			set_country_flag = EDG_RMG_E1_1_flag
+			add_government_power = {
+				mechanic_type = EDG_RMG_mechanic_1
+				power_type = EDG_RMG_mechanic_2_power
+				value = 20
+			}
+		 } 
+	}
+
+	00EDG_RMG_E1_2 = {#摧毁天朝
+		icon = mission_claim_khanate
+		position = 4
+		required_missions = { 00EDG_RMG_E1_1 } 
+		provinces_to_highlight = { 
+			superregion = china_superregion
+			not = { country_or_non_sovereign_subject_holds = root }
+		 } 
+
+		trigger = { 
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				superregion = china_superregion
+				value = 50
+			}
+		 } 
+
+		effect = { 
+			change_adm = 1
+			change_dip = 1
+			change_mil = 1
+			add_country_modifier = {
+				name = EDG_RMG_E1_2_modifier
+				duration = -1
+			}
+			add_government_power = {
+				mechanic_type = EDG_RMG_mechanic_1
+				power_type = EDG_RMG_mechanic_2_power
+				value = 50
+			}
+			add_power_projection = { 
+				type = 25_permanent_power_projection
+				amount = 25
+			}
+			custom_tooltip = EDG_RMG_E1_2_tt
+		 } 
+	}
+
+	00EDG_RMG_E1_3 = {#伊利汗俯首称臣
+		icon = mission_ilkhanate
+		position = 5
+		required_missions = { 00EDG_RMG_D1_2 } 
+		provinces_to_highlight = { 
+			superregion = persia_superregion
+			not = { country_or_non_sovereign_subject_holds = root }
+		 } 
+
+		trigger = { 
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				superregion = persia_superregion
+				value = 40
+			}
+			not = { exists = ILK }
+		 } 
+
+		effect = { 
+			add_government_power = {
+				mechanic_type = EDG_RMG_mechanic_1
+				power_type = EDG_RMG_mechanic_2_power
+				value = 10
+			}
+			custom_tooltip = EDG_RMG_E1_3_tt
+			set_country_flag = EDG_RMG_E1_3_flag
+			country_event = {
+				id = EDG_FEO_missions_event.56
+			}
+		 } 
+	}
+
+	00EDG_RMG_E1_4 = {#流着奶与蜜之地
+		icon = mission_delhi_resurgent
+		position = 6
+		required_missions = { 00EDG_RMG_E1_3 } 
+		provinces_to_highlight = { 
+			superregion = india_superregion
+			not = { country_or_non_sovereign_subject_holds = root }
+		 } 
+
+		trigger = { 
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				superregion = india_superregion
+				value = 40
+			}
+		 } 
+
+		effect = { 
+			add_government_power = {
+				mechanic_type = EDG_RMG_mechanic_1
+				power_type = EDG_RMG_mechanic_2_power
+				value = 15
+			}
+			add_country_modifier = {
+				name = EDG_RMG_E1_4_modifier 
+				duration = -1
+			}
+		 } 
+	}
+}
+
+

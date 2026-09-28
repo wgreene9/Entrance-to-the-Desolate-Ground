@@ -1,4 +1,5 @@
 namespace = EDGMP_events
+
 country_event = {
 	id = EDGMP_events.1
 	title = EDGMP_events.1.t
@@ -860,90 +861,105 @@ country_event = {
 		name = EDGMP_events.4.01
 		define_advisor = {
 			type = philosopher
+			skill = 1
 		}
 	}
 	option = {
 		name = EDGMP_events.4.02
 		define_advisor = {
 			type = natural_scientist
+			skill = 1
 		}
 	}
 	option = {
 		name = EDGMP_events.4.03
 		define_advisor = {
 			type = artist
+			skill = 1
 		}
 	}
 	option = {
 		name = EDGMP_events.4.04
 		define_advisor = {
 			type = treasurer
+			skill = 1
 		}
 	}
 	option = {
 		name = EDGMP_events.4.05
 		define_advisor = {
 			type = theologian
+			skill = 1
 		}
 	}
 	option = {
 		name = EDGMP_events.4.06
 		define_advisor = {
 			type = master_of_mint
+			skill = 1
 		}
 	}
 	option = {
 		name = EDGMP_events.4.07
 		define_advisor = {
 			type = inquisitor
+			skill = 1
 		}
 	}
 	option = {
 		name = EDGMP_events.4.08
 		define_advisor = {
 			type = economist
+			skill = 1
 		}
 	}
 	option = {
 		name = EDGMP_events.4.09
 		define_advisor = {
 			type = innovator
+			skill = 1
 		}
 	}
 	option = {
 		name = EDGMP_events.4.10
 		define_advisor = {
 			type = administrative_experts
+			skill = 1
 		}
 	}
 	option = {
 		name = EDGMP_events.4.11
 		define_advisor = {
 			type = chamberlain
+			skill = 1
 		}
 	}
 	option = {
 		name = EDGMP_events.4.12
 		define_advisor = {
 			type = bailiff
+			skill = 1
 		}
 	}
 	option = {
 		name = EDGMP_events.4.13
 		define_advisor = {
 			type = architect
+			skill = 1
 		}
 	}
 	option = {
 		name = EDGMP_events.4.14
 		define_advisor = {
 			type = reformer
+			skill = 1
 		}
 	}
 	option = {
 		name = EDGMP_events.4.15
 		define_advisor = {
 			type = procurator
+			skill = 1
 		}
 	}
 }
@@ -963,72 +979,91 @@ country_event = {
 		name = EDGMP_events.5.01
 		define_advisor = {
 			type = spymaster
+			skill = 1
 		}
 	}
 	option = {
 		name = EDGMP_events.5.02
 		define_advisor = {
 			type = colonial_governor
+			skill = 1
 		}
 	}
 	option = {
 		name = EDGMP_events.5.03
 		define_advisor = {
 			type = diplomat
+			skill = 1
 		}
 	}
 	option = {
 		name = EDGMP_events.5.04
 		define_advisor = {
 			type = navigator
+			skill = 1
 		}
 	}
 	option = {
 		name = EDGMP_events.5.05
 		define_advisor = {
 			type = country_representative
+			skill = 1
 		}
 	}
 	option = {
 		name = EDGMP_events.5.06
 		define_advisor = {
 			type = historian
+			skill = 1
 		}
 	}
 	option = {
 		name = EDGMP_events.5.07
 		define_advisor = {
 			type = admiral
+			skill = 1
 		}
 	}
 	option = {
 		name = EDGMP_events.5.08
 		define_advisor = {
 			type = resettlement_specialist
+			skill = 1
 		}
 	}
 	option = {
 		name = EDGMP_events.5.09
 		define_advisor = {
 			type = educationist
+			skill = 1
 		}
 	}
 	option = {
 		name = EDGMP_events.5.10
 		define_advisor = {
 			type = cardinal
+			skill = 1
 		}
 	}
 	option = {
 		name = EDGMP_events.5.11
 		define_advisor = {
 			type = negotiator
+			skill = 1
 		}
 	}
 	option = {
 		name = EDGMP_events.5.12
 		define_advisor = {
 			type = feudal_tax_official
+			skill = 1
+		}
+	}
+	option = {
+		name = statesman
+		define_advisor = {
+			type = statesman
+			skill = 1
 		}
 	}
 }
@@ -1048,390 +1083,161 @@ country_event = {
 		name = EDGMP_events.6.01
 		define_advisor = {
 			type = army_reformer
+			skill = 1
 		}
 	}
 	option = {
 		name = EDGMP_events.6.02
 		define_advisor = {
 			type = army_organiser
+			skill = 1
 		}
 	}
 	option = {
 		name = EDGMP_events.6.03
 		define_advisor = {
 			type = commandant
+			skill = 1
 		}
 	}
 	option = {
 		name = EDGMP_events.6.04
 		define_advisor = {
 			type = quartermaster
+			skill = 1
 		}
 	}
 	option = {
 		name = EDGMP_events.6.05
 		define_advisor = {
 			type = recruitmaster
+			skill = 1
 		}
 	}
 	option = {
 		name = EDGMP_events.6.06
 		define_advisor = {
 			type = fortification_expert
+			skill = 1
 		}
 	}
 	option = {
 		name = EDGMP_events.6.07
 		define_advisor = {
 			type = grand_captain
+			skill = 1
 		}
 	}
 	option = {
 		name = EDGMP_events.6.08
 		define_advisor = {
 			type = infantry_commander
+			skill = 1
 		}
 	}
 	option = {
 		name = EDGMP_events.6.09
 		define_advisor = {
 			type = cavalry_commander
+			skill = 1
 		}
 	}
 	option = {
 		name = EDGMP_events.6.10
 		define_advisor = {
 			type = artillery_commander
+			skill = 1
 		}
 	}
 	option = {
 		name = EDGMP_events.6.11
 		define_advisor = {
 			type = siege_engineer
+			skill = 1
 		}
 	}
 	option = {
 		name = EDGMP_events.6.12
 		define_advisor = {
 			type = mercenary_leader
+			skill = 1
 		}
 	}
 	option = {
 		name = EDGMP_events.6.13
 		define_advisor = {
 			type = xungui
+			skill = 1
 		}
 	}
 	option = {
 		name = EDGMP_events.6.14
 		define_advisor = {
 			type = castle_master
+			skill = 1
 		}
 	}
 	option = {
 		name = EDGMP_events.6.15
 		define_advisor = {
 			type = logistics_specialist
+			skill = 1
 		}
 	}
 }
-
-# country_event = {
-# 	id = EDGMP_events.7
-# 	title = EDGMP_events.7.t
-# 	desc = EDGMP_events.7.d
-# 	is_triggered_only = yes
-# 	immediate = {
-# 		set_country_flag = EDGMP_chosen_hex_flag
-# 	}
-# 	option = {
-# 		name = EDGMP_events.7.00
-# 		clr_country_flag = EDGMP_chosen_hex_flag
-# 	}
-# 	option = {
-# 		name = EDGMP_events.7.01
-# 		add_country_modifier = {
-# 			name = tur_reign_of_the_valide_sultan_modifier
-# 			duration = -1
-# 		}
-# 	}
-# 	option = {
-# 		name = EDGMP_events.7.02
-# 		set_country_flag = EDGMP_allow_daily_general_flag
-# 		custom_tooltip = EDGMP_events.7.02_tt
-# 	}
-# 	option = {
-# 		name = EDGMP_events.7.03
-# 		change_government_reform_progress = 1000
-# 	}
-# 	option = {
-# 		name = EDGMP_events.7.04
-# 		set_country_flag = EDGMP_allow_use_special_ideas_flag
-# 		custom_tooltip = EDGMP_events.7.04_tt
-# 	}
-# }
-
-# country_event = {
-# 	id = EDGMP_events.8
-# 	title = EDGMP_events.8.t
-# 	desc = EDGMP_events.8.d
-# 	is_triggered_only = yes
-# 	option = {
-# 		name = EDGMP_events.8.00
-# 		add_treasury = 5000
-# 	}
-# 	option = {
-# 		name = EDGMP_events.8.01
-# 		add_country_modifier = {
-# 			name = EDGMP_events_8_01_modifier
-# 			duration = -1
-# 		}
-# 		trigger = {
-# 			NOT = {
-# 				has_country_modifier = EDGMP_events_8_01_modifier
-# 			}
-# 		}
-# 	}
-# 	option = {
-# 		name = EDGMP_events.8.02
-# 		add_country_modifier = {
-# 			name = EDGMP_events_8_02_modifier
-# 			duration = -1
-# 		}
-# 		trigger = {
-# 			NOT = {
-# 				has_country_modifier = EDGMP_events_8_02_modifier
-# 			}
-# 		}
-# 	}
-# 	option = {
-# 		name = EDGMP_events.8.03
-# 		add_country_modifier = {
-# 			name = EDGMP_events_8_03_modifier
-# 			duration = -1
-# 		}
-# 		trigger = {
-# 			NOT = {
-# 				has_country_modifier = EDGMP_events_8_03_modifier
-# 			}
-# 		}
-# 	}
-# 	option = {
-# 		name = EDGMP_events.8.04
-# 		add_country_modifier = {
-# 			name = EDGMP_events_8_04_modifier
-# 			duration = -1
-# 		}
-# 		trigger = {
-# 			NOT = {
-# 				has_country_modifier = EDGMP_events_8_04_modifier
-# 			}
-# 		}
-# 	}
-# 	option = {
-# 		name = EDGMP_events.8.05
-# 		add_country_modifier = {
-# 			name = EDGMP_events_8_05_modifier
-# 			duration = -1
-# 		}
-# 		trigger = {
-# 			NOT = {
-# 				has_country_modifier = EDGMP_events_8_05_modifier
-# 			}
-# 		}
-# 	}
-# 	option = {
-# 		name = EDGMP_events.8.06
-# 		add_country_modifier = {
-# 			name = EDGMP_events_8_06_modifier
-# 			duration = -1
-# 		}
-# 		trigger = {
-# 			NOT = {
-# 				has_country_modifier = EDGMP_events_8_06_modifier
-# 			}
-# 		}
-# 	}
-# 	option = {
-# 		name = EDGMP_events.8.07
-# 		add_country_modifier = {
-# 			name = EDGMP_events_8_07_modifier
-# 			duration = -1
-# 		}
-# 		trigger = {
-# 			NOT = {
-# 				has_country_modifier = EDGMP_events_8_07_modifier
-# 			}
-# 		}
-# 	}
-# 	option = {
-# 		name = EDGMP_events.8.08
-# 		add_country_modifier = {
-# 			name = EDGMP_events_8_08_modifier
-# 			duration = -1
-# 		}
-# 		trigger = {
-# 			NOT = {
-# 				has_country_modifier = EDGMP_events_8_08_modifier
-# 			}
-# 		}
-# 	}
-# 	option = {
-# 		name = EDGMP_events.8.09
-# 		add_country_modifier = {
-# 			name = EDGMP_events_8_09_modifier
-# 			duration = -1
-# 		}
-# 		trigger = {
-# 			NOT = {
-# 				has_country_modifier = EDGMP_events_8_09_modifier
-# 			}
-# 		}
-# 	}
-# 	option = {
-# 		name = EDGMP_events.8.10
-# 		add_country_modifier = {
-# 			name = EDGMP_events_8_10_modifier
-# 			duration = -1
-# 		}
-# 		trigger = {
-# 			NOT = {
-# 				has_country_modifier = EDGMP_events_8_10_modifier
-# 			}
-# 		}
-# 	}
-# 	option = {
-# 		name = EDGMP_events.8.11
-# 		add_country_modifier = {
-# 			name = EDGMP_events_8_11_modifier
-# 			duration = -1
-# 		}
-# 		trigger = {
-# 			NOT = {
-# 				has_country_modifier = EDGMP_events_8_11_modifier
-# 			}
-# 		}
-# 	}
-# 	option = {
-# 		name = EDGMP_events.8.12
-# 		add_country_modifier = {
-# 			name = EDGMP_events_8_12_modifier
-# 			duration = -1
-# 		}
-# 		trigger = {
-# 			NOT = {
-# 				has_country_modifier = EDGMP_events_8_12_modifier
-# 			}
-# 		}
-# 	}
-# 	option = {
-# 		name = EDGMP_events.8.13
-# 		add_country_modifier = {
-# 			name = EDGMP_events_8_13_modifier
-# 			duration = -1
-# 		}
-# 		trigger = {
-# 			NOT = {
-# 				has_country_modifier = EDGMP_events_8_13_modifier
-# 			}
-# 		}
-# 	}
-# 	option = {
-# 		name = EDGMP_events.8.14
-# 		add_country_modifier = {
-# 			name = EDGMP_events_8_14_modifier
-# 			duration = -1
-# 		}
-# 		trigger = {
-# 			NOT = {
-# 				has_country_modifier = EDGMP_events_8_14_modifier
-# 			}
-# 		}
-# 	}
-# 	option = {
-# 		name = EDGMP_events.8.15
-# 		add_country_modifier = {
-# 			name = EDGMP_events_8_15_modifier
-# 			duration = -1
-# 		}
-# 		trigger = {
-# 			NOT = {
-# 				has_country_modifier = EDGMP_events_8_15_modifier
-# 			}
-# 		}
-# 	}
-# 	option = {
-# 		name = EDGMP_events.8.16
-# 		add_country_modifier = {
-# 			name = EDGMP_events_8_16_modifier
-# 			duration = -1
-# 		}
-# 		trigger = {
-# 			NOT = {
-# 				has_country_modifier = EDGMP_events_8_16_modifier
-# 			}
-# 		}
-# 	}
-# }
 
 country_event = {
 	id = EDGMP_events.9
 	title = EDGMP_events.9.t
 	desc = EDGMP_events.9.d
 	is_triggered_only = yes
+
 	option = {
 		name = EDGMP_events.9.00
 	}
+
+	# 税收建筑：教堂 / 大教堂
 	option = {
 		name = EDGMP_events.9.01
 		if = {
 			limit = { adm_tech = 19 }
-			while = {
+			every_owned_province = {
 				limit = {
-					treasury = 500
-					any_owned_province = {
-						NOT = { has_construction = any }
-						NOT = { has_building = cathedral }
+					owner = { treasury = 300 }
+					NOT = { has_construction = any }
+					NOT = { has_building = cathedral }
+					OR = {
+						has_building = temple
+						num_free_building_slots = 1
 					}
 				}
-				random_owned_province = {
-					limit = {
-						NOT = { has_construction = any }
-						NOT = { has_building = cathedral }
-					}
-					add_building_construction = { building = cathedral }
-				}
+				add_building_construction = { building = cathedral }
 			}
 		}
-		else = {
-			if = {
+		else_if = {
 				limit = { adm_tech = 4 }
-				while = {
+				every_owned_province = {
 					limit = {
-						treasury = 500
-						any_owned_province = {
-							NOT = { has_construction = any }
-							NOT = { has_building = temple }
-						}
+						owner = { treasury = 100 }
+						NOT = { has_construction = any }
+						NOT = { has_building = temple }
+						NOT = { has_building = cathedral }
+						num_free_building_slots = 1
 					}
-					random_owned_province = {
-						limit = {
-							NOT = { has_construction = any }
-							NOT = { has_building = temple }
-						}
-						add_building_construction = { building = temple }
-					}
+					add_building_construction = { building = temple }
 				}
-			}
 		}
 		trigger = {
-			treasury = 500
 			OR = {
 				AND = {
 					adm_tech = 19
 					any_owned_province = {
 						NOT = { has_construction = any }
 						NOT = { has_building = cathedral }
+						OR = {
+							has_building = temple
+							num_free_building_slots = 1
+						}
 					}
 				}
 				AND = {
@@ -1439,61 +1245,59 @@ country_event = {
 					any_owned_province = {
 						NOT = { has_construction = any }
 						NOT = { has_building = temple }
+						NOT = { has_building = cathedral }
+						num_free_building_slots = 1
 					}
 				}
 			}
 		}
 	}
+
+	# 生产建筑：工坊 / 会计室
 	option = {
 		name = EDGMP_events.9.02
 		if = {
 			limit = { adm_tech = 24 }
-			while = {
+			every_owned_province = {
 				limit = {
-					treasury = 500
-					any_owned_province = {
-						NOT = { has_construction = any }
-						NOT = { has_building = counting_house }
+					owner = { treasury = 400 }
+					NOT = { has_construction = any }
+					NOT = { has_building = counting_house }
+					NOT = { trade_goods = gold }
+					OR = {
+						has_building = workshop
+						num_free_building_slots = 1
 					}
 				}
-				random_owned_province = {
-					limit = {
-						NOT = { has_construction = any }
-						NOT = { has_building = counting_house }
-					}
-					add_building_construction = { building = counting_house }
-				}
+				add_building_construction = { building = counting_house }
 			}
 		}
-		else = {
-			if = {
+		else_if = {
 				limit = { adm_tech = 6 }
-				while = {
+				every_owned_province = {
 					limit = {
-						treasury = 500
-						any_owned_province = {
-							NOT = { has_construction = any }
-							NOT = { has_building = workshop }
-						}
+						owner = { treasury = 100 }
+						NOT = { has_construction = any }
+						NOT = { has_building = workshop }
+						NOT = { has_building = counting_house }
+						NOT = { trade_goods = gold }
+						num_free_building_slots = 1
 					}
-					random_owned_province = {
-						limit = {
-							NOT = { has_construction = any }
-							NOT = { has_building = workshop }
-						}
-						add_building_construction = { building = workshop }
-					}
+					add_building_construction = { building = workshop }
 				}
-			}
 		}
 		trigger = {
-			treasury = 500
 			OR = {
 				AND = {
 					adm_tech = 24
 					any_owned_province = {
 						NOT = { has_construction = any }
 						NOT = { has_building = counting_house }
+						NOT = { trade_goods = gold }
+						OR = {
+							has_building = workshop
+							num_free_building_slots = 1
+						}
 					}
 				}
 				AND = {
@@ -1501,123 +1305,114 @@ country_event = {
 					any_owned_province = {
 						NOT = { has_construction = any }
 						NOT = { has_building = workshop }
+						NOT = { has_building = counting_house }
+						NOT = { trade_goods = gold }
+						num_free_building_slots = 1
 					}
 				}
 			}
 		}
 	}
+
+	# 人力建筑：兵营 / 训练营
 	option = {
 		name = EDGMP_events.9.03
 		if = {
-			limit = { mil_tech = 22 }
-			while = {
+			limit = { mil_tech = 16 }
+			every_owned_province = {
 				limit = {
-					treasury = 500
+					owner = { treasury = 300 }
+					NOT = { has_construction = any }
+					NOT = { has_building = training_fields }
+					OR = {
+						has_building = barracks
+						num_free_building_slots = 1
+					}
+				}
+				add_building_construction = { building = training_fields }
+			}
+		}
+		else_if = {
+				limit = { mil_tech = 6 }
+				every_owned_province = {
+					limit = {
+						owner = { treasury = 100 }
+						NOT = { has_construction = any }
+						NOT = { has_building = barracks }
+						NOT = { has_building = training_fields }
+						num_free_building_slots = 1
+					}
+					add_building_construction = { building = barracks }
+				}
+		}
+		trigger = {
+			OR = {
+				AND = {
+					mil_tech = 16
 					any_owned_province = {
 						NOT = { has_construction = any }
 						NOT = { has_building = training_fields }
+						OR = {
+							has_building = barracks
+							num_free_building_slots = 1
+						}
 					}
 				}
-				random_owned_province = {
-					limit = {
+				AND = {
+					mil_tech = 6
+					any_owned_province = {
 						NOT = { has_construction = any }
+						NOT = { has_building = barracks }
 						NOT = { has_building = training_fields }
+						num_free_building_slots = 1
 					}
-					add_building_construction = { building = training_fields }
 				}
 			}
 		}
-		else = {
-			if = {
-				limit = { mil_tech = 7 }
-				while = {
-					limit = {
-						treasury = 500
-						any_owned_province = {
-							NOT = { has_construction = any }
-							NOT = { has_building = barracks }
-						}
-					}
-					random_owned_province = {
-						limit = {
-							NOT = { has_construction = any }
-							NOT = { has_building = barracks }
-						}
-						add_building_construction = { building = barracks }
+	}
+
+	# 陆军建筑：军营 / 征召中心
+	option = {
+		name = EDGMP_events.9.04
+		if = {
+			limit = { mil_tech = 22 }
+			every_owned_province = {
+				limit = {
+					owner = { treasury = 400 }
+					NOT = { has_construction = any }
+					NOT = { has_building = conscription_center }
+					OR = {
+						has_building = regimental_camp
+						num_free_building_slots = 1
 					}
 				}
+				add_building_construction = { building = conscription_center }
 			}
+		}
+		else_if = {
+				limit = { mil_tech = 8 }
+				every_owned_province = {
+					limit = {
+						owner = { treasury = 200 }
+						NOT = { has_construction = any }
+						NOT = { has_building = regimental_camp }
+						NOT = { has_building = conscription_center }
+						num_free_building_slots = 1
+					}
+					add_building_construction = { building = regimental_camp }
+				}
 		}
 		trigger = {
-			treasury = 500
 			OR = {
 				AND = {
 					mil_tech = 22
 					any_owned_province = {
 						NOT = { has_construction = any }
-						NOT = { has_building = training_fields }
-					}
-				}
-				AND = {
-					mil_tech = 7
-					any_owned_province = {
-						NOT = { has_construction = any }
-						NOT = { has_building = barracks }
-					}
-				}
-			}
-		}
-	}
-	option = {
-		name = EDGMP_events.9.04
-		if = {
-			limit = { mil_tech = 24 }
-			while = {
-				limit = {
-					treasury = 500
-					any_owned_province = {
-						NOT = { has_construction = any }
 						NOT = { has_building = conscription_center }
-					}
-				}
-				random_owned_province = {
-					limit = {
-						NOT = { has_construction = any }
-						NOT = { has_building = conscription_center }
-					}
-					add_building_construction = { building = conscription_center }
-				}
-			}
-		}
-		else = {
-			if = {
-				limit = { mil_tech = 8 }
-				while = {
-					limit = {
-						treasury = 500
-						any_owned_province = {
-							NOT = { has_construction = any }
-							NOT = { has_building = regimental_camp }
+						OR = {
+							has_building = regimental_camp
+							num_free_building_slots = 1
 						}
-					}
-					random_owned_province = {
-						limit = {
-							NOT = { has_construction = any }
-							NOT = { has_building = regimental_camp }
-						}
-						add_building_construction = { building = regimental_camp }
-					}
-				}
-			}
-		}
-		trigger = {
-			treasury = 500
-			OR = {
-				AND = {
-					mil_tech = 24
-					any_owned_province = {
-						NOT = { has_construction = any }
-						NOT = { has_building = conscription_center }
 					}
 				}
 				AND = {
@@ -1625,213 +1420,209 @@ country_event = {
 					any_owned_province = {
 						NOT = { has_construction = any }
 						NOT = { has_building = regimental_camp }
+						NOT = { has_building = conscription_center }
+						num_free_building_slots = 1
 					}
 				}
 			}
 		}
 	}
+
+	# 水手建筑：码头 / 干船坞
 	option = {
 		name = EDGMP_events.9.05
 		if = {
-			limit = { dip_tech = 24 }
-			while = {
+			limit = { dip_tech = 18 }
+			every_owned_province = {
 				limit = {
-					treasury = 500
-					any_owned_province = {
-						NOT = { has_construction = any }
-						NOT = { has_building = drydock }
+					owner = { treasury = 300 }
+					has_port = yes
+					NOT = { has_construction = any }
+					NOT = { has_building = drydock }
+					OR = {
+						has_building = dock
+						num_free_building_slots = 1
 					}
 				}
-				random_owned_province = {
-					limit = {
-						NOT = { has_construction = any }
-						NOT = { has_building = drydock }
-					}
-					add_building_construction = { building = drydock }
-				}
+				add_building_construction = { building = drydock }
 			}
 		}
-		else = {
-			if = {
-				limit = { dip_tech = 8 }
-				while = {
+		else_if = {
+				limit = { dip_tech = 6 }
+				every_owned_province = {
 					limit = {
-						treasury = 500
-						any_owned_province = {
-							NOT = { has_construction = any }
-							NOT = { has_building = dock }
-						}
-					}
-					random_owned_province = {
-						limit = {
-							NOT = { has_construction = any }
-							NOT = { has_building = dock }
-						}
-						add_building_construction = { building = dock }
-					}
-				}
-			}
-		}
-		trigger = {
-			treasury = 500
-			OR = {
-				AND = {
-					dip_tech = 24
-					any_owned_province = {
-						NOT = { has_construction = any }
-						NOT = { has_building = drydock }
-					}
-				}
-				AND = {
-					dip_tech = 8
-					any_owned_province = {
+						owner = { treasury = 100 }
+						has_port = yes
 						NOT = { has_construction = any }
 						NOT = { has_building = dock }
+						NOT = { has_building = drydock }
+						num_free_building_slots = 1
 					}
+					add_building_construction = { building = dock }
 				}
-			}
-		}
-	}
-	option = {
-		name = EDGMP_events.9.06
-		if = {
-			limit = { dip_tech = 24 }
-			while = {
-				limit = {
-					treasury = 500
-					any_owned_province = {
-						NOT = { has_construction = any }
-						NOT = { has_building = grand_shipyard }
-					}
-				}
-				random_owned_province = {
-					limit = {
-						NOT = { has_construction = any }
-						NOT = { has_building = grand_shipyard }
-					}
-					add_building_construction = { building = grand_shipyard }
-				}
-			}
-		}
-		else = {
-			if = {
-				limit = { dip_tech = 6 }
-				while = {
-					limit = {
-						treasury = 500
-						any_owned_province = {
-							NOT = { has_construction = any }
-							NOT = { has_building = shipyard }
-						}
-					}
-					random_owned_province = {
-						limit = {
-							NOT = { has_construction = any }
-							NOT = { has_building = shipyard }
-						}
-						add_building_construction = { building = shipyard }
-					}
-				}
-			}
 		}
 		trigger = {
-			treasury = 500
 			OR = {
 				AND = {
-					dip_tech = 24
+					dip_tech = 18
 					any_owned_province = {
+						has_port = yes
 						NOT = { has_construction = any }
-						NOT = { has_building = grand_shipyard }
+						NOT = { has_building = drydock }
+						OR = {
+							has_building = dock
+							num_free_building_slots = 1
+						}
 					}
 				}
 				AND = {
 					dip_tech = 6
 					any_owned_province = {
+						has_port = yes
 						NOT = { has_construction = any }
-						NOT = { has_building = shipyard }
+						NOT = { has_building = dock }
+						NOT = { has_building = drydock }
+						num_free_building_slots = 1
 					}
 				}
 			}
 		}
 	}
+
+	# 海军建筑：造船厂 / 大船厂
+	option = {
+		name = EDGMP_events.9.06
+		if = {
+			limit = { dip_tech = 23 }
+			every_owned_province = {
+				limit = {
+					owner = { treasury = 300 }
+					has_port = yes
+					NOT = { has_construction = any }
+					NOT = { has_building = grand_shipyard }
+					OR = {
+						has_building = shipyard
+						num_free_building_slots = 1
+					}
+				}
+				add_building_construction = { building = grand_shipyard }
+			}
+		}
+		else_if = {
+				limit = { dip_tech = 7 }
+				every_owned_province = {
+					limit = {
+						owner = { treasury = 100 }
+						has_port = yes
+						NOT = { has_construction = any }
+						NOT = { has_building = shipyard }
+						NOT = { has_building = grand_shipyard }
+						num_free_building_slots = 1
+					}
+					add_building_construction = { building = shipyard }
+				}
+		}
+		trigger = {
+			OR = {
+				AND = {
+					dip_tech = 23
+					any_owned_province = {
+						has_port = yes
+						NOT = { has_construction = any }
+						NOT = { has_building = grand_shipyard }
+						OR = {
+							has_building = shipyard
+							num_free_building_slots = 1
+						}
+					}
+				}
+				AND = {
+					dip_tech = 7
+					any_owned_province = {
+						has_port = yes
+						NOT = { has_construction = any }
+						NOT = { has_building = shipyard }
+						NOT = { has_building = grand_shipyard }
+						num_free_building_slots = 1
+					}
+				}
+			}
+		}
+	}
+
+	# 贸易建筑：集市 / 贸易仓库 / 证券交易所
 	option = {
 		name = EDGMP_events.9.07
 		if = {
-			limit = { dip_tech = 22 }
-			while = {
+			limit = { dip_tech = 21 }
+			every_owned_province = {
 				limit = {
-					treasury = 500
-					any_owned_province = {
-						NOT = { has_construction = any }
-						NOT = { has_building = stock_exchange }
+					owner = { treasury = 400 }
+					NOT = { has_construction = any }
+					NOT = { has_building = stock_exchange }
+					OR = {
+						has_building = trade_depot
+						has_building = marketplace
+						num_free_building_slots = 1
 					}
 				}
-				random_owned_province = {
-					limit = {
-						NOT = { has_construction = any }
-						NOT = { has_building = stock_exchange }
-					}
-					add_building_construction = { building = stock_exchange }
-				}
+				add_building_construction = { building = stock_exchange }
 			}
 		}
-		else = {
-			if = {
-				limit = { dip_tech = 12 }
-				while = {
+		else_if = {
+				limit = { dip_tech = 16 }
+				every_owned_province = {
 					limit = {
-						treasury = 500
-						any_owned_province = {
-							NOT = { has_construction = any }
-							NOT = { has_building = trade_depot }
+						owner = { treasury = 300 }
+					NOT = { has_construction = any }
+					NOT = { has_building = trade_depot }
+					NOT = { has_building = stock_exchange }
+					OR = {
+						has_building = marketplace
+						num_free_building_slots = 1
 						}
 					}
-					random_owned_province = {
-						limit = {
-							NOT = { has_construction = any }
-							NOT = { has_building = trade_depot }
-						}
-						add_building_construction = { building = trade_depot }
-					}
+					add_building_construction = { building = trade_depot }
 				}
-			}
-			else = {
-				if = {
+		}
+		else_if = {
 					limit = { dip_tech = 4 }
-					while = {
+					every_owned_province = {
 						limit = {
-							treasury = 500
-							any_owned_province = {
-								NOT = { has_construction = any }
-								NOT = { has_building = marketplace }
-							}
+							owner = { treasury = 100 }
+							NOT = { has_construction = any }
+							NOT = { has_building = marketplace }
+							NOT = { has_building = trade_depot }
+							NOT = { has_building = stock_exchange }
+							num_free_building_slots = 1
 						}
-						random_owned_province = {
-							limit = {
-								NOT = { has_construction = any }
-								NOT = { has_building = marketplace }
-							}
-							add_building_construction = { building = marketplace }
-						}
+						add_building_construction = { building = marketplace }
 					}
-				}
-			}
 		}
 		trigger = {
-			treasury = 500
 			OR = {
 				AND = {
-					dip_tech = 22
+					dip_tech = 21
 					any_owned_province = {
 						NOT = { has_construction = any }
 						NOT = { has_building = stock_exchange }
+						OR = {
+							has_building = trade_depot
+							has_building = marketplace
+							num_free_building_slots = 1
+						}
 					}
 				}
 				AND = {
-					dip_tech = 12
+					dip_tech = 16
 					any_owned_province = {
 						NOT = { has_construction = any }
 						NOT = { has_building = trade_depot }
+						NOT = { has_building = stock_exchange }
+						OR = {
+							has_building = marketplace
+							num_free_building_slots = 1
+						}
 					}
 				}
 				AND = {
@@ -1839,61 +1630,57 @@ country_event = {
 					any_owned_province = {
 						NOT = { has_construction = any }
 						NOT = { has_building = marketplace }
+						NOT = { has_building = trade_depot }
+						NOT = { has_building = stock_exchange }
+						num_free_building_slots = 1
 					}
 				}
 			}
 		}
 	}
+
+	# 行政建筑：法院 / 市政厅
 	option = {
 		name = EDGMP_events.9.08
 		if = {
 			limit = { adm_tech = 22 }
-			while = {
+			every_owned_province = {
 				limit = {
-					treasury = 500
-					any_owned_province = {
-						NOT = { has_construction = any }
-						NOT = { has_building = town_hall }
+					owner = { treasury = 200 }
+					NOT = { has_construction = any }
+					NOT = { has_building = town_hall }
+					OR = {
+						has_building = courthouse
+						num_free_building_slots = 1
 					}
 				}
-				random_owned_province = {
-					limit = {
-						NOT = { has_construction = any }
-						NOT = { has_building = town_hall }
-					}
-					add_building_construction = { building = town_hall }
-				}
+				add_building_construction = { building = town_hall }
 			}
 		}
-		else = {
-			if = {
+		else_if = {
 				limit = { adm_tech = 8 }
-				while = {
+				every_owned_province = {
 					limit = {
-						treasury = 500
-						any_owned_province = {
-							NOT = { has_construction = any }
-							NOT = { has_building = courthouse }
-						}
+						owner = { treasury = 100 }
+						NOT = { has_construction = any }
+						NOT = { has_building = courthouse }
+						NOT = { has_building = town_hall }
+						num_free_building_slots = 1
 					}
-					random_owned_province = {
-						limit = {
-							NOT = { has_construction = any }
-							NOT = { has_building = courthouse }
-						}
-						add_building_construction = { building = courthouse }
-					}
+					add_building_construction = { building = courthouse }
 				}
-			}
 		}
 		trigger = {
-			treasury = 500
 			OR = {
 				AND = {
 					adm_tech = 22
 					any_owned_province = {
 						NOT = { has_construction = any }
 						NOT = { has_building = town_hall }
+						OR = {
+							has_building = courthouse
+							num_free_building_slots = 1
+						}
 					}
 				}
 				AND = {
@@ -1901,130 +1688,120 @@ country_event = {
 					any_owned_province = {
 						NOT = { has_construction = any }
 						NOT = { has_building = courthouse }
+						NOT = { has_building = town_hall }
+						num_free_building_slots = 1
 					}
 				}
 			}
 		}
 	}
+
+	# 大学
 	option = {
 		name = EDGMP_events.9.09
 		if = {
 			limit = { adm_tech = 17 }
-			while = {
+			every_owned_province = {
 				limit = {
-					treasury = 500
-					any_owned_province = {
-						NOT = { has_construction = any }
-						NOT = { has_building = university }
-					}
+					owner = { treasury = 300 }
+					NOT = { has_construction = any }
+					NOT = { has_building = university }
+					num_free_building_slots = 1
 				}
-				random_owned_province = {
-					limit = {
-						NOT = { has_construction = any }
-						NOT = { has_building = university }
-					}
-					add_building_construction = { building = university }
-				}
+				add_building_construction = { building = university }
 			}
 		}
 		trigger = {
-			treasury = 500
 			adm_tech = 17
 			any_owned_province = {
 				NOT = { has_construction = any }
 				NOT = { has_building = university }
+				num_free_building_slots = 1
 			}
 		}
 	}
+
+	# 要塞：城堡 / 棱堡 / 星堡 / 要塞
 	option = {
 		name = EDGMP_events.9.10
 		if = {
 			limit = { mil_tech = 24 }
-			while = {
+			every_owned_province = {
 				limit = {
-					treasury = 500
-					any_owned_province = {
-						NOT = { has_construction = any }
-						NOT = { has_building = fort_18th }
+					owner = { treasury = 800 }
+					NOT = { has_construction = any }
+					NOT = { has_building = fort_18th }
+					OR = {
+						has_building = fort_15th
+						has_building = fort_16th
+						has_building = fort_17th
+						num_free_building_slots = 1
 					}
 				}
-				random_owned_province = {
+				add_building_construction = { building = fort_18th }
+			}
+		}
+		else_if = {
+				limit = { mil_tech = 19 }
+				every_owned_province = {
 					limit = {
+						owner = { treasury = 600 }
 						NOT = { has_construction = any }
+						NOT = { has_building = fort_17th }
 						NOT = { has_building = fort_18th }
+						OR = {
+							has_building = fort_15th
+							has_building = fort_16th
+							num_free_building_slots = 1
+						}
 					}
-					add_building_construction = { building = fort_18th }
+					add_building_construction = { building = fort_17th }
 				}
+		}
+		else_if = {
+			limit = { mil_tech = 14 }
+			every_owned_province = {
+				limit = {
+					owner = { treasury = 400 }
+					NOT = { has_construction = any }
+					NOT = { has_building = fort_16th }
+					NOT = { has_building = fort_17th }
+					NOT = { has_building = fort_18th }
+					OR = {
+						has_building = fort_15th
+						num_free_building_slots = 1
+					}
+				}
+				add_building_construction = { building = fort_16th }
 			}
 		}
 		else = {
-			if = {
-				limit = { mil_tech = 19 }
-				while = {
-					limit = {
-						treasury = 500
-						any_owned_province = {
-							NOT = { has_construction = any }
-							NOT = { has_building = fort_17th }
-						}
-					}
-					random_owned_province = {
-						limit = {
-							NOT = { has_construction = any }
-							NOT = { has_building = fort_17th }
-						}
-						add_building_construction = { building = fort_17th }
-					}
+			every_owned_province = {
+				limit = {
+					owner = { treasury = 200 }
+					NOT = { has_construction = any }
+					NOT = { has_building = fort_15th }
+					NOT = { has_building = fort_16th }
+					NOT = { has_building = fort_17th }
+					NOT = { has_building = fort_18th }
+					num_free_building_slots = 1
 				}
-			}
-			else = {
-				if = {
-					limit = { mil_tech = 14 }
-					while = {
-						limit = {
-							treasury = 500
-							any_owned_province = {
-								NOT = { has_construction = any }
-								NOT = { has_building = fort_16th }
-							}
-						}
-						random_owned_province = {
-							limit = {
-								NOT = { has_construction = any }
-								NOT = { has_building = fort_16th }
-							}
-							add_building_construction = { building = fort_16th }
-						}
-					}
-				}
-				else = {
-					while = {
-						limit = {
-							treasury = 500
-							any_owned_province = {
-								NOT = { has_construction = any }
-								NOT = { has_building = fort_15th }
-							}
-						}
-						random_owned_province = {
-							limit = {
-								NOT = { has_construction = any }
-								NOT = { has_building = fort_15th }
-							}
-							add_building_construction = { building = fort_15th }
-						}
-					}
-				}
+				add_building_construction = { building = fort_15th }
 			}
 		}
 		trigger = {
-			treasury = 500
 			OR = {
 				AND = {
 					mil_tech = 24
 					any_owned_province = {
 						NOT = { has_construction = any }
 						NOT = { has_building = fort_18th }
+						OR = {
+							has_building = fort_15th
+							has_building = fort_16th
+							has_building = fort_17th
+							num_free_building_slots = 1
+						}
 					}
 				}
 				AND = {
@@ -2032,6 +1809,12 @@ country_event = {
 					any_owned_province = {
 						NOT = { has_construction = any }
 						NOT = { has_building = fort_17th }
+						NOT = { has_building = fort_18th }
+						OR = {
+							has_building = fort_15th
+							has_building = fort_16th
+							num_free_building_slots = 1
+						}
 					}
 				}
 				AND = {
@@ -2039,443 +1822,389 @@ country_event = {
 					any_owned_province = {
 						NOT = { has_construction = any }
 						NOT = { has_building = fort_16th }
+						NOT = { has_building = fort_17th }
+						NOT = { has_building = fort_18th }
+						OR = {
+							has_building = fort_15th
+							num_free_building_slots = 1
+						}
 					}
 				}
-				any_owned_province = {
-					NOT = { has_construction = any }
-					NOT = { has_building = fort_15th }
+				AND = {
+					any_owned_province = {
+						NOT = { has_construction = any }
+						NOT = { has_building = fort_15th }
+						NOT = { has_building = fort_16th }
+						NOT = { has_building = fort_17th }
+						NOT = { has_building = fort_18th }
+						num_free_building_slots = 1
+					}
 				}
 			}
 		}
 	}
+
+	# 沿海建筑：海岸防线 / 海军炮兵连
 	option = {
 		name = EDGMP_events.9.11
 		if = {
-			limit = { dip_tech = 24 }
-			while = {
+			limit = { dip_tech = 11 }
+			every_owned_province = {
 				limit = {
-					treasury = 500
-					any_owned_province = {
-						NOT = { has_construction = any }
-						NOT = { has_building = naval_battery }
+					owner = { treasury = 200 }
+					has_port = yes
+					NOT = { has_construction = any }
+					NOT = { has_building = naval_battery }
+					OR = {
+						has_building = coastal_defence
+						num_free_building_slots = 1
 					}
 				}
-				random_owned_province = {
-					limit = {
-						NOT = { has_construction = any }
-						NOT = { has_building = naval_battery }
-					}
-					add_building_construction = { building = naval_battery }
-				}
+				add_building_construction = { building = naval_battery }
 			}
 		}
-		else = {
-			if = {
-				limit = { dip_tech = 16 }
-				while = {
-					limit = {
-						treasury = 500
-						any_owned_province = {
-							NOT = { has_construction = any }
-							NOT = { has_building = coastal_defence }
-						}
-					}
-					random_owned_province = {
-						limit = {
-							NOT = { has_construction = any }
-							NOT = { has_building = coastal_defence }
-						}
-						add_building_construction = { building = coastal_defence }
-					}
+		else_if = {
+			limit = { dip_tech = 5 }
+			every_owned_province = {
+				limit = {
+					owner = { treasury = 100 }
+					has_port = yes
+					NOT = { has_construction = any }
+					NOT = { has_building = coastal_defence }
+					NOT = { has_building = naval_battery }
+					num_free_building_slots = 1
 				}
+				add_building_construction = { building = coastal_defence }
 			}
 		}
 		trigger = {
-			treasury = 500
 			OR = {
 				AND = {
-					dip_tech = 24
+					dip_tech = 11
 					any_owned_province = {
+						has_port = yes
 						NOT = { has_construction = any }
 						NOT = { has_building = naval_battery }
+						OR = {
+							has_building = coastal_defence
+							num_free_building_slots = 1
+						}
 					}
 				}
 				AND = {
-					dip_tech = 16
+					dip_tech = 5
 					any_owned_province = {
+						has_port = yes
 						NOT = { has_construction = any }
 						NOT = { has_building = coastal_defence }
+						NOT = { has_building = naval_battery }
+						num_free_building_slots = 1
 					}
 				}
 			}
 		}
 	}
+
+	# 工场建筑：按商品类型建造唯一匹配的工场
 	option = {
 		name = EDGMP_events.9.12
-		while = {
+		every_owned_province = {
 			limit = {
-				adm_tech = 16
-				treasury = 500
-				any_owned_province = {
-					NOT = { has_construction = any }
-					NOT = { has_building = mills }
-					NOT = { has_building = textile }
-					NOT = { has_building = plantations }
-					NOT = { has_building = weapons }
-					NOT = { has_building = wharf }
-					NOT = { has_building = farm_estate }
-					NOT = { has_building = tradecompany }
-				}
+				owner = { treasury = 500 }
+				NOT = { has_construction = any }
+				has_no_manufactory_trigger = yes
+				num_free_building_slots = 1
 			}
-			random_owned_province = {
+			if = {
 				limit = {
-					NOT = { has_construction = any }
-					NOT = { has_building = mills }
-					NOT = { has_building = textile }
-					NOT = { has_building = plantations }
-					NOT = { has_building = weapons }
-					NOT = { has_building = wharf }
-					NOT = { has_building = farm_estate }
-					NOT = { has_building = tradecompany }
+					OR = {
+						trade_goods = naval_supplies
+						trade_goods = fish
+						trade_goods = salt
+					}
+					owner = { dip_tech = 10 }
+				}
+				add_building_construction = { building = wharf }
+			}
+			else_if = {
+				limit = {
+					OR = {
+						trade_goods = copper
+						trade_goods = iron
+					}
+					owner = { mil_tech = 11 }
+				}
+				add_building_construction = { building = weapons }
+			}
+			else_if = {
+				limit = {
+					OR = {
+						trade_goods = wool
+						trade_goods = cloth
+						trade_goods = silk
+						trade_goods = dyes
+					}
+					owner = { adm_tech = 11 }
+				}
+				add_building_construction = { building = textile }
+			}
+			else_if = {
+				limit = {
+					OR = {
+						trade_goods = coffee
+						trade_goods = cotton
+						trade_goods = sugar
+						trade_goods = tobacco
+						trade_goods = tea
+						trade_goods = cocoa
+					}
+					owner = { adm_tech = 14 }
+				}
+				add_building_construction = { building = plantations }
+			}
+			else_if = {
+				limit = {
+					OR = {
+						trade_goods = ivory
+						trade_goods = slaves
+						trade_goods = spices
+						trade_goods = cloves
+						trade_goods = fur
+						trade_goods = incense
+					}
+					owner = { dip_tech = 13 }
+				}
+				add_building_construction = { building = tradecompany }
+			}
+			else_if = {
+				limit = {
+					OR = {
+						trade_goods = grain
+						trade_goods = livestock
+						trade_goods = wine
+					}
+					owner = { adm_tech = 6 }
+				}
+				add_building_construction = { building = farm_estate }
+			}
+			else_if = {
+				limit = {
+					OR = {
+						trade_goods = paper
+						trade_goods = gems
+						trade_goods = tropical_wood
+						trade_goods = glass
+						trade_goods = chinaware
+					}
+					owner = { adm_tech = 16 }
 				}
 				add_building_construction = { building = mills }
 			}
 		}
-		while = {
-			limit = {
-				adm_tech = 16
-				treasury = 500
-				any_owned_province = {
-					NOT = { has_construction = any }
-					NOT = { has_building = mills }
-					NOT = { has_building = textile }
-					NOT = { has_building = plantations }
-					NOT = { has_building = weapons }
-					NOT = { has_building = wharf }
-					NOT = { has_building = farm_estate }
-					NOT = { has_building = tradecompany }
-				}
-			}
-			random_owned_province = {
-				limit = {
-					NOT = { has_construction = any }
-					NOT = { has_building = mills }
-					NOT = { has_building = textile }
-					NOT = { has_building = plantations }
-					NOT = { has_building = weapons }
-					NOT = { has_building = wharf }
-					NOT = { has_building = farm_estate }
-					NOT = { has_building = tradecompany }
-				}
-				add_building_construction = { building = textile }
-			}
-		}
-		while = {
-			limit = {
-				adm_tech = 14
-				treasury = 500
-				any_owned_province = {
-					NOT = { has_construction = any }
-					NOT = { has_building = mills }
-					NOT = { has_building = textile }
-					NOT = { has_building = plantations }
-					NOT = { has_building = weapons }
-					NOT = { has_building = wharf }
-					NOT = { has_building = farm_estate }
-					NOT = { has_building = tradecompany }
-				}
-			}
-			random_owned_province = {
-				limit = {
-					NOT = { has_construction = any }
-					NOT = { has_building = mills }
-					NOT = { has_building = textile }
-					NOT = { has_building = plantations }
-					NOT = { has_building = weapons }
-					NOT = { has_building = wharf }
-					NOT = { has_building = farm_estate }
-					NOT = { has_building = tradecompany }
-				}
-				add_building_construction = { building = plantations }
-			}
-		}
-		while = {
-			limit = {
-				mil_tech = 10
-				treasury = 500
-				any_owned_province = {
-					NOT = { has_construction = any }
-					NOT = { has_building = mills }
-					NOT = { has_building = textile }
-					NOT = { has_building = plantations }
-					NOT = { has_building = weapons }
-					NOT = { has_building = wharf }
-					NOT = { has_building = farm_estate }
-					NOT = { has_building = tradecompany }
-				}
-			}
-			random_owned_province = {
-				limit = {
-					NOT = { has_construction = any }
-					NOT = { has_building = mills }
-					NOT = { has_building = textile }
-					NOT = { has_building = plantations }
-					NOT = { has_building = weapons }
-					NOT = { has_building = wharf }
-					NOT = { has_building = farm_estate }
-					NOT = { has_building = tradecompany }
-				}
-				add_building_construction = { building = weapons }
-			}
-		}
-		while = {
-			limit = {
-				dip_tech = 10
-				treasury = 500
-				any_owned_province = {
-					NOT = { has_construction = any }
-					NOT = { has_building = mills }
-					NOT = { has_building = textile }
-					NOT = { has_building = plantations }
-					NOT = { has_building = weapons }
-					NOT = { has_building = wharf }
-					NOT = { has_building = farm_estate }
-					NOT = { has_building = tradecompany }
-				}
-			}
-			random_owned_province = {
-				limit = {
-					NOT = { has_construction = any }
-					NOT = { has_building = mills }
-					NOT = { has_building = textile }
-					NOT = { has_building = plantations }
-					NOT = { has_building = weapons }
-					NOT = { has_building = wharf }
-					NOT = { has_building = farm_estate }
-					NOT = { has_building = tradecompany }
-				}
-				add_building_construction = { building = wharf }
-			}
-		}
-		while = {
-			limit = {
-				dip_tech = 12
-				treasury = 500
-				any_owned_province = {
-					NOT = { has_construction = any }
-					NOT = { has_building = mills }
-					NOT = { has_building = textile }
-					NOT = { has_building = plantations }
-					NOT = { has_building = weapons }
-					NOT = { has_building = wharf }
-					NOT = { has_building = farm_estate }
-					NOT = { has_building = tradecompany }
-				}
-			}
-			random_owned_province = {
-				limit = {
-					NOT = { has_construction = any }
-					NOT = { has_building = mills }
-					NOT = { has_building = textile }
-					NOT = { has_building = plantations }
-					NOT = { has_building = weapons }
-					NOT = { has_building = wharf }
-					NOT = { has_building = farm_estate }
-					NOT = { has_building = tradecompany }
-				}
-				add_building_construction = { building = tradecompany }
-			}
-		}
-		while = {
-			limit = {
-				adm_tech = 6
-				treasury = 500
-				any_owned_province = {
-					NOT = { has_construction = any }
-					NOT = { has_building = mills }
-					NOT = { has_building = textile }
-					NOT = { has_building = plantations }
-					NOT = { has_building = weapons }
-					NOT = { has_building = wharf }
-					NOT = { has_building = farm_estate }
-					NOT = { has_building = tradecompany }
-				}
-			}
-			random_owned_province = {
-				limit = {
-					NOT = { has_construction = any }
-					NOT = { has_building = mills }
-					NOT = { has_building = textile }
-					NOT = { has_building = plantations }
-					NOT = { has_building = weapons }
-					NOT = { has_building = wharf }
-					NOT = { has_building = farm_estate }
-					NOT = { has_building = tradecompany }
-				}
-				add_building_construction = { building = farm_estate }
-			}
-		}
 		trigger = {
-			treasury = 500
 			any_owned_province = {
 				NOT = { has_construction = any }
-				NOT = { has_building = mills }
-				NOT = { has_building = textile }
-				NOT = { has_building = plantations }
-				NOT = { has_building = weapons }
-				NOT = { has_building = wharf }
-				NOT = { has_building = farm_estate }
-				NOT = { has_building = tradecompany }
+				has_no_manufactory_trigger = yes
+				num_free_building_slots = 1
+				OR = {
+					AND = {
+						OR = {
+							trade_goods = naval_supplies
+							trade_goods = fish
+							trade_goods = salt
+						}
+						ROOT = { dip_tech = 10 }
+					}
+					AND = {
+						OR = {
+							trade_goods = copper
+							trade_goods = iron
+						}
+						ROOT = { mil_tech = 11 }
+					}
+					AND = {
+						OR = {
+							trade_goods = wool
+							trade_goods = cloth
+							trade_goods = silk
+							trade_goods = dyes
+						}
+						ROOT = { adm_tech = 11 }
+					}
+					AND = {
+						OR = {
+							trade_goods = coffee
+							trade_goods = cotton
+							trade_goods = sugar
+							trade_goods = tobacco
+							trade_goods = tea
+							trade_goods = cocoa
+						}
+						ROOT = { adm_tech = 14 }
+					}
+					AND = {
+						OR = {
+							trade_goods = ivory
+							trade_goods = slaves
+							trade_goods = spices
+							trade_goods = cloves
+							trade_goods = fur
+							trade_goods = incense
+						}
+						ROOT = { dip_tech = 13 }
+					}
+					AND = {
+						OR = {
+							trade_goods = grain
+							trade_goods = livestock
+							trade_goods = wine
+						}
+						ROOT = { adm_tech = 6 }
+					}
+					AND = {
+						OR = {
+							trade_goods = paper
+							trade_goods = gems
+							trade_goods = tropical_wood
+							trade_goods = glass
+							trade_goods = chinaware
+						}
+						ROOT = { adm_tech = 16 }
+					}
+				}
 			}
 		}
 	}
+
+	# 壁垒
 	option = {
 		name = EDGMP_events.9.13
-		if = {
-			limit = { mil_tech = 15 }
-			while = {
-				limit = {
-					treasury = 500
-					any_owned_province = {
-						NOT = { has_construction = any }
-						NOT = { has_building = ramparts }
-					}
-				}
-				random_owned_province = {
-					limit = {
-						NOT = { has_construction = any }
-						NOT = { has_building = ramparts }
-					}
-					add_building_construction = { building = ramparts }
-				}
+		every_owned_province = {
+			limit = {
+				owner = { treasury = 500 }
+				NOT = { has_construction = any }
+				has_no_manufactory_trigger = yes
+				num_free_building_slots = 1
 			}
+			add_building_construction = { building = ramparts }
 		}
 		trigger = {
-			treasury = 500
-			mil_tech = 15
+			adm_tech = 6
 			any_owned_province = {
 				NOT = { has_construction = any }
-				NOT = { has_building = ramparts }
+				has_no_manufactory_trigger = yes
+				num_free_building_slots = 1
 			}
 		}
 	}
+
+	# 强制征兵办公室
 	option = {
 		name = EDGMP_events.9.14
-		if = {
-			limit = { mil_tech = 14 }
-			while = {
-				limit = {
-					treasury = 500
-					any_owned_province = {
-						NOT = { has_construction = any }
-						NOT = { has_building = impressment_offices }
-					}
-				}
-				random_owned_province = {
-					limit = {
-						NOT = { has_construction = any }
-						NOT = { has_building = impressment_offices }
-					}
-					add_building_construction = { building = impressment_offices }
-				}
+		every_owned_province = {
+			limit = {
+				owner = { treasury = 500 }
+				has_port = yes
+				NOT = { has_construction = any }
+				has_no_manufactory_trigger = yes
+				num_free_building_slots = 1
 			}
+			add_building_construction = { building = impressment_offices }
 		}
 		trigger = {
-			treasury = 500
-			mil_tech = 14
+			dip_tech = 7
 			any_owned_province = {
+				has_port = yes
 				NOT = { has_construction = any }
-				NOT = { has_building = impressment_offices }
+				has_no_manufactory_trigger = yes
+				num_free_building_slots = 1
 			}
 		}
 	}
+
+	# 州议会：同一区域只能有一个
 	option = {
 		name = EDGMP_events.9.15
-		if = {
-			limit = { adm_tech = 22 }
-			while = {
-				limit = {
-					treasury = 500
-					any_owned_province = {
-						NOT = { has_construction = any }
-						NOT = { has_building = state_house }
+		every_owned_province = {
+			limit = {
+				owner = { treasury = 500 }
+				NOT = { has_construction = any }
+				has_no_manufactory_trigger = yes
+				num_free_building_slots = 1
+				NOT = {
+					area_for_scope_province = {
+						owner = { tag = ROOT }
+						OR = {
+							has_building = state_house
+							has_construction = state_house
+						}
 					}
-				}
-				random_owned_province = {
-					limit = {
-						NOT = { has_construction = any }
-						NOT = { has_building = state_house }
-					}
-					add_building_construction = { building = state_house }
 				}
 			}
+			add_building_construction = { building = state_house }
 		}
 		trigger = {
-			treasury = 500
-			adm_tech = 22
+			adm_tech = 12
 			any_owned_province = {
 				NOT = { has_construction = any }
-				NOT = { has_building = state_house }
+				has_no_manufactory_trigger = yes
+				num_free_building_slots = 1
+				NOT = {
+					area_for_scope_province = {
+						owner = { tag = ROOT }
+						OR = {
+							has_building = state_house
+							has_construction = state_house
+						}
+					}
+				}
 			}
 		}
 	}
+
+	# 士兵之家
 	option = {
 		name = EDGMP_events.9.16
-		if = {
-			limit = { mil_tech = 19 }
-			while = {
-				limit = {
-					treasury = 500
-					any_owned_province = {
-						NOT = { has_construction = any }
-						NOT = { has_building = soldier_households }
-					}
-				}
-				random_owned_province = {
-					limit = {
-						NOT = { has_construction = any }
-						NOT = { has_building = soldier_households }
-					}
-					add_building_construction = { building = soldier_households }
-				}
+		every_owned_province = {
+			limit = {
+				owner = { treasury = 500 }
+				NOT = { has_construction = any }
+				has_no_manufactory_trigger = yes
+				num_free_building_slots = 1
 			}
+			add_building_construction = { building = soldier_households }
 		}
 		trigger = {
-			treasury = 500
-			mil_tech = 19
+			adm_tech = 15
 			any_owned_province = {
 				NOT = { has_construction = any }
-				NOT = { has_building = soldier_households }
+				has_no_manufactory_trigger = yes
+				num_free_building_slots = 1
 			}
 		}
 	}
+
+	# 熔炉：Rule Britannia、煤炭省份、行政科技 21
 	option = {
 		name = EDGMP_events.9.17
-		if = {
-			limit = { adm_tech = 16 }
-			while = {
-				limit = {
-					treasury = 500
-					any_owned_province = {
-						NOT = { has_construction = any }
-						NOT = { has_building = furnace }
-					}
-				}
-				random_owned_province = {
-					limit = {
-						NOT = { has_construction = any }
-						NOT = { has_building = furnace }
-					}
-					add_building_construction = { building = furnace }
-				}
+		every_owned_province = {
+			limit = {
+				owner = { treasury = 500 }
+				trade_goods = coal
+				NOT = { has_construction = any }
+				has_no_manufactory_trigger = yes
+				num_free_building_slots = 1
 			}
+			add_building_construction = { building = furnace }
 		}
 		trigger = {
-			treasury = 500
-			adm_tech = 16
+			has_dlc = "Rule Britannia"
+			adm_tech = 21
 			any_owned_province = {
+				trade_goods = coal
 				NOT = { has_construction = any }
-				NOT = { has_building = furnace }
+				has_no_manufactory_trigger = yes
+				num_free_building_slots = 1
 			}
 		}
 	}

@@ -1,0 +1,425 @@
+graphical_culture = asiangfx
+color = {
+  139
+  55
+  207
+}
+historical_idea_groups = {
+  
+  humanist_ideas
+  trade_ideas
+  quantity_ideas
+  offensive_ideas
+  expansion_ideas
+  economic_ideas
+  defensive_ideas
+  administrative_ideas
+}
+historical_units = {
+  steppe_riders
+  steppe_lancers
+  steppe_mounted_raiders
+  steppe_cavalry
+  steppe_uhlans
+  steppe_raiders
+  steppe_footmen
+  steppe_musketeers
+  steppe_infantry
+  steppe_rifles
+  reformed_steppe_rifles
+}
+monarch_names = {
+  "?–ÑôT?QêS" 	# Agbarjin
+	"?–±S" 	# Adai
+	"úOTr" 	# Altan
+	"?–	TkQ" 	# Arigaba
+	"?–œğS" 	# Arugtai
+	"1r²wÎÔb›RkQ¾" 	# Ayurparibhadra
+	"ZSê" 	# Bodi
+	"+RKQ" 	# Bek
+	"ôTÈT(g" 	# Bahamu
+	"ôT?Q¯e" 	# Bars
+	"^ö^" 	# Buyan
+	"ÅVÌ‘KQşV" 	# Biligtü
+	"¾ö^" 	# Dayan
+	"TrÌ‘ôT" 	# Delbeg
+	"˜òT" 	# Ejei
+	"˜ÒR=OKQ" 	# Elbeg
+	"i`KQ" 	# Engke
+	"51u" 	# Güyük
+	"dW" 	# Gün
+	"<››Rd" 	# Gulichi
+	"SSÌ‘KQşV" 	# Jorightu
+	"ıVÅVÈp" 	# Kublai
+	"––" 	# Köke
+	"—g9N" 	# Ligdan
+	"lš?QäS?Q	T`" 	# Markörgis
+	"™„åT" 	# Möngke
+	"ánıœ" 	# Manduulun
+	"ŒRw" 	# Öljei
+	"NQ÷–" 	# Örüg
+	"¡e¦NLRyk" 	# Oyiradai
+	"z–ğS" 	# Ögödei
+	"wmqS" 	# Qayshan
+	"ŒTNLR" 	# Qoshila
+	"ió—" 	# Sayn
+	"Ux·VkQLR" 	# Suddhipala
+	"±SI`" 	# Tayisung
+	"Á”(gw" 	# Temujin
+	"^(g?Q" 	# Temür
+	"10k" 	# Toghun
+	"Öb÷–" 	# Tolui
+	"Ãy±‚" 	# Toq
+	"LN(„ÈTÒR" 	# Uskhal
+	"mNYR" 	# Yesün
+	"?–Ì‘" 	# Ariq
+	"Ôbı" 	# Batu
+	"˜ÒRêS	Tyk" 	# Eljigidei
+	".gd" 	# Joichi
+	"SbegYR" 	# Darayisung
+	"şVè•" 	# Tümen
+	"ïQ’d"
+	"?–·VÌ‘šNú‹¯e" 	# Adrianos
+	"?–aSúWeY¯e" 	# Akakios
+	"šN†SqS·VW¯e" 	# Alexandros
+	"?–±ƒKQîO¯e" 	# Alexios
+	"?–³u¯eTXîO¯e" 	# Anastasios
+	"‰R³uXbÌ‘eY¯e" 	# Anatolios
+	"‰R·VÈpšN¯e" 	# Andreas
+	"‰R·Vm<SÑy¯e" 	# Andronikos
+	"‰R·Vs|eY¯e" 	# Anthemios
+	"‰RĞc«ƒ¯e" 	# Anthimos
+	"‰R‚„eY—¯e" 	# Antiokhos
+	"‰RN<SeY¯e" 	# Antonios
+	"?–âlW<SeY¯e" 	# Apollonios
+	"?–^X<SeY¯e" 	# Arsenios
+	"?–SÒVs|ÄO¯e" 	# Artemios
+	"?–TX³uîO¯e" 	# Athanasios
+	"ôT¾¯e" 	# Bardas
+	"ôTYWpN" 	# Bartholomaios
+	"ôT‰S" 	# Basileios
+	")R(„Yu¯e" 	# Belisarios
+	"ZSOÄr'k¯e" 	# Boethios
+	"ZS¯eâlÌ‘eY¯e" 	# Bosporios
+	"kÌ‘¯eXbyW¯e" 	# Khristophoros
+	"úWQhXb" 	# Khrysanthos
+	"KQÌ‘0täSªR¯e" 	# Khrysogonos
+	"¾s|šNú‹¯e" 	# Damianos
+	"¾<SS" 	# Daniel
+	"'YkS" 	# David
+	"cRs|yrÌ‘eY¯e" 	# Demetrios
+	",r'k9h<S" 	# Diogenes
+	"ÄreY<SîO¯e" 	# Dionysios
+	"YWîO¯e" 	# Dorotheos
+	"ÃWS÷–HYeY¯e" 	# Eirenaios
+	"2SYKQîO¯e" 	# Eudoxios
+	"2S¯eyrÉbĞcLN¯e" 	# Eustratios
+	"'k9h<SeY¯e" 	# Eugenios
+	"2Sòƒs|eY¯e" 	# Euphemios
+	"'k^XÔkeY¯e" 	# Eusebios
+	"2S¯eTX‰LN¯e" 	# Eustathios
+	"ÃWN6wm¯e" 	# Evangelos
+	" R^Ì‘ÃWS" 	# Gabriel
+	"ö^³uêeY¯e" 	# Gennadios
+	"TN»leY¯e" 	# Georgios
+	"<hÉb‰«ƒ¯e" 	# Gerasimos
+	"6wSlšú‹¯e" 	# Germanos
+	"<h÷–bÉb¯e" 	# Gregoras
+	"<hÌ‘Øš)R" 	# Gregorios
+	"kKQXbÌ‘eY¯e" 	# Hektorios
+	"kÌ‘šN¯e" 	# Helias
+	"^ÉbKQeu" 	# Herakleios
+	"^WîO¯e" 	# Hierotheos
+	"^…hÌ‘eY¯e" 	# Himerios
+	"TëXfWN" 	# Konstantinos
+	"^+Ym¯e" 	# Pavlos
+	"<SÑy³R¯e" 	# Nikolaos
+	"ÃW…m?–¯e" 	# Aineias
+	"?–±ƒKQîO¯e" 	# Alexeios
+	"‰R^W‰eY¯e" 	# Ambrosios
+	"ÄrÄO<S0t¯e" 	# Dionysos
+	"ÃWS®vêeY¯e" 	# Elpidios
+	"kKQXb" 	# Hektor
+	"aS¯eXb3w" 	# Kastor
+	"üfªRÃWS" 	# Manouel
+	"lš*YeY¯e" 	# Matthaios
+	"…m¯eXb3w" 	# Nestor
+	"<SÑy…h¾¯e" 	# Nikomedes
+	"eY÷–¯eyr¯e" 	# Orestes
+	"^±ƒ™„" 	# Palaimon
+	"iOÉb	TeY¯e" 	# Pelagios
+	"iOyrW¯e" 	# Petros
+	"òƒ)R™„" 	# Philemon
+	"òƒ)Râl¯e" 	# Philippos
+	"¯eNW¾Ì‘eY¯e" 	# Skantarios
+	"¯eyráQú‹¯e" 	# Stefanos
+	"ÄreYYW¯e" 	# Theodoros
+	"Xblš¯e" 	# Thomas
+	"nfWÑy®veY¯e" 	# Prokopios
+	"¦u‰R<S¯e" 	# Ioannes
+	"O?–‹R" 	# Iason
+}
+leader_names = {
+  "?–ÑôT?QêS" 	# Agbarjin
+	"?–±S" 	# Adai
+	"úOTr" 	# Altan
+	"?–	TkQ" 	# Arigaba
+	"?–œğS" 	# Arugtai
+	"1r²wÎÔb›RkQ¾" 	# Ayurparibhadra
+	"ZSê" 	# Bodi
+	"+RKQ" 	# Bek
+	"ôTÈT(g" 	# Bahamu
+	"ôT?Q¯e" 	# Bars
+	"^ö^" 	# Buyan
+	"ÅVÌ‘KQşV" 	# Biligtü
+	"¾ö^" 	# Dayan
+	"TrÌ‘ôT" 	# Delbeg
+	"˜òT" 	# Ejei
+	"˜ÒR=OKQ" 	# Elbeg
+	"i`KQ" 	# Engke
+	"51u" 	# Güyük
+	"dW" 	# Gün
+	"<››Rd" 	# Gulichi
+	"ÿa˜t(ís" 	# Irinchibal
+	"SSÌ‘KQşV" 	# Jorightu
+	"ıVÅVÈp" 	# Kublai
+	"––" 	# Köke
+	"—g9N" 	# Ligdan
+	"lš?QäS?Q	T`" 	# Markörgis
+	"™„åT" 	# Möngke
+	"ánıœ" 	# Manduulun
+	"ŒRw" 	# Öljei
+	"NQ÷–" 	# Örüg
+	"¡e¦NLRyk" 	# Oyiradai
+	"z–ğS" 	# Ögödei
+	"wmqS" 	# Qayshan
+	"ŒTNLR" 	# Qoshila
+	"ió—" 	# Sayn
+	"Ux·VkQLR" 	# Suddhipala
+	"±SI`" 	# Tayisung
+	"Á”(gw" 	# Temujin
+	"^(g?Q" 	# Temür
+	"10k" 	# Toghun
+	"Öb÷–" 	# Tolui
+	"Ãy±‚" 	# Toq
+	"LN(„ÈTÒR" 	# Uskhal
+	"mNYR" 	# Yesün
+	"?–Ì‘" 	# Ariq
+	"Ôbı" 	# Batu
+	"˜ÒRêS	Tyk" 	# Eljigidei
+	".gd" 	# Joichi
+	"SbegYR" 	# Darayisung
+	"şVè•" 	# Tümen
+	"ïQ’d"
+	"?–·VÌ‘šNú‹¯e" 	# Adrianos
+	"?–aSúWeY¯e" 	# Akakios
+	"šN†SqS·VW¯e" 	# Alexandros
+	"?–±ƒKQîO¯e" 	# Alexios
+	"?–³u¯eTXîO¯e" 	# Anastasios
+	"‰R³uXbÌ‘eY¯e" 	# Anatolios
+	"‰R·VÈpšN¯e" 	# Andreas
+	"‰R·Vm<SÑy¯e" 	# Andronikos
+	"‰R·Vs|eY¯e" 	# Anthemios
+	"‰RĞc«ƒ¯e" 	# Anthimos
+	"‰R‚„eY—¯e" 	# Antiokhos
+	"‰RN<SeY¯e" 	# Antonios
+	"?–âlW<SeY¯e" 	# Apollonios
+	"?–^X<SeY¯e" 	# Arsenios
+	"?–SÒVs|ÄO¯e" 	# Artemios
+	"?–TX³uîO¯e" 	# Athanasios
+	"ôT¾¯e" 	# Bardas
+	"ôTYWpN" 	# Bartholomaios
+	"ôT‰S" 	# Basileios
+	")R(„Yu¯e" 	# Belisarios
+	"ZSOÄr'k¯e" 	# Boethios
+	"ZS¯eâlÌ‘eY¯e" 	# Bosporios
+	"kÌ‘¯eXbyW¯e" 	# Khristophoros
+	"úWQhXb" 	# Khrysanthos
+	"KQÌ‘0täSªR¯e" 	# Khrysogonos
+	"¾s|šNú‹¯e" 	# Damianos
+	"¾<SS" 	# Daniel
+	"'YkS" 	# David
+	"cRs|yrÌ‘eY¯e" 	# Demetrios
+	",r'k9h<S" 	# Diogenes
+	"ÄreY<SîO¯e" 	# Dionysios
+	"YWîO¯e" 	# Dorotheos
+	"ÃWS÷–HYeY¯e" 	# Eirenaios
+	"2SYKQîO¯e" 	# Eudoxios
+	"2S¯eyrÉbĞcLN¯e" 	# Eustratios
+	"'k9h<SeY¯e" 	# Eugenios
+	"2Sòƒs|eY¯e" 	# Euphemios
+	"'k^XÔkeY¯e" 	# Eusebios
+	"2S¯eTX‰LN¯e" 	# Eustathios
+	"ÃWN6wm¯e" 	# Evangelos
+	" R^Ì‘ÃWS" 	# Gabriel
+	"ö^³uêeY¯e" 	# Gennadios
+	"TN»leY¯e" 	# Georgios
+	"<hÉb‰«ƒ¯e" 	# Gerasimos
+	"6wSlšú‹¯e" 	# Germanos
+	"<h÷–bÉb¯e" 	# Gregoras
+	"<hÌ‘Øš)R" 	# Gregorios
+	"kKQXbÌ‘eY¯e" 	# Hektorios
+	"kÌ‘šN¯e" 	# Helias
+	"^ÉbKQeu" 	# Herakleios
+	"^WîO¯e" 	# Hierotheos
+	"^…hÌ‘eY¯e" 	# Himerios
+	"TëXfWN" 	# Konstantinos
+	"^+Ym¯e" 	# Pavlos
+	"<SÑy³R¯e" 	# Nikolaos
+	"ÃW…m?–¯e" 	# Aineias
+	"?–±ƒKQîO¯e" 	# Alexeios
+	"‰R^W‰eY¯e" 	# Ambrosios
+	"ÄrÄO<S0t¯e" 	# Dionysos
+	"ÃWS®vêeY¯e" 	# Elpidios
+	"kKQXb" 	# Hektor
+	"aS¯eXb3w" 	# Kastor
+	"üfªRÃWS" 	# Manouel
+	"lš*YeY¯e" 	# Matthaios
+	"…m¯eXb3w" 	# Nestor
+	"<SÑy…h¾¯e" 	# Nikomedes
+	"eY÷–¯eyr¯e" 	# Orestes
+	"^±ƒ™„" 	# Palaimon
+	"iOÉb	TeY¯e" 	# Pelagios
+	"iOyrW¯e" 	# Petros
+	"òƒ)R™„" 	# Philemon
+	"òƒ)Râl¯e" 	# Philippos
+	"¯eNW¾Ì‘eY¯e" 	# Skantarios
+	"¯eyráQú‹¯e" 	# Stefanos
+	"ÄreYYW¯e" 	# Theodoros
+	"Xblš¯e" 	# Thomas
+	"nfWÑy®veY¯e" 	# Prokopios
+	"¦u‰R<S¯e" 	# Ioannes
+	"O?–‹R" 	# Iason
+}
+ship_names = {
+ "?–ÑôT?QêS" 	# Agbarjin
+	"?–±S" 	# Adai
+	"úOTr" 	# Altan
+	"?–	TkQ" 	# Arigaba
+	"?–œğS" 	# Arugtai
+	"1r²wÎÔb›RkQ¾" 	# Ayurparibhadra
+	"ZSê" 	# Bodi
+	"+RKQ" 	# Bek
+	"ôTÈT(g" 	# Bahamu
+	"ôT?Q¯e" 	# Bars
+	"^ö^" 	# Buyan
+	"ÅVÌ‘KQşV" 	# Biligtü
+	"¾ö^" 	# Dayan
+	"TrÌ‘ôT" 	# Delbeg
+	"˜òT" 	# Ejei
+	"˜ÒR=OKQ" 	# Elbeg
+	"i`KQ" 	# Engke
+	"51u" 	# Güyük
+	"dW" 	# Gün
+	"<››Rd" 	# Gulichi
+	"ÿa˜t(ís" 	# Irinchibal
+	"SSÌ‘KQşV" 	# Jorightu
+	"ıVÅVÈp" 	# Kublai
+	"––" 	# Köke
+	"—g9N" 	# Ligdan
+	"lš?QäS?Q	T`" 	# Markörgis
+	"™„åT" 	# Möngke
+	"ánıœ" 	# Manduulun
+	"ŒRw" 	# Öljei
+	"NQ÷–" 	# Örüg
+	"¡e¦NLRyk" 	# Oyiradai
+	"z–ğS" 	# Ögödei
+	"wmqS" 	# Qayshan
+	"ŒTNLR" 	# Qoshila
+	"ió—" 	# Sayn
+	"Ux·VkQLR" 	# Suddhipala
+	"±SI`" 	# Tayisung
+	"Á”(gw" 	# Temujin
+	"^(g?Q" 	# Temür
+	"10k" 	# Toghun
+	"Öb÷–" 	# Tolui
+	"Ãy±‚" 	# Toq
+	"LN(„ÈTÒR" 	# Uskhal
+	"mNYR" 	# Yesün
+	"?–Ì‘" 	# Ariq
+	"Ôbı" 	# Batu
+	"˜ÒRêS	Tyk" 	# Eljigidei
+	".gd" 	# Joichi
+	"SbegYR" 	# Darayisung
+	"şVè•" 	# Tümen
+	"ïQ’d"
+	"?–·VÌ‘šNú‹¯e" 	# Adrianos
+	"?–aSúWeY¯e" 	# Akakios
+	"šN†SqS·VW¯e" 	# Alexandros
+	"?–±ƒKQîO¯e" 	# Alexios
+	"?–³u¯eTXîO¯e" 	# Anastasios
+	"‰R³uXbÌ‘eY¯e" 	# Anatolios
+	"‰R·VÈpšN¯e" 	# Andreas
+	"‰R·Vm<SÑy¯e" 	# Andronikos
+	"‰R·Vs|eY¯e" 	# Anthemios
+	"‰RĞc«ƒ¯e" 	# Anthimos
+	"‰R‚„eY—¯e" 	# Antiokhos
+	"‰RN<SeY¯e" 	# Antonios
+	"?–âlW<SeY¯e" 	# Apollonios
+	"?–^X<SeY¯e" 	# Arsenios
+	"?–SÒVs|ÄO¯e" 	# Artemios
+	"?–TX³uîO¯e" 	# Athanasios
+	"ôT¾¯e" 	# Bardas
+	"ôTYWpN" 	# Bartholomaios
+	"ôT‰S" 	# Basileios
+	")R(„Yu¯e" 	# Belisarios
+	"ZSOÄr'k¯e" 	# Boethios
+	"ZS¯eâlÌ‘eY¯e" 	# Bosporios
+	"kÌ‘¯eXbyW¯e" 	# Khristophoros
+	"úWQhXb" 	# Khrysanthos
+	"KQÌ‘0täSªR¯e" 	# Khrysogonos
+	"¾s|šNú‹¯e" 	# Damianos
+	"¾<SS" 	# Daniel
+	"'YkS" 	# David
+	"cRs|yrÌ‘eY¯e" 	# Demetrios
+	",r'k9h<S" 	# Diogenes
+	"ÄreY<SîO¯e" 	# Dionysios
+	"YWîO¯e" 	# Dorotheos
+	"ÃWS÷–HYeY¯e" 	# Eirenaios
+	"2SYKQîO¯e" 	# Eudoxios
+	"2S¯eyrÉbĞcLN¯e" 	# Eustratios
+	"'k9h<SeY¯e" 	# Eugenios
+	"2Sòƒs|eY¯e" 	# Euphemios
+	"'k^XÔkeY¯e" 	# Eusebios
+	"2S¯eTX‰LN¯e" 	# Eustathios
+	"ÃWN6wm¯e" 	# Evangelos
+	" R^Ì‘ÃWS" 	# Gabriel
+	"ö^³uêeY¯e" 	# Gennadios
+	"TN»leY¯e" 	# Georgios
+	"<hÉb‰«ƒ¯e" 	# Gerasimos
+	"6wSlšú‹¯e" 	# Germanos
+	"<h÷–bÉb¯e" 	# Gregoras
+	"<hÌ‘Øš)R" 	# Gregorios
+	"kKQXbÌ‘eY¯e" 	# Hektorios
+	"kÌ‘šN¯e" 	# Helias
+	"^ÉbKQeu" 	# Herakleios
+	"^WîO¯e" 	# Hierotheos
+	"^…hÌ‘eY¯e" 	# Himerios
+	"TëXfWN" 	# Konstantinos
+	"^+Ym¯e" 	# Pavlos
+	"<SÑy³R¯e" 	# Nikolaos
+	"ÃW…m?–¯e" 	# Aineias
+	"?–±ƒKQîO¯e" 	# Alexeios
+	"‰R^W‰eY¯e" 	# Ambrosios
+	"ÄrÄO<S0t¯e" 	# Dionysos
+	"ÃWS®vêeY¯e" 	# Elpidios
+	"kKQXb" 	# Hektor
+	"aS¯eXb3w" 	# Kastor
+	"üfªRÃWS" 	# Manouel
+	"lš*YeY¯e" 	# Matthaios
+	"…m¯eXb3w" 	# Nestor
+	"<SÑy…h¾¯e" 	# Nikomedes
+	"eY÷–¯eyr¯e" 	# Orestes
+	"^±ƒ™„" 	# Palaimon
+	"iOÉb	TeY¯e" 	# Pelagios
+	"iOyrW¯e" 	# Petros
+	"òƒ)R™„" 	# Philemon
+	"òƒ)Râl¯e" 	# Philippos
+	"¯eNW¾Ì‘eY¯e" 	# Skantarios
+	"¯eyráQú‹¯e" 	# Stefanos
+	"ÄreYYW¯e" 	# Theodoros
+	"Xblš¯e" 	# Thomas
+	"nfWÑy®veY¯e" 	# Prokopios
+	"¦u‰R<S¯e" 	# Ioannes
+	"O?–‹R" 	# Iason
+}

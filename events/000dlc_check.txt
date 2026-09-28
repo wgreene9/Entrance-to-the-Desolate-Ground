@@ -196,3 +196,39 @@ country_event = {#扁扁的彩蛋
 		add_prestige_or_monarch_power = { amount = 10 }
 	}
 }
+country_event = {#不要打其他mod
+	id = EDG_DLC_check_event.4
+	title = EDG_DLC_check_event.4.title
+	desc = EDG_DLC_check_event.4.desc
+	picture = WESTERNISATION_eventPicture
+	fire_only_once = yes
+	is_triggered_only = yes
+	trigger = {
+		ai = no
+		is_year = 1445
+	}
+	option = {#好好好。
+		name = EDG_DLC_check_event.4.aa
+		custom_tooltip = EDG_DLC_check_event_4_aa_tt
+	}
+}
+country_event = {#不要打其他mod
+	id = EDG_DLC_check_event.5
+	title = EDG_DLC_check_event.5.title
+	desc = EDG_DLC_check_event.5.desc
+	picture = WESTERNISATION_eventPicture
+	fire_only_once = yes
+	is_triggered_only = yes
+	trigger = {
+		ai = no
+		is_year = 1460
+		or = {
+			tag = MEN
+			was_tag = MEN
+		}
+	}
+	option = {#好好好。
+		name = EDG_DLC_check_event.5.aa
+		custom_tooltip = EDG_DLC_check_event_5_aa_tt
+	}
+}

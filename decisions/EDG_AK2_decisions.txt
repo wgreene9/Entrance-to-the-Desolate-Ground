@@ -666,6 +666,7 @@ country_decisions = {
 		color={0 255 255}
 		potential = {
 			has_country_flag = EDG_IR1_reform_select_12_flag
+			has_country_flag = EDG_IR1_reform_select_12_flag_1
 		}
 		allow = {
 			adm_power = 100

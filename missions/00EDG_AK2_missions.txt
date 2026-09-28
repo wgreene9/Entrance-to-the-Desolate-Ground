@@ -664,7 +664,7 @@
 				first_custom_tooltip = "EDG_AK2_E1_2_tool"
 				first_limit = "
 					or = {
-						not = { exist = TIM }
+						not = { exists = TIM }
 						ROOT = {
 							has_won_war_against = { max_years_since = 25 who = TIM }
 						}
