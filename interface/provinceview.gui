@@ -1889,30 +1889,6 @@ guiTypes = {
                 scripted = yes
                 clicksound = click
             }
-			#BAV
-			guiButtonType = {
-                name = "EDG_BAV_GUI_build_beer_factory_button"
-                position = { x = 193 y = 520 }
-                quadTextureSprite ="EDG_BAV_GUI_build_beer_factory_button"
-                scripted = yes
-                clicksound = click
-            }
-			guiButtonType = {
-				name = "EDG_BAV_GUI_change_goods_to_grain_button"
-				position = { x = 193 y = 520 }
-				quadTextureSprite ="EDG_BAV_GUI_change_goods_to_grain_button"
-				scripted = yes
-				clicksound = click
-			}
-			#FDM
-			guiButtonType = {
-				name = "EDG_FDM_GUI_military_control_button"
-				position = { x = 193 y = 520 }
-				quadTextureSprite = "EDG_FDM_GUI_military_control_button"
-				scripted = yes
-				clicksound = click
-			}
-
 			#TODO make a nice button
 			guiButtonType = {
 				name ="tradepost_button"
@@ -2717,36 +2693,42 @@ guiTypes = {
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_paris"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_193"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_besancon"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_174"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_bordeaux_j2"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_201"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_marseille"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_202"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_avignon"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_203"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_lyon"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				#不列颠
 				iconType = {
@@ -2754,102 +2736,119 @@ guiTypes = {
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_dublin"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_249"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_ayr_glasgow"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_248"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_edinborough"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_246"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_newcastle"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_247"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_carlisle"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_245"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_york"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_4375"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_chester"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_1861"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_nottingham"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_243"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_nottingham"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_4372"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_coventry"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_4370"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_cambridge_j2"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_234"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_salisbury"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_239"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_bristol"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_237"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_oxford"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_235"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_kent"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_236"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_london_j1"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_4373"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_exeter"
 					scripted = yes
+					alwaystransparent = yes
 				}
 
 				#伊比利亚
@@ -2858,84 +2857,98 @@ guiTypes = {
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_bilbao"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_213"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_barcelona"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_232"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_braganca"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_231"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_porto"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_1851"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_coimbra"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_227"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_lisboa"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_224"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_sevilla"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_225"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_cordoba"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_223"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_granada"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_220"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_valencia"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_217"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_madrid_j1"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_219"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_toledo_j"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_4551"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_avila"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_216"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_salamanca1"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				#马格里布
 				iconType = {
@@ -2943,66 +2956,77 @@ guiTypes = {
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_tangiers"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_4561"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_tetouan"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_343"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_fez"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_2467"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_arabic_2"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_344"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_marrakech_j1"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_2464"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_ourzazate"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_338"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_mitija_algiers"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_340"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_constantine"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_4566"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_kairouan_j"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_341"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_tunis"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_2473"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_sousse"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				#埃及
 				iconType = {
@@ -3010,30 +3034,35 @@ guiTypes = {
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_alexandria"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_363"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_damietta"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_2316"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_pyramids"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_361"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_cairo"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_359"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_nilefayyum"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				#非洲之角
 				iconType = {
@@ -3041,18 +3070,21 @@ guiTypes = {
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_aksum_j1"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_1224"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_nilefayyum"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_1205"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_mogadishu_j2"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				#阿拉伯
 				iconType = {
@@ -3060,18 +3092,21 @@ guiTypes = {
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_sanaa"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_385"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_mecca"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_384"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_medina"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				#马什里克
 				iconType = {
@@ -3079,78 +3114,91 @@ guiTypes = {
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_jerusalem"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_364"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_gaza"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_1854"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_akkon"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_1855"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_tyre"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_382"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_damascus"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_378"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_trablussham"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_2313"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_antioch"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_377"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_aleppo"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_411"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_mosul"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_410"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_baghdad"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_2311"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_najaf"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_408"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_medina"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_1849"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_hama"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				#安纳托利亚
 				iconType = {
@@ -3158,36 +3206,42 @@ guiTypes = {
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_nicosia"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_320"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_rhodos"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_163"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_creta"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_318"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_smyrna"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_330"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_trebizond"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_317"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_bursa"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				#巴尔干
 				iconType = {
@@ -3195,42 +3249,49 @@ guiTypes = {
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_constantinople"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_146"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_athens"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_142"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_corfu"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_4175"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_iskodra"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_149"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_edirne"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_137"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_ragusa"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_148"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_thessaloniki"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				#喀尔巴阡
 				iconType = {
@@ -3238,30 +3299,35 @@ guiTypes = {
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_bucharest_j"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_1756"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_bessarabia_j"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_268"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_suceava_j"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_153"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_budapest"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_1772"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_pressburg_j"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				#高加索
 				iconType = {
@@ -3269,12 +3335,14 @@ guiTypes = {
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_tiflis"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_2204"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_kars"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				#中亚
 				iconType = {
@@ -3282,6 +3350,7 @@ guiTypes = {
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_samarkand"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				#东欧大草原
 				iconType = {
@@ -3289,24 +3358,28 @@ guiTypes = {
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_hajitarkhan"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_466"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_sarai_j"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_2410"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_theodoro"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_283"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_sich_j1"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				#波兰
 				iconType = {
@@ -3314,36 +3387,42 @@ guiTypes = {
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_warsaw"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_260"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_lublin"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_262"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_cracow"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_254"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_posnan_j3"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_4526"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_gniezno_j"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_264"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_breslau"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				#波斯-呼罗珊
 				iconType = {
@@ -3351,42 +3430,49 @@ guiTypes = {
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_tabriz_j4"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_426"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_alborz"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_428"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_tehran_j4"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_2213"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_antioch"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_429"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_isfahan"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_4326"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_nishapur_j"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_451"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_kabul"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				#蒙古
 				iconType = {
@@ -3394,6 +3480,7 @@ guiTypes = {
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_karakorum_j"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				#波罗的
 				iconType = {
@@ -3401,48 +3488,56 @@ guiTypes = {
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_danzig"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_1841"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_marienburg"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_41"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_koenigsberg"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_40"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_memel"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_270"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_trakai"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_272"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_vilna"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_38"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_riga"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_36"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_reval"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				#斯堪的纳维亚
 				iconType = {
@@ -3450,48 +3545,56 @@ guiTypes = {
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_kalmar"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_1"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_stockholm"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_17"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_christiania"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_24"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_agder"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_23"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_bergen"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_20"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_trondheim"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_21"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_halogaland"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_12"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_copenhagen"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				#鲁塞尼亚
 				iconType = {
@@ -3499,66 +3602,77 @@ guiTypes = {
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_grodno"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_2961"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_lwow"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_4539"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_kremenets_j"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_290"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_poltava_j1"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_280"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_kyiv_j1"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_1942"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_zhytomyr_j"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_276"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_minsk"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_292"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_mogilyov"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_771"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_vitebsk"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_293"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_smolensk"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_298"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_kursk"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				#乌拉尔
 				iconType = {
@@ -3566,30 +3680,35 @@ guiTypes = {
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_kazan"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_306"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_nizhny_novgorod"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_1957"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_galich"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_1755"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_ustjug"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_1963"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_cherdyn"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				#俄罗斯
 				iconType = {
@@ -3597,114 +3716,133 @@ guiTypes = {
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_saint_petersburg"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_274"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_pleskau"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_310"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_novgorod"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_275"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_polotsk"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_312"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_baloozero"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_314"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_vologda"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_1752"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_rzhev"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_294"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_tver"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_308"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_yaroslavl"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_4147"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_rostov"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_1753"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_kostroma"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_1956"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_suzdal"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_301"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_ryasan"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_1778"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_kasimov"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_300"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_tula"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_4252"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_kolomna"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_295"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_moscow"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_4251"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_mozhaisk"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_307"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_vladimir"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				#意大利
 				iconType = {
@@ -3712,120 +3850,140 @@ guiTypes = {
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_bastia_j1"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_127"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_sassari_j1"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_2986"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_cagliari_j"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_125"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_palermo"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_121"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_naples"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_102"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_nice"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_101"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_genoa"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_2979"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_lombardy_lake"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_104"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_milano"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_109"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_mantua"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_108"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_verona"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_112"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_venice_j3"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_113"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_zurich_j2"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_4730"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_bologna_j"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_114"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_ravenna_j"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_116"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_firenze"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_115"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_pisa"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_117"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_siena"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_2977"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urbino_j"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_118"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_rome_j4"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				#低地
 				iconType = {
@@ -3833,66 +3991,77 @@ guiTypes = {
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_brugge"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_92"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_brussel"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_1744"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_antwerp"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_94"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_luxemburg"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_95"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_denbosch"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_4383"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_den_haag"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_97"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_amsterdam"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_98"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_utrecht"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_99"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_gelre"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_4382"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_groeningen"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_1931"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_emden"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				#北德意志
 				iconType = {
@@ -3900,240 +4069,280 @@ guiTypes = {
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_muenster"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_56"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_osnabrueck"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_69"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_ravensburg"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_85"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_koeln"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_2975"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_kleve"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_1878"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_aachen"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_80"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_trier"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_1760"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_koblenz"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_78"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_mainz"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_1876"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_frankfurt"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_81"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_marburg"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_1762"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_kassel"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_2972"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_paderborn"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_1758"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_hannover"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_1874"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_bremen"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_45"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_luebeck"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_1857"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_lauenburg"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_13"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_slesvig"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_1775"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_kiel"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_46"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_rostock"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_2994"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_greifswald"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_1858"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_stetin"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_50"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_berlin_j6"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_1759"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_potsdam"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_2964"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_stendal"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_62"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_leipzig"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_61"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_dresden"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_266"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_praga"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_267"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_pilsen"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_1771"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_litomerice"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_44"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_hamburg"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_1763"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_cotbus"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_52"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_cotbus"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_53"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_lueneburg"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_4141"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_heide"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_59"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_wittenberg"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_84"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_duesseldorf"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_57"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_brunswik"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_83"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_wiesbaden"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_82"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_arnsberg"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				#南德意志
 				iconType = {
@@ -4141,120 +4350,140 @@ guiTypes = {
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_worms"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_75"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_strassburg"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_72"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_freiburg"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_70"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_stuttgart"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_77"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_heidelberg"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_79"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_wuerzburg"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_67"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_nuernberg"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_1868"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_augsburg"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_4720"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_geneva_j1"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_1869"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_zurich_j2"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_165"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_bern"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_65"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_munich"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_64"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_landshut"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_110"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_terrain_orderland"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_134"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_vienna_j"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_1863"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_graz_j"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_2957"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_regensburg"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_66"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_bamberg"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_68"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_memmingen"
 					scripted = yes
+					alwaystransparent = yes
 				}
 				iconType = {
 					name = "EDG_city_picture_1872"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_ulm"
 					scripted = yes
+					alwaystransparent = yes
 				}
 			}
 
@@ -4580,7 +4809,6 @@ guiTypes = {
 				iconType = {
 					name ="EDG_LOT_productivity_GUI_bg"
 					spriteType = "GFX_EDG_LOT_productivity_custom"
-					size = { x=400 y=480 }
 					scripted = yes
 				}
 				guiButtonType = {
@@ -7082,6 +7310,39 @@ guiTypes = {
 				name = "rig_assisted_core_for_subject"
 				position = { x = 270 y = 530 }
 				quadTextureSprite ="GFX_core_all_button"
+				scripted = yes
+				clicksound = click
+			}
+
+			# BAV/FDM/KTP province actions: TIM's 64px shell and anchor.
+			guiButtonType = {
+				name = "EDG_BAV_GUI_build_beer_factory_button"
+				position = { x = 104 y = 495 }
+				quadTextureSprite = "EDG_BAV_GUI_build_beer_factory_button"
+				scripted = yes
+				clicksound = click
+			}
+
+			guiButtonType = {
+				name = "EDG_BAV_GUI_change_goods_to_grain_button"
+				position = { x = 176 y = 495 }
+				quadTextureSprite = "EDG_BAV_GUI_change_goods_to_grain_button"
+				scripted = yes
+				clicksound = click
+			}
+
+			guiButtonType = {
+				name = "EDG_FDM_GUI_military_control_button"
+				position = { x = 140 y = 495 }
+				quadTextureSprite = "EDG_FDM_GUI_military_control_button"
+				scripted = yes
+				clicksound = click
+			}
+
+			guiButtonType = {
+				name = "EDG_KTP_GUI_province_training_button"
+				position = { x = 140 y = 495 }
+				quadTextureSprite = "GFX_EDG_KTP_province_training_button"
 				scripted = yes
 				clicksound = click
 			}

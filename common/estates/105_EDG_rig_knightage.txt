@@ -1,43 +1,36 @@
 estate_rig_knightage = {
 	icon = 10
-	color = {
-		255 215 0
-	}
-	trigger = {
-		has_government_attribute = enables_estate_rig_knightage
-	}
-
+	color = { 255 215 0 }
+	trigger = { has_government_attribute = enables_estate_rig_knightage }
 	country_modifier_happy = {
 		cavalry_power = 0.15
 		discipline = 0.05
 		army_tradition = 1
+		monthly_EDG_KTP_templar_glory = 0.1
 	}
 	country_modifier_neutral = {
 		discipline = 0.025
 		cavalry_power = 0.1
 		army_tradition = 0.5
+		monthly_EDG_KTP_templar_glory = 0.05
 	}
 	country_modifier_angry = {
 		cavalry_power = -0.1
 		army_tradition = -0.5
+		monthly_EDG_KTP_templar_glory = -0.1
 	}
-
 	land_ownership_modifier = {
 		rig_knightage_loyalty_modifier = 0.4
 		global_tax_modifier = -0.4
 	}
-
-	province_independence_weight = {
-		factor = 1
-	}
-
+	province_independence_weight = { factor = 1 }
 	base_influence = -10
 	influence_modifier = {
 		desc = EST_RIG_KNIGHTAGE_ONE_KNIGHT_COUNTRY
 		influence = 5
-		trigger = { 
+		trigger = {
 			TEU = {
-				is_subject_of = root
+				is_subject_of = ROOT
 				is_subject_of_type = rig_knightage_vissal
 			}
 		}
@@ -45,9 +38,9 @@ estate_rig_knightage = {
 	influence_modifier = {
 		desc = EST_RIG_KNIGHTAGE_TWO_KNIGHT_COUNTRY
 		influence = 5
-		trigger = { 
+		trigger = {
 			LIV = {
-				is_subject_of = root
+				is_subject_of = ROOT
 				is_subject_of_type = rig_knightage_vissal
 			}
 		}
@@ -55,23 +48,19 @@ estate_rig_knightage = {
 	influence_modifier = {
 		desc = EST_RIG_KNIGHTAGE_THREE_KNIGHT_COUNTRY
 		influence = 5
-		trigger = { 
-			always = no
-		}
+		trigger = { always = no }
 	}
 	influence_modifier = {
 		desc = EST_RIG_KNIGHTAGE_FOUR_KNIGHT_COUNTRY
 		influence = 5
-		trigger = { 
-			always = no
-		}
+		trigger = { always = no }
 	}
 	loyalty_modifier = {
 		desc = EST_RIG_KNIGHTAGE_ONE_KNIGHT_COUNTRY
 		loyalty = 5
 		trigger = {
 			TEU = {
-				is_subject_of = root
+				is_subject_of = ROOT
 				is_subject_of_type = rig_knightage_vissal
 			}
 		}
@@ -81,7 +70,7 @@ estate_rig_knightage = {
 		loyalty = 5
 		trigger = {
 			LIV = {
-				is_subject_of = root
+				is_subject_of = ROOT
 				is_subject_of_type = rig_knightage_vissal
 			}
 		}
@@ -89,23 +78,17 @@ estate_rig_knightage = {
 	loyalty_modifier = {
 		desc = EST_RIG_KNIGHTAGE_THREE_KNIGHT_COUNTRY
 		loyalty = 5
-		trigger = {
-			always = no
-		}
+		trigger = { always = no }
 	}
 	loyalty_modifier = {
 		desc = EST_RIG_KNIGHTAGE_FOUR_KNIGHT_COUNTRY
 		loyalty = 5
-		trigger = {
-			always = no
-		}
+		trigger = { always = no }
 	}
 	loyalty_modifier = {
 		desc = rig_riga_high_devotion_modifier
 		loyalty = 5
-		trigger = {
-			devotion = 70
-		}
+		trigger = { devotion = 70 }
 	}
 	loyalty_modifier = {
 		desc = rig_riga_low_devotion_modifier
@@ -129,15 +112,31 @@ estate_rig_knightage = {
 		estate_rig_knightage_armed_escort
 		estate_rig_enlist_the_knighs
 		estate_rig_invite_the_knights_for_guidance
+		estate_EDG_KTP_standing_drill
+		estate_EDG_KTP_chapter_recruitment
+		estate_EDG_KTP_chapter_construction_contracts
+		estate_EDG_KTP_missionary_escorts
 		#医院
 		estate_rig_knightage_KNI_savior #骑士团救济院
 		estate_rig_knightage_KNI_irrigation #骑士团耕地建设
 		estate_rig_knightage_KNI_disertfarm #骑士团沙漠农业
 		estate_rig_knightage_KNI_mil #骑士团军事权威
-		estate_rig_knightage_KNI_grandhospital #骑士团医院经营权			
+		estate_rig_knightage_KNI_grandhospital #骑士团医院经营权
+		#圣殿
+		estate_EDG_KTP_provincial_chapter_administration
+		estate_EDG_KTP_chapter_land_registers
+		estate_EDG_KTP_expeditionary_negotiation
+		estate_EDG_KTP_direct_chapter_administration
+		estate_EDG_KTP_frontier_visitation
 	}
 	agendas = {
 		estate_rig_knightage_monetary_support
+		estate_EDG_KTP_agenda_expand_standing_army
+		estate_EDG_KTP_agenda_rebuild_reserves
+		estate_EDG_KTP_agenda_build_frontier_fort
+		estate_EDG_KTP_agenda_build_chapter_training_ground
+		estate_EDG_KTP_agenda_restore_local_worship
+		estate_EDG_KTP_agenda_review_order_rolls
 	}
 	influence_from_dev_modifier = 1.0
 }

@@ -1,11 +1,11 @@
 spriteTypes = {
 	spriteType = {
-        name = "GFX_great_project_EDG_LMU_Munchen"
-        texturefile = "gfx/interface/great_projects/EDG_LMU_Munchen.dds"
-    }
+		name = "GFX_great_project_EDG_LMU_Munchen"
+		texturefile = "gfx/interface/great_projects/EDG_LMU_Munchen.dds"
+	}
 	spriteType = {
 		name = "GFX_EDG_BAV_beer_factory"
-		texturefile = "gfx//interface//buildings//manufactory_plantations.tga"
+		texturefile = "gfx/interface/buildings/manufactory_plantations.tga"
 		loadType = "INGAME"
 	}
 	spriteType = {
@@ -36,13 +36,13 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_disaster_EDG_BAV_religion_disaster"
-		texturefile = "gfx/interface/disasters/EDG_DXG_religion_disaster.dds"
+		texturefile = "gfx/interface/disasters/EDG_BAV_religion_disaster_icon.dds"
 		noOfFrames = 3
 		loadType = "INGAME"
 	}
-    spriteType = {
+	spriteType = {
 		name = "GFX_disaster_EDG_BAV_subject_disaster"
-		texturefile = "gfx/interface/disasters/EDG_DXG_subject_disaster.dds"
+		texturefile = "gfx/interface/disasters/EDG_BAV_subject_disaster_icon.dds"
 		noOfFrames = 3
 		loadType = "INGAME"
 	}

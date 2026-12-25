@@ -78,7 +78,7 @@
  EDG_NED_GET_government_power_decision_title:0 "ÛbßR-NËNºN"
  EDG_NED_GET_government_power_decision_desc:0 ""
  EDG_HOL_speculate_power_gain_modifier:0 ""
- EDG_HOL_colony_flag_tt:0 "°s(W§G–klŒRb§!SÙuˆNbìN	N‰|¹ppe§Y3¹p§!ŒT§Y1§!Zg"
+ EDG_HOL_colony_flag_tt:0 "°s(W§G–klŒRb§!SÙuˆNbìN	N‰|¹ppe§Y5¹p§!ŒT§Y2§!Zg"
  EDG_NED_win:0 "Üw)RRVeg"
  EDG_NED_vloot:0 "ž^'Y0‚–"
  EDG_NED_discovery:0 "¢c0töeô•0R"
@@ -150,7 +150,7 @@
  EDG_HOL_MENGYOU_TT:0 "Ïk*N(W^y1WWlš^ýV…Qè„vßvËSSOÙuˆNbìN§G100¹p§!Y²N¹ppe"
  EDG_HOL_MENGYOU:0 "(W^yW„vßvËS"
  EDG_LOTA_YES_TT:0 "‚YœgmTX—g	TšNXR(WÿbìNSïSåN·ƒ—VTv^ÖNìN„vb‰Nt1u"
- EDG_LOTA_NO_TT:0 "‚YœgmTX—g	TšNNXR(WÿbìNSOùR§GRÂˆúQeg„výV¶R§!ÑSúQgTRråNTv^ÖNìN"
+ EDG_LOTA_NO_TT:0 "‚YœgmTX—g	TšNNXR(WÿbìNSOùR§GRÂˆúQeg„výV¶R§!ÑSúQgTRråNTv^ÖNìNÿÐc:yÿ‹Ya¾100bŸR‡sgØš	ÿ"
  EDG_HOL_MENGYOU_2_TT:0 "§G(W^yW„vßvËS§!ÙNîOckSÍ‘n:N50t^"
  EDG_HOL_HRE_TT:0 "bìNSÎNT'Y	^¯OŒT‡v^-N—V0R§G¹ppe§!ŒT§G8f Rb§!"
  EDG_HOL_MENGYOU_2:0 "ßvËS„vôc©R"
@@ -170,7 +170,7 @@
  EDG_HOL_BUJIZHONGXING_TT:0 "Nb	gán³agöN„vwýNýïSåN·ƒ—VåNNîOck"
  EDG_HOL_DIDI:0 "<S·VpQ‹s Q"
  EDG_HOL_HUOYAO:0 "kpoƒÑv¡rèè•"
- EDG_HOL_paobing_TT:0 "bìN„vÏkN*NuµN§GÁ”§!ŒT§GÜ”§!„vwýNýïSåN:NbìNÐc›O0.05®puQkp›RÿÅNP–SVMRNbåb	g„vwýN	ÿ"
+ EDG_HOL_paobing_TT:0 "bìN„vÏkN*NuµN§GÁ”§!ŒT§GÜ”§!„vwýNýïSåN:NbìNÐc›O0.05®puQkp›RŒT1%®puQjObýw›RÿÅNP–SVMRNbåb	g„vwýN	ÿ"
  EDG_HOL_SHUISHOU:0 "teT4lKb"
  EDG_FENPEI_1_tt:0 ""
  EDG_FENPEI_2_tt:0 ""
@@ -204,3 +204,4 @@
  EDG_HOL_YIJIESUO_2_flag:0 "òTÏuã‰•2µuwm›Q›Q9e"
  EDG_HOL_YIJIESUO_3_flag:0 "òTÏuã‰•3µuwm›Q›Q9e"
  EDG_HOL_MAOPI:0 "Ûk®v8f"
+ EDG_HOL_FANRONG_FLAG_TT:0 "°s(WbìN(WlbcwýN‡eS:N§GêñT„vINAm‡eS§!öeÿÏk*NT‡eSïSåNžX R§G50§!Aucƒ"

@@ -1,0 +1,469 @@
+# ===== EDG_KTPEventModifiers =====
+EDG_KTP_papacy_subject_modifier = {
+	devotion = 1
+	global_unrest = -1
+}
+# 仅在教廷类型的忠诚 PAP 与宗主均为天主教时，由类型条件赋予宗主。
+EDG_KTP_papacy_overlord_modifier = {
+	papal_influence = 2
+	diplomatic_reputation = 1
+	global_missionary_strength = 0.01
+}
+# 圣殿荣光互动的持续修正；各互动分别给予五年，可相互叠加。
+EDG_KTP_military_to_glory_modifier = { monthly_EDG_KTP_templar_glory = 0.1 }
+EDG_KTP_papal_to_glory_modifier = { monthly_EDG_KTP_templar_glory = 0.1 }
+EDG_KTP_devotion_to_glory_modifier = { monthly_EDG_KTP_templar_glory = 0.1 }
+# 圣座疑心互动的持续修正；各互动分别给予五年，可相互叠加。
+EDG_KTP_send_envoys_to_pledge_loyalty_modifier = { monthly_EDG_KTP_papal_suspicion = -0.05 }
+EDG_KTP_dedicate_glory_to_holy_see_modifier = { monthly_EDG_KTP_papal_suspicion = -0.05 }
+EDG_KTP_accept_visitation_modifier = { monthly_EDG_KTP_papal_suspicion = -0.05 }
+EDG_KTP_mission_1_7_modifier = { trade_efficiency = 0.0025 }
+# 前期任务修正；ID 与对应任务一致。持续时间由添加修正的任务或剧情结算效果指定。
+EDG_KTP_mission_2_1_modifier = {
+	army_tradition = 0.50
+	army_tradition_decay = -0.01
+}
+EDG_KTP_mission_2_3_modifier = {
+	land_morale = 0.1
+	mercenary_cost = -0.25
+}
+EDG_KTP_mission_2_6_modifier = { tolerance_own = 2 }
+EDG_KTP_mission_2_8_modifier = {
+	galley_power = 0.20
+	naval_forcelimit_modifier = 0.15
+}
+EDG_KTP_mission_2_9_modifier_1 = { governing_capacity_modifier = 0.10 }
+EDG_KTP_mission_2_9_modifier_2 = { global_trade_goods_size_modifier = 0.10 }
+EDG_KTP_mission_2_9_modifier_3 = { infantry_power = 0.20 }
+EDG_KTP_mission_3_2_modifier_2 = {
+	diplomatic_upkeep = 1
+	diplomatic_reputation = 1
+}
+EDG_KTP_mission_3_4_modifier = {
+	local_core_creation = -0.50
+	local_autonomy = -0.10
+}
+EDG_KTP_province_training_modifier = {
+	global_manpower_modifier = -0.01
+	mercenary_manpower = -0.01
+	infantry_power = 0.01
+}
+EDG_KTP_mission_4_1_modifier = {
+	global_monthly_devastation = -1
+	global_prosperity_growth = 1
+}
+EDG_KTP_mission_4_7_modifier = {
+	local_ship_cost = -0.10
+	province_trade_power_modifier = 0.25
+}
+EDG_KTP_mission_5_5_modifier = {
+	local_friendly_movement_speed = 0.50
+	local_hostile_movement_speed = -0.50
+}
+EDG_KTP_mission_5_8_modifier = { number_of_cannons_modifier = 0.0025 }
+# 任务 4_19：旧帝国之后。
+EDG_KTP_mission_4_19_modifier = {
+	diplomatic_reputation = 2
+	reduced_liberty_desire = 15
+	max_absolutism = 10
+}
+# A：潮汐之日灾难剧情
+# 法蒂玛在潮汐之日干预战争时获得的临时动员修正。
+EDG_KTPEvents_10_modifier = {
+	manpower_recovery_speed = 0.15
+	mercenary_cost = -0.15
+}
+EDG_KTPEvents_12_modifier = {
+	prestige = -1
+	stability_cost_modifier = 0.25
+}
+# B：早期重整与欧洲外交
+EDG_KTPEvents_17_modifier = { land_maintenance_modifier = -0.10 }
+# 扩张与治理奖励；由任务和事件发放。
+EDG_KTPEvents_24_modifier = {
+	trade_efficiency = 0.10
+	global_ship_cost = -0.10
+}
+EDG_KTPEvents_26_modifier = {
+	province_trade_power_modifier = 0.20
+	supply_limit_modifier = 0.20
+}
+EDG_KTPEvents_27_modifier = {
+	papal_influence = 1
+	stability_cost_modifier = -0.10
+}
+EDG_KTPEvents_29_modifier = {
+	defensiveness = 0.20
+	land_attrition = -0.10
+}
+# C：马格里布西线与产业恢复
+EDG_KTPEvents_30_modifier_1 = {
+	local_unrest = -2
+	local_core_creation = -0.15
+}
+EDG_KTPEvents_30_modifier_2 = { global_missionary_strength = 0.02 }
+EDG_KTPEvents_30_modifier_3 = { tolerance_heathen = 2 }
+EDG_KTPEvents_31_modifier = {
+	global_trade_power = 0.10
+	trade_efficiency = 0.10
+}
+EDG_KTPEvents_32_modifier_1 = {
+	local_unrest = -2
+	local_tax_modifier = 0.15
+}
+EDG_KTPEvents_32_modifier_2 = {
+	local_manpower_modifier = 0.20
+	local_defensiveness = 0.20
+}
+EDG_KTPEvents_33_modifier = { local_production_efficiency = 0.20 }
+# 空标记只负责展示和保留来源；数值由隐藏的永久修正按首次基础生产相加。
+EDG_KTPEvents_34_modifier_1 = { }
+EDG_KTPEvents_34_modifier_2 = { trade_value = 1048576.0 }
+EDG_KTPEvents_34_modifier_3 = { trade_value = 524288.0 }
+EDG_KTPEvents_34_modifier_4 = { trade_value = 262144.0 }
+EDG_KTPEvents_34_modifier_5 = { trade_value = 131072.0 }
+EDG_KTPEvents_34_modifier_6 = { trade_value = 65536.0 }
+EDG_KTPEvents_34_modifier_7 = { trade_value = 32768.0 }
+EDG_KTPEvents_34_modifier_8 = { trade_value = 16384.0 }
+EDG_KTPEvents_34_modifier_9 = { trade_value = 8192.0 }
+EDG_KTPEvents_34_modifier_10 = { trade_value = 4096.0 }
+EDG_KTPEvents_34_modifier_11 = { trade_value = 2048.0 }
+EDG_KTPEvents_34_modifier_12 = { trade_value = 1024.0 }
+EDG_KTPEvents_34_modifier_13 = { trade_value = 512.0 }
+EDG_KTPEvents_34_modifier_14 = { trade_value = 256.0 }
+EDG_KTPEvents_34_modifier_15 = { trade_value = 128.0 }
+EDG_KTPEvents_34_modifier_16 = { trade_value = 64.0 }
+EDG_KTPEvents_34_modifier_17 = { trade_value = 32.0 }
+EDG_KTPEvents_34_modifier_18 = { trade_value = 16.0 }
+EDG_KTPEvents_34_modifier_19 = { trade_value = 8.0 }
+EDG_KTPEvents_34_modifier_20 = { trade_value = 4.0 }
+EDG_KTPEvents_34_modifier_21 = { trade_value = 2.0 }
+EDG_KTPEvents_34_modifier_22 = { trade_value = 1.0 }
+EDG_KTPEvents_34_modifier_23 = { trade_value = 0.5 }
+EDG_KTPEvents_36_modifier = {
+	global_sailors_modifier = 0.20
+	global_ship_cost = -0.10
+}
+EDG_KTPEvents_37_modifier = {
+	global_manpower_modifier = 0.20
+	global_tax_modifier = 0.10
+	global_unrest = -1
+}
+EDG_KTPEvents_38_modifier = {
+	diplomatic_upkeep = 1
+	vassal_income = 0.25
+}
+# D：埃及东线与重返圣地
+EDG_KTPEvents_39_modifier_3 = {
+	land_attrition = -0.10
+	reinforce_cost_modifier = -0.20
+}
+EDG_KTPEvents_41_modifier = {
+	galley_power = 0.20
+	naval_maintenance_modifier = -0.10
+}
+# 百分比使用小数：0.0025 对应 +0.25%，不是 +25%。省份修正向当前所有者提供全国效果。
+EDG_KTPEvents_41_modifier_2 = { hull_size_modifier = 0.0025 }
+EDG_KTPEvents_42_modifier = {
+	siege_ability = 0.10
+	army_tradition = 0.50
+}
+EDG_KTPEvents_43_modifier = {
+	supply_limit_modifier = 0.20
+	local_unrest = -1
+}
+EDG_KTPEvents_44_modifier = {
+	land_attrition = -0.10
+	global_supply_limit_modifier = 0.20
+}
+EDG_KTPEvents_45_modifier = {
+	papal_influence = 1
+	tolerance_own = 2
+}
+EDG_KTPEvents_46_modifier = {
+	local_tax_modifier = 0.25
+	local_unrest = -2
+}
+# E：修会治理与军制改革
+EDG_KTPEvents_49_modifier_1 = { land_forcelimit_modifier = 0.10 }
+EDG_KTPEvents_49_modifier_2 = { global_manpower_modifier = 0.20 }
+EDG_KTPEvents_50_modifier_1 = { infantry_power = 0.20 }
+EDG_KTPEvents_50_modifier_2 = { army_tradition = 0.5 }
+EDG_KTPEvents_51_modifier_1 = { leader_land_fire = 1 }
+EDG_KTPEvents_51_modifier_2 = { leader_land_shock = 1 }
+EDG_KTPEvents_52_modifier_1 = { land_attrition = -0.10 }
+EDG_KTPEvents_52_modifier_2 = { reinforce_cost_modifier = -0.20 }
+EDG_KTPEvents_53_modifier_1 = { cavalry_power = 0.10 }
+EDG_KTPEvents_53_modifier_2 = { land_maintenance_modifier = -0.10 }
+EDG_KTPEvents_54_modifier_1 = { siege_ability = 0.10 }
+EDG_KTPEvents_54_modifier_2 = { artillery_power = 0.10 }
+EDG_KTPEvents_55_modifier_1 = { manpower_recovery_speed = 0.20 }
+EDG_KTPEvents_55_modifier_2 = { reinforce_speed = 0.20 }
+EDG_KTPEvents_56_modifier_1 = { fire_damage_received = -0.10 }
+EDG_KTPEvents_56_modifier_2 = { shock_damage_received = -0.10 }
+EDG_KTPEvents_57_modifier = { discipline = 0.05 }
+# F：圣座疑心与独立危机
+EDG_KTPEvents_60_modifier = {
+	yearly_corruption = -0.10
+	global_tax_modifier = 0.10
+}
+EDG_KTPEvents_61_modifier = {
+	global_unrest = -1
+	tolerance_own = 2
+}
+EDG_KTPEvents_64_modifier_1 = { interest = 1 }
+EDG_KTPEvents_64_modifier_2 = {
+	local_unrest = 5
+	local_tax_modifier = -0.25
+}
+EDG_KTPEvents_71_modifier = {
+	reinforce_speed = 0.20
+	manpower_recovery_speed = 0.20
+}
+# Permanent monthly Templar Glory rewards from ten mission events.
+EDG_KTPEvents_71_modifier_1 = { monthly_EDG_KTP_templar_glory = 0.05 }
+EDG_KTPEvents_72_modifier = { siege_ability = 0.10 }
+EDG_KTPEvents_73_modifier = {
+	yearly_corruption = -0.05
+	yearly_army_professionalism = 0.005
+}
+EDG_KTPEvents_74_modifier = {
+	naval_morale = 0.10
+	naval_maintenance_modifier = -0.10
+}
+EDG_KTPEvents_74_modifier_1 = { monthly_EDG_KTP_templar_glory = 0.05 }
+EDG_KTPEvents_77_modifier = {
+	governing_capacity = 100
+	global_unrest = -1
+}
+# G：重建与两岸整合
+EDG_KTPEvents_79_modifier = {
+	build_cost = -0.10
+	build_time = -0.20
+}
+EDG_KTPEvents_80_modifier = { local_production_efficiency = 0.20 }
+EDG_KTPEvents_80_modifier_1 = { monthly_EDG_KTP_templar_glory = 0.05 }
+EDG_KTPEvents_81_modifier = {
+	diplomatic_upkeep = 1
+	improve_relation_modifier = 0.20
+}
+EDG_KTPEvents_82_modifier_1 = { province_trade_power_value = 5 }
+EDG_KTPEvents_82_modifier_2 = { global_ship_cost = -0.10 }
+EDG_KTPEvents_82_modifier_3 = { monthly_EDG_KTP_templar_glory = 0.05 }
+# H：欧洲扩张与故土回归
+EDG_KTPEvents_83_modifier = {
+	local_unrest = -2
+	local_tax_modifier = 0.15
+}
+EDG_KTPEvents_84_modifier = {
+	local_development_cost = -0.20
+	local_tax_modifier = 0.20
+	local_manpower_modifier = 0.20
+}
+EDG_KTPEvents_84_modifier_1 = { monthly_EDG_KTP_templar_glory = 0.05 }
+EDG_KTPEvents_85_modifier = {
+	governing_capacity = 100
+	num_accepted_cultures = 2
+}
+EDG_KTPEvents_86_modifier = {
+	naval_attrition = -0.20
+	sailors_recovery_speed = 0.15
+}
+EDG_KTPEvents_87_modifier = {
+	local_defensiveness = 0.20
+	local_fort_maintenance_modifier = -0.25
+}
+EDG_KTPEvents_88_modifier = {
+	reinforce_cost_modifier = -0.20
+	reinforce_speed = 0.20
+}
+EDG_KTPEvents_89_modifier = {
+	local_production_efficiency = 0.20
+	local_development_cost = -0.10
+}
+EDG_KTPEvents_89_modifier_1 = { monthly_EDG_KTP_templar_glory = 0.05 }
+EDG_KTPEvents_90_modifier = {
+	land_attrition = -0.10
+	global_supply_limit_modifier = 0.20
+	monthly_EDG_KTP_templar_glory = 0.05
+}
+EDG_KTPEvents_91_modifier = {
+	num_accepted_cultures = 1
+	monthly_EDG_KTP_templar_glory = 0.05
+}
+# I：世俗化与海外帝国
+EDG_KTPEvents_92_modifier_1 = { monthly_EDG_KTP_templar_glory = 0.05 }
+EDG_KTPEvents_95_modifier = {
+	administrative_efficiency = 0.05
+	governing_capacity = 250
+	global_trade_power = 0.15
+	global_autonomy = -0.03
+	monthly_EDG_KTP_templar_glory = 0.05
+}
+# J：属国经济任务与宗主国通知
+EDG_KTPEvents_97_modifier = {
+	global_tax_modifier = 0.10
+	state_maintenance_modifier = -0.10
+}
+EDG_KTPEvents_99_modifier = { local_production_efficiency = 0.15 }
+EDG_KTPEvents_100_modifier = { production_efficiency = 0.05 }
+EDG_KTPEvents_101_modifier = { local_development_cost = -0.20 }
+EDG_KTPEvents_102_modifier = { stability_cost_modifier = -0.10 }
+EDG_KTPEvents_103_modifier = { global_tax_modifier = 0.05 }
+EDG_KTPEvents_104_modifier = { global_tax_modifier = 0.05 }
+EDG_KTPEvents_105_modifier = { interest = -0.5 }
+EDG_KTPEvents_107_modifier = { province_trade_power_modifier = 0.25 }
+EDG_KTPEvents_109_modifier = { production_efficiency = 0.10 }
+EDG_KTPEvents_110_modifier = { land_maintenance_modifier = -0.05 }
+EDG_KTPEvents_111_modifier = {
+	global_tax_modifier = 0.05
+	production_efficiency = 0.05
+}
+EDG_KTPEvents_112_modifier = { production_efficiency = 0.05 }
+EDG_KTPEvents_113_modifier = { build_cost = -0.10 }
+EDG_KTPEvents_114_modifier = { global_trade_goods_size_modifier = 0.05 }
+EDG_KTPEvents_115_modifier = {
+	global_trade_power = 0.15
+	trade_steering = 0.10
+}
+EDG_KTPEvents_116_modifier = { merchants = 1 }
+EDG_KTPEvents_117_modifier = {
+	global_ship_cost = -0.10
+	naval_maintenance_modifier = -0.10
+}
+EDG_KTPEvents_118_modifier = {
+	naval_maintenance_modifier = -0.05
+	trade_steering = 0.10
+}
+EDG_KTPEvents_119_modifier = { local_governing_cost = -0.10 }
+EDG_KTPEvents_120_modifier = { global_tax_modifier = 0.05 }
+EDG_KTPEvents_121_modifier = { production_efficiency = 0.05 }
+EDG_KTPEvents_122_modifier = { governing_capacity = 50 }
+EDG_KTPEvents_123_modifier = { merchants = 1 }
+EDG_KTPEvents_124_modifier = { trade_efficiency = 0.05 }
+EDG_KTPEvents_125_modifier = {
+	global_trade_goods_size_modifier = 0.10
+	build_cost = -0.10
+}
+EDG_KTPEvents_126_modifier = {
+	global_trade_goods_size_modifier = 0.05
+	merchants = 1
+}
+EDG_KTP_reconstruction_devastation_modifier = { global_monthly_devastation = -0.10 }
+EDG_KTP_reconstruction_prosperity_modifier = { global_prosperity_growth = 0.5 }
+EDG_KTP_roman_curia_modifier = {
+	diplomatic_reputation = 1
+	reform_progress_growth = 0.20
+	global_tax_modifier = 0.15
+}
+EDG_KTP_roman_patronage_modifier = {
+	papal_influence = 1
+	diplomatic_reputation = 1
+	reform_progress_growth = 0.10
+}
+EDG_KTP_lombard_scholarship_modifier = {
+	technology_cost = -0.05
+	idea_cost = -0.10
+}
+EDG_KTP_alpine_mercenaries_modifier = {
+	mercenary_cost = -0.25
+	mercenary_manpower = 0.25
+	mercenary_discipline = 0.05
+}
+EDG_KTP_central_accounts_modifier = {
+	global_tax_modifier = 0.10
+	governing_capacity_modifier = 0.10
+}
+EDG_KTP_provincial_delegates_modifier = {
+	num_accepted_cultures = 1
+	global_unrest = -1
+}
+EDG_KTP_civil_officials_modifier = {
+	advisor_cost = -0.10
+	reform_progress_growth = 0.15
+}
+EDG_KTP_professional_command_modifier = {
+	mil_tech_cost_modifier = -0.05
+	yearly_army_professionalism = 0.005
+}
+EDG_KTP_unified_courts_modifier = {
+	global_autonomy = -0.02
+	yearly_corruption = -0.10
+}
+EDG_KTP_local_statutes_modifier = {
+	state_maintenance_modifier = -0.20
+	global_unrest = -1
+}
+# BEGIN EDG_KTPMilitaryReform
+EDG_KTP_military_reform_1_modifier_1 = { infantry_power = 0.050 }
+EDG_KTP_military_reform_1_modifier_2 = { infantry_power = 0.100 }
+EDG_KTP_military_reform_1_modifier_3 = { infantry_power = 0.150 }
+EDG_KTP_military_reform_1_modifier_4 = { infantry_power = 0.200 }
+EDG_KTP_military_reform_2_modifier_1 = { cavalry_power = 0.050 }
+EDG_KTP_military_reform_2_modifier_2 = { cavalry_power = 0.100 }
+EDG_KTP_military_reform_2_modifier_3 = { cavalry_power = 0.150 }
+EDG_KTP_military_reform_2_modifier_4 = { cavalry_power = 0.200 }
+EDG_KTP_military_reform_3_modifier_1 = { artillery_power = 0.050 }
+EDG_KTP_military_reform_3_modifier_2 = { artillery_power = 0.100 }
+EDG_KTP_military_reform_3_modifier_3 = { artillery_power = 0.150 }
+EDG_KTP_military_reform_3_modifier_4 = { artillery_power = 0.200 }
+EDG_KTP_military_reform_4_modifier_1 = { discipline = 0.025 }
+EDG_KTP_military_reform_4_modifier_2 = { discipline = 0.050 }
+EDG_KTP_military_reform_4_modifier_3 = { discipline = 0.075 }
+EDG_KTP_military_reform_4_modifier_4 = { discipline = 0.100 }
+EDG_KTP_military_reform_5_modifier_1 = { global_manpower_modifier = 0.050 }
+EDG_KTP_military_reform_5_modifier_2 = { global_manpower_modifier = 0.100 }
+EDG_KTP_military_reform_5_modifier_3 = { global_manpower_modifier = 0.150 }
+EDG_KTP_military_reform_5_modifier_4 = { global_manpower_modifier = 0.200 }
+EDG_KTP_military_reform_6_modifier_1 = { reinforce_speed = 0.050 }
+EDG_KTP_military_reform_6_modifier_2 = { reinforce_speed = 0.100 }
+EDG_KTP_military_reform_6_modifier_3 = { reinforce_speed = 0.150 }
+EDG_KTP_military_reform_6_modifier_4 = { reinforce_speed = 0.200 }
+EDG_KTP_military_reform_7_modifier_1 = { land_attrition = -0.025 }
+EDG_KTP_military_reform_7_modifier_2 = { land_attrition = -0.050 }
+EDG_KTP_military_reform_7_modifier_3 = { land_attrition = -0.075 }
+EDG_KTP_military_reform_7_modifier_4 = { land_attrition = -0.100 }
+EDG_KTP_military_reform_8_modifier_1 = { land_maintenance_modifier = -0.025 }
+EDG_KTP_military_reform_8_modifier_2 = { land_maintenance_modifier = -0.050 }
+EDG_KTP_military_reform_8_modifier_3 = { land_maintenance_modifier = -0.075 }
+EDG_KTP_military_reform_8_modifier_4 = { land_maintenance_modifier = -0.100 }
+EDG_KTP_military_reform_9_modifier_1 = { siege_ability = 0.050 }
+EDG_KTP_military_reform_9_modifier_2 = { siege_ability = 0.100 }
+EDG_KTP_military_reform_9_modifier_3 = { siege_ability = 0.150 }
+EDG_KTP_military_reform_9_modifier_4 = { siege_ability = 0.200 }
+EDG_KTP_military_reform_10_modifier_1 = { defensiveness = 0.050 }
+EDG_KTP_military_reform_10_modifier_2 = { defensiveness = 0.100 }
+EDG_KTP_military_reform_10_modifier_3 = { defensiveness = 0.150 }
+EDG_KTP_military_reform_10_modifier_4 = { defensiveness = 0.200 }
+EDG_KTP_military_reform_11_modifier_1 = { land_morale = 0.050 }
+EDG_KTP_military_reform_11_modifier_2 = { land_morale = 0.100 }
+EDG_KTP_military_reform_11_modifier_3 = { land_morale = 0.150 }
+EDG_KTP_military_reform_11_modifier_4 = { land_morale = 0.200 }
+EDG_KTP_military_reform_12_modifier_1 = {
+	naval_morale = 0.025
+	transport_attrition = -0.050
+}
+EDG_KTP_military_reform_12_modifier_2 = {
+	naval_morale = 0.050
+	transport_attrition = -0.100
+}
+EDG_KTP_military_reform_12_modifier_3 = {
+	naval_morale = 0.075
+	transport_attrition = -0.150
+}
+EDG_KTP_military_reform_12_modifier_4 = {
+	naval_morale = 0.100
+	transport_attrition = -0.200
+}
+# END EDG_KTPMilitaryReform
+EDG_KTP_muster_for_battle_modifier = { land_morale = 0.10 }
+EDG_KTP_chapter_warfare_modifier = { discipline = 0.05 }
+EDG_KTP_chapter_commerce_modifier = { trade_efficiency = 0.15 }
+EDG_KTP_chapter_mission_modifier = { global_missionary_strength = 0.025 }
+EDG_KTP_agenda_rebuild_reserves_modifier = { manpower_recovery_speed = 0.20 }
+EDG_KTP_agenda_build_frontier_fort_modifier = {
+	local_defensiveness = 0.20
+	local_fort_maintenance_modifier = -0.25
+}
+EDG_KTP_agenda_build_chapter_training_ground_modifier = { local_manpower_modifier = 0.25 }
+EDG_KTP_agenda_restore_local_worship_modifier = { local_unrest = -3 }

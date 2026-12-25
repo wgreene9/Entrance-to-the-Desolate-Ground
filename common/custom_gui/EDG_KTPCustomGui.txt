@@ -1,0 +1,4333 @@
+# 仿照父 mod BAV/FDM 省份按钮：ROOT 为省份，FROM 为操作国家。
+# 每省一次；永久省份修正向当前所有者提供全国效果。
+custom_button = {
+	name = EDG_KTP_GUI_province_training_button
+	tooltip = EDG_KTP_GUI_province_training_button_tt
+	potential = {
+		FROM = {
+			OR = {
+				tag = KTP
+				was_tag = KTP
+			}
+			mission_completed = EDG_KTP_mission_2_10
+		}
+		owned_by = FROM
+	}
+	trigger = {
+		is_state = yes
+		is_state_core = FROM
+		religion = FROM
+		culture_group = FROM
+		NOT = { has_province_modifier = EDG_KTP_province_training_modifier }
+		FROM = {
+			mil_power = 25
+			has_government_mechanic = EDG_KTP_templar_glory_mechanic
+			has_government_power = {
+				mechanic_type = EDG_KTP_templar_glory_mechanic
+				power_type = EDG_KTP_templar_glory
+				value = 5
+			}
+		}
+	}
+	effect = {
+		FROM = {
+			add_mil_power = -25
+			add_government_power = {
+				mechanic_type = EDG_KTP_templar_glory_mechanic
+				power_type = EDG_KTP_templar_glory
+				value = -5
+			}
+		}
+		add_permanent_province_modifier = {
+			name = EDG_KTP_province_training_modifier
+			duration = -1
+		}
+	}
+}
+# BEGIN EDG_KTPMilitaryReform
+custom_window = {
+	name = EDG_KTP_military_reform_window
+	potential = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+		has_country_modifier = EDG_KTPEvents_57_modifier
+		NOT = { has_country_flag = EDG_KTP_military_reform_close_flag }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_open_button
+	potential = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+		has_country_modifier = EDG_KTPEvents_57_modifier
+		has_country_flag = EDG_KTP_military_reform_close_flag
+	}
+	tooltip = "EDG_KTP_GUI_military_reform_open_button_tt"
+	trigger = { }
+	effect = { clr_country_flag = EDG_KTP_military_reform_close_flag }
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_close_button
+	potential = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+		has_country_modifier = EDG_KTPEvents_57_modifier
+		NOT = { has_country_flag = EDG_KTP_military_reform_close_flag }
+	}
+	tooltip = "EDG_KTP_GUI_military_reform_close_button_tt"
+	trigger = { }
+	effect = { set_country_flag = EDG_KTP_military_reform_close_flag }
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_1_1_green
+	potential = {
+		OR = {
+			has_country_modifier = EDG_KTP_military_reform_1_modifier_2
+			has_country_modifier = EDG_KTP_military_reform_1_modifier_3
+			has_country_modifier = EDG_KTP_military_reform_1_modifier_4
+		}
+	}
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_1_1_red
+	potential = { has_country_modifier = EDG_KTP_military_reform_1_modifier_1 }
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_1_1_gray
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_1_modifier_1
+				has_country_modifier = EDG_KTP_military_reform_1_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_1_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_1_modifier_4
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_1_2_green
+	potential = {
+		OR = {
+			has_country_modifier = EDG_KTP_military_reform_1_modifier_3
+			has_country_modifier = EDG_KTP_military_reform_1_modifier_4
+		}
+	}
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_1_2_red
+	potential = { has_country_modifier = EDG_KTP_military_reform_1_modifier_2 }
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_1_2_gray
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_1_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_1_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_1_modifier_4
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_1_3_green
+	potential = { has_country_modifier = EDG_KTP_military_reform_1_modifier_4 }
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_1_3_red
+	potential = { has_country_modifier = EDG_KTP_military_reform_1_modifier_3 }
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_1_3_gray
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_1_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_1_modifier_4
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_1_button_1
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_1_modifier_1
+				has_country_modifier = EDG_KTP_military_reform_1_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_1_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_1_modifier_4
+			}
+		}
+	}
+	tooltip = "EDG_KTP_GUI_military_reform_1_button_1_tt"
+	trigger = {
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_1_modifier_1
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_1_1
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_1_modifier_1
+				has_country_modifier = EDG_KTP_military_reform_1_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_1_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_1_modifier_4
+			}
+		}
+		NOT = {
+			AND = {
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_1_button_2
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_1_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_1_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_1_modifier_4
+			}
+		}
+	}
+	tooltip = "EDG_KTP_GUI_military_reform_1_button_2_tt"
+	trigger = {
+		has_country_modifier = EDG_KTP_military_reform_1_modifier_1
+		mil_tech = 6
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		remove_country_modifier = EDG_KTP_military_reform_1_modifier_1
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_1_modifier_2
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_1_2
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_1_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_1_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_1_modifier_4
+			}
+		}
+		NOT = {
+			AND = {
+				has_country_modifier = EDG_KTP_military_reform_1_modifier_1
+				mil_tech = 6
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_1_button_3
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_1_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_1_modifier_4
+			}
+		}
+	}
+	tooltip = "EDG_KTP_GUI_military_reform_1_button_3_tt"
+	trigger = {
+		has_country_modifier = EDG_KTP_military_reform_1_modifier_2
+		mil_tech = 9
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		remove_country_modifier = EDG_KTP_military_reform_1_modifier_2
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_1_modifier_3
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_1_3
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_1_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_1_modifier_4
+			}
+		}
+		NOT = {
+			AND = {
+				has_country_modifier = EDG_KTP_military_reform_1_modifier_2
+				mil_tech = 9
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_1_button_4
+	potential = { NOT = { has_country_modifier = EDG_KTP_military_reform_1_modifier_4 } }
+	tooltip = "EDG_KTP_GUI_military_reform_1_button_4_tt"
+	trigger = {
+		has_country_modifier = EDG_KTP_military_reform_1_modifier_3
+		mil_tech = 12
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		remove_country_modifier = EDG_KTP_military_reform_1_modifier_3
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_1_modifier_4
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_1_4
+	potential = {
+		NOT = { has_country_modifier = EDG_KTP_military_reform_1_modifier_4 }
+		NOT = {
+			AND = {
+				has_country_modifier = EDG_KTP_military_reform_1_modifier_3
+				mil_tech = 12
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 4
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_2_1_green
+	potential = {
+		OR = {
+			has_country_modifier = EDG_KTP_military_reform_2_modifier_2
+			has_country_modifier = EDG_KTP_military_reform_2_modifier_3
+			has_country_modifier = EDG_KTP_military_reform_2_modifier_4
+		}
+	}
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_2_1_red
+	potential = { has_country_modifier = EDG_KTP_military_reform_2_modifier_1 }
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_2_1_gray
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_2_modifier_1
+				has_country_modifier = EDG_KTP_military_reform_2_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_2_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_2_modifier_4
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_2_2_green
+	potential = {
+		OR = {
+			has_country_modifier = EDG_KTP_military_reform_2_modifier_3
+			has_country_modifier = EDG_KTP_military_reform_2_modifier_4
+		}
+	}
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_2_2_red
+	potential = { has_country_modifier = EDG_KTP_military_reform_2_modifier_2 }
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_2_2_gray
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_2_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_2_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_2_modifier_4
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_2_3_green
+	potential = { has_country_modifier = EDG_KTP_military_reform_2_modifier_4 }
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_2_3_red
+	potential = { has_country_modifier = EDG_KTP_military_reform_2_modifier_3 }
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_2_3_gray
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_2_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_2_modifier_4
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_2_button_1
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_2_modifier_1
+				has_country_modifier = EDG_KTP_military_reform_2_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_2_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_2_modifier_4
+			}
+		}
+	}
+	tooltip = "EDG_KTP_GUI_military_reform_2_button_1_tt"
+	trigger = {
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_2_modifier_1
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_2_1
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_2_modifier_1
+				has_country_modifier = EDG_KTP_military_reform_2_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_2_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_2_modifier_4
+			}
+		}
+		NOT = {
+			AND = {
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_2_button_2
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_2_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_2_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_2_modifier_4
+			}
+		}
+	}
+	tooltip = "EDG_KTP_GUI_military_reform_2_button_2_tt"
+	trigger = {
+		has_country_modifier = EDG_KTP_military_reform_2_modifier_1
+		mil_tech = 6
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		remove_country_modifier = EDG_KTP_military_reform_2_modifier_1
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_2_modifier_2
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_2_2
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_2_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_2_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_2_modifier_4
+			}
+		}
+		NOT = {
+			AND = {
+				has_country_modifier = EDG_KTP_military_reform_2_modifier_1
+				mil_tech = 6
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_2_button_3
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_2_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_2_modifier_4
+			}
+		}
+	}
+	tooltip = "EDG_KTP_GUI_military_reform_2_button_3_tt"
+	trigger = {
+		has_country_modifier = EDG_KTP_military_reform_2_modifier_2
+		mil_tech = 9
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		remove_country_modifier = EDG_KTP_military_reform_2_modifier_2
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_2_modifier_3
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_2_3
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_2_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_2_modifier_4
+			}
+		}
+		NOT = {
+			AND = {
+				has_country_modifier = EDG_KTP_military_reform_2_modifier_2
+				mil_tech = 9
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_2_button_4
+	potential = { NOT = { has_country_modifier = EDG_KTP_military_reform_2_modifier_4 } }
+	tooltip = "EDG_KTP_GUI_military_reform_2_button_4_tt"
+	trigger = {
+		has_country_modifier = EDG_KTP_military_reform_2_modifier_3
+		mil_tech = 12
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		remove_country_modifier = EDG_KTP_military_reform_2_modifier_3
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_2_modifier_4
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_2_4
+	potential = {
+		NOT = { has_country_modifier = EDG_KTP_military_reform_2_modifier_4 }
+		NOT = {
+			AND = {
+				has_country_modifier = EDG_KTP_military_reform_2_modifier_3
+				mil_tech = 12
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 4
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_3_1_green
+	potential = {
+		OR = {
+			has_country_modifier = EDG_KTP_military_reform_3_modifier_2
+			has_country_modifier = EDG_KTP_military_reform_3_modifier_3
+			has_country_modifier = EDG_KTP_military_reform_3_modifier_4
+		}
+	}
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_3_1_red
+	potential = { has_country_modifier = EDG_KTP_military_reform_3_modifier_1 }
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_3_1_gray
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_3_modifier_1
+				has_country_modifier = EDG_KTP_military_reform_3_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_3_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_3_modifier_4
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_3_2_green
+	potential = {
+		OR = {
+			has_country_modifier = EDG_KTP_military_reform_3_modifier_3
+			has_country_modifier = EDG_KTP_military_reform_3_modifier_4
+		}
+	}
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_3_2_red
+	potential = { has_country_modifier = EDG_KTP_military_reform_3_modifier_2 }
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_3_2_gray
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_3_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_3_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_3_modifier_4
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_3_3_green
+	potential = { has_country_modifier = EDG_KTP_military_reform_3_modifier_4 }
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_3_3_red
+	potential = { has_country_modifier = EDG_KTP_military_reform_3_modifier_3 }
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_3_3_gray
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_3_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_3_modifier_4
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_3_button_1
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_3_modifier_1
+				has_country_modifier = EDG_KTP_military_reform_3_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_3_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_3_modifier_4
+			}
+		}
+	}
+	tooltip = "EDG_KTP_GUI_military_reform_3_button_1_tt"
+	trigger = {
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_3_modifier_1
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_3_1
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_3_modifier_1
+				has_country_modifier = EDG_KTP_military_reform_3_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_3_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_3_modifier_4
+			}
+		}
+		NOT = {
+			AND = {
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_3_button_2
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_3_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_3_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_3_modifier_4
+			}
+		}
+	}
+	tooltip = "EDG_KTP_GUI_military_reform_3_button_2_tt"
+	trigger = {
+		has_country_modifier = EDG_KTP_military_reform_3_modifier_1
+		mil_tech = 6
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		remove_country_modifier = EDG_KTP_military_reform_3_modifier_1
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_3_modifier_2
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_3_2
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_3_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_3_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_3_modifier_4
+			}
+		}
+		NOT = {
+			AND = {
+				has_country_modifier = EDG_KTP_military_reform_3_modifier_1
+				mil_tech = 6
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_3_button_3
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_3_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_3_modifier_4
+			}
+		}
+	}
+	tooltip = "EDG_KTP_GUI_military_reform_3_button_3_tt"
+	trigger = {
+		has_country_modifier = EDG_KTP_military_reform_3_modifier_2
+		mil_tech = 9
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		remove_country_modifier = EDG_KTP_military_reform_3_modifier_2
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_3_modifier_3
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_3_3
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_3_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_3_modifier_4
+			}
+		}
+		NOT = {
+			AND = {
+				has_country_modifier = EDG_KTP_military_reform_3_modifier_2
+				mil_tech = 9
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_3_button_4
+	potential = { NOT = { has_country_modifier = EDG_KTP_military_reform_3_modifier_4 } }
+	tooltip = "EDG_KTP_GUI_military_reform_3_button_4_tt"
+	trigger = {
+		has_country_modifier = EDG_KTP_military_reform_3_modifier_3
+		mil_tech = 12
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		remove_country_modifier = EDG_KTP_military_reform_3_modifier_3
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_3_modifier_4
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_3_4
+	potential = {
+		NOT = { has_country_modifier = EDG_KTP_military_reform_3_modifier_4 }
+		NOT = {
+			AND = {
+				has_country_modifier = EDG_KTP_military_reform_3_modifier_3
+				mil_tech = 12
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 4
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_4_1_green
+	potential = {
+		OR = {
+			has_country_modifier = EDG_KTP_military_reform_4_modifier_2
+			has_country_modifier = EDG_KTP_military_reform_4_modifier_3
+			has_country_modifier = EDG_KTP_military_reform_4_modifier_4
+		}
+	}
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_4_1_red
+	potential = { has_country_modifier = EDG_KTP_military_reform_4_modifier_1 }
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_4_1_gray
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_4_modifier_1
+				has_country_modifier = EDG_KTP_military_reform_4_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_4_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_4_modifier_4
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_4_2_green
+	potential = {
+		OR = {
+			has_country_modifier = EDG_KTP_military_reform_4_modifier_3
+			has_country_modifier = EDG_KTP_military_reform_4_modifier_4
+		}
+	}
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_4_2_red
+	potential = { has_country_modifier = EDG_KTP_military_reform_4_modifier_2 }
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_4_2_gray
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_4_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_4_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_4_modifier_4
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_4_3_green
+	potential = { has_country_modifier = EDG_KTP_military_reform_4_modifier_4 }
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_4_3_red
+	potential = { has_country_modifier = EDG_KTP_military_reform_4_modifier_3 }
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_4_3_gray
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_4_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_4_modifier_4
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_4_button_1
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_4_modifier_1
+				has_country_modifier = EDG_KTP_military_reform_4_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_4_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_4_modifier_4
+			}
+		}
+	}
+	tooltip = "EDG_KTP_GUI_military_reform_4_button_1_tt"
+	trigger = {
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_4_modifier_1
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_4_1
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_4_modifier_1
+				has_country_modifier = EDG_KTP_military_reform_4_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_4_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_4_modifier_4
+			}
+		}
+		NOT = {
+			AND = {
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_4_button_2
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_4_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_4_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_4_modifier_4
+			}
+		}
+	}
+	tooltip = "EDG_KTP_GUI_military_reform_4_button_2_tt"
+	trigger = {
+		has_country_modifier = EDG_KTP_military_reform_4_modifier_1
+		mil_tech = 6
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		remove_country_modifier = EDG_KTP_military_reform_4_modifier_1
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_4_modifier_2
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_4_2
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_4_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_4_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_4_modifier_4
+			}
+		}
+		NOT = {
+			AND = {
+				has_country_modifier = EDG_KTP_military_reform_4_modifier_1
+				mil_tech = 6
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_4_button_3
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_4_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_4_modifier_4
+			}
+		}
+	}
+	tooltip = "EDG_KTP_GUI_military_reform_4_button_3_tt"
+	trigger = {
+		has_country_modifier = EDG_KTP_military_reform_4_modifier_2
+		mil_tech = 9
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		remove_country_modifier = EDG_KTP_military_reform_4_modifier_2
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_4_modifier_3
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_4_3
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_4_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_4_modifier_4
+			}
+		}
+		NOT = {
+			AND = {
+				has_country_modifier = EDG_KTP_military_reform_4_modifier_2
+				mil_tech = 9
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_4_button_4
+	potential = { NOT = { has_country_modifier = EDG_KTP_military_reform_4_modifier_4 } }
+	tooltip = "EDG_KTP_GUI_military_reform_4_button_4_tt"
+	trigger = {
+		has_country_modifier = EDG_KTP_military_reform_4_modifier_3
+		mil_tech = 12
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		remove_country_modifier = EDG_KTP_military_reform_4_modifier_3
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_4_modifier_4
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_4_4
+	potential = {
+		NOT = { has_country_modifier = EDG_KTP_military_reform_4_modifier_4 }
+		NOT = {
+			AND = {
+				has_country_modifier = EDG_KTP_military_reform_4_modifier_3
+				mil_tech = 12
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 4
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_5_1_green
+	potential = {
+		OR = {
+			has_country_modifier = EDG_KTP_military_reform_5_modifier_2
+			has_country_modifier = EDG_KTP_military_reform_5_modifier_3
+			has_country_modifier = EDG_KTP_military_reform_5_modifier_4
+		}
+	}
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_5_1_red
+	potential = { has_country_modifier = EDG_KTP_military_reform_5_modifier_1 }
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_5_1_gray
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_5_modifier_1
+				has_country_modifier = EDG_KTP_military_reform_5_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_5_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_5_modifier_4
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_5_2_green
+	potential = {
+		OR = {
+			has_country_modifier = EDG_KTP_military_reform_5_modifier_3
+			has_country_modifier = EDG_KTP_military_reform_5_modifier_4
+		}
+	}
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_5_2_red
+	potential = { has_country_modifier = EDG_KTP_military_reform_5_modifier_2 }
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_5_2_gray
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_5_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_5_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_5_modifier_4
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_5_3_green
+	potential = { has_country_modifier = EDG_KTP_military_reform_5_modifier_4 }
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_5_3_red
+	potential = { has_country_modifier = EDG_KTP_military_reform_5_modifier_3 }
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_5_3_gray
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_5_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_5_modifier_4
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_5_button_1
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_5_modifier_1
+				has_country_modifier = EDG_KTP_military_reform_5_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_5_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_5_modifier_4
+			}
+		}
+	}
+	tooltip = "EDG_KTP_GUI_military_reform_5_button_1_tt"
+	trigger = {
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_5_modifier_1
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_5_1
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_5_modifier_1
+				has_country_modifier = EDG_KTP_military_reform_5_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_5_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_5_modifier_4
+			}
+		}
+		NOT = {
+			AND = {
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_5_button_2
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_5_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_5_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_5_modifier_4
+			}
+		}
+	}
+	tooltip = "EDG_KTP_GUI_military_reform_5_button_2_tt"
+	trigger = {
+		has_country_modifier = EDG_KTP_military_reform_5_modifier_1
+		mil_tech = 6
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		remove_country_modifier = EDG_KTP_military_reform_5_modifier_1
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_5_modifier_2
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_5_2
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_5_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_5_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_5_modifier_4
+			}
+		}
+		NOT = {
+			AND = {
+				has_country_modifier = EDG_KTP_military_reform_5_modifier_1
+				mil_tech = 6
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_5_button_3
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_5_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_5_modifier_4
+			}
+		}
+	}
+	tooltip = "EDG_KTP_GUI_military_reform_5_button_3_tt"
+	trigger = {
+		has_country_modifier = EDG_KTP_military_reform_5_modifier_2
+		mil_tech = 9
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		remove_country_modifier = EDG_KTP_military_reform_5_modifier_2
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_5_modifier_3
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_5_3
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_5_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_5_modifier_4
+			}
+		}
+		NOT = {
+			AND = {
+				has_country_modifier = EDG_KTP_military_reform_5_modifier_2
+				mil_tech = 9
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_5_button_4
+	potential = { NOT = { has_country_modifier = EDG_KTP_military_reform_5_modifier_4 } }
+	tooltip = "EDG_KTP_GUI_military_reform_5_button_4_tt"
+	trigger = {
+		has_country_modifier = EDG_KTP_military_reform_5_modifier_3
+		mil_tech = 12
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		remove_country_modifier = EDG_KTP_military_reform_5_modifier_3
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_5_modifier_4
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_5_4
+	potential = {
+		NOT = { has_country_modifier = EDG_KTP_military_reform_5_modifier_4 }
+		NOT = {
+			AND = {
+				has_country_modifier = EDG_KTP_military_reform_5_modifier_3
+				mil_tech = 12
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 4
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_6_1_green
+	potential = {
+		OR = {
+			has_country_modifier = EDG_KTP_military_reform_6_modifier_2
+			has_country_modifier = EDG_KTP_military_reform_6_modifier_3
+			has_country_modifier = EDG_KTP_military_reform_6_modifier_4
+		}
+	}
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_6_1_red
+	potential = { has_country_modifier = EDG_KTP_military_reform_6_modifier_1 }
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_6_1_gray
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_6_modifier_1
+				has_country_modifier = EDG_KTP_military_reform_6_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_6_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_6_modifier_4
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_6_2_green
+	potential = {
+		OR = {
+			has_country_modifier = EDG_KTP_military_reform_6_modifier_3
+			has_country_modifier = EDG_KTP_military_reform_6_modifier_4
+		}
+	}
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_6_2_red
+	potential = { has_country_modifier = EDG_KTP_military_reform_6_modifier_2 }
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_6_2_gray
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_6_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_6_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_6_modifier_4
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_6_3_green
+	potential = { has_country_modifier = EDG_KTP_military_reform_6_modifier_4 }
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_6_3_red
+	potential = { has_country_modifier = EDG_KTP_military_reform_6_modifier_3 }
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_6_3_gray
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_6_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_6_modifier_4
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_6_button_1
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_6_modifier_1
+				has_country_modifier = EDG_KTP_military_reform_6_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_6_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_6_modifier_4
+			}
+		}
+	}
+	tooltip = "EDG_KTP_GUI_military_reform_6_button_1_tt"
+	trigger = {
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_6_modifier_1
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_6_1
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_6_modifier_1
+				has_country_modifier = EDG_KTP_military_reform_6_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_6_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_6_modifier_4
+			}
+		}
+		NOT = {
+			AND = {
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_6_button_2
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_6_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_6_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_6_modifier_4
+			}
+		}
+	}
+	tooltip = "EDG_KTP_GUI_military_reform_6_button_2_tt"
+	trigger = {
+		has_country_modifier = EDG_KTP_military_reform_6_modifier_1
+		mil_tech = 6
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		remove_country_modifier = EDG_KTP_military_reform_6_modifier_1
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_6_modifier_2
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_6_2
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_6_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_6_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_6_modifier_4
+			}
+		}
+		NOT = {
+			AND = {
+				has_country_modifier = EDG_KTP_military_reform_6_modifier_1
+				mil_tech = 6
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_6_button_3
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_6_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_6_modifier_4
+			}
+		}
+	}
+	tooltip = "EDG_KTP_GUI_military_reform_6_button_3_tt"
+	trigger = {
+		has_country_modifier = EDG_KTP_military_reform_6_modifier_2
+		mil_tech = 9
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		remove_country_modifier = EDG_KTP_military_reform_6_modifier_2
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_6_modifier_3
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_6_3
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_6_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_6_modifier_4
+			}
+		}
+		NOT = {
+			AND = {
+				has_country_modifier = EDG_KTP_military_reform_6_modifier_2
+				mil_tech = 9
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_6_button_4
+	potential = { NOT = { has_country_modifier = EDG_KTP_military_reform_6_modifier_4 } }
+	tooltip = "EDG_KTP_GUI_military_reform_6_button_4_tt"
+	trigger = {
+		has_country_modifier = EDG_KTP_military_reform_6_modifier_3
+		mil_tech = 12
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		remove_country_modifier = EDG_KTP_military_reform_6_modifier_3
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_6_modifier_4
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_6_4
+	potential = {
+		NOT = { has_country_modifier = EDG_KTP_military_reform_6_modifier_4 }
+		NOT = {
+			AND = {
+				has_country_modifier = EDG_KTP_military_reform_6_modifier_3
+				mil_tech = 12
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 4
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_7_1_green
+	potential = {
+		OR = {
+			has_country_modifier = EDG_KTP_military_reform_7_modifier_2
+			has_country_modifier = EDG_KTP_military_reform_7_modifier_3
+			has_country_modifier = EDG_KTP_military_reform_7_modifier_4
+		}
+	}
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_7_1_red
+	potential = { has_country_modifier = EDG_KTP_military_reform_7_modifier_1 }
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_7_1_gray
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_7_modifier_1
+				has_country_modifier = EDG_KTP_military_reform_7_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_7_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_7_modifier_4
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_7_2_green
+	potential = {
+		OR = {
+			has_country_modifier = EDG_KTP_military_reform_7_modifier_3
+			has_country_modifier = EDG_KTP_military_reform_7_modifier_4
+		}
+	}
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_7_2_red
+	potential = { has_country_modifier = EDG_KTP_military_reform_7_modifier_2 }
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_7_2_gray
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_7_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_7_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_7_modifier_4
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_7_3_green
+	potential = { has_country_modifier = EDG_KTP_military_reform_7_modifier_4 }
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_7_3_red
+	potential = { has_country_modifier = EDG_KTP_military_reform_7_modifier_3 }
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_7_3_gray
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_7_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_7_modifier_4
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_7_button_1
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_7_modifier_1
+				has_country_modifier = EDG_KTP_military_reform_7_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_7_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_7_modifier_4
+			}
+		}
+	}
+	tooltip = "EDG_KTP_GUI_military_reform_7_button_1_tt"
+	trigger = {
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_7_modifier_1
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_7_1
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_7_modifier_1
+				has_country_modifier = EDG_KTP_military_reform_7_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_7_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_7_modifier_4
+			}
+		}
+		NOT = {
+			AND = {
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_7_button_2
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_7_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_7_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_7_modifier_4
+			}
+		}
+	}
+	tooltip = "EDG_KTP_GUI_military_reform_7_button_2_tt"
+	trigger = {
+		has_country_modifier = EDG_KTP_military_reform_7_modifier_1
+		mil_tech = 6
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		remove_country_modifier = EDG_KTP_military_reform_7_modifier_1
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_7_modifier_2
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_7_2
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_7_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_7_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_7_modifier_4
+			}
+		}
+		NOT = {
+			AND = {
+				has_country_modifier = EDG_KTP_military_reform_7_modifier_1
+				mil_tech = 6
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_7_button_3
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_7_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_7_modifier_4
+			}
+		}
+	}
+	tooltip = "EDG_KTP_GUI_military_reform_7_button_3_tt"
+	trigger = {
+		has_country_modifier = EDG_KTP_military_reform_7_modifier_2
+		mil_tech = 9
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		remove_country_modifier = EDG_KTP_military_reform_7_modifier_2
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_7_modifier_3
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_7_3
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_7_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_7_modifier_4
+			}
+		}
+		NOT = {
+			AND = {
+				has_country_modifier = EDG_KTP_military_reform_7_modifier_2
+				mil_tech = 9
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_7_button_4
+	potential = { NOT = { has_country_modifier = EDG_KTP_military_reform_7_modifier_4 } }
+	tooltip = "EDG_KTP_GUI_military_reform_7_button_4_tt"
+	trigger = {
+		has_country_modifier = EDG_KTP_military_reform_7_modifier_3
+		mil_tech = 12
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		remove_country_modifier = EDG_KTP_military_reform_7_modifier_3
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_7_modifier_4
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_7_4
+	potential = {
+		NOT = { has_country_modifier = EDG_KTP_military_reform_7_modifier_4 }
+		NOT = {
+			AND = {
+				has_country_modifier = EDG_KTP_military_reform_7_modifier_3
+				mil_tech = 12
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 4
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_8_1_green
+	potential = {
+		OR = {
+			has_country_modifier = EDG_KTP_military_reform_8_modifier_2
+			has_country_modifier = EDG_KTP_military_reform_8_modifier_3
+			has_country_modifier = EDG_KTP_military_reform_8_modifier_4
+		}
+	}
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_8_1_red
+	potential = { has_country_modifier = EDG_KTP_military_reform_8_modifier_1 }
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_8_1_gray
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_8_modifier_1
+				has_country_modifier = EDG_KTP_military_reform_8_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_8_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_8_modifier_4
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_8_2_green
+	potential = {
+		OR = {
+			has_country_modifier = EDG_KTP_military_reform_8_modifier_3
+			has_country_modifier = EDG_KTP_military_reform_8_modifier_4
+		}
+	}
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_8_2_red
+	potential = { has_country_modifier = EDG_KTP_military_reform_8_modifier_2 }
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_8_2_gray
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_8_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_8_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_8_modifier_4
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_8_3_green
+	potential = { has_country_modifier = EDG_KTP_military_reform_8_modifier_4 }
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_8_3_red
+	potential = { has_country_modifier = EDG_KTP_military_reform_8_modifier_3 }
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_8_3_gray
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_8_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_8_modifier_4
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_8_button_1
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_8_modifier_1
+				has_country_modifier = EDG_KTP_military_reform_8_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_8_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_8_modifier_4
+			}
+		}
+	}
+	tooltip = "EDG_KTP_GUI_military_reform_8_button_1_tt"
+	trigger = {
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_8_modifier_1
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_8_1
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_8_modifier_1
+				has_country_modifier = EDG_KTP_military_reform_8_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_8_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_8_modifier_4
+			}
+		}
+		NOT = {
+			AND = {
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_8_button_2
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_8_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_8_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_8_modifier_4
+			}
+		}
+	}
+	tooltip = "EDG_KTP_GUI_military_reform_8_button_2_tt"
+	trigger = {
+		has_country_modifier = EDG_KTP_military_reform_8_modifier_1
+		mil_tech = 6
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		remove_country_modifier = EDG_KTP_military_reform_8_modifier_1
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_8_modifier_2
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_8_2
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_8_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_8_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_8_modifier_4
+			}
+		}
+		NOT = {
+			AND = {
+				has_country_modifier = EDG_KTP_military_reform_8_modifier_1
+				mil_tech = 6
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_8_button_3
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_8_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_8_modifier_4
+			}
+		}
+	}
+	tooltip = "EDG_KTP_GUI_military_reform_8_button_3_tt"
+	trigger = {
+		has_country_modifier = EDG_KTP_military_reform_8_modifier_2
+		mil_tech = 9
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		remove_country_modifier = EDG_KTP_military_reform_8_modifier_2
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_8_modifier_3
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_8_3
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_8_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_8_modifier_4
+			}
+		}
+		NOT = {
+			AND = {
+				has_country_modifier = EDG_KTP_military_reform_8_modifier_2
+				mil_tech = 9
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_8_button_4
+	potential = { NOT = { has_country_modifier = EDG_KTP_military_reform_8_modifier_4 } }
+	tooltip = "EDG_KTP_GUI_military_reform_8_button_4_tt"
+	trigger = {
+		has_country_modifier = EDG_KTP_military_reform_8_modifier_3
+		mil_tech = 12
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		remove_country_modifier = EDG_KTP_military_reform_8_modifier_3
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_8_modifier_4
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_8_4
+	potential = {
+		NOT = { has_country_modifier = EDG_KTP_military_reform_8_modifier_4 }
+		NOT = {
+			AND = {
+				has_country_modifier = EDG_KTP_military_reform_8_modifier_3
+				mil_tech = 12
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 4
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_9_1_green
+	potential = {
+		OR = {
+			has_country_modifier = EDG_KTP_military_reform_9_modifier_2
+			has_country_modifier = EDG_KTP_military_reform_9_modifier_3
+			has_country_modifier = EDG_KTP_military_reform_9_modifier_4
+		}
+	}
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_9_1_red
+	potential = { has_country_modifier = EDG_KTP_military_reform_9_modifier_1 }
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_9_1_gray
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_9_modifier_1
+				has_country_modifier = EDG_KTP_military_reform_9_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_9_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_9_modifier_4
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_9_2_green
+	potential = {
+		OR = {
+			has_country_modifier = EDG_KTP_military_reform_9_modifier_3
+			has_country_modifier = EDG_KTP_military_reform_9_modifier_4
+		}
+	}
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_9_2_red
+	potential = { has_country_modifier = EDG_KTP_military_reform_9_modifier_2 }
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_9_2_gray
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_9_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_9_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_9_modifier_4
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_9_3_green
+	potential = { has_country_modifier = EDG_KTP_military_reform_9_modifier_4 }
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_9_3_red
+	potential = { has_country_modifier = EDG_KTP_military_reform_9_modifier_3 }
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_9_3_gray
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_9_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_9_modifier_4
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_9_button_1
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_9_modifier_1
+				has_country_modifier = EDG_KTP_military_reform_9_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_9_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_9_modifier_4
+			}
+		}
+	}
+	tooltip = "EDG_KTP_GUI_military_reform_9_button_1_tt"
+	trigger = {
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_9_modifier_1
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_9_1
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_9_modifier_1
+				has_country_modifier = EDG_KTP_military_reform_9_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_9_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_9_modifier_4
+			}
+		}
+		NOT = {
+			AND = {
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_9_button_2
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_9_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_9_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_9_modifier_4
+			}
+		}
+	}
+	tooltip = "EDG_KTP_GUI_military_reform_9_button_2_tt"
+	trigger = {
+		has_country_modifier = EDG_KTP_military_reform_9_modifier_1
+		mil_tech = 6
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		remove_country_modifier = EDG_KTP_military_reform_9_modifier_1
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_9_modifier_2
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_9_2
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_9_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_9_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_9_modifier_4
+			}
+		}
+		NOT = {
+			AND = {
+				has_country_modifier = EDG_KTP_military_reform_9_modifier_1
+				mil_tech = 6
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_9_button_3
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_9_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_9_modifier_4
+			}
+		}
+	}
+	tooltip = "EDG_KTP_GUI_military_reform_9_button_3_tt"
+	trigger = {
+		has_country_modifier = EDG_KTP_military_reform_9_modifier_2
+		mil_tech = 9
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		remove_country_modifier = EDG_KTP_military_reform_9_modifier_2
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_9_modifier_3
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_9_3
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_9_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_9_modifier_4
+			}
+		}
+		NOT = {
+			AND = {
+				has_country_modifier = EDG_KTP_military_reform_9_modifier_2
+				mil_tech = 9
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_9_button_4
+	potential = { NOT = { has_country_modifier = EDG_KTP_military_reform_9_modifier_4 } }
+	tooltip = "EDG_KTP_GUI_military_reform_9_button_4_tt"
+	trigger = {
+		has_country_modifier = EDG_KTP_military_reform_9_modifier_3
+		mil_tech = 12
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		remove_country_modifier = EDG_KTP_military_reform_9_modifier_3
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_9_modifier_4
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_9_4
+	potential = {
+		NOT = { has_country_modifier = EDG_KTP_military_reform_9_modifier_4 }
+		NOT = {
+			AND = {
+				has_country_modifier = EDG_KTP_military_reform_9_modifier_3
+				mil_tech = 12
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 4
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_10_1_green
+	potential = {
+		OR = {
+			has_country_modifier = EDG_KTP_military_reform_10_modifier_2
+			has_country_modifier = EDG_KTP_military_reform_10_modifier_3
+			has_country_modifier = EDG_KTP_military_reform_10_modifier_4
+		}
+	}
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_10_1_red
+	potential = { has_country_modifier = EDG_KTP_military_reform_10_modifier_1 }
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_10_1_gray
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_10_modifier_1
+				has_country_modifier = EDG_KTP_military_reform_10_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_10_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_10_modifier_4
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_10_2_green
+	potential = {
+		OR = {
+			has_country_modifier = EDG_KTP_military_reform_10_modifier_3
+			has_country_modifier = EDG_KTP_military_reform_10_modifier_4
+		}
+	}
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_10_2_red
+	potential = { has_country_modifier = EDG_KTP_military_reform_10_modifier_2 }
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_10_2_gray
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_10_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_10_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_10_modifier_4
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_10_3_green
+	potential = { has_country_modifier = EDG_KTP_military_reform_10_modifier_4 }
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_10_3_red
+	potential = { has_country_modifier = EDG_KTP_military_reform_10_modifier_3 }
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_10_3_gray
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_10_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_10_modifier_4
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_10_button_1
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_10_modifier_1
+				has_country_modifier = EDG_KTP_military_reform_10_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_10_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_10_modifier_4
+			}
+		}
+	}
+	tooltip = "EDG_KTP_GUI_military_reform_10_button_1_tt"
+	trigger = {
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_10_modifier_1
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_10_1
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_10_modifier_1
+				has_country_modifier = EDG_KTP_military_reform_10_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_10_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_10_modifier_4
+			}
+		}
+		NOT = {
+			AND = {
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_10_button_2
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_10_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_10_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_10_modifier_4
+			}
+		}
+	}
+	tooltip = "EDG_KTP_GUI_military_reform_10_button_2_tt"
+	trigger = {
+		has_country_modifier = EDG_KTP_military_reform_10_modifier_1
+		mil_tech = 6
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		remove_country_modifier = EDG_KTP_military_reform_10_modifier_1
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_10_modifier_2
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_10_2
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_10_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_10_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_10_modifier_4
+			}
+		}
+		NOT = {
+			AND = {
+				has_country_modifier = EDG_KTP_military_reform_10_modifier_1
+				mil_tech = 6
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_10_button_3
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_10_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_10_modifier_4
+			}
+		}
+	}
+	tooltip = "EDG_KTP_GUI_military_reform_10_button_3_tt"
+	trigger = {
+		has_country_modifier = EDG_KTP_military_reform_10_modifier_2
+		mil_tech = 9
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		remove_country_modifier = EDG_KTP_military_reform_10_modifier_2
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_10_modifier_3
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_10_3
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_10_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_10_modifier_4
+			}
+		}
+		NOT = {
+			AND = {
+				has_country_modifier = EDG_KTP_military_reform_10_modifier_2
+				mil_tech = 9
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_10_button_4
+	potential = { NOT = { has_country_modifier = EDG_KTP_military_reform_10_modifier_4 } }
+	tooltip = "EDG_KTP_GUI_military_reform_10_button_4_tt"
+	trigger = {
+		has_country_modifier = EDG_KTP_military_reform_10_modifier_3
+		mil_tech = 12
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		remove_country_modifier = EDG_KTP_military_reform_10_modifier_3
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_10_modifier_4
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_10_4
+	potential = {
+		NOT = { has_country_modifier = EDG_KTP_military_reform_10_modifier_4 }
+		NOT = {
+			AND = {
+				has_country_modifier = EDG_KTP_military_reform_10_modifier_3
+				mil_tech = 12
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 4
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_11_1_green
+	potential = {
+		OR = {
+			has_country_modifier = EDG_KTP_military_reform_11_modifier_2
+			has_country_modifier = EDG_KTP_military_reform_11_modifier_3
+			has_country_modifier = EDG_KTP_military_reform_11_modifier_4
+		}
+	}
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_11_1_red
+	potential = { has_country_modifier = EDG_KTP_military_reform_11_modifier_1 }
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_11_1_gray
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_11_modifier_1
+				has_country_modifier = EDG_KTP_military_reform_11_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_11_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_11_modifier_4
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_11_2_green
+	potential = {
+		OR = {
+			has_country_modifier = EDG_KTP_military_reform_11_modifier_3
+			has_country_modifier = EDG_KTP_military_reform_11_modifier_4
+		}
+	}
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_11_2_red
+	potential = { has_country_modifier = EDG_KTP_military_reform_11_modifier_2 }
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_11_2_gray
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_11_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_11_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_11_modifier_4
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_11_3_green
+	potential = { has_country_modifier = EDG_KTP_military_reform_11_modifier_4 }
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_11_3_red
+	potential = { has_country_modifier = EDG_KTP_military_reform_11_modifier_3 }
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_11_3_gray
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_11_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_11_modifier_4
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_11_button_1
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_11_modifier_1
+				has_country_modifier = EDG_KTP_military_reform_11_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_11_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_11_modifier_4
+			}
+		}
+	}
+	tooltip = "EDG_KTP_GUI_military_reform_11_button_1_tt"
+	trigger = {
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_11_modifier_1
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_11_1
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_11_modifier_1
+				has_country_modifier = EDG_KTP_military_reform_11_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_11_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_11_modifier_4
+			}
+		}
+		NOT = {
+			AND = {
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_11_button_2
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_11_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_11_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_11_modifier_4
+			}
+		}
+	}
+	tooltip = "EDG_KTP_GUI_military_reform_11_button_2_tt"
+	trigger = {
+		has_country_modifier = EDG_KTP_military_reform_11_modifier_1
+		mil_tech = 6
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		remove_country_modifier = EDG_KTP_military_reform_11_modifier_1
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_11_modifier_2
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_11_2
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_11_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_11_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_11_modifier_4
+			}
+		}
+		NOT = {
+			AND = {
+				has_country_modifier = EDG_KTP_military_reform_11_modifier_1
+				mil_tech = 6
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_11_button_3
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_11_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_11_modifier_4
+			}
+		}
+	}
+	tooltip = "EDG_KTP_GUI_military_reform_11_button_3_tt"
+	trigger = {
+		has_country_modifier = EDG_KTP_military_reform_11_modifier_2
+		mil_tech = 9
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		remove_country_modifier = EDG_KTP_military_reform_11_modifier_2
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_11_modifier_3
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_11_3
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_11_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_11_modifier_4
+			}
+		}
+		NOT = {
+			AND = {
+				has_country_modifier = EDG_KTP_military_reform_11_modifier_2
+				mil_tech = 9
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_11_button_4
+	potential = { NOT = { has_country_modifier = EDG_KTP_military_reform_11_modifier_4 } }
+	tooltip = "EDG_KTP_GUI_military_reform_11_button_4_tt"
+	trigger = {
+		has_country_modifier = EDG_KTP_military_reform_11_modifier_3
+		mil_tech = 12
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		remove_country_modifier = EDG_KTP_military_reform_11_modifier_3
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_11_modifier_4
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_11_4
+	potential = {
+		NOT = { has_country_modifier = EDG_KTP_military_reform_11_modifier_4 }
+		NOT = {
+			AND = {
+				has_country_modifier = EDG_KTP_military_reform_11_modifier_3
+				mil_tech = 12
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 4
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_12_1_green
+	potential = {
+		OR = {
+			has_country_modifier = EDG_KTP_military_reform_12_modifier_2
+			has_country_modifier = EDG_KTP_military_reform_12_modifier_3
+			has_country_modifier = EDG_KTP_military_reform_12_modifier_4
+		}
+	}
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_12_1_red
+	potential = { has_country_modifier = EDG_KTP_military_reform_12_modifier_1 }
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_12_1_gray
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_12_modifier_1
+				has_country_modifier = EDG_KTP_military_reform_12_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_12_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_12_modifier_4
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_12_2_green
+	potential = {
+		OR = {
+			has_country_modifier = EDG_KTP_military_reform_12_modifier_3
+			has_country_modifier = EDG_KTP_military_reform_12_modifier_4
+		}
+	}
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_12_2_red
+	potential = { has_country_modifier = EDG_KTP_military_reform_12_modifier_2 }
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_12_2_gray
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_12_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_12_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_12_modifier_4
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_12_3_green
+	potential = { has_country_modifier = EDG_KTP_military_reform_12_modifier_4 }
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_12_3_red
+	potential = { has_country_modifier = EDG_KTP_military_reform_12_modifier_3 }
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_pipe_12_3_gray
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_12_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_12_modifier_4
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_12_button_1
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_12_modifier_1
+				has_country_modifier = EDG_KTP_military_reform_12_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_12_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_12_modifier_4
+			}
+		}
+	}
+	tooltip = "EDG_KTP_GUI_military_reform_12_button_1_tt"
+	trigger = {
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_12_modifier_1
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_12_1
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_12_modifier_1
+				has_country_modifier = EDG_KTP_military_reform_12_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_12_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_12_modifier_4
+			}
+		}
+		NOT = {
+			AND = {
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 1
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_12_button_2
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_12_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_12_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_12_modifier_4
+			}
+		}
+	}
+	tooltip = "EDG_KTP_GUI_military_reform_12_button_2_tt"
+	trigger = {
+		has_country_modifier = EDG_KTP_military_reform_12_modifier_1
+		mil_tech = 6
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		remove_country_modifier = EDG_KTP_military_reform_12_modifier_1
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_12_modifier_2
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_12_2
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_12_modifier_2
+				has_country_modifier = EDG_KTP_military_reform_12_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_12_modifier_4
+			}
+		}
+		NOT = {
+			AND = {
+				has_country_modifier = EDG_KTP_military_reform_12_modifier_1
+				mil_tech = 6
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 2
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_12_button_3
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_12_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_12_modifier_4
+			}
+		}
+	}
+	tooltip = "EDG_KTP_GUI_military_reform_12_button_3_tt"
+	trigger = {
+		has_country_modifier = EDG_KTP_military_reform_12_modifier_2
+		mil_tech = 9
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		remove_country_modifier = EDG_KTP_military_reform_12_modifier_2
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_12_modifier_3
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_12_3
+	potential = {
+		NOT = {
+			OR = {
+				has_country_modifier = EDG_KTP_military_reform_12_modifier_3
+				has_country_modifier = EDG_KTP_military_reform_12_modifier_4
+			}
+		}
+		NOT = {
+			AND = {
+				has_country_modifier = EDG_KTP_military_reform_12_modifier_2
+				mil_tech = 9
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 3
+		trigger = { always = yes }
+	}
+}
+custom_button = {
+	name = EDG_KTP_GUI_military_reform_12_button_4
+	potential = { NOT = { has_country_modifier = EDG_KTP_military_reform_12_modifier_4 } }
+	tooltip = "EDG_KTP_GUI_military_reform_12_button_4_tt"
+	trigger = {
+		has_country_modifier = EDG_KTP_military_reform_12_modifier_3
+		mil_tech = 12
+		mil_power = 100
+		has_government_mechanic = EDG_KTP_templar_glory_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+	effect = {
+		add_mil_power = -100
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = -20
+		}
+		remove_country_modifier = EDG_KTP_military_reform_12_modifier_3
+		add_country_modifier = {
+			name = EDG_KTP_military_reform_12_modifier_4
+			duration = -1
+		}
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_locked_12_4
+	potential = {
+		NOT = { has_country_modifier = EDG_KTP_military_reform_12_modifier_4 }
+		NOT = {
+			AND = {
+				has_country_modifier = EDG_KTP_military_reform_12_modifier_3
+				mil_tech = 12
+				mil_power = 100
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+	frame = {
+		number = 4
+		trigger = { always = yes }
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_switch_closed_icon
+	potential = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+		has_country_modifier = EDG_KTPEvents_57_modifier
+		has_country_flag = EDG_KTP_military_reform_close_flag
+	}
+}
+custom_icon = {
+	name = EDG_KTP_military_reform_switch_open_icon
+	potential = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+		has_country_modifier = EDG_KTPEvents_57_modifier
+		NOT = { has_country_flag = EDG_KTP_military_reform_close_flag }
+	}
+}
+# END EDG_KTPMilitaryReform

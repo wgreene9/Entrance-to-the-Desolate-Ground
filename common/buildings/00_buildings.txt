@@ -35,11 +35,8 @@ university = {
 			value = 2
 		}
 		if = {
-			limit = {
-				#萨珊
-				owner = {
-					has_government_attribute = EDG_ERS_Popularize_university_education
-				}
+			limit = { #萨珊
+				owner = { has_government_attribute = EDG_ERS_Popularize_university_education }
 			}
 			owner = {
 				add_adm_power = 10
@@ -55,11 +52,9 @@ university = {
 			value = 2
 		}
 	}
-	on_obsolete = {
-	}
-	ai_will_do = {
-		# Hard coded AI sees no value in this above the 0.01 ducats base. Let's multiply that
-		factor = 12		# Base of 0.01 ducats per MONTH
+	on_obsolete = { }
+	ai_will_do = { # Hard coded AI sees no value in this above the 0.01 ducats base. Let's multiply that
+		factor = 12 # Base of 0.01 ducats per MONTH
 		modifier = {
 			factor = 10
 			development = 16
@@ -108,13 +103,9 @@ university = {
 		}
 		modifier = {
 			factor = 2
-			is_year = 1690			# Enlightenment spawns in 1700
-			not = {
-				owner = {
-					has_institution = enlightenment
-				}
-			}
-			not = {
+			is_year = 1690 # Enlightenment spawns in 1700
+			NOT = { owner = { has_institution = enlightenment } }
+			NOT = {
 				provincial_institution_progress = {
 					which = enlightenment
 					value = 20
@@ -123,13 +114,10 @@ university = {
 		}
 	}
 }
-
 marketplace = {
 	cost = 100
 	time = 12
-	modifier = {
-		province_trade_power_modifier = 0.5
-	}
+	modifier = { province_trade_power_modifier = 0.5 }
 	on_built = {
 		add_development_from_building = {
 			building = marketplace
@@ -145,14 +133,12 @@ marketplace = {
 			}
 			add_prosperity = 5
 		}
-		EDG_FRN_obtain_ca_small = {
-			bounty = 50
-		}
+		EDG_FRN_obtain_ca_small = { bounty = 50 }
 		if = {
-			limit = {
-				#萨珊
+			limit = { #萨珊
 				owner = {
-					has_country_flag = EDG_ERS_mission_12_1_1_flag					#完成任务垄断霍尔木兹海峡的奖励
+					has_country_flag = EDG_ERS_mission_12_1_1_flag
+					#完成任务垄断霍尔木兹海峡的奖励
 				}
 			}
 			add_province_modifier = {
@@ -163,11 +149,28 @@ marketplace = {
 		if = {
 			limit = {
 				owner = {
-					has_country_flag = EDG_CWN_1_5_flag					#完成任务拓展市场
+					has_country_flag = EDG_CWN_1_5_flag
+					#完成任务拓展市场
 				}
 			}
 			add_province_modifier = {
 				name = EDG_CWN_trade_1_modifier
+				duration = -1
+			}
+		}
+		if = {
+			limit = {
+				owner = {
+					OR = {
+						tag = KTP
+						was_tag = KTP
+					}
+					has_country_flag = EDG_KTP_trade_buildings_unlocked_flag
+				}
+				NOT = { has_province_modifier = EDG_KTP_mission_1_7_modifier }
+			}
+			add_permanent_province_modifier = {
+				name = EDG_KTP_mission_1_7_modifier
 				duration = -1
 			}
 		}
@@ -187,64 +190,43 @@ marketplace = {
 			}
 			add_prosperity = -5
 		}
-		if = {
-			#萨珊
-			limit = {
-			}
+		if = { #萨珊
+			limit = { }
 			remove_province_modifier = EDG_ERS_mission_12_1_1_flag_modifier
 		}
 		if = {
-			limit = {
-			}
+			limit = { }
 			remove_province_modifier = EDG_CWN_trade_2_modifier
 		}
 	}
-	on_construction_started = {
-	}
+	on_construction_started = { }
 	#Fires when you start the construction,  ROOT - Province FROM - Country that started
 	on_construction_canceled = {
 		if = {
-			limit = {
-				has_province_flag = EDG_FRN_on_building_flag
-			}
-			FRN = {
-				add_manpower = 1
-			}
-			hidden_effect = {
-				clr_province_flag = EDG_FRN_on_building_flag
-			}
+			limit = { has_province_flag = EDG_FRN_on_building_flag }
+			FRN = { add_manpower = 1 }
+			hidden_effect = { clr_province_flag = EDG_FRN_on_building_flag }
 		}
 	}
 	#Fires when you cancel the construction, ROOT - Province FROM - Country that canceled
-	on_obsolete = {
-	}
+	on_obsolete = { }
 	ai_will_do = {
-		factor = 1.5		# Because hard-coded AI only considers what it will gain, not what its enemies will lose.
+		factor = 1.5
+		# Because hard-coded AI only considers what it will gain, not what its enemies will lose.
 	}
 }
-
 workshop = {
 	cost = 100
 	time = 12
-	build_trigger = {
-		hidden_trigger = {
-			NOT = {
-				has_building = EDG_guild
-			}
-		}
-	}
-	modifier = {
-		local_production_efficiency = 0.5
-	}
+	build_trigger = { hidden_trigger = { NOT = { has_building = EDG_guild } } }
+	modifier = { local_production_efficiency = 0.5 }
 	on_built = {
 		add_development_from_building = {
 			building = workshop
 			type = production
 			value = 1
 		}
-		EDG_FRN_obtain_ca_small = {
-			bounty = 50
-		}
+		EDG_FRN_obtain_ca_small = { bounty = 50 }
 	}
 	on_destroyed = {
 		remove_development_from_building = {
@@ -253,40 +235,22 @@ workshop = {
 			value = 1
 		}
 	}
-	on_obsolete = {
-	}
+	on_obsolete = { }
 	on_construction_canceled = {
 		if = {
-			limit = {
-				has_province_flag = EDG_FRN_on_building_flag
-			}
-			FRN = {
-				add_manpower = 1
-			}
-			hidden_effect = {
-				clr_province_flag = EDG_FRN_on_building_flag
-			}
+			limit = { has_province_flag = EDG_FRN_on_building_flag }
+			FRN = { add_manpower = 1 }
+			hidden_effect = { clr_province_flag = EDG_FRN_on_building_flag }
 		}
 	}
 	allow_in_gold_provinces = no
-	ai_will_do = {
-		factor = 1
-	}
+	ai_will_do = { factor = 1 }
 }
-
 temple = {
 	cost = 100
 	time = 12
-	build_trigger = {
-		hidden_trigger = {
-			NOT = {
-				has_building = EDG_grand_church
-			}
-		}
-	}
-	modifier = {
-		local_tax_modifier = 0.4
-	}
+	build_trigger = { hidden_trigger = { NOT = { has_building = EDG_grand_church } } }
+	modifier = { local_tax_modifier = 0.4 }
 	on_built = {
 		on_built_tax_building_effect = yes
 		on_province_tax_building_built_estate_privileges_effect = yes
@@ -296,11 +260,7 @@ temple = {
 			value = 1
 		}
 		if = {
-			limit = {
-				FROM = {
-					has_government_attribute = on_church_built_clergy_loyalty
-				}
-			}
+			limit = { FROM = { has_government_attribute = on_church_built_clergy_loyalty } }
 			FROM = {
 				add_estate_loyalty = {
 					estate = estate_church
@@ -310,9 +270,7 @@ temple = {
 		}
 		if = {
 			limit = {
-				FROM = {
-					has_government_attribute = temples_modifier
-				}
+				FROM = { has_government_attribute = temples_modifier }
 				owned_by = FROM
 			}
 			add_province_modifier = {
@@ -321,22 +279,14 @@ temple = {
 			}
 		}
 		if = {
-			limit = {
-				FROM = {
-					has_country_flag = mosque_local_unrest_flag
-				}
-			}
+			limit = { FROM = { has_country_flag = mosque_local_unrest_flag } }
 			add_province_modifier = {
 				name = turkoman_peaceful_worshipping
 				duration = -1
 			}
 		}
 		if = {
-			limit = {
-				FROM = {
-					has_country_modifier = mam_mosque_great_mosque_generates_crown_land_modifier
-				}
-			}
+			limit = { FROM = { has_country_modifier = mam_mosque_great_mosque_generates_crown_land_modifier } }
 			FROM = {
 				change_estate_land_share = {
 					estate = all
@@ -346,11 +296,8 @@ temple = {
 		}
 		#医院骑士团
 		if = {
-			limit = {
-				#骑士团救济院
-				owner = {
-					has_estate_privilege = estate_rig_knightage_KNI_savior
-				}
+			limit = { #骑士团救济院
+				owner = { has_estate_privilege = estate_rig_knightage_KNI_savior }
 			}
 			add_province_modifier = {
 				name = estate_EDG_KNI_hospital_modifier
@@ -358,11 +305,8 @@ temple = {
 			}
 		}
 		if = {
-			limit = {
-				#骑士团医院经营权
-				owner = {
-					has_estate_privilege = estate_rig_knightage_KNI_grandhospital
-				}
+			limit = { #骑士团医院经营权
+				owner = { has_estate_privilege = estate_rig_knightage_KNI_grandhospital }
 			}
 			add_province_modifier = {
 				name = estate_EDG_KNI_grandhospital_modifier
@@ -370,50 +314,34 @@ temple = {
 			}
 		}
 		if = {
-			limit = {
-				#
+			limit = { #
 				development = 40
 				religion = owner
 				culture_group = owner
-				NOT = {
-					has_building = university
-				}
-				owner = {
-					has_country_flag = EDG_BYZ_church_to_universty_flag
-				}
+				NOT = { has_building = university }
+				owner = { has_country_flag = EDG_BYZ_church_to_universty_flag }
 			}
 			add_building = university
 			remove_building = temple
 		}
 		if = {
-			limit = {
-				owner = {
-					has_government_attribute = EDG_build_church_add_manpower
-				}
-			}
+			limit = { owner = { has_government_attribute = EDG_build_church_add_manpower } }
 			add_base_manpower = 1
 		}
-		EDG_FRN_obtain_ca_small = {
-			bounty = 50
-		}
+		EDG_FRN_obtain_ca_small = { bounty = 50 }
 		if = {
 			limit = {
-				NOT = {
-					has_building = university
-				}
+				NOT = { has_building = university }
 				has_state_edict = edict_EDG_FWF_edict_2
-				owner = {
-					has_country_flag = EDG_FWF_mission_1_31_flag
-				}
+				owner = { has_country_flag = EDG_FWF_mission_1_31_flag }
 			}
 			add_building = university
 			remove_building = temple
 		}
-		if = {
-			#萨珊
+		if = { #萨珊
 			limit = {
 				owner = {
-					has_country_flag = EDG_ERS_mission_1_3_txt_3_flag					#兴建祆寺的奖励
+					has_country_flag = EDG_ERS_mission_1_3_txt_3_flag #兴建祆寺的奖励
 				}
 			}
 			add_province_modifier = {
@@ -421,11 +349,10 @@ temple = {
 				duration = -1
 			}
 		}
-		if = {
-			#萨珊
+		if = { #萨珊
 			limit = {
 				owner = {
-					has_government_attribute = EDG_ERS_Call_on_believers					#号召信徒
+					has_government_attribute = EDG_ERS_Call_on_believers #号召信徒
 				}
 			}
 			add_province_modifier = {
@@ -442,19 +369,11 @@ temple = {
 			value = 1
 		}
 		if = {
-			limit = {
-				FROM = {
-					has_country_flag = mosque_local_unrest_flag
-				}
-			}
+			limit = { FROM = { has_country_flag = mosque_local_unrest_flag } }
 			remove_province_modifier = turkoman_peaceful_worshipping
 		}
 		if = {
-			limit = {
-				FROM = {
-					has_government_attribute = on_church_built_clergy_loyalty
-				}
-			}
+			limit = { FROM = { has_government_attribute = on_church_built_clergy_loyalty } }
 			FROM = {
 				add_estate_loyalty = {
 					estate = estate_church
@@ -464,11 +383,7 @@ temple = {
 		}
 		remove_province_modifier = gov_expanded_temple_rights_mod
 		if = {
-			limit = {
-				FROM = {
-					has_country_modifier = mam_mosque_great_mosque_generates_crown_land_modifier
-				}
-			}
+			limit = { FROM = { has_country_modifier = mam_mosque_great_mosque_generates_crown_land_modifier } }
 			FROM = {
 				change_estate_land_share = {
 					estate = all
@@ -476,80 +391,46 @@ temple = {
 				}
 			}
 		}
-		if = {
-			#移除
-			limit = {
-			}
+		if = { #移除
+			limit = { }
 			remove_province_modifier = estate_EDG_KNI_hospital_modifier
 		}
-		if = {
-			#移除
-			limit = {
-			}
+		if = { #移除
+			limit = { }
 			remove_province_modifier = estate_EDG_KNI_grandhospital_modifier
 		}
 		if = {
-			limit = {
-				owner = {
-					has_government_attribute = EDG_build_church_add_manpower
-				}
-			}
+			limit = { owner = { has_government_attribute = EDG_build_church_add_manpower } }
 			add_base_manpower = -1
 		}
-		if = {
-			#萨珊
-			limit = {
-			}
+		if = { #萨珊
+			limit = { }
 			remove_province_modifier = EDG_ERS_mission_1_3_txt_3_flag_modifier
 		}
-		if = {
-			#萨珊
-			limit = {
-			}
+		if = { #萨珊
+			limit = { }
 			remove_province_modifier = EDG_ERS_Call_on_believers_modifier
 		}
 	}
-	on_obsolete = {
-	}
+	on_obsolete = { }
 	on_construction_canceled = {
 		if = {
-			limit = {
-				has_province_flag = EDG_FRN_on_building_flag
-			}
-			FRN = {
-				add_manpower = 1
-			}
-			hidden_effect = {
-				clr_province_flag = EDG_FRN_on_building_flag
-			}
+			limit = { has_province_flag = EDG_FRN_on_building_flag }
+			FRN = { add_manpower = 1 }
+			hidden_effect = { clr_province_flag = EDG_FRN_on_building_flag }
 		}
 	}
-	ai_will_do = {
-		factor = 1
-	}
+	ai_will_do = { factor = 1 }
 }
-
 barracks = {
 	cost = 100
 	time = 12
-	build_trigger = {
-		NOT = {
-			has_building = EDG_station
-		}
-	}
-	modifier = {
-		local_manpower_modifier = 0.5
-	}
+	build_trigger = { NOT = { has_building = EDG_station } }
+	modifier = { local_manpower_modifier = 0.5 }
 	on_built = {
 		if = {
-			limit = {
-				FROM = {
-					has_government_attribute = manpower_sailors_on_build
-				}
-			}
-			FROM = {
-				add_manpower = 1
-			}
+			limit = { FROM = { has_government_attribute = manpower_sailors_on_build } }
+			FROM = { add_manpower = 1 }
 		}
 		if = {
 			limit = {
@@ -558,54 +439,34 @@ barracks = {
 					has_dlc = "Cradle of Civilization"
 				}
 			}
-			FROM = {
-				add_army_professionalism = 0.001
-			}
+			FROM = { add_army_professionalism = 0.001 }
 		}
 		add_development_from_building = {
 			building = barracks
 			type = manpower
 			value = 1
 		}
-		update_improved_military_buildings_modifier = {
-			building = barracks
-		}
+		update_improved_military_buildings_modifier = { building = barracks }
 		if = {
-			limit = {
-				FROM = {
-					has_government_attribute = EDG_barracks_tax_ability
-				}
-			}
+			limit = { FROM = { has_government_attribute = EDG_barracks_tax_ability } }
 			add_province_modifier = {
 				name = EDG_Harmonious_conscription_system_modifier
 				duration = -1
 			}
 		}
 		if = {
-			limit = {
-				owner = {
-					has_government_attribute = EDG_ERS_Elite_Training
-				}
-			}
+			limit = { owner = { has_government_attribute = EDG_ERS_Elite_Training } }
 			add_province_modifier = {
 				name = EDG_ERS_Elite_Training_modifier
 				duration = -1
 			}
 		}
-		EDG_FRN_obtain_ca_small = {
-			bounty = 50
-		}
+		EDG_FRN_obtain_ca_small = { bounty = 50 }
 	}
 	on_destroyed = {
 		if = {
-			limit = {
-				FROM = {
-					has_government_attribute = manpower_sailors_on_build
-				}
-			}
-			FROM = {
-				add_manpower = -1
-			}
+			limit = { FROM = { has_government_attribute = manpower_sailors_on_build } }
+			FROM = { add_manpower = -1 }
 		}
 		if = {
 			limit = {
@@ -614,23 +475,18 @@ barracks = {
 					has_dlc = "Cradle of Civilization"
 				}
 			}
-			FROM = {
-				add_army_professionalism = -0.001
-			}
+			FROM = { add_army_professionalism = -0.001 }
 		}
 		remove_development_from_building = {
 			building = barracks
 			type = manpower
 			value = 1
 		}
-		update_improved_military_buildings_modifier = {
-			building = barracks
-		}
+		update_improved_military_buildings_modifier = { building = barracks }
 		remove_province_modifier = EDG_Harmonious_conscription_system_modifier
 		remove_province_modifier = EDG_ERS_Elite_Training_modifier
 	}
-	on_obsolete = {
-	}
+	on_obsolete = { }
 	#	# THIS = Province, FROM = Builder(not nessecairly owner, can be overlord)
 	#	on_built = {
 	#		FROM = {
@@ -655,28 +511,17 @@ barracks = {
 	#	}
 	on_construction_canceled = {
 		if = {
-			limit = {
-				has_province_flag = EDG_FRN_on_building_flag
-			}
-			FRN = {
-				add_manpower = 1
-			}
-			hidden_effect = {
-				clr_province_flag = EDG_FRN_on_building_flag
-			}
+			limit = { has_province_flag = EDG_FRN_on_building_flag }
+			FRN = { add_manpower = 1 }
+			hidden_effect = { clr_province_flag = EDG_FRN_on_building_flag }
 		}
 	}
-	ai_will_do = {
-		factor = 1
-	}
+	ai_will_do = { factor = 1 }
 }
-
 shipyard = {
 	cost = 100
 	time = 12
-	build_trigger = {
-		has_port = yes
-	}
+	build_trigger = { has_port = yes }
 	modifier = {
 		naval_forcelimit = 2
 		ship_recruit_speed = -0.25
@@ -691,15 +536,23 @@ shipyard = {
 			value = 1
 		}
 		if = {
+			limit = { FROM = { mission_completed = EDG_FDM_mission_5_18 } }
+			hidden_effect = { province_event = { id = EDG_FDMEvents.56 } }
+		}
+		if = {
 			limit = {
-				FROM = {
-					mission_completed = EDG_FDM_mission_5_18
+				owner = {
+					OR = {
+						tag = KTP
+						was_tag = KTP
+					}
+					has_country_flag = EDG_KTP_shipyard_cannons_unlocked_flag
 				}
+				NOT = { has_province_modifier = EDG_KTP_mission_5_8_modifier }
 			}
-			hidden_effect = {
-				province_event = {
-					id = EDG_FDMEvents.56
-				}
+			add_permanent_province_modifier = {
+				name = EDG_KTP_mission_5_8_modifier
+				duration = -1
 			}
 		}
 	}
@@ -710,21 +563,17 @@ shipyard = {
 			value = 1
 		}
 		if = {
-			limit = {
-				has_province_modifier = sca_swe_danish_shipyard
-			}
+			limit = { has_province_modifier = sca_swe_danish_shipyard }
 			remove_province_modifier = sca_swe_danish_shipyard
 		}
 	}
-	on_obsolete = {
-	}
+	on_obsolete = { }
 	ai_will_do = {
 		factor = 1
 		modifier = {
-			factor = 1.5			# bit more likely if close to the naval force limit
-			FROM = {
-				navy_size_percentage = 0.95
-			}
+			factor = 1.5
+			# bit more likely if close to the naval force limit
+			FROM = { navy_size_percentage = 0.95 }
 		}
 		modifier = {
 			factor = 1.1
@@ -732,23 +581,16 @@ shipyard = {
 		}
 	}
 }
-
 fort_15th = {
 	cost = 200
 	time = 30
-	modifier = {
-		fort_level = 2
-	}
+	modifier = { fort_level = 2 }
 	# THIS = Province, FROM = Builder(not nessecairly owner, can be overlord)
 	on_built = {
 		if = {
 			limit = {
-				owner = {
-					has_country_flag = ven_defensive_reward_flag
-				}
-				NOT = {
-					has_province_modifier = ven_defensive_stance_modifier
-				}
+				owner = { has_country_flag = ven_defensive_reward_flag }
+				NOT = { has_province_modifier = ven_defensive_stance_modifier }
 			}
 			add_province_modifier = {
 				name = ven_defensive_stance_modifier
@@ -760,9 +602,7 @@ fort_15th = {
 			limit = {
 				owner = {
 					has_country_flag = ned_buffed_forts_flag
-					NOT = {
-						full_idea_group = defensive_ideas
-					}
+					NOT = { full_idea_group = defensive_ideas }
 				}
 				region = low_countries_region
 			}
@@ -789,35 +629,27 @@ fort_15th = {
 		if = {
 			limit = {
 				FROM = {
-					NOT = {
-						mil_tech = 14
-					}
+					NOT = { mil_tech = 14 }
 					has_government_attribute = on_fort_built_nobles_loyalty
 				}
 			}
 			FROM = {
 				if = {
-					limit = {
-						has_estate = estate_nobles
-					}
+					limit = { has_estate = estate_nobles }
 					add_estate_loyalty = {
 						estate = estate_nobles
 						loyalty = 5
 					}
 				}
 				if = {
-					limit = {
-						has_estate = estate_maratha
-					}
+					limit = { has_estate = estate_maratha }
 					add_estate_loyalty = {
 						estate = estate_maratha
 						loyalty = 5
 					}
 				}
 				if = {
-					limit = {
-						has_estate = estate_rajput
-					}
+					limit = { has_estate = estate_rajput }
 					add_estate_loyalty = {
 						estate = estate_rajput
 						loyalty = 5
@@ -827,100 +659,100 @@ fort_15th = {
 		}
 		if = {
 			limit = {
-				owner = {
-					has_estate_privilege = estate_nobles_development_of_castles
-				}
-				NOT = {
-					has_province_modifier = estate_nobles_development_of_castles_mod
-				}
+				owner = { has_estate_privilege = estate_nobles_development_of_castles }
+				NOT = { has_province_modifier = estate_nobles_development_of_castles_mod }
 			}
 			add_province_modifier = {
 				name = estate_nobles_development_of_castles_mod
 				duration = -1
 			}
 		}
-		EDG_FRN_obtain_ca_small = {
-			bounty = 100
+		EDG_FRN_obtain_ca_small = { bounty = 100 }
+		if = {
+			limit = {
+				owner = {
+					OR = {
+						tag = KTP
+						was_tag = KTP
+					}
+					has_country_flag = EDG_KTP_fort_network_unlocked_flag
+				}
+			}
+			owner = { save_event_target_as = EDG_KTP_fort_network_owner_target }
+			if = {
+				limit = { NOT = { has_province_modifier = EDG_KTP_mission_5_5_modifier } }
+				add_permanent_province_modifier = {
+					name = EDG_KTP_mission_5_5_modifier
+					duration = -1
+				}
+			}
+			# 不因中心已有修正而跳过周边，确保后来新建的相邻要塞仍能扩展路网。
+			every_neighbor_province = {
+				limit = {
+					owned_by = event_target:EDG_KTP_fort_network_owner_target
+					NOT = { has_province_modifier = EDG_KTP_mission_5_5_modifier }
+				}
+				add_permanent_province_modifier = {
+					name = EDG_KTP_mission_5_5_modifier
+					duration = -1
+				}
+			}
 		}
 	}
 	# THIS = Province, FROM = Destroyer, Will not be called on buildings made obsolete!
 	on_destroyed = {
 		if = {
-			limit = {
-				has_province_modifier = estate_nobles_vegvar_system_modifier
-			}
+			limit = { has_province_modifier = estate_nobles_vegvar_system_modifier }
 			remove_province_modifier = estate_nobles_vegvar_system_modifier
 		}
 		if = {
-			limit = {
-				has_province_modifier = estate_nobles_development_of_castles_mod
-			}
+			limit = { has_province_modifier = estate_nobles_development_of_castles_mod }
 			remove_province_modifier = estate_nobles_development_of_castles_mod
 		}
 		if = {
-			limit = {
-				has_province_modifier = ven_defensive_stance_modifier
-			}
+			limit = { has_province_modifier = ven_defensive_stance_modifier }
 			remove_province_modifier = ven_defensive_stance_modifier
 		}
 		if = {
-			limit = {
-				has_province_modifier = orm_forts_buff
-			}
+			limit = { has_province_modifier = orm_forts_buff }
 			remove_province_modifier = orm_forts_buff
 		}
 		if = {
-			limit = {
-				has_province_modifier = ned_low_countries_fort_buff
-			}
+			limit = { has_province_modifier = ned_low_countries_fort_buff }
 			remove_province_modifier = ned_low_countries_fort_buff
 		}
 		if = {
-			limit = {
-				has_province_modifier = ned_low_countries_fort_buff_buffed
-			}
+			limit = { has_province_modifier = ned_low_countries_fort_buff_buffed }
 			remove_province_modifier = ned_low_countries_fort_buff_buffed
 		}
 	}
 	# THIS = Province, FROM = Destroyer, Will not be called on buildings destroyed!
-	on_obsolete = {
-	}
+	on_obsolete = { }
 	on_construction_canceled = {
 		if = {
-			limit = {
-				has_province_flag = EDG_FRN_on_building_flag
-			}
-			FRN = {
-				add_manpower = 2
-			}
-			hidden_effect = {
-				clr_province_flag = EDG_FRN_on_building_flag
-			}
+			limit = { has_province_flag = EDG_FRN_on_building_flag }
+			FRN = { add_manpower = 2 }
+			hidden_effect = { clr_province_flag = EDG_FRN_on_building_flag }
 		}
 	}
 	onmap = yes
 	influencing_fort = yes
 	ai_will_do = {
-		factor = 1		#Lots of logic in code instead, that multiplies with this value
+		factor = 1
+		#Lots of logic in code instead, that multiplies with this value
 	}
 }
-
 coastal_defence = {
 	cost = 100
 	time = 12
-	build_trigger = {
-		has_port = yes
-	}
+	build_trigger = { has_port = yes }
 	modifier = {
 		blockade_force_required = 0.5
 		hostile_disembark_speed = 1
 		block_slave_raid = yes
 	}
-	ai_will_do = {
-		factor = 1
-	}
+	ai_will_do = { factor = 1 }
 }
-
 ################################################
 # Tier 2, 16th Century Buildings
 ################################################
@@ -940,11 +772,7 @@ courthouse = {
 			value = 1
 		}
 		if = {
-			limit = {
-				FROM = {
-					has_country_flag = fra_courthouse_bonus_flag
-				}
-			}
+			limit = { FROM = { has_country_flag = fra_courthouse_bonus_flag } }
 			add_province_modifier = {
 				name = fra_improved_court_houses_modifier
 				duration = -1
@@ -952,12 +780,8 @@ courthouse = {
 		}
 		if = {
 			limit = {
-				FROM = {
-					has_government_attribute = EDG_millet_ability
-				}
-				NOT = {
-					religion = FROM
-				}
+				FROM = { has_government_attribute = EDG_millet_ability }
+				NOT = { religion = FROM }
 			}
 			add_province_modifier = {
 				name = EDG_millet_ability_modifier
@@ -965,22 +789,15 @@ courthouse = {
 			}
 		}
 		if = {
-			limit = {
-				FROM = {
-					has_country_flag = EDG_WAL_mission_5_12_flag
-				}
-			}
+			limit = { FROM = { has_country_flag = EDG_WAL_mission_5_12_flag } }
 			add_province_modifier = {
 				name = EDG_WAL_be_inescapable
 				duration = -1
 			}
 		}
 		if = {
-			limit = {
-				#完备的司法机关
-				owner = {
-					has_government_attribute = EDG_complete_judicial_institution
-				}
+			limit = { #完备的司法机关
+				owner = { has_government_attribute = EDG_complete_judicial_institution }
 			}
 			add_province_modifier = {
 				name = EDG_complete_judicial_institution_modifier
@@ -988,14 +805,8 @@ courthouse = {
 			}
 		}
 		if = {
-			limit = {
-				FROM = {
-					mission_completed = EDG_FDM_mission_1_25
-				}
-			}
-			province_event = {
-				id = EDG_FDMEvents.57
-			}
+			limit = { FROM = { mission_completed = EDG_FDM_mission_1_25 } }
+			province_event = { id = EDG_FDMEvents.57 }
 		}
 	}
 	on_destroyed = {
@@ -1009,51 +820,36 @@ courthouse = {
 		remove_province_modifier = EDG_WAL_be_inescapable
 		remove_province_modifier = EDG_complete_judicial_institution_modifier
 	}
-	on_obsolete = {
-	}
+	on_obsolete = { }
 	ai_will_do = {
 		factor = 1
 		modifier = {
 			factor = 2
-			FROM = {
-				governing_capacity_percentage = 0.8
-			}
+			FROM = { governing_capacity_percentage = 0.8 }
 		}
 		modifier = {
 			factor = 3
-			FROM = {
-				governing_capacity_percentage = 1
-			}
+			FROM = { governing_capacity_percentage = 1 }
 		}
 		modifier = {
 			factor = 5
-			FROM = {
-				governing_capacity_percentage = 1.1
-			}
+			FROM = { governing_capacity_percentage = 1.1 }
 		}
 		modifier = {
 			factor = 0.75
-			FROM = {
-				num_of_loans = 1
-			}
+			FROM = { num_of_loans = 1 }
 		}
 		modifier = {
 			factor = 0.25
-			FROM = {
-				num_of_loans = 2
-			}
+			FROM = { num_of_loans = 2 }
 		}
 		modifier = {
 			factor = 0
-			FROM = {
-				num_of_loans = 3
-			}
+			FROM = { num_of_loans = 3 }
 		}
 		modifier = {
 			factor = 0.5
-			FROM = {
-				is_in_deficit = yes
-			}
+			FROM = { is_in_deficit = yes }
 		}
 		modifier = {
 			factor = 1.25
@@ -1069,34 +865,23 @@ courthouse = {
 		}
 		modifier = {
 			factor = 0.5
-			FROM = {
-				NOT = {
-					treasury = 200
-				}
-			}
+			FROM = { NOT = { treasury = 200 } }
 		}
 		modifier = {
 			factor = 1.25
-			FROM = {
-				treasury = 300
-			}
+			FROM = { treasury = 300 }
 		}
 		#Provinces in the Capital Area don't need a courthouse
 		modifier = {
 			factor = 0
-			area_for_scope_province = {
-				is_capital_of = FROM
-			}
+			area_for_scope_province = { is_capital_of = FROM }
 		}
 	}
 }
-
 dock = {
 	cost = 100
 	time = 12
-	build_trigger = {
-		has_port = yes
-	}
+	build_trigger = { has_port = yes }
 	modifier = {
 		local_sailors_modifier = 0.5
 		local_has_man_of_war = yes
@@ -1104,14 +889,8 @@ dock = {
 	}
 	on_built = {
 		if = {
-			limit = {
-				FROM = {
-					has_government_attribute = manpower_sailors_on_build
-				}
-			}
-			FROM = {
-				add_sailors = 200
-			}
+			limit = { FROM = { has_government_attribute = manpower_sailors_on_build } }
+			FROM = { add_sailors = 200 }
 		}
 		add_development_from_building = {
 			building = dock
@@ -1119,26 +898,30 @@ dock = {
 			value = 1
 		}
 		if = {
+			limit = { FROM = { mission_completed = EDG_FDM_mission_5_18 } }
+			province_event = { id = EDG_FDMEvents.55 }
+		}
+		if = {
 			limit = {
-				FROM = {
-					mission_completed = EDG_FDM_mission_5_18
+				owner = {
+					OR = {
+						tag = KTP
+						was_tag = KTP
+					}
+					has_country_flag = EDG_KTP_dock_hulls_unlocked_flag
 				}
+				NOT = { has_province_modifier = EDG_KTPEvents_41_modifier_2 }
 			}
-			province_event = {
-				id = EDG_FDMEvents.55
+			add_permanent_province_modifier = {
+				name = EDG_KTPEvents_41_modifier_2
+				duration = -1
 			}
 		}
 	}
 	on_destroyed = {
 		if = {
-			limit = {
-				FROM = {
-					has_government_attribute = manpower_sailors_on_build
-				}
-			}
-			FROM = {
-				add_sailors = -200
-			}
+			limit = { FROM = { has_government_attribute = manpower_sailors_on_build } }
+			FROM = { add_sailors = -200 }
 		}
 		remove_development_from_building = {
 			building = dock
@@ -1146,44 +929,27 @@ dock = {
 			value = 1
 		}
 	}
-	on_obsolete = {
-	}
+	on_obsolete = { }
 	ai_will_do = {
 		factor = 1
 		modifier = {
 			current_age = age_of_discovery
-			owner = {
-				NOT = {
-					navy_size = 25
-				}
-			}
+			owner = { NOT = { navy_size = 25 } }
 			factor = 0.25
 		}
 		modifier = {
 			current_age = age_of_reformation
-			owner = {
-				NOT = {
-					navy_size = 50
-				}
-			}
+			owner = { NOT = { navy_size = 50 } }
 			factor = 0.35
 		}
 		modifier = {
 			current_age = age_of_absolutism
-			owner = {
-				NOT = {
-					navy_size = 75
-				}
-			}
+			owner = { NOT = { navy_size = 75 } }
 			factor = 0.5
 		}
 		modifier = {
 			current_age = age_of_revolutions
-			owner = {
-				NOT = {
-					navy_size = 100
-				}
-			}
+			owner = { NOT = { navy_size = 100 } }
 			factor = 0.75
 		}
 		modifier = {
@@ -1205,27 +971,16 @@ dock = {
 			factor = 1.35
 		}
 		modifier = {
-			owner = {
-				sailors_percentage = 0.75
-			}
+			owner = { sailors_percentage = 0.75 }
 			factor = 0
 		}
 	}
 }
-
 regimental_camp = {
 	cost = 200
 	time = 12
-	build_trigger = {
-		hidden_trigger = {
-			NOT = {
-				has_building = EDG_arsenal
-			}
-		}
-	}
-	modifier = {
-		land_forcelimit = 1
-	}
+	build_trigger = { hidden_trigger = { NOT = { has_building = EDG_arsenal } } }
+	modifier = { land_forcelimit = 1 }
 	#	# THIS = Province, FROM = Builder(not nessecairly owner, can be overlord)
 	#	on_built = {
 	#		FROM = {
@@ -1254,9 +1009,7 @@ regimental_camp = {
 			type = manpower
 			value = 1
 		}
-		update_improved_military_buildings_modifier = {
-			building = regimental_camp
-		}
+		update_improved_military_buildings_modifier = { building = regimental_camp }
 		if = {
 			limit = {
 				FROM = {
@@ -1264,9 +1017,7 @@ regimental_camp = {
 					has_dlc = "Cradle of Civilization"
 				}
 			}
-			FROM = {
-				add_army_professionalism = 0.001
-			}
+			FROM = { add_army_professionalism = 0.001 }
 		}
 	}
 	on_destroyed = {
@@ -1275,9 +1026,7 @@ regimental_camp = {
 			type = manpower
 			value = 1
 		}
-		update_improved_military_buildings_modifier = {
-			building = regimental_camp
-		}
+		update_improved_military_buildings_modifier = { building = regimental_camp }
 		if = {
 			limit = {
 				FROM = {
@@ -1285,20 +1034,15 @@ regimental_camp = {
 					has_dlc = "Cradle of Civilization"
 				}
 			}
-			FROM = {
-				add_army_professionalism = -0.001
-			}
+			FROM = { add_army_professionalism = -0.001 }
 		}
 	}
-	on_obsolete = {
-	}
+	on_obsolete = { }
 	ai_will_do = {
 		factor = 1
 		modifier = {
-			factor = 1.5			# more likely if we have an army close to the force limit
-			FROM = {
-				army_size_percentage = 0.95
-			}
+			factor = 1.5 # more likely if we have an army close to the force limit
+			FROM = { army_size_percentage = 0.95 }
 		}
 		modifier = {
 			factor = 1.1
@@ -1306,24 +1050,17 @@ regimental_camp = {
 		}
 	}
 }
-
 fort_16th = {
 	cost = 400
 	time = 30
 	make_obsolete = fort_15th
-	modifier = {
-		fort_level = 4
-	}
+	modifier = { fort_level = 4 }
 	# THIS = Province, FROM = Builder(not nessecairly owner, can be overlord)
 	on_built = {
 		if = {
 			limit = {
-				owner = {
-					has_country_flag = ven_defensive_reward_flag
-				}
-				NOT = {
-					has_province_modifier = ven_defensive_stance_modifier
-				}
+				owner = { has_country_flag = ven_defensive_reward_flag }
+				NOT = { has_province_modifier = ven_defensive_stance_modifier }
 			}
 			add_province_modifier = {
 				name = ven_defensive_stance_modifier
@@ -1335,9 +1072,7 @@ fort_16th = {
 			limit = {
 				owner = {
 					has_country_flag = ned_buffed_forts_flag
-					NOT = {
-						full_idea_group = defensive_ideas
-					}
+					NOT = { full_idea_group = defensive_ideas }
 				}
 				region = low_countries_region
 			}
@@ -1364,35 +1099,27 @@ fort_16th = {
 		if = {
 			limit = {
 				FROM = {
-					NOT = {
-						mil_tech = 19
-					}
+					NOT = { mil_tech = 19 }
 					has_government_attribute = on_fort_built_nobles_loyalty
 				}
 			}
 			FROM = {
 				if = {
-					limit = {
-						has_estate = estate_nobles
-					}
+					limit = { has_estate = estate_nobles }
 					add_estate_loyalty = {
 						estate = estate_nobles
 						loyalty = 5
 					}
 				}
 				if = {
-					limit = {
-						has_estate = estate_maratha
-					}
+					limit = { has_estate = estate_maratha }
 					add_estate_loyalty = {
 						estate = estate_maratha
 						loyalty = 5
 					}
 				}
 				if = {
-					limit = {
-						has_estate = estate_rajput
-					}
+					limit = { has_estate = estate_rajput }
 					add_estate_loyalty = {
 						estate = estate_rajput
 						loyalty = 5
@@ -1402,78 +1129,86 @@ fort_16th = {
 		}
 		if = {
 			limit = {
-				owner = {
-					has_estate_privilege = estate_nobles_development_of_castles
-				}
-				NOT = {
-					has_province_modifier = estate_nobles_development_of_castles_mod
-				}
+				owner = { has_estate_privilege = estate_nobles_development_of_castles }
+				NOT = { has_province_modifier = estate_nobles_development_of_castles_mod }
 			}
 			add_province_modifier = {
 				name = estate_nobles_development_of_castles_mod
 				duration = -1
 			}
 		}
-		EDG_FRN_obtain_ca_small = {
-			bounty = 200
+		EDG_FRN_obtain_ca_small = { bounty = 200 }
+		if = {
+			limit = {
+				owner = {
+					OR = {
+						tag = KTP
+						was_tag = KTP
+					}
+					has_country_flag = EDG_KTP_fort_network_unlocked_flag
+				}
+			}
+			owner = { save_event_target_as = EDG_KTP_fort_network_owner_target }
+			if = {
+				limit = { NOT = { has_province_modifier = EDG_KTP_mission_5_5_modifier } }
+				add_permanent_province_modifier = {
+					name = EDG_KTP_mission_5_5_modifier
+					duration = -1
+				}
+			}
+			# 不因中心已有修正而跳过周边，确保后来新建的相邻要塞仍能扩展路网。
+			every_neighbor_province = {
+				limit = {
+					owned_by = event_target:EDG_KTP_fort_network_owner_target
+					NOT = { has_province_modifier = EDG_KTP_mission_5_5_modifier }
+				}
+				add_permanent_province_modifier = {
+					name = EDG_KTP_mission_5_5_modifier
+					duration = -1
+				}
+			}
 		}
 	}
 	# THIS = Province, FROM = Destroyer, Will not be called on buildings made obsolete!
 	on_destroyed = {
 		if = {
-			limit = {
-				has_province_modifier = ned_low_countries_fort_buff
-			}
+			limit = { has_province_modifier = ned_low_countries_fort_buff }
 			remove_province_modifier = ned_low_countries_fort_buff
 		}
 		if = {
-			limit = {
-				has_province_modifier = ned_low_countries_fort_buff_buffed
-			}
+			limit = { has_province_modifier = ned_low_countries_fort_buff_buffed }
 			remove_province_modifier = ned_low_countries_fort_buff_buffed
 		}
 	}
 	# THIS = Province, FROM = Destroyer, Will not be called on buildings destroyed!
-	on_obsolete = {
-	}
+	on_obsolete = { }
 	on_construction_canceled = {
 		if = {
-			limit = {
-				has_province_flag = EDG_FRN_on_building_flag
-			}
-			FRN = {
-				add_manpower = 4
-			}
-			hidden_effect = {
-				clr_province_flag = EDG_FRN_on_building_flag
-			}
+			limit = { has_province_flag = EDG_FRN_on_building_flag }
+			FRN = { add_manpower = 4 }
+			hidden_effect = { clr_province_flag = EDG_FRN_on_building_flag }
 		}
 	}
 	onmap = yes
 	influencing_fort = yes
 	ai_will_do = {
-		factor = 1		#Lots of logic in code instead, that multiplies with this value
+		factor = 1
+		#Lots of logic in code instead, that multiplies with this value
 	}
 }
-
 naval_battery = {
 	make_obsolete = coastal_defence
 	cost = 200
 	time = 12
-	build_trigger = {
-		has_port = yes
-	}
+	build_trigger = { has_port = yes }
 	modifier = {
 		blockade_force_required = 1
 		hostile_disembark_speed = 2
 		hostile_fleet_attrition = 5
 		block_slave_raid = yes
 	}
-	ai_will_do = {
-		factor = 1
-	}
+	ai_will_do = { factor = 1 }
 }
-
 ################################################
 # Tier 3, 17th Century Buildings
 ################################################
@@ -1481,13 +1216,7 @@ cathedral = {
 	make_obsolete = temple
 	cost = 300
 	time = 12
-	build_trigger = {
-		hidden_trigger = {
-			NOT = {
-				has_building = EDG_grand_church
-			}
-		}
-	}
+	build_trigger = { hidden_trigger = { NOT = { has_building = EDG_grand_church } } }
 	modifier = {
 		local_missionary_strength = 0.03
 		local_tax_modifier = 0.6
@@ -1503,11 +1232,7 @@ cathedral = {
 			upgrade_value = 1
 		}
 		if = {
-			limit = {
-				FROM = {
-					has_government_attribute = on_church_built_clergy_loyalty
-				}
-			}
+			limit = { FROM = { has_government_attribute = on_church_built_clergy_loyalty } }
 			FROM = {
 				add_estate_loyalty = {
 					estate = estate_church
@@ -1517,9 +1242,7 @@ cathedral = {
 		}
 		if = {
 			limit = {
-				FROM = {
-					has_government_attribute = temples_modifier
-				}
+				FROM = { has_government_attribute = temples_modifier }
 				owned_by = FROM
 			}
 			add_province_modifier = {
@@ -1528,22 +1251,14 @@ cathedral = {
 			}
 		}
 		if = {
-			limit = {
-				FROM = {
-					has_country_flag = mosque_local_unrest_flag
-				}
-			}
+			limit = { FROM = { has_country_flag = mosque_local_unrest_flag } }
 			add_province_modifier = {
 				name = turkoman_peaceful_worshipping
 				duration = -1
 			}
 		}
 		if = {
-			limit = {
-				FROM = {
-					has_country_modifier = mam_mosque_great_mosque_generates_crown_land_modifier
-				}
-			}
+			limit = { FROM = { has_country_modifier = mam_mosque_great_mosque_generates_crown_land_modifier } }
 			FROM = {
 				change_estate_land_share = {
 					estate = all
@@ -1553,22 +1268,15 @@ cathedral = {
 		}
 		#医院骑士团，同教堂
 		if = {
-			limit = {
-				owner = {
-					has_estate_privilege = estate_rig_knightage_KNI_savior
-				}
-			}
+			limit = { owner = { has_estate_privilege = estate_rig_knightage_KNI_savior } }
 			add_province_modifier = {
 				name = estate_EDG_KNI_hospital_modifier
 				duration = -1
 			}
 		}
 		if = {
-			limit = {
-				#骑士团医院经营权
-				owner = {
-					has_estate_privilege = estate_rig_knightage_KNI_grandhospital
-				}
+			limit = { #骑士团医院经营权
+				owner = { has_estate_privilege = estate_rig_knightage_KNI_grandhospital }
 			}
 			add_province_modifier = {
 				name = estate_EDG_KNI_grandhospital_modifier
@@ -1576,37 +1284,25 @@ cathedral = {
 			}
 		}
 		if = {
-			limit = {
-				#
+			limit = { #
 				development = 40
 				religion = owner
 				culture_group = owner
-				NOT = {
-					has_building = university
-				}
-				owner = {
-					has_country_flag = EDG_BYZ_church_to_universty_flag
-				}
+				NOT = { has_building = university }
+				owner = { has_country_flag = EDG_BYZ_church_to_universty_flag }
 			}
 			add_building = university
 			remove_building = cathedral
 		}
 		if = {
-			limit = {
-				owner = {
-					has_government_attribute = EDG_build_church_add_manpower
-				}
-			}
+			limit = { owner = { has_government_attribute = EDG_build_church_add_manpower } }
 			add_base_manpower = 1
 		}
-		EDG_FRN_obtain_ca_small = {
-			bounty = 150
-		}
-		if = {
-			#萨珊
+		EDG_FRN_obtain_ca_small = { bounty = 150 }
+		if = { #萨珊
 			limit = {
 				owner = {
-					has_country_flag = EDG_ERS_mission_1_3_txt_3_flag					#兴建祆寺的奖励
+					has_country_flag = EDG_ERS_mission_1_3_txt_3_flag #兴建祆寺的奖励
 				}
 			}
 			add_province_modifier = {
@@ -1614,11 +1310,10 @@ cathedral = {
 				duration = -1
 			}
 		}
-		if = {
-			#萨珊
+		if = { #萨珊
 			limit = {
 				owner = {
-					has_government_attribute = EDG_ERS_Call_on_believers					#号召信徒
+					has_government_attribute = EDG_ERS_Call_on_believers #号召信徒
 				}
 			}
 			add_province_modifier = {
@@ -1635,19 +1330,11 @@ cathedral = {
 			value = 2
 		}
 		if = {
-			limit = {
-				FROM = {
-					has_country_flag = mosque_local_unrest_flag
-				}
-			}
+			limit = { FROM = { has_country_flag = mosque_local_unrest_flag } }
 			remove_province_modifier = turkoman_peaceful_worshipping
 		}
 		if = {
-			limit = {
-				FROM = {
-					has_government_attribute = on_church_built_clergy_loyalty
-				}
-			}
+			limit = { FROM = { has_government_attribute = on_church_built_clergy_loyalty } }
 			FROM = {
 				add_estate_loyalty = {
 					estate = estate_church
@@ -1657,11 +1344,7 @@ cathedral = {
 		}
 		remove_province_modifier = gov_expanded_temple_rights_mod
 		if = {
-			limit = {
-				FROM = {
-					has_country_modifier = mam_mosque_great_mosque_generates_crown_land_modifier
-				}
-			}
+			limit = { FROM = { has_country_modifier = mam_mosque_great_mosque_generates_crown_land_modifier } }
 			FROM = {
 				change_estate_land_share = {
 					estate = all
@@ -1669,66 +1352,42 @@ cathedral = {
 				}
 			}
 		}
-		if = {
-			#移除
-			limit = {
-			}
+		if = { #移除
+			limit = { }
 			remove_province_modifier = estate_EDG_KNI_hospital_modifier
 		}
-		if = {
-			#移除
-			limit = {
-			}
+		if = { #移除
+			limit = { }
 			remove_province_modifier = estate_EDG_KNI_grandhospital_modifier
 		}
 		if = {
-			limit = {
-				owner = {
-					has_government_attribute = EDG_build_church_add_manpower
-				}
-			}
+			limit = { owner = { has_government_attribute = EDG_build_church_add_manpower } }
 			add_base_manpower = -1
 		}
-		if = {
-			#萨珊
-			limit = {
-			}
+		if = { #萨珊
+			limit = { }
 			remove_province_modifier = EDG_ERS_mission_1_3_txt_3_flag_modifier
 		}
-		if = {
-			#萨珊
-			limit = {
-			}
+		if = { #萨珊
+			limit = { }
 			remove_province_modifier = EDG_ERS_Call_on_believers_modifier
 		}
 	}
-	on_obsolete = {
-	}
+	on_obsolete = { }
 	on_construction_canceled = {
 		if = {
-			limit = {
-				has_province_flag = EDG_FRN_on_building_flag
-			}
-			FRN = {
-				add_manpower = 3
-			}
-			hidden_effect = {
-				clr_province_flag = EDG_FRN_on_building_flag
-			}
+			limit = { has_province_flag = EDG_FRN_on_building_flag }
+			FRN = { add_manpower = 3 }
+			hidden_effect = { clr_province_flag = EDG_FRN_on_building_flag }
 		}
 	}
-	ai_will_do = {
-		factor = 1
-	}
+	ai_will_do = { factor = 1 }
 }
-
 trade_depot = {
 	cost = 300
 	time = 12
 	make_obsolete = marketplace
-	modifier = {
-		province_trade_power_modifier = 1
-	}
+	modifier = { province_trade_power_modifier = 1 }
 	on_built = {
 		add_development_from_upgrading_or_building = {
 			building = trade_depot
@@ -1737,14 +1396,12 @@ trade_depot = {
 			value = 2
 			upgrade_value = 1
 		}
-		EDG_FRN_obtain_ca_small = {
-			bounty = 150
-		}
+		EDG_FRN_obtain_ca_small = { bounty = 150 }
 		if = {
-			limit = {
-				#萨珊
+			limit = { #萨珊
 				owner = {
-					has_country_flag = EDG_ERS_mission_12_1_1_flag					#完成任务垄断霍尔木兹海峡的奖励
+					has_country_flag = EDG_ERS_mission_12_1_1_flag
+					#完成任务垄断霍尔木兹海峡的奖励
 				}
 			}
 			add_province_modifier = {
@@ -1755,11 +1412,28 @@ trade_depot = {
 		if = {
 			limit = {
 				owner = {
-					has_country_flag = EDG_CWN_1_5_flag					#完成任务拓展市场
+					has_country_flag = EDG_CWN_1_5_flag
+					#完成任务拓展市场
 				}
 			}
 			add_province_modifier = {
 				name = EDG_CWN_trade_2_modifier
+				duration = -1
+			}
+		}
+		if = {
+			limit = {
+				owner = {
+					OR = {
+						tag = KTP
+						was_tag = KTP
+					}
+					has_country_flag = EDG_KTP_trade_buildings_unlocked_flag
+				}
+				NOT = { has_province_modifier = EDG_KTP_mission_1_7_modifier }
+			}
+			add_permanent_province_modifier = {
+				name = EDG_KTP_mission_1_7_modifier
 				duration = -1
 			}
 		}
@@ -1770,45 +1444,33 @@ trade_depot = {
 			type = production
 			value = 2
 		}
-		if = {
-			#萨珊
-			limit = {
-			}
+		if = { #萨珊
+			limit = { }
 			remove_province_modifier = EDG_ERS_mission_12_1_1_flag_modifier
 		}
 		if = {
-			limit = {
-			}
+			limit = { }
 			remove_province_modifier = EDG_CWN_trade_2_modifier
 		}
 	}
-	on_obsolete = {
-	}
+	on_obsolete = { }
 	on_construction_canceled = {
 		if = {
-			limit = {
-				has_province_flag = EDG_FRN_on_building_flag
-			}
-			FRN = {
-				add_manpower = 3
-			}
-			hidden_effect = {
-				clr_province_flag = EDG_FRN_on_building_flag
-			}
+			limit = { has_province_flag = EDG_FRN_on_building_flag }
+			FRN = { add_manpower = 3 }
+			hidden_effect = { clr_province_flag = EDG_FRN_on_building_flag }
 		}
 	}
 	ai_will_do = {
-		factor = 1.5		# Because hard-coded AI only considers what it will gain, not what its enemies will lose.
+		factor = 1.5
+		# Because hard-coded AI only considers what it will gain, not what its enemies will lose.
 	}
 }
-
 grand_shipyard = {
 	cost = 300
 	time = 12
 	make_obsolete = shipyard
-	build_trigger = {
-		has_port = yes
-	}
+	build_trigger = { has_port = yes }
 	modifier = {
 		naval_forcelimit = 4
 		ship_recruit_speed = -0.5
@@ -1824,6 +1486,22 @@ grand_shipyard = {
 			value = 2
 			upgrade_value = 1
 		}
+		if = {
+			limit = {
+				owner = {
+					OR = {
+						tag = KTP
+						was_tag = KTP
+					}
+					has_country_flag = EDG_KTP_shipyard_cannons_unlocked_flag
+				}
+				NOT = { has_province_modifier = EDG_KTP_mission_5_8_modifier }
+			}
+			add_permanent_province_modifier = {
+				name = EDG_KTP_mission_5_8_modifier
+				duration = -1
+			}
+		}
 	}
 	on_destroyed = {
 		remove_development_from_building = {
@@ -1832,21 +1510,17 @@ grand_shipyard = {
 			value = 2
 		}
 		if = {
-			limit = {
-				has_province_modifier = sca_swe_danish_shipyard
-			}
+			limit = { has_province_modifier = sca_swe_danish_shipyard }
 			remove_province_modifier = sca_swe_danish_shipyard
 		}
 	}
-	on_obsolete = {
-	}
+	on_obsolete = { }
 	ai_will_do = {
 		factor = 1
 		modifier = {
-			factor = 1.5			# bit more likely if close to the force limit
-			FROM = {
-				navy_size_percentage = 0.95
-			}
+			factor = 1.5
+			# bit more likely if close to the force limit
+			FROM = { navy_size_percentage = 0.95 }
 		}
 		modifier = {
 			factor = 1.1
@@ -1854,16 +1528,11 @@ grand_shipyard = {
 		}
 	}
 }
-
 training_fields = {
 	cost = 300
 	time = 12
 	make_obsolete = barracks
-	build_trigger = {
-		NOT = {
-			has_building = EDG_station
-		}
-	}
+	build_trigger = { NOT = { has_building = EDG_station } }
 	#	# THIS = Province, FROM = Builder(not nessecairly owner, can be overlord)
 	#	on_built = {
 	#		FROM = {
@@ -1886,19 +1555,11 @@ training_fields = {
 	#			}
 	#		}
 	#	}
-	modifier = {
-		local_manpower_modifier = 1
-	}
+	modifier = { local_manpower_modifier = 1 }
 	on_built = {
 		if = {
-			limit = {
-				FROM = {
-					has_government_attribute = manpower_sailors_on_build
-				}
-			}
-			FROM = {
-				add_manpower = 1
-			}
+			limit = { FROM = { has_government_attribute = manpower_sailors_on_build } }
+			FROM = { add_manpower = 1 }
 		}
 		add_development_from_upgrading_or_building = {
 			building = training_fields
@@ -1907,9 +1568,7 @@ training_fields = {
 			value = 2
 			upgrade_value = 1
 		}
-		update_improved_military_buildings_modifier = {
-			building = training_fields
-		}
+		update_improved_military_buildings_modifier = { building = training_fields }
 		if = {
 			limit = {
 				FROM = {
@@ -1917,50 +1576,30 @@ training_fields = {
 					has_dlc = "Cradle of Civilization"
 				}
 			}
-			FROM = {
-				add_army_professionalism = 0.001
-			}
+			FROM = { add_army_professionalism = 0.001 }
 		}
 		if = {
-			limit = {
-				FROM = {
-					has_government_attribute = EDG_barracks_tax_ability
-				}
-			}
+			limit = { FROM = { has_government_attribute = EDG_barracks_tax_ability } }
 			add_province_modifier = {
 				name = EDG_Harmonious_conscription_system_modifier
 				duration = -1
 			}
 		}
 		if = {
-			limit = {
-				owner = {
-					has_government_attribute = EDG_ERS_Elite_Training
-				}
-			}
+			limit = { owner = { has_government_attribute = EDG_ERS_Elite_Training } }
 			add_province_modifier = {
 				name = EDG_ERS_Elite_Training_modifier
 				duration = -1
 			}
 		}
-		EDG_FRN_obtain_ca_small = {
-			bounty = 150
-		}
+		EDG_FRN_obtain_ca_small = { bounty = 150 }
 	}
 	on_destroyed = {
 		if = {
-			limit = {
-				FROM = {
-					has_government_attribute = manpower_sailors_on_build
-				}
-			}
-			FROM = {
-				add_manpower = -1
-			}
+			limit = { FROM = { has_government_attribute = manpower_sailors_on_build } }
+			FROM = { add_manpower = -1 }
 		}
-		update_improved_military_buildings_modifier = {
-			building = training_fields
-		}
+		update_improved_military_buildings_modifier = { building = training_fields }
 		if = {
 			limit = {
 				FROM = {
@@ -1968,9 +1607,7 @@ training_fields = {
 					has_dlc = "Cradle of Civilization"
 				}
 			}
-			FROM = {
-				add_army_professionalism = -0.001
-			}
+			FROM = { add_army_professionalism = -0.001 }
 		}
 		remove_development_from_building = {
 			building = training_fields
@@ -1980,43 +1617,27 @@ training_fields = {
 		remove_province_modifier = EDG_Harmonious_conscription_system_modifier
 		remove_province_modifier = EDG_ERS_Elite_Training_modifier
 	}
-	on_obsolete = {
-	}
+	on_obsolete = { }
 	on_construction_canceled = {
 		if = {
-			limit = {
-				has_province_flag = EDG_FRN_on_building_flag
-			}
-			FRN = {
-				add_manpower = 3
-			}
-			hidden_effect = {
-				clr_province_flag = EDG_FRN_on_building_flag
-			}
+			limit = { has_province_flag = EDG_FRN_on_building_flag }
+			FRN = { add_manpower = 3 }
+			hidden_effect = { clr_province_flag = EDG_FRN_on_building_flag }
 		}
 	}
-	ai_will_do = {
-		factor = 1
-	}
+	ai_will_do = { factor = 1 }
 }
-
 fort_17th = {
 	cost = 600
 	time = 30
 	make_obsolete = fort_16th
-	modifier = {
-		fort_level = 6
-	}
+	modifier = { fort_level = 6 }
 	# THIS = Province, FROM = Builder(not nessecairly owner, can be overlord)
 	on_built = {
 		if = {
 			limit = {
-				owner = {
-					has_country_flag = ven_defensive_reward_flag
-				}
-				NOT = {
-					has_province_modifier = ven_defensive_stance_modifier
-				}
+				owner = { has_country_flag = ven_defensive_reward_flag }
+				NOT = { has_province_modifier = ven_defensive_stance_modifier }
 			}
 			add_province_modifier = {
 				name = ven_defensive_stance_modifier
@@ -2028,9 +1649,7 @@ fort_17th = {
 			limit = {
 				owner = {
 					has_country_flag = ned_buffed_forts_flag
-					NOT = {
-						full_idea_group = defensive_ideas
-					}
+					NOT = { full_idea_group = defensive_ideas }
 				}
 				region = low_countries_region
 			}
@@ -2057,35 +1676,27 @@ fort_17th = {
 		if = {
 			limit = {
 				FROM = {
-					NOT = {
-						mil_tech = 19
-					}
+					NOT = { mil_tech = 19 }
 					has_government_attribute = on_fort_built_nobles_loyalty
 				}
 			}
 			FROM = {
 				if = {
-					limit = {
-						has_estate = estate_nobles
-					}
+					limit = { has_estate = estate_nobles }
 					add_estate_loyalty = {
 						estate = estate_nobles
 						loyalty = 5
 					}
 				}
 				if = {
-					limit = {
-						has_estate = estate_maratha
-					}
+					limit = { has_estate = estate_maratha }
 					add_estate_loyalty = {
 						estate = estate_maratha
 						loyalty = 5
 					}
 				}
 				if = {
-					limit = {
-						has_estate = estate_rajput
-					}
+					limit = { has_estate = estate_rajput }
 					add_estate_loyalty = {
 						estate = estate_rajput
 						loyalty = 5
@@ -2095,72 +1706,81 @@ fort_17th = {
 		}
 		if = {
 			limit = {
-				owner = {
-					has_estate_privilege = estate_nobles_development_of_castles
-				}
-				NOT = {
-					has_province_modifier = estate_nobles_development_of_castles_mod
-				}
+				owner = { has_estate_privilege = estate_nobles_development_of_castles }
+				NOT = { has_province_modifier = estate_nobles_development_of_castles_mod }
 			}
 			add_province_modifier = {
 				name = estate_nobles_development_of_castles_mod
 				duration = -1
 			}
 		}
-		EDG_FRN_obtain_ca_small = {
-			bounty = 300
+		EDG_FRN_obtain_ca_small = { bounty = 300 }
+		if = {
+			limit = {
+				owner = {
+					OR = {
+						tag = KTP
+						was_tag = KTP
+					}
+					has_country_flag = EDG_KTP_fort_network_unlocked_flag
+				}
+			}
+			owner = { save_event_target_as = EDG_KTP_fort_network_owner_target }
+			if = {
+				limit = { NOT = { has_province_modifier = EDG_KTP_mission_5_5_modifier } }
+				add_permanent_province_modifier = {
+					name = EDG_KTP_mission_5_5_modifier
+					duration = -1
+				}
+			}
+			# 不因中心已有修正而跳过周边，确保后来新建的相邻要塞仍能扩展路网。
+			every_neighbor_province = {
+				limit = {
+					owned_by = event_target:EDG_KTP_fort_network_owner_target
+					NOT = { has_province_modifier = EDG_KTP_mission_5_5_modifier }
+				}
+				add_permanent_province_modifier = {
+					name = EDG_KTP_mission_5_5_modifier
+					duration = -1
+				}
+			}
 		}
 	}
 	# THIS = Province, FROM = Destroyer, Will not be called on buildings made obsolete!
 	on_destroyed = {
 		if = {
-			limit = {
-				has_province_modifier = estate_nobles_vegvar_system_modifier
-			}
+			limit = { has_province_modifier = estate_nobles_vegvar_system_modifier }
 			remove_province_modifier = estate_nobles_vegvar_system_modifier
 		}
 		if = {
-			limit = {
-				has_province_modifier = estate_nobles_development_of_castles_mod
-			}
+			limit = { has_province_modifier = estate_nobles_development_of_castles_mod }
 			remove_province_modifier = estate_nobles_development_of_castles_mod
 		}
 		if = {
-			limit = {
-				has_province_modifier = ned_low_countries_fort_buff
-			}
+			limit = { has_province_modifier = ned_low_countries_fort_buff }
 			remove_province_modifier = ned_low_countries_fort_buff
 		}
 		if = {
-			limit = {
-				has_province_modifier = ned_low_countries_fort_buff_buffed
-			}
+			limit = { has_province_modifier = ned_low_countries_fort_buff_buffed }
 			remove_province_modifier = ned_low_countries_fort_buff_buffed
 		}
 	}
 	# THIS = Province, FROM = Destroyer, Will not be called on buildings destroyed!
-	on_obsolete = {
-	}
+	on_obsolete = { }
 	on_construction_canceled = {
 		if = {
-			limit = {
-				has_province_flag = EDG_FRN_on_building_flag
-			}
-			FRN = {
-				add_manpower = 6
-			}
-			hidden_effect = {
-				clr_province_flag = EDG_FRN_on_building_flag
-			}
+			limit = { has_province_flag = EDG_FRN_on_building_flag }
+			FRN = { add_manpower = 6 }
+			hidden_effect = { clr_province_flag = EDG_FRN_on_building_flag }
 		}
 	}
 	onmap = yes
 	influencing_fort = yes
 	ai_will_do = {
-		factor = 1		#Lots of logic in code instead, that multiplies with this value
+		factor = 1
+		#Lots of logic in code instead, that multiplies with this value
 	}
 }
-
 ################################################
 # Tier 4, 18th Century Buildings
 ################################################
@@ -2168,14 +1788,10 @@ stock_exchange = {
 	cost = 400
 	time = 12
 	make_obsolete = trade_depot
-	modifier = {
-		province_trade_power_modifier = 1.25
-	}
+	modifier = { province_trade_power_modifier = 1.25 }
 	on_built = {
 		if = {
-			limit = {
-				has_province_flag = built_dev_trade_depot
-			}
+			limit = { has_province_flag = built_dev_trade_depot }
 			add_development_from_upgrading_or_building = {
 				building = stock_exchange
 				obsolete_building = trade_depot
@@ -2185,9 +1801,7 @@ stock_exchange = {
 			}
 		}
 		else_if = {
-			limit = {
-				has_province_flag = built_dev_marketplace
-			}
+			limit = { has_province_flag = built_dev_marketplace }
 			add_development_from_upgrading_or_building = {
 				building = stock_exchange
 				obsolete_building = marketplace
@@ -2203,14 +1817,12 @@ stock_exchange = {
 				value = 3
 			}
 		}
-		EDG_FRN_obtain_ca_small = {
-			bounty = 200
-		}
+		EDG_FRN_obtain_ca_small = { bounty = 200 }
 		if = {
-			limit = {
-				#萨珊
+			limit = { #萨珊
 				owner = {
-					has_country_flag = EDG_ERS_mission_12_1_1_flag					#完成任务垄断霍尔木兹海峡的奖励
+					has_country_flag = EDG_ERS_mission_12_1_1_flag
+					#完成任务垄断霍尔木兹海峡的奖励
 				}
 			}
 			add_province_modifier = {
@@ -2221,11 +1833,28 @@ stock_exchange = {
 		if = {
 			limit = {
 				owner = {
-					has_country_flag = EDG_CWN_1_5_flag					#完成任务拓展市场
+					has_country_flag = EDG_CWN_1_5_flag
+					#完成任务拓展市场
 				}
 			}
 			add_province_modifier = {
 				name = EDG_CWN_trade_3_modifier
+				duration = -1
+			}
+		}
+		if = {
+			limit = {
+				owner = {
+					OR = {
+						tag = KTP
+						was_tag = KTP
+					}
+					has_country_flag = EDG_KTP_trade_buildings_unlocked_flag
+				}
+				NOT = { has_province_modifier = EDG_KTP_mission_1_7_modifier }
+			}
+			add_permanent_province_modifier = {
+				name = EDG_KTP_mission_1_7_modifier
 				duration = -1
 			}
 		}
@@ -2236,48 +1865,31 @@ stock_exchange = {
 			type = production
 			value = 3
 		}
-		if = {
-			#萨珊
-			limit = {
-			}
+		if = { #萨珊
+			limit = { }
 			remove_province_modifier = EDG_ERS_mission_12_1_1_flag_modifier
 		}
 		remove_province_modifier = EDG_CWN_trade_3_modifier
 	}
-	on_obsolete = {
-	}
+	on_obsolete = { }
 	on_construction_canceled = {
 		if = {
-			limit = {
-				has_province_flag = EDG_FRN_on_building_flag
-			}
-			FRN = {
-				add_manpower = 4
-			}
-			hidden_effect = {
-				clr_province_flag = EDG_FRN_on_building_flag
-			}
+			limit = { has_province_flag = EDG_FRN_on_building_flag }
+			FRN = { add_manpower = 4 }
+			hidden_effect = { clr_province_flag = EDG_FRN_on_building_flag }
 		}
 	}
 	ai_will_do = {
-		factor = 1.5		# Because hard-coded AI only considers what it will gain, not what its enemies will lose.
+		factor = 1.5
+		# Because hard-coded AI only considers what it will gain, not what its enemies will lose.
 	}
 }
-
 counting_house = {
 	cost = 400
 	time = 12
 	make_obsolete = workshop
-	build_trigger = {
-		hidden_trigger = {
-			NOT = {
-				has_building = EDG_guild
-			}
-		}
-	}
-	modifier = {
-		local_production_efficiency = 1
-	}
+	build_trigger = { hidden_trigger = { NOT = { has_building = EDG_guild } } }
+	modifier = { local_production_efficiency = 1 }
 	on_built = {
 		add_development_from_upgrading_or_building = {
 			building = counting_house
@@ -2286,9 +1898,7 @@ counting_house = {
 			value = 2
 			upgrade_value = 1
 		}
-		EDG_FRN_obtain_ca_small = {
-			bounty = 200
-		}
+		EDG_FRN_obtain_ca_small = { bounty = 200 }
 	}
 	on_destroyed = {
 		remove_development_from_building = {
@@ -2297,27 +1907,17 @@ counting_house = {
 			value = 2
 		}
 	}
-	on_obsolete = {
-	}
+	on_obsolete = { }
 	on_construction_canceled = {
 		if = {
-			limit = {
-				has_province_flag = EDG_FRN_on_building_flag
-			}
-			FRN = {
-				add_manpower = 4
-			}
-			hidden_effect = {
-				clr_province_flag = EDG_FRN_on_building_flag
-			}
+			limit = { has_province_flag = EDG_FRN_on_building_flag }
+			FRN = { add_manpower = 4 }
+			hidden_effect = { clr_province_flag = EDG_FRN_on_building_flag }
 		}
 	}
 	allow_in_gold_provinces = no
-	ai_will_do = {
-		factor = 1
-	}
+	ai_will_do = { factor = 1 }
 }
-
 town_hall = {
 	cost = 200
 	time = 12
@@ -2338,12 +1938,8 @@ town_hall = {
 		}
 		if = {
 			limit = {
-				FROM = {
-					has_country_flag = fra_courthouse_bonus_flag
-				}
-				NOT = {
-					has_province_modifier = fra_improved_court_houses_modifier
-				}
+				FROM = { has_country_flag = fra_courthouse_bonus_flag }
+				NOT = { has_province_modifier = fra_improved_court_houses_modifier }
 			}
 			add_province_modifier = {
 				name = fra_improved_court_houses_modifier
@@ -2352,12 +1948,8 @@ town_hall = {
 		}
 		if = {
 			limit = {
-				FROM = {
-					has_government_attribute = EDG_millet_ability
-				}
-				NOT = {
-					religion = FROM
-				}
+				FROM = { has_government_attribute = EDG_millet_ability }
+				NOT = { religion = FROM }
 			}
 			add_province_modifier = {
 				name = EDG_millet_ability_modifier
@@ -2365,22 +1957,15 @@ town_hall = {
 			}
 		}
 		if = {
-			limit = {
-				FROM = {
-					has_country_flag = EDG_WAL_mission_5_12_flag
-				}
-			}
+			limit = { FROM = { has_country_flag = EDG_WAL_mission_5_12_flag } }
 			add_province_modifier = {
 				name = EDG_WAL_be_inescapable
 				duration = -1
 			}
 		}
 		if = {
-			limit = {
-				#完备的司法机关
-				owner = {
-					has_government_attribute = EDG_complete_judicial_institution
-				}
+			limit = { #完备的司法机关
+				owner = { has_government_attribute = EDG_complete_judicial_institution }
 			}
 			add_province_modifier = {
 				name = EDG_complete_judicial_institution_modifier
@@ -2399,8 +1984,7 @@ town_hall = {
 		remove_province_modifier = EDG_WAL_be_inescapable
 		remove_province_modifier = EDG_complete_judicial_institution_modifier
 	}
-	on_obsolete = {
-	}
+	on_obsolete = { }
 	ai_will_do = {
 		factor = 1
 		modifier = {
@@ -2409,45 +1993,31 @@ town_hall = {
 		}
 		modifier = {
 			factor = 2
-			FROM = {
-				governing_capacity_percentage = 0.8
-			}
+			FROM = { governing_capacity_percentage = 0.8 }
 		}
 		modifier = {
 			factor = 3
-			FROM = {
-				governing_capacity_percentage = 1
-			}
+			FROM = { governing_capacity_percentage = 1 }
 		}
 		modifier = {
 			factor = 5
-			FROM = {
-				governing_capacity_percentage = 1.1
-			}
+			FROM = { governing_capacity_percentage = 1.1 }
 		}
 		modifier = {
 			factor = 0.75
-			FROM = {
-				num_of_loans = 1
-			}
+			FROM = { num_of_loans = 1 }
 		}
 		modifier = {
 			factor = 0.25
-			FROM = {
-				num_of_loans = 2
-			}
+			FROM = { num_of_loans = 2 }
 		}
 		modifier = {
 			factor = 0
-			FROM = {
-				num_of_loans = 3
-			}
+			FROM = { num_of_loans = 3 }
 		}
 		modifier = {
 			factor = 0.5
-			FROM = {
-				is_in_deficit = yes
-			}
+			FROM = { is_in_deficit = yes }
 		}
 		modifier = {
 			factor = 1.25
@@ -2463,35 +2033,24 @@ town_hall = {
 		}
 		modifier = {
 			factor = 0.5
-			FROM = {
-				NOT = {
-					treasury = 300
-				}
-			}
+			FROM = { NOT = { treasury = 300 } }
 		}
 		modifier = {
 			factor = 1.25
-			FROM = {
-				treasury = 400
-			}
+			FROM = { treasury = 400 }
 		}
 		#Provinces in the Capital Area don't need a courthouse
 		modifier = {
 			factor = 0
-			area_for_scope_province = {
-				is_capital_of = FROM
-			}
+			area_for_scope_province = { is_capital_of = FROM }
 		}
 	}
 }
-
 drydock = {
 	cost = 300
 	time = 12
 	make_obsolete = dock
-	build_trigger = {
-		has_port = yes
-	}
+	build_trigger = { has_port = yes }
 	modifier = {
 		local_sailors_modifier = 1
 		local_has_man_of_war = yes
@@ -2499,14 +2058,8 @@ drydock = {
 	}
 	on_built = {
 		if = {
-			limit = {
-				FROM = {
-					has_government_attribute = manpower_sailors_on_build
-				}
-			}
-			FROM = {
-				add_sailors = 200
-			}
+			limit = { FROM = { has_government_attribute = manpower_sailors_on_build } }
+			FROM = { add_sailors = 200 }
 		}
 		add_development_from_upgrading_or_building = {
 			building = drydock
@@ -2515,17 +2068,27 @@ drydock = {
 			value = 2
 			upgrade_value = 1
 		}
+		if = {
+			limit = {
+				owner = {
+					OR = {
+						tag = KTP
+						was_tag = KTP
+					}
+					has_country_flag = EDG_KTP_dock_hulls_unlocked_flag
+				}
+				NOT = { has_province_modifier = EDG_KTPEvents_41_modifier_2 }
+			}
+			add_permanent_province_modifier = {
+				name = EDG_KTPEvents_41_modifier_2
+				duration = -1
+			}
+		}
 	}
 	on_destroyed = {
 		if = {
-			limit = {
-				FROM = {
-					has_government_attribute = manpower_sailors_on_build
-				}
-			}
-			FROM = {
-				add_sailors = -200
-			}
+			limit = { FROM = { has_government_attribute = manpower_sailors_on_build } }
+			FROM = { add_sailors = -200 }
 		}
 		remove_development_from_building = {
 			building = drydock
@@ -2533,24 +2096,14 @@ drydock = {
 			value = 2
 		}
 	}
-	on_obsolete = {
-	}
-	ai_will_do = {
-		factor = 1
-	}
+	on_obsolete = { }
+	ai_will_do = { factor = 1 }
 }
-
 conscription_center = {
 	cost = 400
 	time = 12
 	make_obsolete = regimental_camp
-	build_trigger = {
-		hidden_trigger = {
-			NOT = {
-				has_building = EDG_arsenal
-			}
-		}
-	}
+	build_trigger = { hidden_trigger = { NOT = { has_building = EDG_arsenal } } }
 	#	# THIS = Province, FROM = Builder(not nessecairly owner, can be overlord)
 	#	on_built = {
 	#		FROM = {
@@ -2573,9 +2126,7 @@ conscription_center = {
 	#			}
 	#		}
 	#	}
-	modifier = {
-		land_forcelimit = 2
-	}
+	modifier = { land_forcelimit = 2 }
 	on_built = {
 		add_development_from_upgrading_or_building = {
 			building = conscription_center
@@ -2584,9 +2135,7 @@ conscription_center = {
 			value = 2
 			upgrade_value = 1
 		}
-		update_improved_military_buildings_modifier = {
-			building = conscription_center
-		}
+		update_improved_military_buildings_modifier = { building = conscription_center }
 		if = {
 			limit = {
 				FROM = {
@@ -2594,13 +2143,9 @@ conscription_center = {
 					has_dlc = "Cradle of Civilization"
 				}
 			}
-			FROM = {
-				add_army_professionalism = 0.001
-			}
+			FROM = { add_army_professionalism = 0.001 }
 		}
-		EDG_FRN_obtain_ca_small = {
-			bounty = 200
-		}
+		EDG_FRN_obtain_ca_small = { bounty = 200 }
 	}
 	on_destroyed = {
 		remove_development_from_building = {
@@ -2608,9 +2153,7 @@ conscription_center = {
 			type = manpower
 			value = 2
 		}
-		update_improved_military_buildings_modifier = {
-			building = conscription_center
-		}
+		update_improved_military_buildings_modifier = { building = conscription_center }
 		if = {
 			limit = {
 				FROM = {
@@ -2618,33 +2161,22 @@ conscription_center = {
 					has_dlc = "Cradle of Civilization"
 				}
 			}
-			FROM = {
-				add_army_professionalism = -0.001
-			}
+			FROM = { add_army_professionalism = -0.001 }
 		}
 	}
-	on_obsolete = {
-	}
+	on_obsolete = { }
 	on_construction_canceled = {
 		if = {
-			limit = {
-				has_province_flag = EDG_FRN_on_building_flag
-			}
-			FRN = {
-				add_manpower = 4
-			}
-			hidden_effect = {
-				clr_province_flag = EDG_FRN_on_building_flag
-			}
+			limit = { has_province_flag = EDG_FRN_on_building_flag }
+			FRN = { add_manpower = 4 }
+			hidden_effect = { clr_province_flag = EDG_FRN_on_building_flag }
 		}
 	}
 	ai_will_do = {
 		factor = 1
 		modifier = {
-			factor = 1.5			# more likely if we have an army close to the force limit
-			FROM = {
-				army_size_percentage = 0.95
-			}
+			factor = 1.5 # more likely if we have an army close to the force limit
+			FROM = { army_size_percentage = 0.95 }
 		}
 		modifier = {
 			factor = 1.1
@@ -2652,24 +2184,17 @@ conscription_center = {
 		}
 	}
 }
-
 fort_18th = {
 	cost = 800
 	time = 30
 	make_obsolete = fort_17th
-	modifier = {
-		fort_level = 8
-	}
+	modifier = { fort_level = 8 }
 	# THIS = Province, FROM = Builder(not nessecairly owner, can be overlord)
 	on_built = {
 		if = {
 			limit = {
-				owner = {
-					has_country_flag = ven_defensive_reward_flag
-				}
-				NOT = {
-					has_province_modifier = ven_defensive_stance_modifier
-				}
+				owner = { has_country_flag = ven_defensive_reward_flag }
+				NOT = { has_province_modifier = ven_defensive_stance_modifier }
 			}
 			add_province_modifier = {
 				name = ven_defensive_stance_modifier
@@ -2681,9 +2206,7 @@ fort_18th = {
 			limit = {
 				owner = {
 					has_country_flag = ned_buffed_forts_flag
-					NOT = {
-						full_idea_group = defensive_ideas
-					}
+					NOT = { full_idea_group = defensive_ideas }
 				}
 				region = low_countries_region
 			}
@@ -2708,34 +2231,24 @@ fort_18th = {
 			}
 		}
 		if = {
-			limit = {
-				FROM = {
-					has_government_attribute = on_fort_built_nobles_loyalty
-				}
-			}
+			limit = { FROM = { has_government_attribute = on_fort_built_nobles_loyalty } }
 			FROM = {
 				if = {
-					limit = {
-						has_estate = estate_nobles
-					}
+					limit = { has_estate = estate_nobles }
 					add_estate_loyalty = {
 						estate = estate_nobles
 						loyalty = 5
 					}
 				}
 				if = {
-					limit = {
-						has_estate = estate_maratha
-					}
+					limit = { has_estate = estate_maratha }
 					add_estate_loyalty = {
 						estate = estate_maratha
 						loyalty = 5
 					}
 				}
 				if = {
-					limit = {
-						has_estate = estate_rajput
-					}
+					limit = { has_estate = estate_rajput }
 					add_estate_loyalty = {
 						estate = estate_rajput
 						loyalty = 5
@@ -2745,90 +2258,92 @@ fort_18th = {
 		}
 		if = {
 			limit = {
-				owner = {
-					has_estate_privilege = estate_nobles_development_of_castles
-				}
-				NOT = {
-					has_province_modifier = estate_nobles_development_of_castles_mod
-				}
+				owner = { has_estate_privilege = estate_nobles_development_of_castles }
+				NOT = { has_province_modifier = estate_nobles_development_of_castles_mod }
 			}
 			add_province_modifier = {
 				name = estate_nobles_development_of_castles_mod
 				duration = -1
 			}
 		}
-		EDG_FRN_obtain_ca_small = {
-			bounty = 400
+		EDG_FRN_obtain_ca_small = { bounty = 400 }
+		if = {
+			limit = {
+				owner = {
+					OR = {
+						tag = KTP
+						was_tag = KTP
+					}
+					has_country_flag = EDG_KTP_fort_network_unlocked_flag
+				}
+			}
+			owner = { save_event_target_as = EDG_KTP_fort_network_owner_target }
+			if = {
+				limit = { NOT = { has_province_modifier = EDG_KTP_mission_5_5_modifier } }
+				add_permanent_province_modifier = {
+					name = EDG_KTP_mission_5_5_modifier
+					duration = -1
+				}
+			}
+			# 不因中心已有修正而跳过周边，确保后来新建的相邻要塞仍能扩展路网。
+			every_neighbor_province = {
+				limit = {
+					owned_by = event_target:EDG_KTP_fort_network_owner_target
+					NOT = { has_province_modifier = EDG_KTP_mission_5_5_modifier }
+				}
+				add_permanent_province_modifier = {
+					name = EDG_KTP_mission_5_5_modifier
+					duration = -1
+				}
+			}
 		}
 	}
 	# THIS = Province, FROM = Destroyer, Will not be called on buildings made obsolete!
 	on_destroyed = {
 		if = {
-			limit = {
-				has_province_modifier = estate_nobles_vegvar_system_modifier
-			}
+			limit = { has_province_modifier = estate_nobles_vegvar_system_modifier }
 			remove_province_modifier = estate_nobles_vegvar_system_modifier
 		}
 		if = {
-			limit = {
-				has_province_modifier = estate_nobles_development_of_castles_mod
-			}
+			limit = { has_province_modifier = estate_nobles_development_of_castles_mod }
 			remove_province_modifier = estate_nobles_development_of_castles_mod
 		}
 		if = {
-			limit = {
-				has_province_modifier = ned_low_countries_fort_buff
-			}
+			limit = { has_province_modifier = ned_low_countries_fort_buff }
 			remove_province_modifier = ned_low_countries_fort_buff
 		}
 		if = {
-			limit = {
-				has_province_modifier = ned_low_countries_fort_buff_buffed
-			}
+			limit = { has_province_modifier = ned_low_countries_fort_buff_buffed }
 			remove_province_modifier = ned_low_countries_fort_buff_buffed
 		}
 	}
 	# THIS = Province, FROM = Destroyer, Will not be called on buildings destroyed!
-	on_obsolete = {
-	}
+	on_obsolete = { }
 	on_construction_canceled = {
 		if = {
-			limit = {
-				has_province_flag = EDG_FRN_on_building_flag
-			}
-			FRN = {
-				add_manpower = 8
-			}
-			hidden_effect = {
-				clr_province_flag = EDG_FRN_on_building_flag
-			}
+			limit = { has_province_flag = EDG_FRN_on_building_flag }
+			FRN = { add_manpower = 8 }
+			hidden_effect = { clr_province_flag = EDG_FRN_on_building_flag }
 		}
 	}
 	onmap = yes
 	influencing_fort = yes
 	ai_will_do = {
-		factor = 1		#Lots of logic in code instead, that multiplies with this value
+		factor = 1
+		#Lots of logic in code instead, that multiplies with this value
 	}
 }
-
 ################################################
 # Manufactories
 ################################################
 manufactory = {
 	cost = 500
 	time = 60
-	modifier = {
-		trade_goods_size = 1
-	}
+	modifier = { trade_goods_size = 1 }
 }
-
 #If trade good assignment changes, also update scripted trigger "has_manufactory trigger"!
 wharf = {
-	manufactory = {
-		naval_supplies
-		fish
-		salt
-	}
+	manufactory = { naval_supplies fish salt }
 	onmap = yes
 	on_built = {
 		add_development_from_building = {
@@ -2841,17 +2356,11 @@ wharf = {
 			type = production
 			value = 1
 		}
-		EDG_FRN_obtain_ca_small = {
-			bounty = 250
-		}
+		EDG_FRN_obtain_ca_small = { bounty = 250 }
 		if = {
 			limit = {
-				owner = {
-					has_country_flag = EDG_CWN_1_11_flag
-				}
-				NOT = {
-					has_province_modifier = EDG_HER_4_2_modifier
-				}
+				owner = { has_country_flag = EDG_CWN_1_11_flag }
+				NOT = { has_province_modifier = EDG_HER_4_2_modifier }
 			}
 			add_province_modifier = {
 				name = EDG_HER_4_2_modifier
@@ -2874,26 +2383,17 @@ wharf = {
 	}
 	on_construction_canceled = {
 		if = {
-			limit = {
-				has_province_flag = EDG_FRN_on_building_flag
-			}
-			FRN = {
-				add_manpower = 5
-			}
-			hidden_effect = {
-				clr_province_flag = EDG_FRN_on_building_flag
-			}
+			limit = { has_province_flag = EDG_FRN_on_building_flag }
+			FRN = { add_manpower = 5 }
+			hidden_effect = { clr_province_flag = EDG_FRN_on_building_flag }
 		}
 	}
-	on_obsolete = {
-	}
+	on_obsolete = { }
 	ai_will_do = {
 		factor = 1
 		modifier = {
 			factor = 0.4
-			NOT = {
-				base_production = 6
-			}
+			NOT = { base_production = 6 }
 		}
 		modifier = {
 			factor = 1.5
@@ -2912,19 +2412,13 @@ wharf = {
 			}
 		}
 		modifier = {
-			NOT = {
-				num_free_building_slots = 3
-			}
+			NOT = { num_free_building_slots = 3 }
 			factor = 1.5
 		}
 	}
 }
-
 weapons = {
-	manufactory = {
-		copper
-		iron
-	}
+	manufactory = { copper iron }
 	onmap = yes
 	on_built = {
 		add_development_from_building = {
@@ -2937,17 +2431,11 @@ weapons = {
 			type = manpower
 			value = 1
 		}
-		EDG_FRN_obtain_ca_small = {
-			bounty = 250
-		}
+		EDG_FRN_obtain_ca_small = { bounty = 250 }
 		if = {
 			limit = {
-				owner = {
-					has_country_flag = EDG_CWN_1_11_flag
-				}
-				NOT = {
-					has_province_modifier = EDG_HER_4_2_modifier
-				}
+				owner = { has_country_flag = EDG_CWN_1_11_flag }
+				NOT = { has_province_modifier = EDG_HER_4_2_modifier }
 			}
 			add_province_modifier = {
 				name = EDG_HER_4_2_modifier
@@ -2970,31 +2458,16 @@ weapons = {
 	}
 	on_construction_canceled = {
 		if = {
-			limit = {
-				has_province_flag = EDG_FRN_on_building_flag
-			}
-			FRN = {
-				add_manpower = 5
-			}
-			hidden_effect = {
-				clr_province_flag = EDG_FRN_on_building_flag
-			}
+			limit = { has_province_flag = EDG_FRN_on_building_flag }
+			FRN = { add_manpower = 5 }
+			hidden_effect = { clr_province_flag = EDG_FRN_on_building_flag }
 		}
 	}
-	on_obsolete = {
-	}
-	ai_will_do = {
-		factor = 1
-	}
+	on_obsolete = { }
+	ai_will_do = { factor = 1 }
 }
-
 textile = {
-	manufactory = {
-		wool
-		cloth
-		silk
-		dyes
-	}
+	manufactory = { wool cloth silk dyes }
 	onmap = yes
 	on_built = {
 		add_development_from_building = {
@@ -3007,17 +2480,11 @@ textile = {
 			type = production
 			value = 1
 		}
-		EDG_FRN_obtain_ca_small = {
-			bounty = 250
-		}
+		EDG_FRN_obtain_ca_small = { bounty = 250 }
 		if = {
 			limit = {
-				owner = {
-					has_country_flag = EDG_CWN_1_11_flag
-				}
-				NOT = {
-					has_province_modifier = EDG_HER_4_2_modifier
-				}
+				owner = { has_country_flag = EDG_CWN_1_11_flag }
+				NOT = { has_province_modifier = EDG_HER_4_2_modifier }
 			}
 			add_province_modifier = {
 				name = EDG_HER_4_2_modifier
@@ -3040,33 +2507,16 @@ textile = {
 	}
 	on_construction_canceled = {
 		if = {
-			limit = {
-				has_province_flag = EDG_FRN_on_building_flag
-			}
-			FRN = {
-				add_manpower = 5
-			}
-			hidden_effect = {
-				clr_province_flag = EDG_FRN_on_building_flag
-			}
+			limit = { has_province_flag = EDG_FRN_on_building_flag }
+			FRN = { add_manpower = 5 }
+			hidden_effect = { clr_province_flag = EDG_FRN_on_building_flag }
 		}
 	}
-	on_obsolete = {
-	}
-	ai_will_do = {
-		factor = 1
-	}
+	on_obsolete = { }
+	ai_will_do = { factor = 1 }
 }
-
 plantations = {
-	manufactory = {
-		coffee
-		cotton
-		sugar
-		tobacco
-		tea
-		cocoa
-	}
+	manufactory = { coffee cotton sugar tobacco tea cocoa }
 	onmap = yes
 	on_built = {
 		add_development_from_building = {
@@ -3079,17 +2529,11 @@ plantations = {
 			type = production
 			value = 1
 		}
-		EDG_FRN_obtain_ca_small = {
-			bounty = 250
-		}
+		EDG_FRN_obtain_ca_small = { bounty = 250 }
 		if = {
 			limit = {
-				owner = {
-					has_country_flag = EDG_CWN_1_11_flag
-				}
-				NOT = {
-					has_province_modifier = EDG_HER_4_2_modifier
-				}
+				owner = { has_country_flag = EDG_CWN_1_11_flag }
+				NOT = { has_province_modifier = EDG_HER_4_2_modifier }
 			}
 			add_province_modifier = {
 				name = EDG_HER_4_2_modifier
@@ -3112,33 +2556,16 @@ plantations = {
 	}
 	on_construction_canceled = {
 		if = {
-			limit = {
-				has_province_flag = EDG_FRN_on_building_flag
-			}
-			FRN = {
-				add_manpower = 5
-			}
-			hidden_effect = {
-				clr_province_flag = EDG_FRN_on_building_flag
-			}
+			limit = { has_province_flag = EDG_FRN_on_building_flag }
+			FRN = { add_manpower = 5 }
+			hidden_effect = { clr_province_flag = EDG_FRN_on_building_flag }
 		}
 	}
-	on_obsolete = {
-	}
-	ai_will_do = {
-		factor = 1
-	}
+	on_obsolete = { }
+	ai_will_do = { factor = 1 }
 }
-
 tradecompany = {
-	manufactory = {
-		ivory
-		slaves
-		spices
-		cloves
-		fur
-		incense
-	}
+	manufactory = { ivory slaves spices cloves fur incense }
 	onmap = yes
 	on_built = {
 		add_development_from_building = {
@@ -3151,17 +2578,11 @@ tradecompany = {
 			type = production
 			value = 1
 		}
-		EDG_FRN_obtain_ca_small = {
-			bounty = 250
-		}
+		EDG_FRN_obtain_ca_small = { bounty = 250 }
 		if = {
 			limit = {
-				owner = {
-					has_country_flag = EDG_CWN_1_11_flag
-				}
-				NOT = {
-					has_province_modifier = EDG_HER_4_2_modifier
-				}
+				owner = { has_country_flag = EDG_CWN_1_11_flag }
+				NOT = { has_province_modifier = EDG_HER_4_2_modifier }
 			}
 			add_province_modifier = {
 				name = EDG_HER_4_2_modifier
@@ -3184,30 +2605,16 @@ tradecompany = {
 	}
 	on_construction_canceled = {
 		if = {
-			limit = {
-				has_province_flag = EDG_FRN_on_building_flag
-			}
-			FRN = {
-				add_manpower = 5
-			}
-			hidden_effect = {
-				clr_province_flag = EDG_FRN_on_building_flag
-			}
+			limit = { has_province_flag = EDG_FRN_on_building_flag }
+			FRN = { add_manpower = 5 }
+			hidden_effect = { clr_province_flag = EDG_FRN_on_building_flag }
 		}
 	}
-	on_obsolete = {
-	}
-	ai_will_do = {
-		factor = 1
-	}
+	on_obsolete = { }
+	ai_will_do = { factor = 1 }
 }
-
 farm_estate = {
-	manufactory = {
-		grain
-		livestock
-		wine
-	}
+	manufactory = { grain livestock wine }
 	onmap = yes
 	on_built = {
 		add_development_from_building = {
@@ -3221,24 +2628,14 @@ farm_estate = {
 			value = 1
 		}
 		if = {
-			limit = {
-				FROM = {
-					has_country_flag = geo_wine_manufactory_flag
-				}
-			}
+			limit = { FROM = { has_country_flag = geo_wine_manufactory_flag } }
 			add_base_production = 1
 		}
-		EDG_FRN_obtain_ca_small = {
-			bounty = 250
-		}
+		EDG_FRN_obtain_ca_small = { bounty = 250 }
 		if = {
 			limit = {
-				owner = {
-					has_country_flag = EDG_CWN_1_11_flag
-				}
-				NOT = {
-					has_province_modifier = EDG_HER_4_2_modifier
-				}
+				owner = { has_country_flag = EDG_CWN_1_11_flag }
+				NOT = { has_province_modifier = EDG_HER_4_2_modifier }
 			}
 			add_province_modifier = {
 				name = EDG_HER_4_2_modifier
@@ -3258,43 +2655,23 @@ farm_estate = {
 			value = 1
 		}
 		if = {
-			limit = {
-				FROM = {
-					has_country_flag = geo_wine_manufactory_flag
-				}
-			}
+			limit = { FROM = { has_country_flag = geo_wine_manufactory_flag } }
 			add_base_production = -1
 		}
 		remove_province_modifier = EDG_HER_4_2_modifier
 	}
 	on_construction_canceled = {
 		if = {
-			limit = {
-				has_province_flag = EDG_FRN_on_building_flag
-			}
-			FRN = {
-				add_manpower = 5
-			}
-			hidden_effect = {
-				clr_province_flag = EDG_FRN_on_building_flag
-			}
+			limit = { has_province_flag = EDG_FRN_on_building_flag }
+			FRN = { add_manpower = 5 }
+			hidden_effect = { clr_province_flag = EDG_FRN_on_building_flag }
 		}
 	}
-	on_obsolete = {
-	}
-	ai_will_do = {
-		factor = 1
-	}
+	on_obsolete = { }
+	ai_will_do = { factor = 1 }
 }
-
 mills = {
-	manufactory = {
-		paper
-		gems
-		tropical_wood
-		glass
-		chinaware
-	}
+	manufactory = { paper gems tropical_wood glass chinaware }
 	onmap = yes
 	on_built = {
 		add_development_from_building = {
@@ -3307,17 +2684,11 @@ mills = {
 			type = production
 			value = 1
 		}
-		EDG_FRN_obtain_ca_small = {
-			bounty = 250
-		}
+		EDG_FRN_obtain_ca_small = { bounty = 250 }
 		if = {
 			limit = {
-				owner = {
-					has_country_flag = EDG_CWN_1_11_flag
-				}
-				NOT = {
-					has_province_modifier = EDG_HER_4_2_modifier
-				}
+				owner = { has_country_flag = EDG_CWN_1_11_flag }
+				NOT = { has_province_modifier = EDG_HER_4_2_modifier }
 			}
 			add_province_modifier = {
 				name = EDG_HER_4_2_modifier
@@ -3340,36 +2711,22 @@ mills = {
 	}
 	on_construction_canceled = {
 		if = {
-			limit = {
-				has_province_flag = EDG_FRN_on_building_flag
-			}
-			FRN = {
-				add_manpower = 5
-			}
-			hidden_effect = {
-				clr_province_flag = EDG_FRN_on_building_flag
-			}
+			limit = { has_province_flag = EDG_FRN_on_building_flag }
+			FRN = { add_manpower = 5 }
+			hidden_effect = { clr_province_flag = EDG_FRN_on_building_flag }
 		}
 	}
-	on_obsolete = {
-	}
-	ai_will_do = {
-		factor = 1
-	}
+	on_obsolete = { }
+	ai_will_do = { factor = 1 }
 }
-
 furnace = {
-	manufactory = {
-		coal
-	}
-	potential = {
-		has_dlc = "Rule Britannia"
-	}
+	manufactory = { coal }
+	potential = { has_dlc = "Rule Britannia" }
 	modifier = {
-		global_trade_goods_size_modifier = 0.05		#National Bonus
+		global_trade_goods_size_modifier = 0.05 #National Bonus
 	}
 	onmap = yes
-	show_separate = yes	# Means as a manufactory it will be shown according to the old way
+	show_separate = yes # Means as a manufactory it will be shown according to the old way
 	on_built = {
 		add_development_from_building = {
 			building = manufactory
@@ -3378,12 +2735,8 @@ furnace = {
 		}
 		if = {
 			limit = {
-				owner = {
-					has_country_flag = EDG_CWN_1_11_flag
-				}
-				NOT = {
-					has_province_modifier = EDG_HER_4_2_modifier
-				}
+				owner = { has_country_flag = EDG_CWN_1_11_flag }
+				NOT = { has_province_modifier = EDG_HER_4_2_modifier }
 			}
 			add_province_modifier = {
 				name = EDG_HER_4_2_modifier
@@ -3399,17 +2752,11 @@ furnace = {
 		}
 		remove_province_modifier = EDG_HER_4_2_modifier
 	}
-	on_obsolete = {
-	}
-	ai_will_do = {
-		factor = 1
-	}
+	on_obsolete = { }
+	ai_will_do = { factor = 1 }
 }
-
 ramparts = {
-	manufactory = {
-		all
-	}
+	manufactory = { all }
 	#build_trigger = {
 	#	is_flatland = yes
 	#}
@@ -3419,7 +2766,7 @@ ramparts = {
 		local_defender_dice_roll_bonus = 1
 	}
 	onmap = no
-	show_separate = yes	# Means as a manufactory it will be shown according to the old way
+	show_separate = yes # Means as a manufactory it will be shown according to the old way
 	on_built = {
 		add_dev_from_building = {
 			building = manufactory
@@ -3428,27 +2775,19 @@ ramparts = {
 		}
 		if = {
 			limit = {
-				owner = {
-					has_estate_privilege = estate_nobles_development_of_castles
-				}
-				NOT = {
-					has_province_modifier = estate_nobles_development_of_castles_ramparts_mod
-				}
+				owner = { has_estate_privilege = estate_nobles_development_of_castles }
+				NOT = { has_province_modifier = estate_nobles_development_of_castles_ramparts_mod }
 			}
 			add_province_modifier = {
 				name = estate_nobles_development_of_castles_ramparts_mod
 				duration = -1
 			}
 		}
-		EDG_FRN_obtain_ca_small = {
-			bounty = 250
-		}
+		EDG_FRN_obtain_ca_small = { bounty = 250 }
 	}
 	on_destroyed = {
 		if = {
-			limit = {
-				has_province_modifier = per_reinforced_defenses
-			}
+			limit = { has_province_modifier = per_reinforced_defenses }
 			remove_province_modifier = per_reinforced_defenses
 		}
 		remove_dev_from_building = {
@@ -3457,32 +2796,22 @@ ramparts = {
 			value = 1
 		}
 		if = {
-			limit = {
-				has_province_modifier = estate_nobles_development_of_castles_ramparts_mod
-			}
+			limit = { has_province_modifier = estate_nobles_development_of_castles_ramparts_mod }
 			remove_province_modifier = estate_nobles_development_of_castles_ramparts_mod
 		}
 	}
 	on_construction_canceled = {
 		if = {
-			limit = {
-				has_province_flag = EDG_FRN_on_building_flag
-			}
-			FRN = {
-				add_manpower = 5
-			}
-			hidden_effect = {
-				clr_province_flag = EDG_FRN_on_building_flag
-			}
+			limit = { has_province_flag = EDG_FRN_on_building_flag }
+			FRN = { add_manpower = 5 }
+			hidden_effect = { clr_province_flag = EDG_FRN_on_building_flag }
 		}
 	}
 	ai_will_do = {
 		factor = 1
 		modifier = {
 			factor = 0
-			from = {
-				num_of_loans = 3
-			}
+			FROM = { num_of_loans = 3 }
 		}
 		modifier = {
 			factor = 20
@@ -3490,32 +2819,22 @@ ramparts = {
 		}
 		modifier = {
 			factor = 0
-			from = {
-				personality = ai_militarist
-			}
+			FROM = { personality = ai_militarist }
 		}
 	}
 }
-
 soldier_households = {
-	manufactory = {
-		all
-	}
-	bonus_manufactory = {
-		# Will apply an extra modifier if these goods
+	manufactory = { all }
+	bonus_manufactory = { # Will apply an extra modifier if these goods
 		grain
 		fish
 		livestock
 		wine
 	}
-	modifier = {
-		local_manpower = 0.75
-	}
-	bonus_modifier = {
-		local_manpower = 0.75
-	}
+	modifier = { local_manpower = 0.75 }
+	bonus_modifier = { local_manpower = 0.75 }
 	onmap = no
-	show_separate = yes	# Means as a manufactory it will be shown according to the old way
+	show_separate = yes # Means as a manufactory it will be shown according to the old way
 	on_built = {
 		add_development_from_building = {
 			building = manufactory
@@ -3528,11 +2847,7 @@ soldier_households = {
 			value = 1
 		}
 		if = {
-			limit = {
-				FROM = {
-					has_government_attribute = improved_military_buildings
-				}
-			}
+			limit = { FROM = { has_government_attribute = improved_military_buildings } }
 			add_province_modifier = {
 				name = wei_suo_system_reform_soldier_households_modifier
 				duration = -1
@@ -3551,33 +2866,22 @@ soldier_households = {
 			value = 1
 		}
 		if = {
-			limit = {
-				has_province_modifier = wei_suo_system_reform_soldier_households_modifier
-			}
+			limit = { has_province_modifier = wei_suo_system_reform_soldier_households_modifier }
 			remove_province_modifier = wei_suo_system_reform_soldier_households_modifier
 		}
 	}
-	on_obsolete = {
-	}
-	ai_will_do = {
-		factor = 1
-	}
+	on_obsolete = { }
+	ai_will_do = { factor = 1 }
 }
-
 impressment_offices = {
-	manufactory = {
-		all
-	}
-	bonus_manufactory = {
-		# Will apply an extra modifier if these goods
+	manufactory = { all }
+	bonus_manufactory = { # Will apply an extra modifier if these goods
 		salt
 		fish
 		naval_supplies
 		tropical_wood
 	}
-	build_trigger = {
-		has_port = yes
-	}
+	build_trigger = { has_port = yes }
 	modifier = {
 		local_sailors = 250
 		ship_recruit_speed = -0.1
@@ -3589,7 +2893,7 @@ impressment_offices = {
 		local_ship_cost = -0.05
 	}
 	onmap = no
-	show_separate = yes	# Means as a manufactory it will be shown according to the old way
+	show_separate = yes # Means as a manufactory it will be shown according to the old way
 	on_built = {
 		add_development_from_building = {
 			building = impressment_offices
@@ -3614,19 +2918,12 @@ impressment_offices = {
 			value = 1
 		}
 	}
-	on_obsolete = {
-	}
-	ai_will_do = {
-		factor = 1
-	}
+	on_obsolete = { }
+	ai_will_do = { factor = 1 }
 }
-
 state_house = {
-	manufactory = {
-		all
-	}
-	bonus_manufactory = {
-		# Will apply an extra modifier if these goods
+	manufactory = { all }
+	bonus_manufactory = { # Will apply an extra modifier if these goods
 		paper
 		glass
 		gems
@@ -3634,9 +2931,7 @@ state_house = {
 	build_trigger = {
 		NOT = {
 			area_for_scope_province = {
-				owner = {
-					tag = ROOT
-				}
+				owner = { tag = ROOT }
 				OR = {
 					has_building = state_house
 					has_construction = state_house
@@ -3647,12 +2942,8 @@ state_house = {
 	keep_trigger = {
 		NOT = {
 			area_for_scope_province = {
-				NOT = {
-					province_id = root
-				}
-				owner = {
-					tag = ROOT
-				}
+				NOT = { province_id = ROOT }
+				owner = { tag = ROOT }
 				OR = {
 					has_building = state_house
 					has_construction = state_house
@@ -3674,7 +2965,7 @@ state_house = {
 		local_governing_cost_increase = -10
 	}
 	onmap = no
-	show_separate = yes	# Means as a manufactory it will be shown according to the old way
+	show_separate = yes # Means as a manufactory it will be shown according to the old way
 	on_built = {
 		add_development_from_building = {
 			building = state_house
@@ -3689,9 +2980,6 @@ state_house = {
 			value = 2
 		}
 	}
-	on_obsolete = {
-	}
-	ai_will_do = {
-		factor = 1
-	}
+	on_obsolete = { }
+	ai_will_do = { factor = 1 }
 }

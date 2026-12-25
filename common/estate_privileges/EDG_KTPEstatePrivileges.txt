@@ -1,0 +1,123 @@
+# 圣座保护条约下的骑士团阶层特权；失去骑士团属国身份或圣座疑心机制后失效。
+estate_EDG_KTP_provincial_chapter_administration = {
+	icon = privilege_royal_authority
+	land_share = 5
+	loyalty = 0.10
+	influence = 0.10
+	is_valid = {
+		is_subject_of_type = EDG_PAP_knight_order
+		has_government_mechanic = EDG_KTP_papal_suspicion_mechanic
+	}
+	on_granted = { custom_tooltip = estate_EDG_KTP_provincial_chapter_administration_tt }
+	benefits = {
+		governing_capacity_modifier = 0.15
+		monthly_EDG_KTP_papal_suspicion = -0.05
+	}
+	ai_will_do = { factor = 0 }
+}
+estate_EDG_KTP_chapter_land_registers = {
+	icon = privilege_ducats
+	land_share = 5
+	loyalty = 0.10
+	influence = 0.10
+	is_valid = {
+		is_subject_of_type = EDG_PAP_knight_order
+		has_government_mechanic = EDG_KTP_papal_suspicion_mechanic
+	}
+	on_granted = { custom_tooltip = estate_EDG_KTP_chapter_land_registers_tt }
+	benefits = {
+		core_creation = -0.15
+		monthly_EDG_KTP_papal_suspicion = -0.05
+	}
+	ai_will_do = { factor = 0 }
+}
+estate_EDG_KTP_expeditionary_negotiation = {
+	icon = privilege_royal_authority
+	land_share = 5
+	loyalty = 0.10
+	influence = 0.10
+	is_valid = {
+		is_subject_of_type = EDG_PAP_knight_order
+		has_government_mechanic = EDG_KTP_papal_suspicion_mechanic
+	}
+	on_granted = { custom_tooltip = estate_EDG_KTP_expeditionary_negotiation_tt }
+	benefits = {
+		province_warscore_cost = -0.10
+		monthly_EDG_KTP_papal_suspicion = -0.05
+	}
+	ai_will_do = { factor = 0 }
+}
+estate_EDG_KTP_direct_chapter_administration = {
+	icon = privilege_grant_autonomy
+	land_share = 5
+	loyalty = 0.10
+	influence = 0.10
+	is_valid = {
+		is_subject_of_type = EDG_PAP_knight_order
+		has_government_mechanic = EDG_KTP_papal_suspicion_mechanic
+	}
+	on_granted = { custom_tooltip = estate_EDG_KTP_direct_chapter_administration_tt }
+	benefits = {
+		min_autonomy = -10
+		monthly_EDG_KTP_papal_suspicion = -0.05
+	}
+	ai_will_do = { factor = 0 }
+}
+estate_EDG_KTP_frontier_visitation = {
+	icon = privilege_grant_autonomy
+	land_share = 5
+	loyalty = 0.10
+	influence = 0.10
+	is_valid = {
+		is_subject_of_type = EDG_PAP_knight_order
+		has_government_mechanic = EDG_KTP_papal_suspicion_mechanic
+	}
+	on_granted = { custom_tooltip = estate_EDG_KTP_frontier_visitation_tt }
+	benefits = {
+		min_autonomy_in_territories = -0.10
+		monthly_EDG_KTP_papal_suspicion = -0.05
+	}
+	ai_will_do = { factor = 0 }
+}
+estate_EDG_KTP_standing_drill = {
+	icon = privilege_discipline
+	loyalty = 0.05
+	influence = 0.10
+	penalties = { land_maintenance_modifier = 0.10 }
+	benefits = {
+		drill_gain_modifier = 0.20
+		drill_decay_modifier = -0.20
+	}
+	ai_will_do = { factor = 0 }
+}
+estate_EDG_KTP_chapter_recruitment = {
+	icon = privilege_promote_purbias
+	loyalty = 0.05
+	influence = 0.10
+	penalties = { global_tax_modifier = -0.10 }
+	benefits = { manpower_recovery_speed = 0.20 }
+	ai_will_do = { factor = 0 }
+}
+estate_EDG_KTP_chapter_construction_contracts = {
+	icon = privilege_ducats
+	land_share = 5
+	loyalty = 0.05
+	influence = 0.10
+	benefits = {
+		build_cost = -0.20
+		build_time = -0.20
+	}
+	ai_will_do = { factor = 0 }
+}
+estate_EDG_KTP_missionary_escorts = {
+	icon = privilege_missionary
+	land_share = 5
+	loyalty = 0.05
+	influence = 0.05
+	benefits = {
+		missionaries = 1
+		global_missionary_strength = 0.01
+		missionary_maintenance_cost = -0.25
+	}
+	ai_will_do = { factor = 0 }
+}

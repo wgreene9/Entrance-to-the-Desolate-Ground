@@ -735,12 +735,15 @@
 			custom_tooltip = EDG_AVE_mission_1_30_tt_2
 			hidden_effect = {
 				126 = {
+					if = {
 					limit = {
 						has_building = fort_18th
 					}
 					add_province_modifier = {
 						name = mlo_expanded_fortifications
 						duration = 36500
+					}
+				
 					}
 				}
 				126 = {
@@ -1360,8 +1363,8 @@
 			custom_tooltip = EDG_SPACE_TT
 			if = {
 				limit = {
-					type = all
 					europe = {
+						type = all
 						OR = {
 							NOT = {
 								OR = {
@@ -1573,9 +1576,10 @@
 							culture = sapmi
 							culture = karelian
 						}
-						add_unrest = -2
-						add_nationalism = -10
-					}
+
+}
+					add_unrest = -2
+					add_nationalism = -10
 				}
 			}
 			country_event = {
@@ -4116,45 +4120,7 @@ EDG_AVE_mission_2 = {
 					religion = catholic
 					alliance_with = emperor
 				"
-				second_effect = "
-					add_trust = {
-						who = emporer
-						value = 15
-					}
-					add_favors = {
-						who = emperor
-						amount = 30
-					}
-					custom_tooltip = EDG_SPACE_TT
-					emperor = {
-						add_trust = {
-							who = ROOT
-							value = 15
-						}
-						add_favors = {
-							who = ROOT
-							amount = 30
-						}
-					}
-					custom_tooltip = EDG_SPACE_TT
-					random_country = {
-						limit = {
-							NOT = {
-								hre_religion = this
-							}
-							is_part_of_hre = yes
-						}
-						root = {
-							declare_war_with_cb = {
-								casus_belli = cb_crusade
-								who = prev
-							}
-						}
-					}
-					emperor = {
-						join_all_offensive_wars_of = root
-					}
-				"
+				second_effect = "add_trust = { who = emperor value = 15 } add_favors = { who = emperor amount = 30 } custom_tooltip = EDG_SPACE_TT emperor = { add_trust = { who = ROOT value = 15 } add_favors = { who = ROOT amount = 30 } } custom_tooltip = EDG_SPACE_TT random_country = { limit = { NOT = { hre_religion = this } is_part_of_hre = yes } root = { declare_war_with_cb = { casus_belli = cb_crusade who = prev } } } emperor = { join_all_offensive_wars_of = root }"
 			}
 			custom_tooltip = EDG_SPACE_TT
 			complex_dynamic_effect = {
@@ -7763,7 +7729,7 @@ EDG_AVE_mission_4 = {
 							add_casus_belli = {
 								target = ARA
 								type = cb_annex
-								years = 50
+								months = 600
 							}
 						}
 					}
@@ -7780,7 +7746,7 @@ EDG_AVE_mission_4 = {
 						add_casus_belli = {
 							target = ARA
 							type = cb_annex
-							years = 50
+							months = 600
 						}
 					}
 				}
@@ -9036,9 +9002,9 @@ EDG_AVE_mission_4 = {
 						owned_by = ROOT
 						has_courthouse_building_trigger = yes
 					}
-					add_base_production = 1
+					
 					add_permanent_province_modifier = {
-						name = EDG_AVE_mission_4_34_coastal_cloth_center
+						name = EDG_AVE_mission_4_34_batavian_administration
 						duration = -1
 					}
 				}
@@ -10604,7 +10570,7 @@ EDG_AVE_mission_5 = {
 				add_casus_belli = {
 					type = cb_annex
 					target = POR
-					years = 50
+					months = 600
 				}
 			}
 			if = {
@@ -10707,7 +10673,7 @@ EDG_AVE_mission_5 = {
 							add_casus_belli = {
 								type = cb_annex
 								target = POR
-								years = 50
+								months = 600
 							}
 						}
 					}
@@ -10946,7 +10912,7 @@ EDG_AVE_mission_5 = {
 			EDG_AVE_mission_5_29
 		}
 		provinces_to_highlight = {
-			province = 226
+			province_id = 226
 		}
 		trigger = {
 			226 = {
@@ -10966,12 +10932,15 @@ EDG_AVE_mission_5 = {
 			custom_tooltip = EDG_AVE_mission_5_30_tt_1
 			hidden_effect = {
 				226 = {
+					if = {
 					limit = {
 						has_building = fort_18th
 					}
 					add_province_modifier = {
 						name = mlo_expanded_fortifications
 						duration = 36500
+					}
+				
 					}
 				}
 				226 = {

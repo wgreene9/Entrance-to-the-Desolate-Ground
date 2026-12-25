@@ -1,0 +1,91 @@
+# 使用原生政府能力控件；进度条绘于场景内的条槽下方。
+guiTypes = {
+	windowType = {
+		name = "EDG_KTP_templar_glory_gui"
+		backGround = ""
+		position = { x = 0 y = 0 }
+		size = { x = 300 y = 106 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder = ""
+		Orientation = "UPPER_LEFT"
+
+		iconType = {
+			name = "government_power_bar"
+			spriteType = "GFX_EDG_KTP_templar_glory_bar"
+			position = { x = 19 y = 79 }
+			Orientation = "UPPER_LEFT"
+		}
+
+		iconType = {
+			name = "government_power_bar_frame"
+			spriteType = "GFX_EDG_KTP_templar_glory_frame"
+			position = { x = 0 y = 0 }
+			Orientation = "UPPER_LEFT"
+			alwaystransparent = yes
+		}
+	}
+	windowType = {
+		name = "EDG_KTP_templar_interaction_gui"
+		size = { x = 100 y = 100 }
+		backGround = ""
+		moveable = 0
+		dontRender = ""
+		horizontalBorder = ""
+		Orientation = "UPPER_LEFT"
+
+		guiButtonType = {
+			name = "government_interaction_button"
+			quadTextureSprite = "GFX_EDG_KTP_glory_to_military_interaction"
+			position = { x = 0 y = 0 }
+			tooltip = ""
+			tooltipText = ""
+			delayedTooltipText = ""
+			buttonFont = "vic_18"
+			Orientation = "UPPER_LEFT"
+			clicksound = back_click
+			text = ""
+		}
+
+		# 三个互动均不设置 cost_type，原生代码会隐藏下列独占资源条。
+		iconType = {
+			name = "government_power_bar"
+			spriteType = "GFX_government_power_bar"
+			position = { x = 20 y = 78 }
+			Orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name = "government_power_bar_frame"
+			spriteType = "GFX_government_power_bar_frame"
+			position = { x = 6 y = 74 }
+			Orientation = "UPPER_LEFT"
+			alwaystransparent = yes
+		}
+	}
+
+	# 圣座疑心：先绘制进度条，再覆盖宗座问询场景；条槽与圣殿荣光使用相同位置。
+	windowType = {
+		name = "EDG_KTP_papal_suspicion_gui"
+		backGround = ""
+		position = { x = 0 y = 0 }
+		size = { x = 300 y = 106 }
+		moveable = 0
+		dontRender = ""
+		horizontalBorder = ""
+		Orientation = "UPPER_LEFT"
+		iconType = {
+			name = "government_power_bar"
+			spriteType = "GFX_EDG_KTP_papal_suspicion_bar"
+			position = { x = 19 y = 79 }
+			Orientation = "UPPER_LEFT"
+		}
+		iconType = {
+			name = "government_power_bar_frame"
+			spriteType = "GFX_EDG_KTP_papal_suspicion_frame"
+			position = { x = 0 y = 0 }
+			Orientation = "UPPER_LEFT"
+			alwaystransparent = yes
+		}
+	}
+
+}

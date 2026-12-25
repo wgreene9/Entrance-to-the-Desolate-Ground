@@ -1,0 +1,60 @@
+defined_text = {
+	name = GetEDG_sunni_Caliph_authority_value
+	random = no
+	text = {
+		localisation_key = EDG_sunni_Caliph_authority_value_active
+		trigger = {
+			if = {
+				limit = { has_saved_global_event_target = EDG_sunni_Caliph_target }
+				event_target:EDG_sunni_Caliph_target = { exists = yes }
+			}
+			else = { always = no }
+		}
+	}
+	text = { localisation_key = EDG_Caliph_authority_value_empty }
+}
+defined_text = {
+	name = GetEDG_sunni_Caliph_authority_bg_tt
+	random = no
+	text = {
+		localisation_key = EDG_sunni_Caliph_authority_bg_tt_active
+		trigger = {
+			if = {
+				limit = { has_saved_global_event_target = EDG_sunni_Caliph_target }
+				event_target:EDG_sunni_Caliph_target = { exists = yes }
+			}
+			else = { always = no }
+		}
+	}
+	text = { localisation_key = EDG_sunni_Caliph_authority_bg_tt_die }
+}
+defined_text = {
+	name = GetEDG_shiite_Caliph_authority_value
+	random = no
+	text = {
+		localisation_key = EDG_shiite_Caliph_authority_value_active
+		trigger = {
+			if = {
+				limit = { has_saved_global_event_target = EDG_shiite_Caliph_target }
+				event_target:EDG_shiite_Caliph_target = { exists = yes }
+			}
+			else = { always = no }
+		}
+	}
+	text = { localisation_key = EDG_Caliph_authority_value_empty }
+}
+defined_text = {
+	name = GetEDG_shiite_Caliph_authority_bg_tt
+	random = no
+	text = {
+		localisation_key = EDG_shiite_Caliph_authority_bg_tt_active
+		trigger = {
+			if = {
+				limit = { has_saved_global_event_target = EDG_shiite_Caliph_target }
+				event_target:EDG_shiite_Caliph_target = { exists = yes }
+			}
+			else = { always = no }
+		}
+	}
+	text = { localisation_key = EDG_shiite_Caliph_authority_bg_tt_die }
+}

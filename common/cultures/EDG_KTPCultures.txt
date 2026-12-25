@@ -1,0 +1,6 @@
+french = {
+	EDG_KTP_moroccan_culture = { primary = MOR }
+	EDG_KTP_tunisian_culture = { primary = TUN }
+	EDG_KTP_algerian_culture = { primary = ALG }
+	EDG_KTP_berber_culture = { primary = TLC }
+}

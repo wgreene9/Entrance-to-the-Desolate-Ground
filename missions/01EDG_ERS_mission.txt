@@ -467,7 +467,7 @@ ERS_mission_1 = {
 		required_missions = { ERS_mission_25_1 } 
 		provinces_to_highlight = { 
 			OR = {
-				area = arabia_region
+				region = arabia_region
 				province_id = 385
 			}
 			NOT = { country_or_non_sovereign_subject_holds = ROOT }

@@ -108,7 +108,7 @@ EDG_HZB_succession_critic = {#汗廷震动
 	
 	on_monthly = {
 		events = {
-			100 = EDG_HZB_succession_critic.3
+			EDG_HZB_succession_critic.3
 		}
 		random_events = { 
 			1000 = 0

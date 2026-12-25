@@ -303,7 +303,7 @@ leader_names = {
   "?w"  # Geng
   "S"  # Shang
   "ѐ"  # Zheng
-  "u?  # Zhao
+  "u?"  # Zhao
   "Ng"  # Li
   "´e"  # Shi
   "R"  # Liu
@@ -311,29 +311,29 @@ leader_names = {
   "hg"  # Yang
   "�s"  # Wang
   "��"  # Qian
-  "l?  # Ma
+  "l?"  # Ma
   "mR"  # Meng
   "ؚ"  # Gao
-  "H?  # Chen
+  "H?"  # Chen
   "YR"  # Sun
-  "�Sl?  # Sima
+  "�Sl?"  # Sima
   "�f"  # Cao
-  "'?  # Xiao
-  "P?  # Qi
+  "'?"  # Xiao
+  "P?"  # Qi
   "Vy"  # Zu
   "hT"  # Zhou
   "Ğ"  # Huang
   "´v"  # Bai
   "��"  # Qiu
   "U"  # Tang
-  "F?  # Lu
+  "F?"  # Lu
   "�ȽV"  # Xu
   "8^"  # Chang
   "�Q"  # Feng
   "��"  # Deng
   "NS"  # Hua
   "´�"  # Gu
-  "9?  # Fei
+  "9?"  # Fei
   "�P"  # Fu
   "�Ƚw"  # Hu
   "�h"  # Mei
@@ -355,19 +355,19 @@ leader_names = {
   "N"  # Ding
   "S"  # Bao
   "Of"  # Yan
-  "-?  # Tan
+  "-?"  # Tan
   "�"  # Han
   "W"  # Luo
-  "0?  # Xie
+  "0?"  # Xie
   "��"  # Yuan
   "�y"  # Qin
-  ".?  # Ruan
+  ".?"  # Ruan
   "ir"  # Niu
   "�f"  # Zeng
-  "c?  # Dong
+  "c?"  # Dong
   "�g"  # Lin
   "�l"  # Shen
-  "'k3?  # Ouyang
+  "'k3?"  # Ouyang
   "ς"  # Su
   "�N"  # Yu
   "�N"  # Ren
@@ -377,10 +377,10 @@ leader_names = {
   "4b"  # Dai
   "�Y"  # Jiang
   "PN"  # Yue
-  ">?  # Jia
+  ">?"  # Jia
   "�q"  # Xiong
   "T"  # Cui
-  "'k3?  # Ou'yang
+  "'k3?"  # Ou'yang
   "�v+u"  # Huangfu
   "N�e"  # Dongfang
   "�N�r"  # Linghu
@@ -389,7 +389,7 @@ ship_names = {
   "S�g"  # Beiji
   ")Y�g"  # Tianshu
   "�V��"  # Sifu
-  "�RH?  # Gouchen
+  "�RH?"  # Gouchen
   ")Y�g"  # Tianzhu
   "�g�S"  # Zhushi
   ")Y�g"  # Tianqiang
@@ -406,7 +406,7 @@ ship_names = {
   "�s�N"  # Yujing
   "V�e"  # Hongshi
   "R?��"  # Qinglong
-  "´vN?  # Baihu
+  "´vN?"  # Baihu
   "1g��"  # Zhuque
   "�sfk"  # Xuanwu
   "-ffk"  # Zhaowu

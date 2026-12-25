@@ -622,7 +622,7 @@ EDG_KAZ_mission_slot_z_2_PART_2 = {
 		position = 6
 		required_missions = { EDG_KAZ_mission_2_5 } 
 		provinces_to_highlight = {
-			area = poland_region
+			region = poland_region
 			NOT = { country_or_non_sovereign_subject_holds = ROOT }
 		} 
 
@@ -897,7 +897,7 @@ EDG_KAZ_mission_slot_z_3_PART_2 = {
 		position = 6
 		required_missions = { EDG_KAZ_mission_2_5 }
 		provinces_to_highlight = {
-			area = carpathia_region
+			region = carpathia_region
 			NOT = { country_or_non_sovereign_subject_holds = ROOT }
 		} 
 
@@ -923,7 +923,7 @@ EDG_KAZ_mission_slot_z_3_PART_2 = {
 		position = 7
 		required_missions = { EDG_KAZ_mission_3_6 } 
 		provinces_to_highlight = {
-			area = balkan_region
+			region = balkan_region
 			NOT = { country_or_non_sovereign_subject_holds = ROOT }
 		} 
 

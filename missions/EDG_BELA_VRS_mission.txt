@@ -170,9 +170,9 @@ EDG_ERS_mission_2_1 = {
 				every_owned_province = {
 					limit = {
 						OR = {
-							region = patan_area
-							region = saurashtra_area
-							region = ahmedabad_area
+							area = patan_area
+							area = saurashtra_area
+							area = ahmedabad_area
 						}
 					}
 					add_base_production = 2

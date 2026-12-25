@@ -338,7 +338,7 @@ is_possible_hre_province = {
 						continent = south_america
 					}
 					NOT = {
-						has_country_flag = EDG_H04_enable_america_province_add_to_hre_flag
+						has_global_flag = EDG_H04_enable_america_province_add_to_hre_flag
 					}
 				}
 				#Add New

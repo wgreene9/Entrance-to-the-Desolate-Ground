@@ -24,9 +24,7 @@ EDG_HOL_realtor_ability = {
 			trigger = {
 			}
 			effect = {
-				add_adm_power = -50
-				add_dip_power = -50
-				add_mil_power = -50
+				add_mil_power = -75
 				add_government_power = {
 					mechanic_type = EDG_HOL_market_ability
 					power_type = EDG_HOL_market_power

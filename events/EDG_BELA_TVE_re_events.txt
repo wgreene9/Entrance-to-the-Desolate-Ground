@@ -1072,10 +1072,10 @@ country_event = { #下诺夫哥罗德波雅尔的心思
                     has_province_modifier = EDG_BELA_tve_mos_boyal_province_modifier
                 }
                 any_owned_province = {
-                    has_country_flag = EDG_tve_civil_war_mos_unrest_flag_1
+                    has_province_flag = EDG_tve_civil_war_mos_unrest_flag_1
                 }
                 any_owned_province = {
-                    has_country_flag = EDG_tve_civil_war_nov_unrest_flag_1
+                    has_province_flag = EDG_tve_civil_war_nov_unrest_flag_1
                 }
                 NOV = {
                     junior_union_with = root
@@ -1104,7 +1104,7 @@ country_event = { #下诺夫哥罗德波雅尔的心思
                                     has_province_modifier = EDG_BELA_tve_mos_boyal_province_modifier
                                 }
                                 any_owned_province = {
-                                    has_country_flag = EDG_tve_civil_war_mos_unrest_flag_1
+                                    has_province_flag = EDG_tve_civil_war_mos_unrest_flag_1
                                 }
                             }
                         }
@@ -1116,7 +1116,7 @@ country_event = { #下诺夫哥罗德波雅尔的心思
                         root = {
                             or = {
                                 any_owned_province = {
-                                    has_country_flag = EDG_tve_civil_war_nov_unrest_flag_1
+                                    has_province_flag = EDG_tve_civil_war_nov_unrest_flag_1
                                 }
                                 NOV = {
                                     junior_union_with = root
@@ -1140,10 +1140,10 @@ country_event = { #下诺夫哥罗德波雅尔的心思
                     has_province_modifier = EDG_BELA_tve_mos_boyal_province_modifier
                 }
                 any_owned_province = {
-                    has_country_flag = EDG_tve_civil_war_mos_unrest_flag_1
+                    has_province_flag = EDG_tve_civil_war_mos_unrest_flag_1
                 }
                 any_owned_province = {
-                    has_country_flag = EDG_tve_civil_war_nov_unrest_flag_1
+                    has_province_flag = EDG_tve_civil_war_nov_unrest_flag_1
                 }
                 NOV = {
                     junior_union_with = root
@@ -1186,12 +1186,12 @@ country_event = { #下诺夫哥罗德波雅尔的心思
             }
             not = {
                 any_owned_province = {
-                    has_country_flag = EDG_tve_civil_war_mos_unrest_flag_1
+                    has_province_flag = EDG_tve_civil_war_mos_unrest_flag_1
                 }
             }
             not = {
                 any_owned_province = {
-                    has_country_flag = EDG_tve_civil_war_nov_unrest_flag_1
+                    has_province_flag = EDG_tve_civil_war_nov_unrest_flag_1
                 }
             }
         }

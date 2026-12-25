@@ -12,37 +12,37 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_disaster_EDG_FDM_path_of_rebirth_disaster"
-		texturefile = "gfx/interface/disasters/EDG_FDM_path_of_rebirth_disaster.dds"
+		texturefile = "gfx/interface/disasters/EDG_FDM_path_of_rebirth_disaster_icon.dds"
 		noOfFrames = 3
 		loadType = "INGAME"
 	}
 	spriteType = {
 		name = "GFX_disaster_EDG_FDM_sword_of_despair_disaster"
-		texturefile = "gfx/interface/disasters/siamese_revolution.dds"
+		texturefile = "gfx/interface/disasters/EDG_FDM_sword_of_despair_disaster_icon.dds"
 		noOfFrames = 3
 		loadType = "INGAME"
 	}
 	spriteType = {
 		name = "GFX_disaster_EDG_FDM_scale_of_imam_disaster"
-		texturefile = "gfx/interface/disasters/dlc/domination/tur_disaster_eyalet_rebellion.dds"
+		texturefile = "gfx/interface/disasters/EDG_FDM_scale_of_imam_disaster_icon.dds"
 		noOfFrames = 3
 		loadType = "INGAME"
 	}
 	spriteType = {
 		name = "GFX_disaster_EDG_FDM_egyptian_in_name_only_disaster"
-		texturefile = "gfx/interface/disasters/revolution.dds"
+		texturefile = "gfx/interface/disasters/EDG_FDM_egyptian_in_name_only_disaster_icon.dds"
 		noOfFrames = 3
 		loadType = "INGAME"
 	}
 	spriteType = {
 		name = "GFX_disaster_EDG_FDM_tear_of_iset_disaster"
-		texturefile = "gfx/interface/disasters/dark_age_of_cambodia.dds"
+		texturefile = "gfx/interface/disasters/EDG_FDM_tear_of_iset_disaster_icon.dds"
 		noOfFrames = 3
 		loadType = "INGAME"
 	}
 	spriteType = {
 		name = "GFX_disaster_EDG_FDM_plight_of_the_red_sea_disaster"
-		texturefile = "gfx/interface/disasters/bonfire_of_the_vanities_disaster.dds"
+		texturefile = "gfx/interface/disasters/EDG_FDM_plight_of_the_red_sea_disaster_icon.dds"
 		noOfFrames = 3
 		loadType = "INGAME"
 	}

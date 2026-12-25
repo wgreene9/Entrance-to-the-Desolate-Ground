@@ -26,7 +26,7 @@ EDG_BAV_heretic_war_goal = {
 }
 
 EDG_BAV_independence_war_goal = {
-	type = take_capital
+	type = defend_capital
 	attacker = {
 		badboy_factor = 1
 		prestige_factor = 1

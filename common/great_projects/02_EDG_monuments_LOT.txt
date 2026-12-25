@@ -366,7 +366,6 @@ EDG_Aachen_University = {
 			}
 		}
 		has_owner_religion = yes
-		has_country_flag = EDG_Aachen_University_enable_flag
 	}
 
 	on_built = {

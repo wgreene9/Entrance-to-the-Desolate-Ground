@@ -2263,7 +2263,7 @@ gov_religious_order = {
 	
 	trigger = {
 		OR = {
-			has_reform = monastic_order_reform
+			has_government_attribute = monastic_order
 			AND = {
 				government = theocracy
 				tag = KOJ

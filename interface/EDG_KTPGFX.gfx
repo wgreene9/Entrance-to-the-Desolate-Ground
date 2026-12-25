@@ -1,0 +1,240 @@
+spriteTypes = { # EDG_KTPDisasters
+	# The parent mod binds disaster icons by GFX_disaster_<disaster ID>.
+	# Frames: normal, active (gold), disabled (gray); each frame is 44 x 44.
+	spriteType = {
+		name = "GFX_disaster_EDG_KTP_the_tidefall_day_disaster"
+		texturefile = "gfx/interface/disasters/EDG_KTP_tidefall_day.dds"
+		noOfFrames = 3
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_disaster_EDG_CDC_the_tidefall_day_disaster"
+		texturefile = "gfx/interface/disasters/EDG_KTP_tidefall_day.dds"
+		noOfFrames = 3
+		loadType = "INGAME"
+	}
+	# 我们与恶的距离：红色细斜线分隔骑士团白旗与教宗红旗。
+	spriteType = {
+		name = "GFX_disaster_EDG_KTP_the_distance_between_us_and_evil_disaster"
+		texturefile = "gfx/interface/disasters/EDG_KTP_the_distance_between_us_and_evil.dds"
+		noOfFrames = 3
+		loadType = "INGAME"
+	}
+	# EDG_KTPGovernmentInteractions
+	spriteType = {
+		name = "GFX_EDG_KTP_glory_to_military_interaction"
+		texturefile = "gfx/interface/government_mechanics/EDG_KTP_glory_to_military_interaction.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_EDG_KTP_papal_to_military_interaction"
+		texturefile = "gfx/interface/government_mechanics/EDG_KTP_papal_to_military_interaction.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_EDG_KTP_devotion_to_military_interaction"
+		texturefile = "gfx/interface/government_mechanics/EDG_KTP_devotion_to_military_interaction.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+	# EDG_KTPGovernmentMechanics
+	# 专属完整场景：共乘一马的贫苦骑士、朝圣路与圣殿门廊。
+	spriteType = {
+		name = "GFX_EDG_KTP_templar_glory_frame"
+		texturefile = "gfx/interface/government_mechanics/EDG_KTP_templar_glory_scene.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+	progressbartype = {
+		name = "GFX_EDG_KTP_templar_glory_bar"
+		color = { 1.0 0.5 0.0 }
+		colortwo = { 0.2 0.2 0.2 }
+		textureFile1 = "gfx/interface/government_mechanics/divine_authority/inca_progress_bar.dds"
+		textureFile2 = "gfx/interface/government_mechanics/divine_authority/inca_progress_bar_empty.dds"
+		size = {
+			x = 262
+			y = 12
+		}
+		effectFile = "gfx/FX/progress.lua"
+	}
+	# 圣座疑心：宗座问询场景、暗红进度条与三项专属互动。
+	spriteType = {
+		name = "GFX_EDG_KTP_papal_suspicion_frame"
+		texturefile = "gfx/interface/government_mechanics/EDG_KTP_papal_suspicion_scene.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+	progressbartype = {
+		name = "GFX_EDG_KTP_papal_suspicion_bar"
+		color = { 0.75 0.1 0.1 }
+		colortwo = { 0.2 0.2 0.2 }
+		textureFile1 = "gfx/interface/government_mechanics/council_of_ten/single_government_power_bar_red.dds"
+		textureFile2 = "gfx/interface/provinceView_progressbar_w92_h11_black.dds"
+		size = {
+			x = 262
+			y = 12
+		}
+		effectFile = "gfx/FX/progress.lua"
+	}
+	spriteType = {
+		name = "GFX_EDG_KTP_send_envoys_to_pledge_loyalty_interaction"
+		texturefile = "gfx/interface/government_mechanics/EDG_KTP_send_envoys_to_pledge_loyalty_interaction.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_EDG_KTP_dedicate_glory_to_holy_see_interaction"
+		texturefile = "gfx/interface/government_mechanics/EDG_KTP_dedicate_glory_to_holy_see_interaction.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_EDG_KTP_accept_visitation_interaction"
+		texturefile = "gfx/interface/government_mechanics/EDG_KTP_accept_visitation_interaction.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+	# EDG_KTPSubjects
+	spriteType = {
+		name = "GFX_EDG_KTP_papacy"
+		texturefile = "gfx/interface/subject_types/EDG_KTP_papacy.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_KTP_papacy_am"
+		texturefile = "gfx/interface/subject_types/EDG_KTP_papacy_am.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_KTP_papacy_lead"
+		texturefile = "gfx/interface/subject_types/EDG_KTP_papacy_lead.dds"
+		loadType = "INGAME"
+	}
+	# Province military settlement: same 64px shell as the TIM action.
+	spriteType = {
+		name = "GFX_EDG_KTP_province_training_button"
+		texturefile = "gfx/interface/EDG_GUI/EDG_KTP_GUI_province_training_button.dds"
+	}
+}
+# BEGIN EDG_KTPMilitaryReform
+spriteTypes = {
+	spriteType = {
+		name = "GFX_EDG_KTP_military_reform_background"
+		texturefile = "gfx/interface/EDG_GUI/EDG_KTP_GUI_military_reform_bg.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_KTP_military_reform_circle_gray"
+		texturefile = "gfx/interface/EDG_GUI/EDG_KTP_military_reform_circle_gray.dds"
+		noOfFrames = 4
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_KTP_military_reform_pipe"
+		texturefile = "gfx/interface/EDG_GUI/EDG_KTP_military_reform_pipe.dds"
+		noOfFrames = 3
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_KTP_military_reform_circle_button_1"
+		texturefile = "gfx/interface/EDG_GUI/EDG_KTP_military_reform_circle_button_1.dds"
+		noOfFrames = 1
+		effectFile = "gfx/FX/buttonstate.lua"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_KTP_military_reform_circle_button_2"
+		texturefile = "gfx/interface/EDG_GUI/EDG_KTP_military_reform_circle_button_2.dds"
+		noOfFrames = 1
+		effectFile = "gfx/FX/buttonstate.lua"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_KTP_military_reform_circle_button_3"
+		texturefile = "gfx/interface/EDG_GUI/EDG_KTP_military_reform_circle_button_3.dds"
+		noOfFrames = 1
+		effectFile = "gfx/FX/buttonstate.lua"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_KTP_military_reform_circle_button_4"
+		texturefile = "gfx/interface/EDG_GUI/EDG_KTP_military_reform_circle_button_4.dds"
+		noOfFrames = 1
+		effectFile = "gfx/FX/buttonstate.lua"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_KTP_military_reform_switch"
+		texturefile = "gfx/interface/EDG_GUI/EDG_KTP_military_reform_switch.dds"
+		noOfFrames = 1
+		effectFile = "gfx/FX/buttonstate.lua"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_KTP_military_reform_switch_yes"
+		texturefile = "gfx/interface/icon_trigger_yes.dds"
+		noOfFrames = 1
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_KTP_military_reform_switch_no"
+		texturefile = "gfx/interface/icon_trigger_no.dds"
+		noOfFrames = 1
+		loadType = "INGAME"
+	}
+
+	# KTP exclusive government reform icons
+	spriteType = {
+		name = "government_reform_EDG_KTP_poor_knights_of_christ_and_temple_of_solomon_reform"
+		texturefile = "gfx/interface/government_reform_icons/EDG_KTP_poor_knights_of_christ_and_temple_of_solomon_reform.dds"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "government_reform_EDG_KTP_papal_protector_reform"
+		texturefile = "gfx/interface/government_reform_icons/EDG_KTP_papal_protector_reform.dds"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "government_reform_EDG_KTP_sword_of_gospel_reform"
+		texturefile = "gfx/interface/government_reform_icons/EDG_KTP_sword_of_gospel_reform.dds"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "government_reform_EDG_KTP_overseas_empire_reform"
+		texturefile = "gfx/interface/government_reform_icons/EDG_KTP_overseas_empire_reform.dds"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "government_reform_EDG_KTP_knightly_seats_reform"
+		texturefile = "gfx/interface/government_reform_icons/EDG_KTP_knightly_seats_reform.dds"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "government_reform_EDG_KTP_clerical_schools_reform"
+		texturefile = "gfx/interface/government_reform_icons/EDG_KTP_clerical_schools_reform.dds"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "government_reform_EDG_KTP_sergeant_brethren_reform"
+		texturefile = "gfx/interface/government_reform_icons/EDG_KTP_sergeant_brethren_reform.dds"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "government_reform_EDG_KTP_peace_of_the_baptized_reform"
+		texturefile = "gfx/interface/government_reform_icons/EDG_KTP_peace_of_the_baptized_reform.dds"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "government_reform_EDG_KTP_general_chapter_reform"
+		texturefile = "gfx/interface/government_reform_icons/EDG_KTP_general_chapter_reform.dds"
+		noOfFrames = 1
+	}
+	spriteType = {
+		name = "government_reform_EDG_KTP_remittance_deeds_reform"
+		texturefile = "gfx/interface/government_reform_icons/EDG_KTP_remittance_deeds_reform.dds"
+		noOfFrames = 1
+	}
+}
+# END EDG_KTPMilitaryReform

@@ -15,7 +15,6 @@ EDG_HOL_1 = {
 		provinces_to_highlight = {
 		}
 		trigger = {
-			ai = no
 			has_reform = EDG_dutch_republic
 			custom_trigger_tooltip = {
 				tooltip = EDG_HOL_REFORM_TT
@@ -24,15 +23,18 @@ EDG_HOL_1 = {
 			NOT = {
 				num_of_rebel_armies = 1
 			}
+			hidden_trigger = {
+				ai = no
+			}
 		}
 		effect = {
 			country_event = {
 				id = EDG_HOL_flavor.5
 			}
-			# custom_tooltip = EDG_SPACE_TT
-			# 4383 = {
-			# 	add_or_upgrade_fort_building = yes
-			# }
+			custom_tooltip = EDG_SPACE_TT
+			4383 = {
+				add_or_upgrade_fort_building = yes
+			}
 		}
 	}
 	EDG_HOL_1_2 = {
@@ -65,7 +67,7 @@ EDG_HOL_1 = {
 			FRA = {
 				has_opinion = {
 					who = root
-					value = 150
+					value = 100
 				}
 			}
 			FLA = {
@@ -829,7 +831,6 @@ EDG_HOL_2 = {
 		provinces_to_highlight = {
 		}
 		trigger = {
-			ai = no
 			OR = {
 				army_size_percentage = 1
 				army_size = 10
@@ -996,7 +997,7 @@ EDG_HOL_2 = {
 			add_adm_power = 100
 			add_mil_power = 100
 			add_dip_power = 100
-			home_counties_area = {
+			europe_superregion = {
 				limit = {
 					NOT = {
 						owned_by = ROOT
@@ -1007,17 +1008,7 @@ EDG_HOL_2 = {
 				}
 				add_permanent_claim = ROOT
 			}
-			champagne_area = {
-				limit = {
-					NOT = {
-						owned_by = ROOT
-					}
-					NOT = {
-						is_core = ROOT
-					}
-				}
-				add_permanent_claim = ROOT
-			}
+			custom_tooltip = EDG_HOL_FANRONG_FLAG_TT
 		}
 	}
 	EDG_HOL_2_9 = {
@@ -1058,7 +1049,7 @@ EDG_HOL_2 = {
 		provinces_to_highlight = {
 		}
 		trigger = {
-			army_tradition = 85
+			army_tradition = 80
 			num_of_owned_provinces_with = {
 				has_manpower_building_trigger = yes
 				value = 25
@@ -1185,7 +1176,7 @@ EDG_HOL_2 = {
 		}
 		trigger = {
 			num_of_merchants = 3
-			trade_income_percentage = 0.5
+			trade_income_percentage = 0.25
 			186 = {
 				trade_share = {
 					country = NED
@@ -2001,11 +1992,13 @@ EDG_HOL_3 = {
 		provinces_to_highlight = {
 		}
 		trigger = {
-			ai = no
 			has_reform = EDG_dutch_republic
 			custom_trigger_tooltip = {
 				tooltip = EDG_HOL_REFORM_TT
 				has_country_flag = EDG_HOL_REVOLUTION_end_flag
+			}
+			hidden_trigger = {
+				ai = no
 			}
 		}
 		effect = {
@@ -2182,7 +2175,7 @@ EDG_HOL_3 = {
 			}
 			add_country_modifier = {
 				name = EDG_NED_win
-				duration = 18250
+				duration = 36500
 			}
 		}
 	}
@@ -2238,12 +2231,8 @@ EDG_HOL_3 = {
 		provinces_to_highlight = {
 		}
 		trigger = {
-			has_global_modifier_value = {
-				which = cavalry_power
-				value = 0.15
-			}
-			num_of_cavalry = 40
-			cavalry_fraction = 0.25
+			num_of_cavalry = 50
+			cavalry_fraction = 0.5
 		}
 		effect = {
 			set_country_flag = EDG_cavalry_commander_provide_5_shock_damage_flag
@@ -2412,11 +2401,7 @@ EDG_HOL_3 = {
 		}
 		trigger = {
 			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
-				or = {
-					continent = north_america
-					continent = south_america
-					continent = new_world
-				}
+				continent = new_world
 				value = 50
 			}
 		}
@@ -2744,7 +2729,6 @@ EDG_HOL_4 = {
 		provinces_to_highlight = {
 		}
 		trigger = {
-			ai = no
 			calc_true_if = {
 				amount = 5
 				all_country = {
@@ -2931,7 +2915,7 @@ EDG_HOL_4 = {
 		effect = {
 			add_country_modifier = {
 				name = EDG_HOL_YONGBING
-				duration = 18250
+				duration = -1
 			}
 			if = {
 				limit = {
@@ -3633,11 +3617,13 @@ EDG_HOL_5 = {
 		provinces_to_highlight = {
 		}
 		trigger = {
-			ai = no
 			any_ally = {
 				is_part_of_hre = yes
 			}
 			num_of_allies = 3
+			hidden_trigger = {
+				ai = no
+			}
 		}
 		effect = {
 			add_country_modifier = {
@@ -3698,12 +3684,6 @@ EDG_HOL_5 = {
 		trigger = {
 			any_ally = {
 				is_emperor = yes
-			}
-			all_elector = {
-				OR = {
-					alliance_with = NED
-					alliance_with = HOL
-				}
 			}
 		}
 		effect = {
@@ -3815,20 +3795,20 @@ EDG_HOL_5 = {
 				"
 				second_effect = "country_event_with_option_insight = {
 						id = dutch_mission_events.4
-						option_1 = \"
-							12 = {
-								add_or_upgrade_trade_building = yes
-							}
-							custom_tooltip = NED_LOSE_RELATIONS_WITH_LUBECK_COUNTRIES
-						\"
-						option_2 = \"
-							12 = {
-								remove_province_modifier = sound_toll
-								add_or_upgrade_production_building = yes
-							}
-							add_dip_power = 75
-							custom_tooltip = NED_GAIN_RELATIONS_WITH_LUBECK_COUNTRIES
-						\"
+						option_1 = "
+				12 = {
+					add_or_upgrade_trade_building = yes
+				}
+				custom_tooltip = NED_LOSE_RELATIONS_WITH_LUBECK_COUNTRIES
+				"
+						option_2 = "
+				12 = {
+					remove_province_modifier = sound_toll
+					add_or_upgrade_production_building = yes
+				}
+				add_dip_power = 75
+				custom_tooltip = NED_GAIN_RELATIONS_WITH_LUBECK_COUNTRIES
+				"
 					}
 				"
 			}
@@ -3897,7 +3877,7 @@ EDG_HOL_5 = {
 		}
 		trigger = {
 			army_size = 40
-			army_tradition = 50
+			army_tradition = 30
 			4383 = {
 				owned_by = ROOT
 				is_core = ROOT
@@ -4263,13 +4243,8 @@ EDG_HOL_5 = {
 			calc_true_if = {
 				all_province = {
 					region = france_region
-					and = {
-						country_or_non_sovereign_subject_holds = ROOT
-						owner = {
-							is_subject = no
-						}
-					}
 				}
+				country_or_non_sovereign_subject_holds = ROOT
 				amount = 10
 			}
 		}
@@ -4383,6 +4358,7 @@ EDG_HOL_5 = {
 				name = EDG_NED_indo_king
 				duration = -1
 			}
+			set_government_rank = 3
 		}
 	}
 	EDG_HOL_5_27 = {
@@ -4712,13 +4688,13 @@ EDG_HOL_5 = {
 		provinces_to_highlight = {
 		}
 		trigger = {
-			crown_land_share = 70
+			crown_land_share = 60
 			OR = {
 				full_idea_group = administrative_ideas
 				total_development = 800
 				crown_land_share = 80
 			}
-			num_of_powerful_estates = 4
+			num_of_powerful_estates = 2
 		}
 		effect = {
 			add_country_modifier = {

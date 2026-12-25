@@ -265,7 +265,7 @@ custom_button = { #促进公社发展
 					}
 					if = {
 						limit = { 
-							has_country_flag = FOI_UCI_19_2_flag
+							FROM = { has_country_flag = FOI_UCI_19_2_flag }
 						}
 						from = {
 							add_manpower = 0.5
@@ -374,7 +374,7 @@ custom_button = { #改进生产工具
 					}
 					if = {
 						limit = { 
-							has_country_flag = FOI_UCI_18_4_flag
+							FROM = { has_country_flag = FOI_UCI_18_4_flag }
 						}
 						from = {
 							add_treasury = 5
@@ -845,7 +845,7 @@ custom_button = { #鼓动民众
 		if = {
 			limit = { 
 				NOT = {
-					has_country_flag = FOI_UCI_22_1_flag
+					FROM = { has_country_flag = FOI_UCI_22_1_flag }
 				}
 			}
 			any_neighbor_province = {
@@ -1077,7 +1077,7 @@ custom_button = { #核心渗透
 			}
 			if = {
 				limit = { 
-					has_country_flag = FOI_UCI_22_5_flag
+					FROM = { has_country_flag = FOI_UCI_22_5_flag }
 				}
 				custom_tooltip = EDG_FOI_UCI_GUI_province_ability_8_effect_up_tooltip
 			}
@@ -1113,7 +1113,7 @@ custom_button = { #核心渗透
 		else = {
 			if = {
 				limit = { 
-					has_country_flag = FOI_UCI_22_5_flag
+					FROM = { has_country_flag = FOI_UCI_22_5_flag }
 				}
 				custom_tooltip = EDG_FOI_UCI_GUI_province_ability_8_effect_up_tooltip
 			}
@@ -3285,8 +3285,9 @@ custom_shield = {
 
 	global_event_target = EDG_flavorHRE_100_aim_target_yes
 	open_country = yes
-	potential = { 
-		always = yes
+	potential = {
+		if = { limit = { has_saved_global_event_target = EDG_flavorHRE_100_aim_target_yes } event_target:EDG_flavorHRE_100_aim_target_yes = { exists = yes } }
+		else = { always = no }
 	}
 	trigger = { 
 
@@ -3306,7 +3307,7 @@ custom_button = {
 			NOT = {
 				OR = {
 					has_global_flag = EDG_flavorHRE_Imperial_Conference_is_in_progress_flag
-					exitse = event_target:EDG_flavorHRE_100_aim_target_yes
+					if = { limit = { has_saved_global_event_target = EDG_flavorHRE_100_aim_target_yes } event_target:EDG_flavorHRE_100_aim_target_yes = { exists = yes } } else = { always = no }
 				}
 			}
 		}

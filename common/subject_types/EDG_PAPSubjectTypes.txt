@@ -1,0 +1,80 @@
+# 教宗属国：继承基础类型，再附加各自的军务、传教、行政或拓殖职责。
+# copy_from 不继承 count，因此显式声明用于基础属国判定的类型。
+EDG_PAP_knight_order = {
+	copy_from = tributary_state
+	count = tributary_state
+	sprite = GFX_EDG_PAP_knight_order
+	diplomacy_overlord_sprite = GFX_EDG_PAP_knight_order_lead
+	diplomacy_subject_sprite = GFX_EDG_PAP_knight_order_am
+	takes_diplo_slot = yes
+	pays_overlord = 0.0
+	base_liberty_desire = -25.0
+	liberty_desire_development_ratio = 0.25
+	relative_power_class = 1
+	can_fight_independence_war = no
+	max_government_rank = 1
+	has_power_projection = yes
+	can_have_subjects_of_other_types = yes
+	can_ally = {
+		independent_nations = yes
+		other_overlord = all
+	}
+	can_fight = {
+		independent_nations = yes
+		other_overlord = all
+	}
+	can_rival = {
+		independent_nations = yes
+		other_overlord = all
+	}
+	can_marry = {
+		independent_nations = yes
+		other_overlord = all
+	}
+	# 继承朝贡国修正，并附加骑士团专属修正。
+	modifier_subject = { modifier = EDG_PAP_knight_order_subject_modifier }
+}
+EDG_PAP_bishopric = {
+	copy_from = vassal
+	count = vassal
+	sprite = GFX_EDG_PAP_bishopric
+	diplomacy_overlord_sprite = GFX_EDG_PAP_bishopric_lead
+	diplomacy_subject_sprite = GFX_EDG_PAP_bishopric_am
+	takes_diplo_slot = yes
+	pays_overlord = 0.5
+	base_liberty_desire = -20.0
+	liberty_desire_development_ratio = 0.25
+	can_be_annexed = yes
+	can_be_integrated = no
+	modifier_subject = { modifier = EDG_PAP_bishopric_subject_modifier }
+}
+EDG_PAP_administrative_hall = {
+	copy_from = vassal
+	count = vassal
+	sprite = GFX_EDG_PAP_administrative_hall
+	diplomacy_overlord_sprite = GFX_EDG_PAP_administrative_hall_lead
+	diplomacy_subject_sprite = GFX_EDG_PAP_administrative_hall_am
+	takes_diplo_slot = yes
+	pays_overlord = 1.5
+	base_liberty_desire = -10.0
+	liberty_desire_development_ratio = 0.25
+	can_be_annexed = yes
+	can_be_integrated = no
+	# 默认每发展度 8 点外交点；6.8 为本类型独享的 15% 基础成本减免。
+	annex_cost_per_development = 6.8
+	modifier_subject = { modifier = EDG_PAP_administrative_hall_subject_modifier }
+}
+EDG_PAP_evangelical_colony = {
+	copy_from = colony
+	count = colony
+	sprite = GFX_EDG_PAP_evangelical_colony
+	diplomacy_overlord_sprite = GFX_EDG_PAP_evangelical_colony_lead
+	diplomacy_subject_sprite = GFX_EDG_PAP_evangelical_colony_am
+	takes_diplo_slot = no
+	base_liberty_desire = -10.0
+	liberty_desire_development_ratio = 0.1
+	can_be_annexed = no
+	can_be_integrated = no
+	# 关税、贸易转移与大型殖民领奖励均由 colony 原样继承。
+	modifier_subject = { modifier = EDG_PAP_evangelical_colony_subject_modifier }
+}

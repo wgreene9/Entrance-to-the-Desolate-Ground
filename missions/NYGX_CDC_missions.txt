@@ -4,47 +4,40 @@ NYGX_CDC_mission_1 = {
 	potential = {
 		OR = {
 			tag = CDC
-			AND = {
-				#tag = POL
+			AND = { #tag = POL
 				was_tag = CDC
 			}
 		}
 	}
 	has_country_shield = yes
-
 	NYGX_CDC_brother_in_hold = {
-		icon =  mission_livonian_knights
+		icon = mission_livonian_knights
 		position = 2
 		trigger = {
 			if = {
 				limit = {
-					has_country_flag = NYGX_CDC_3a_flag
-				}
-				KTP = {
-					OR = {
-						alliance_with = ROOT
-						is_subject_of = ROOT
+					custom_trigger_tooltip = {
+						tooltip = NYGX_CDC_tunisian_conquest_tt
+						has_country_flag = EDG_KTP_the_tidefall_day_disaster_cdc_protection_flag
 					}
-				}
-				KTP = {
-					has_opinion = {
-						who = ROOT
-						value = 190
-					}
-					trust = {
-						who = ROOT
-						value = 70
-					}
-				}
-			}
-			else_if = {
-				limit = {
-					has_country_flag = NYGX_CDC_3b_flag
+					exists = KTP
 				}
 				overlord_of = KTP
 			}
 			else = {
-				KTP = { exists = no }
+				OR = {
+					NOT = { exists = KTP }
+					AND = {
+						custom_trigger_tooltip = {
+							tooltip = NYGX_CDC_tunisian_cooperation_tt
+							has_country_flag = EDG_KTP_the_tidefall_day_disaster_cdc_support_flag
+						}
+						custom_trigger_tooltip = {
+							tooltip = EDG_KTP_the_tidefall_day_disaster_ended_tt
+							has_global_flag = EDG_KTP_the_tidefall_day_disaster_ended_flag
+						}
+					}
+				}
 				djerba_area = {
 					type = all
 					country_or_non_sovereign_subject_holds = ROOT
@@ -56,26 +49,16 @@ NYGX_CDC_mission_1 = {
 				owned_by = KTP
 				area = djerba_area
 			}
-			NOT = {
-				country_or_non_sovereign_subject_holds = ROOT
-			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
 		}
-		required_missions = {
-			NYGX_CDC_rasie_again
-		}
+		required_missions = { NYGX_CDC_rasie_again }
 		effect = {
 			if = {
 				limit = {
-					has_country_flag = NYGX_CDC_3a_flag
-				}
-				country_event = {
-					id = NYGX_CDC.4
-				}
-				custom_tooltip = NYGX_CDC_brother_in_hold_tt
-			}
-			else_if = {
-				limit = {
-					has_country_flag = NYGX_CDC_3c_flag
+					custom_trigger_tooltip = {
+						tooltip = NYGX_CDC_tunisian_submission_tt
+						has_country_flag = EDG_KTP_the_tidefall_day_disaster_cdc_betrayal_flag
+					}
 				}
 				#inherit = KTP
 				add_country_modifier = {
@@ -84,15 +67,7 @@ NYGX_CDC_mission_1 = {
 				}
 			}
 			else = {
-				if = {
-					limit = {
-						has_country_flag = NYGX_CDC_3c_flag
-						overlord_of = KTP
-					}
-				}
-				djerba_area = {
-					add_nationalism = -20
-				}
+				djerba_area = { add_nationalism = -20 }
 				add_country_modifier = {
 					name = NYGX_CDC_brother_in_hold_modifier
 					duration = 7300
@@ -101,7 +76,7 @@ NYGX_CDC_mission_1 = {
 		}
 	}
 	NYGX_CDC_secure_tripoli = {
-		icon =  mission_occupy_alexandria
+		icon = mission_occupy_alexandria
 		position = 3
 		trigger = {
 			OR = {
@@ -122,9 +97,7 @@ NYGX_CDC_mission_1 = {
 							tooltip = is_ROOT_religion
 							religion = ROOT
 						}
-						NOT = {
-							unrest = 0
-						}
+						NOT = { unrest = 0 }
 					}
 				}
 			}
@@ -133,19 +106,18 @@ NYGX_CDC_mission_1 = {
 			area = tripolitania_area
 			if = {
 				limit = {
-					NOT = {
-						has_global_flag = NYGX_TRP_rebel_happened_flag
+					custom_trigger_tooltip = {
+						tooltip = NYGX_CDC_secure_tripoli_tt_1
+						NOT = { has_global_flag = NYGX_TRP_rebel_happened_flag }
 					}
 				}
 				NOT = {
 					country_or_non_sovereign_subject_holds = ROOT
-						custom_trigger_tooltip = {
-							tooltip = is_ROOT_religion
-							religion = ROOT
-						}
-						NOT = {
-							unrest = 0
-						}
+					custom_trigger_tooltip = {
+						tooltip = is_ROOT_religion
+						religion = ROOT
+					}
+					NOT = { unrest = 0 }
 				}
 			}
 			else = {
@@ -155,12 +127,10 @@ NYGX_CDC_mission_1 = {
 				}
 			}
 		}
-		required_missions = {
-			NYGX_CDC_brother_in_hold
-		}
+		required_missions = { NYGX_CDC_brother_in_hold }
 		effect = {
 			custom_tooltip = NYGX_CDC_secure_tripoli_tt
-			set_global_flag = NYGX_TRP_rebel_stop_flag
+			hidden_effect = { set_global_flag = NYGX_TRP_rebel_stop_flag }
 			354 = {
 				add_center_of_trade_level = 1
 				add_province_modifier = {
@@ -168,13 +138,11 @@ NYGX_CDC_mission_1 = {
 					duration = 18250
 				}
 			}
-			fezzan_area = {
-				add_permanent_claim = ROOT
-			}
+			fezzan_area = { add_permanent_claim = ROOT }
 		}
 	}
 	NYGX_CDC_fezzan = {
-		icon =  mission_saharan_route
+		icon = mission_saharan_route
 		position = 4
 		trigger = {
 			fezzan_area = {
@@ -194,9 +162,7 @@ NYGX_CDC_mission_1 = {
 				}
 			}
 		}
-		required_missions = {
-			NYGX_CDC_secure_tripoli
-		}
+		required_missions = { NYGX_CDC_secure_tripoli }
 		effect = {
 			custom_tooltip = EDG_SPACE_TT
 			custom_tooltip = EDG_MISSION_BUL_4_6_every_catholic_country_provide_50_mil_tt
@@ -209,11 +175,8 @@ NYGX_CDC_mission_1 = {
 					ROOT = { add_mil_power = 50 }
 				}
 			}
-
 			custom_tooltip = EDG_SPACE_TT
-			country_event = {
-				id = NYGX_CDC.7
-			}
+			country_event = { id = NYGX_CDC.7 }
 			custom_tooltip = NYGX_CDC_fezzan_tt
 		}
 	}
@@ -225,20 +188,24 @@ NYGX_CDC_mission_1_branch = {
 		always = no
 		OR = {
 			tag = CDC
-			AND = {
-				#tag = POL
+			AND = { #tag = POL
 				was_tag = CDC
 			}
 		}
 		NOT = {
-			has_country_flag = NYGX_CDC_march_desert_flag
-			has_country_flag = NYGX_CDC_focus_on_ourselves_flag
+			custom_trigger_tooltip = {
+				tooltip = NYGX_CDC_saharan_expansion_chosen_tt
+				has_country_flag = NYGX_CDC_march_desert_flag
+			}
+			custom_trigger_tooltip = {
+				tooltip = NYGX_CDC_domestic_development_chosen_tt
+				has_country_flag = NYGX_CDC_focus_on_ourselves_flag
+			}
 		}
 	}
 	has_country_shield = yes
-
 	NYGX_CDC_branch1 = {
-		icon =  mission_unknown_mission
+		icon = mission_unknown_mission
 		position = 5
 		trigger = {
 			custom_trigger_tooltip = {
@@ -246,17 +213,12 @@ NYGX_CDC_mission_1_branch = {
 				always = no
 			}
 		}
-		provinces_to_highlight = {
-		}
-		required_missions = {
-			NYGX_CDC_fezzan
-		}
-		effect = {
-			custom_tooltip = NYGX_CDC_branch1_ttt
-		}
+		provinces_to_highlight = { }
+		required_missions = { NYGX_CDC_fezzan }
+		effect = { custom_tooltip = NYGX_CDC_branch1_ttt }
 	}
 	NYGX_CDC_branch2 = {
-		icon =  mission_unknown_mission
+		icon = mission_unknown_mission
 		position = 6
 		trigger = {
 			custom_trigger_tooltip = {
@@ -264,17 +226,12 @@ NYGX_CDC_mission_1_branch = {
 				always = no
 			}
 		}
-		provinces_to_highlight = {
-		}
-		required_missions = {
-			NYGX_CDC_branch1
-		}
-		effect = {
-			custom_tooltip = NYGX_CDC_branch1_ttt
-		}
+		provinces_to_highlight = { }
+		required_missions = { NYGX_CDC_branch1 }
+		effect = { custom_tooltip = NYGX_CDC_branch1_ttt }
 	}
 	NYGX_CDC_branch3 = {
-		icon =  mission_unknown_mission
+		icon = mission_unknown_mission
 		position = 7
 		trigger = {
 			custom_trigger_tooltip = {
@@ -282,17 +239,12 @@ NYGX_CDC_mission_1_branch = {
 				always = no
 			}
 		}
-		provinces_to_highlight = {
-		}
-		required_missions = {
-			NYGX_CDC_branch2
-		}
-		effect = {
-			custom_tooltip = NYGX_CDC_branch1_ttt
-		}
+		provinces_to_highlight = { }
+		required_missions = { NYGX_CDC_branch2 }
+		effect = { custom_tooltip = NYGX_CDC_branch1_ttt }
 	}
 	NYGX_CDC_branch4 = {
-		icon =  mission_unknown_mission
+		icon = mission_unknown_mission
 		position = 8
 		trigger = {
 			custom_trigger_tooltip = {
@@ -300,18 +252,12 @@ NYGX_CDC_mission_1_branch = {
 				always = no
 			}
 		}
-		provinces_to_highlight = {
-		}
-		required_missions = {
-			NYGX_CDC_branch3
-			NYGX_CDC_branch6
-		}
-		effect = {
-			custom_tooltip = NYGX_CDC_branch1_ttt
-		}
+		provinces_to_highlight = { }
+		required_missions = { NYGX_CDC_branch3 NYGX_CDC_branch6 }
+		effect = { custom_tooltip = NYGX_CDC_branch1_ttt }
 	}
 	NYGX_CDC_branch5 = {
-		icon =  mission_unknown_mission
+		icon = mission_unknown_mission
 		position = 9
 		trigger = {
 			custom_trigger_tooltip = {
@@ -319,14 +265,9 @@ NYGX_CDC_mission_1_branch = {
 				always = no
 			}
 		}
-		provinces_to_highlight = {
-		}
-		required_missions = {
-			NYGX_CDC_branch4
-		}
-		effect = {
-			custom_tooltip = NYGX_CDC_branch1_ttt
-		}
+		provinces_to_highlight = { }
+		required_missions = { NYGX_CDC_branch4 }
+		effect = { custom_tooltip = NYGX_CDC_branch1_ttt }
 	}
 }
 NYGX_CDC_mission_1_branch_sahara = {
@@ -335,8 +276,7 @@ NYGX_CDC_mission_1_branch_sahara = {
 	potential = {
 		OR = {
 			tag = CDC
-			AND = {
-				#tag = POL
+			AND = { #tag = POL
 				was_tag = CDC
 			}
 		}
@@ -346,9 +286,8 @@ NYGX_CDC_mission_1_branch_sahara = {
 		# }
 	}
 	has_country_shield = yes
-
 	NYGX_CDC_prepare_sahara_expandition = {
-		icon =  mission_sw_against_the_desert
+		icon = mission_sw_against_the_desert
 		position = 5
 		trigger = {
 			2448 = {
@@ -358,14 +297,9 @@ NYGX_CDC_mission_1_branch_sahara = {
 				country_or_non_sovereign_subject_holds = ROOT
 			}
 		}
-		provinces_to_highlight = {
-			province_id = 2448
-		}
-		required_missions = {
-			NYGX_CDC_fezzan
-		}
-		effect = {
-			#custom_tooltip = NYGX_CDC_prepare_sahara_expandition_tt
+		provinces_to_highlight = { province_id = 2448 }
+		required_missions = { NYGX_CDC_fezzan }
+		effect = { #custom_tooltip = NYGX_CDC_prepare_sahara_expandition_tt
 			2448 = {
 				change_religion = ROOT
 				center_of_trade = 1
@@ -379,9 +313,7 @@ NYGX_CDC_mission_1_branch_sahara = {
 			}
 			2474 = {
 				if = {
-					limit = {
-						is_empty = yes
-					}
+					limit = { is_empty = yes }
 					cede_province = ROOT
 					hidden_effect = {
 						change_religion = ROOT
@@ -391,9 +323,7 @@ NYGX_CDC_mission_1_branch_sahara = {
 			}
 			2475 = {
 				if = {
-					limit = {
-						is_empty = yes
-					}
+					limit = { is_empty = yes }
 					cede_province = ROOT
 					hidden_effect = {
 						change_religion = ROOT
@@ -412,7 +342,7 @@ NYGX_CDC_mission_1_branch_sahara = {
 		}
 	}
 	NYGX_CDC_footfold_in_desert = {
-		icon =  mission_conquer_timbuktu
+		icon = mission_conquer_timbuktu
 		position = 6
 		trigger = {
 			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
@@ -429,13 +359,9 @@ NYGX_CDC_mission_1_branch_sahara = {
 				area = east_azbin_area
 				area = azbin_area
 			}
-			NOT = {
-				country_or_non_sovereign_subject_holds = ROOT
-			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
 		}
-		required_missions = {
-			NYGX_CDC_prepare_sahara_expandition
-		}
+		required_missions = { NYGX_CDC_prepare_sahara_expandition }
 		effect = {
 			east_azbin_area = {
 				add_devastation = -25
@@ -446,21 +372,17 @@ NYGX_CDC_mission_1_branch_sahara = {
 				}
 			}
 			sahel_region = {
-				hidden_effect = {
-					remove_claim = ROOT
-				}
+				hidden_effect = { remove_claim = ROOT }
 				add_permanent_claim = ROOT
 			}
 			niger_region = {
-				hidden_effect = {
-					remove_claim = ROOT
-				}
+				hidden_effect = { remove_claim = ROOT }
 				add_permanent_claim = ROOT
 			}
 		}
 	}
 	NYGX_CDC_songhai = {
-		icon =  mission_the_songhai_campaign
+		icon = mission_the_songhai_campaign
 		position = 7
 		trigger = {
 			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
@@ -471,9 +393,7 @@ NYGX_CDC_mission_1_branch_sahara = {
 					area = niger_bend_area
 				}
 			}
-			1132 = {
-				country_or_non_sovereign_subject_holds = ROOT
-			}
+			1132 = { country_or_non_sovereign_subject_holds = ROOT }
 		}
 		provinces_to_highlight = {
 			OR = {
@@ -481,13 +401,9 @@ NYGX_CDC_mission_1_branch_sahara = {
 				area = western_sahara_area
 				area = niger_bend_area
 			}
-			NOT = {
-				country_or_non_sovereign_subject_holds = ROOT
-			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
 		}
-		required_missions = {
-			NYGX_CDC_footfold_in_desert
-		}
+		required_missions = { NYGX_CDC_footfold_in_desert }
 		effect = {
 			custom_tooltip = NYGX_CDC_songhai_tt
 			add_country_modifier = {
@@ -496,14 +412,14 @@ NYGX_CDC_mission_1_branch_sahara = {
 			}
 			1132 = {
 				add_great_project_tier = {
-					type = sankore_madrasah 
+					type = sankore_madrasah
 					tier = 1
 				}
 			}
 		}
 	}
 	NYGX_CDC_mali = {
-		icon =  mission_invade_mali
+		icon = mission_invade_mali
 		position = 8
 		trigger = {
 			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
@@ -516,9 +432,7 @@ NYGX_CDC_mission_1_branch_sahara = {
 					area = kong_area
 				}
 			}
-			1134 = {
-				country_or_non_sovereign_subject_holds = ROOT
-			}
+			1134 = { country_or_non_sovereign_subject_holds = ROOT }
 		}
 		provinces_to_highlight = {
 			OR = {
@@ -529,18 +443,11 @@ NYGX_CDC_mission_1_branch_sahara = {
 				area = kong_area
 				province_id = 1134
 			}
-			NOT = {
-				country_or_non_sovereign_subject_holds = ROOT
-			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
 		}
-		required_missions = {
-			NYGX_CDC_songhai
-			NYGX_CDC_along_the_nirier
-		}
+		required_missions = { NYGX_CDC_songhai NYGX_CDC_along_the_nirier }
 		effect = {
-			country_event = {
-				id = NYGX_CDC.13
-			}
+			country_event = { id = NYGX_CDC.13 }
 			custom_tooltip = NYGX_CDC_mali_tt
 		}
 	}
@@ -554,9 +461,7 @@ NYGX_CDC_mission_1_branch_sahara = {
 					region = sahel_region
 					region = niger_region
 				}
-				NOT = {
-					unrest = 0
-				}
+				NOT = { unrest = 0 }
 			}
 			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 				value = 3
@@ -584,19 +489,14 @@ NYGX_CDC_mission_1_branch_sahara = {
 				}
 			}
 		}
-		required_missions = {
-			NYGX_CDC_mali
-		}
+		required_missions = { NYGX_CDC_mali }
 		effect = {
 			add_years_of_income = 2
-		
 			add_country_modifier = {
 				name = NYGX_CDC_golden_empire_modifier
 				duration = -1
 			}
-			country_event = {
-				id = NYGX_CDC.14
-			}
+			country_event = { id = NYGX_CDC.14 }
 			custom_tooltip = NYGX_CDC_golden_empire_tt
 		}
 	}
@@ -607,50 +507,34 @@ NYGX_CDC_mission_2 = {
 	potential = {
 		OR = {
 			tag = CDC
-			AND = {
-				#tag = POL
+			AND = { #tag = POL
 				was_tag = CDC
 			}
 		}
 	}
 	has_country_shield = yes
-
 	NYGX_CDC_rasie_again = {
-		icon =  knights_of_the_new_world
+		icon = knights_of_the_new_world
 		position = 1
 		trigger = {
 			army_size_percentage = 0.9
 			num_of_generals = 1
 		}
-		provinces_to_highlight = {
-		}
-		required_missions = {
-		}
+		provinces_to_highlight = { }
+		required_missions = { }
 		effect = {
 			add_country_modifier = {
 				name = NYGX_CDC_rasie_again_modifier
 				duration = 9125
 			}
-			kabylia_area = {
-				add_permanent_claim = ROOT
-			}
-			barbary_coast_area = {
-				add_permanent_claim = ROOT
-			}
-			hautes_plaines_area = {
-				add_permanent_claim = ROOT
-			}
-			2458 = {
-				add_permanent_claim = ROOT
-			}
+			kabylia_area = { add_permanent_claim = ROOT }
+			barbary_coast_area = { add_permanent_claim = ROOT }
+			hautes_plaines_area = { add_permanent_claim = ROOT }
+			2458 = { add_permanent_claim = ROOT }
 			add_casus_belli = {
 				type = cb_crusade_pheasants
 				target = FDM
 				months = 240
-			}
-			custom_tooltip = " "
-			country_event = {
-				id = NYGX_CDC.3
 			}
 			hidden_effect = {
 				set_variable = {
@@ -658,19 +542,20 @@ NYGX_CDC_mission_2 = {
 					value = 0
 				}
 			}
-			custom_tooltip = NYGX_CDC_rasie_again_tt
-
 			custom_tooltip = EDG_SPACE_TT
 			add_government_reform = NYGX_CDC_crusader_kingdom
 		}
 	}
 	NYGX_CDC_into_the_desert = {
-		icon =  mission_arabian_fort
+		icon = mission_arabian_fort
 		position = 3
 		trigger = {
 			if = {
 				limit = {
-					has_country_flag = NYGX_CDC_6a_flag
+					custom_trigger_tooltip = {
+						tooltip = NYGX_CDC_saharan_subjects_tt
+						has_country_flag = NYGX_CDC_6a_flag
+					}
 				}
 				OR = {
 					overlord_of = MZB
@@ -694,9 +579,7 @@ NYGX_CDC_mission_2 = {
 			}
 			NOT = { country_or_non_sovereign_subject_holds = ROOT }
 		}
-		required_missions = {
-			NYGX_CDC_defend_fadima
-		}
+		required_missions = { NYGX_CDC_defend_fadima }
 		effect = {
 			add_government_power = {
 				mechanic_type = NYGX_CDC_crusader_mechanic
@@ -717,7 +600,10 @@ NYGX_CDC_mission_2 = {
 			}
 			if = {
 				limit = {
-					has_country_flag = NYGX_CDC_6a_flag
+					custom_trigger_tooltip = {
+						tooltip = NYGX_CDC_saharan_subjects_tt
+						has_country_flag = NYGX_CDC_6a_flag
+					}
 				}
 				add_country_modifier = {
 					name = NYGX_CDC_into_the_desert_modifier
@@ -727,36 +613,29 @@ NYGX_CDC_mission_2 = {
 			}
 			if = {
 				limit = {
-					has_country_flag = NYGX_CDC_6b_flag
+					custom_trigger_tooltip = {
+						tooltip = NYGX_CDC_saharan_direct_rule_tt
+						has_country_flag = NYGX_CDC_6b_flag
+					}
 				}
-				ouled_nail_area = {
-					add_nationalism = -10
-				}
-				north_saharan_area = {
-					add_nationalism = -10
-				}
+				ouled_nail_area = { add_nationalism = -10 }
+				north_saharan_area = { add_nationalism = -10 }
 			}
 			custom_tooltip = " "
-			
 		}
 	}
 	NYGX_CDC_perpare_for_next_holy_war = {
-		icon =  shield_of_christendom
+		icon = shield_of_christendom
 		position = 4
 		trigger = {
 			army_size = 10
 			num_of_allies = 2
 		}
-		provinces_to_highlight = {
-		}
-		required_missions = {
-			NYGX_CDC_secure_tripoli
-			NYGX_CDC_into_the_desert
-		}
+		provinces_to_highlight = { }
+		required_missions = { NYGX_CDC_secure_tripoli NYGX_CDC_into_the_desert }
 		effect = {
 			add_army_tradition = 10
 			add_manpower = 10
-
 			custom_tooltip = EDG_SPACE_TT
 			custom_tooltip = EDG_MISSION_BUL_1_1_b_tt
 			custom_tooltip = EDG_MISSION_BUL_1_1_c_tt
@@ -766,31 +645,24 @@ NYGX_CDC_mission_2 = {
 						religion = catholic
 						alliance_with = ROOT
 					}
-					ROOT = {
-						add_dip_power = 50
-					}
+					ROOT = { add_dip_power = 50 }
 				}
 				every_country = {
 					limit = {
 						NOT = { religion_group = ROOT }
 						alliance_with = ROOT
 					}
-					ROOT = {
-						add_mil_power = 50
-					}
+					ROOT = { add_mil_power = 50 }
 				}
 			}
-
 			custom_tooltip = EDG_SPACE_TT
 			add_ruler_personality = zealot_personality
-			country_event = {
-				id = NYGX_CDC.15
-			}
+			country_event = { id = NYGX_CDC.15 }
 			custom_tooltip = NYGX_CDC_perpare_for_next_holy_war_tt
 		}
 	}
 	NYGX_CDC_doge_trade = {
-		icon =  nuova_promissione_ducale
+		icon = nuova_promissione_ducale
 		position = 6
 		trigger = {
 			OR = {
@@ -804,9 +676,7 @@ NYGX_CDC_mission_2 = {
 				custom_trigger_tooltip = {
 					tooltip = NYGX_CDC_doge_trade_ttt1
 					AND = {
-						NOT = {
-							exists = VEN
-						}
+						NOT = { exists = VEN }
 						navy_size_percentage = 0.9
 					}
 				}
@@ -821,16 +691,11 @@ NYGX_CDC_mission_2 = {
 				}
 			}
 		}
-		provinces_to_highlight = {
-			owned_by = VEN
-		}
-		required_missions = {
-			NYGX_CDC_perpare_for_next_holy_war
-		}
+		provinces_to_highlight = { owned_by = VEN }
+		required_missions = { NYGX_CDC_perpare_for_next_holy_war }
 		effect = {
 			add_mercantilism = 2
 			add_treasury = 200
-
 			custom_tooltip = EDG_SPACE_TT
 			if = {
 				limit = {
@@ -846,13 +711,9 @@ NYGX_CDC_mission_2 = {
 				}
 				custom_tooltip = NYGX_CDC_doge_trade_ttyes
 			}
-			else = {
-				custom_tooltip = NYGX_CDC_doge_trade_ttno
-			}
+			else = { custom_tooltip = NYGX_CDC_doge_trade_ttno }
 			tooltip = {
-				country_event = {
-					id = NYGX_CDC.18
-				}
+				country_event = { id = NYGX_CDC.18 }
 				#custom_tooltip = NYGX_CDC_doge_trade_tt
 			}
 			if = {
@@ -861,9 +722,7 @@ NYGX_CDC_mission_2 = {
 						custom_trigger_tooltip = {
 							tooltip = NYGX_CDC_doge_trade_ttt1
 							AND = {
-								NOT = {
-									exists = VEN
-								}
+								NOT = { exists = VEN }
 								navy_size_percentage = 0.9
 							}
 						}
@@ -880,13 +739,9 @@ NYGX_CDC_mission_2 = {
 				}
 				custom_tooltip = NYGX_CDC_doge_trade_ttyes2
 			}
-			else = {
-				custom_tooltip = NYGX_CDC_doge_trade_ttno2
-			}
+			else = { custom_tooltip = NYGX_CDC_doge_trade_ttno2 }
 			tooltip = {
-				create_admiral = {
-					tradition = 60
-				}
+				create_admiral = { tradition = 60 }
 				add_country_modifier = {
 					name = NYGX_CDC_doge_trade_modifier
 					duration = 9125
@@ -905,15 +760,11 @@ NYGX_CDC_mission_2 = {
 							alliance_with = VEN
 						}
 					}
-					country_event = {
-						id = NYGX_CDC.18
-					}
+					country_event = { id = NYGX_CDC.18 }
 					#custom_tooltip = NYGX_CDC_doge_trade_tt
 				}
 				else = {
-					create_admiral = {
-						tradition = 60
-					}
+					create_admiral = { tradition = 60 }
 					add_country_modifier = {
 						name = NYGX_CDC_doge_trade_modifier
 						duration = 9125
@@ -930,20 +781,24 @@ NYGX_CDC_mission_2_branch = {
 		always = no
 		OR = {
 			tag = CDC
-			AND = {
-				#tag = POL
+			AND = { #tag = POL
 				was_tag = CDC
 			}
 		}
 		NOT = {
-			has_country_flag = NYGX_CDC_march_desert_flag
-			has_country_flag = NYGX_CDC_focus_on_ourselves_flag
+			custom_trigger_tooltip = {
+				tooltip = NYGX_CDC_saharan_expansion_chosen_tt
+				has_country_flag = NYGX_CDC_march_desert_flag
+			}
+			custom_trigger_tooltip = {
+				tooltip = NYGX_CDC_domestic_development_chosen_tt
+				has_country_flag = NYGX_CDC_focus_on_ourselves_flag
+			}
 		}
 	}
 	has_country_shield = yes
-
 	NYGX_CDC_branch6 = {
-		icon =  mission_unknown_mission
+		icon = mission_unknown_mission
 		position = 7
 		trigger = {
 			custom_trigger_tooltip = {
@@ -951,16 +806,10 @@ NYGX_CDC_mission_2_branch = {
 				always = no
 			}
 		}
-		provinces_to_highlight = {
-		}
-		required_missions = {
-			NYGX_CDC_branch2
-		}
-		effect = {
-			custom_tooltip = NYGX_CDC_branch1_ttt
-		}
+		provinces_to_highlight = { }
+		required_missions = { NYGX_CDC_branch2 }
+		effect = { custom_tooltip = NYGX_CDC_branch1_ttt }
 	}
-
 }
 NYGX_CDC_mission_2_branch_sahara = {
 	slot = 2
@@ -968,8 +817,7 @@ NYGX_CDC_mission_2_branch_sahara = {
 	potential = {
 		OR = {
 			tag = CDC
-			AND = {
-				#tag = POL
+			AND = { #tag = POL
 				was_tag = CDC
 			}
 		}
@@ -979,9 +827,8 @@ NYGX_CDC_mission_2_branch_sahara = {
 		# }
 	}
 	has_country_shield = yes
-
 	NYGX_CDC_along_the_nirier = {
-		icon =  mission_traverse_the_sahara
+		icon = mission_traverse_the_sahara
 		position = 7
 		trigger = {
 			calc_true_if = {
@@ -1018,9 +865,7 @@ NYGX_CDC_mission_2_branch_sahara = {
 				}
 			}
 		}
-		required_missions = {
-			NYGX_CDC_footfold_in_desert
-		}
+		required_missions = { NYGX_CDC_footfold_in_desert }
 		effect = {
 			custom_tooltip = NYGX_CDC_along_the_nirier_tt
 			add_country_modifier = {
@@ -1045,7 +890,6 @@ NYGX_CDC_mission_2_branch_sahara = {
 			}
 		}
 	}
-
 }
 NYGX_CDC_mission_2_2 = {
 	slot = 2
@@ -1053,43 +897,27 @@ NYGX_CDC_mission_2_2 = {
 	potential = {
 		OR = {
 			tag = CDC
-			AND = {
-				#tag = POL
+			AND = { #tag = POL
 				was_tag = CDC
 			}
 		}
 	}
 	has_country_shield = yes
-
 	NYGX_CDC_cario_a_day = {
-		icon =  convert_the_holy_lands
+		icon = convert_the_holy_lands
 		position = 8
-		trigger = {
-			361 = {
-				owned_by = ROOT
-			}
-		}
+		trigger = { 361 = { owned_by = ROOT } }
 		provinces_to_highlight = {
-			OR = {
-				province_id = 361
-			}
-			NOT = {
-				owned_by = ROOT
-			}
+			OR = { province_id = 361 }
+			NOT = { owned_by = ROOT }
 		}
-		required_missions = {
-			NYGX_CDC_last_crusader
-		}
+		required_missions = { NYGX_CDC_last_crusader }
 		effect = {
-			country_event = {
-				id = NYGX_CDC.23
-			}
+			country_event = { id = NYGX_CDC.23 }
 			custom_tooltip = NYGX_CDC_conquer_makka_tt
-
 			custom_tooltip = EDG_SPACE_TT
 			custom_tooltip = EDG_missionary_gain_adm_power_flag_tt
-			set_country_flag = EDG_missionary_gain_adm_power_flag
-
+			hidden_effect = { set_country_flag = EDG_missionary_gain_adm_power_flag }
 			custom_tooltip = EDG_SPACE_TT
 			add_country_modifier = {
 				name = NYGX_CDC_cario_a_day_edg_modifier
@@ -1098,23 +926,20 @@ NYGX_CDC_mission_2_2 = {
 		}
 	}
 }
-
 NYGX_CDC_mission_3 = {
 	slot = 3
 	generic = no
 	potential = {
 		OR = {
 			tag = CDC
-			AND = {
-				#tag = POL
+			AND = { #tag = POL
 				was_tag = CDC
 			}
 		}
 	}
 	has_country_shield = yes
-
 	NYGX_CDC_defend_fadima = {
-		icon =  mission_unite_home_region
+		icon = mission_unite_home_region
 		position = 2
 		trigger = {
 			kabylia_area = {
@@ -1126,9 +951,7 @@ NYGX_CDC_mission_3 = {
 				country_or_non_sovereign_subject_holds = ROOT
 			}
 			OR = {
-				NOT = {
-					exists = FDM
-				}
+				NOT = { exists = FDM }
 				army_size = FDM
 			}
 		}
@@ -1137,37 +960,26 @@ NYGX_CDC_mission_3 = {
 				area = kabylia_area
 				area = barbary_coast_area
 			}
-			NOT = {
-				country_or_non_sovereign_subject_holds = ROOT
-			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
 		}
-		required_missions = {
-			NYGX_CDC_rasie_again
-		}
+		required_missions = { NYGX_CDC_rasie_again }
 		effect = {
 			maghreb_region = {
-				limit = {
-					NOT = {
-						country_or_non_sovereign_subject_holds = ROOT
-					}
-				}
+				limit = { NOT = { country_or_non_sovereign_subject_holds = ROOT } }
 				add_permanent_claim = ROOT
 			}
-
 			custom_tooltip = EDG_SPACE_TT
 			add_government_power = {
 				mechanic_type = NYGX_CDC_crusader_mechanic
 				power_type = NYGX_CDC_crusader_power
 				value = 10
 			}
-
 			custom_tooltip = EDG_SPACE_TT
 			add_country_modifier = {
 				name = NYGX_CDC_defend_fadima_modifier
 				duration = 9125
 			}
 			custom_tooltip = NYGX_CDC_defend_fadima_tt
-
 			custom_tooltip = EDG_SPACE_TT
 			hidden_effect = {
 				add_country_modifier = {
@@ -1188,7 +1000,7 @@ NYGX_CDC_mission_3 = {
 		}
 	}
 	NYGX_CDC_destory_muwaxide = {
-		icon =  mission_moroccan_ports
+		icon = mission_moroccan_ports
 		position = 4
 		trigger = {
 			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
@@ -1210,26 +1022,18 @@ NYGX_CDC_mission_3 = {
 				area = tafilalt_area
 				province_id = 344
 			}
-			NOT = {
-				country_or_non_sovereign_subject_holds = ROOT
-			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
 		}
-		required_missions = {
-			NYGX_CDC_defend_fadima
-			NYGX_CDC_fez
-		}
+		required_missions = { NYGX_CDC_defend_fadima NYGX_CDC_fez }
 		effect = {
 			custom_tooltip = NYGX_CDC_destory_muwaxide_tt2
-
 			custom_tooltip = EDG_SPACE_TT
-			country_event = {
-				id = NYGX_CDC.10
-			}
+			country_event = { id = NYGX_CDC.10 }
 			custom_tooltip = NYGX_CDC_destory_muwaxide_tt
 		}
 	}
 	NYGX_CDC_papal_do_sth = {
-		icon =  sway_the_pope
+		icon = sway_the_pope
 		position = 5
 		trigger = {
 			OR = {
@@ -1243,83 +1047,49 @@ NYGX_CDC_mission_3 = {
 				is_papal_controller = yes
 			}
 		}
-		provinces_to_highlight = {
-			owned_by = PAP
-		}
-		required_missions = {
-			NYGX_CDC_perpare_for_next_holy_war
-		}
+		provinces_to_highlight = { owned_by = PAP }
+		required_missions = { NYGX_CDC_perpare_for_next_holy_war }
 		effect = {
 			custom_tooltip = NYGX_CDC_papal_do_sth_tt
 			add_country_modifier = {
 				name = NYGX_CDC_papal_do_sth_modifier
 				duration = 9125
 			}
-			egypt_region = {
-				add_permanent_claim = ROOT
-			}
-			PAP = {
-				country_event = {
-					id = NYGX_CDC.17
-				}
-			}
+			egypt_region = { add_permanent_claim = ROOT }
+			PAP = { country_event = { id = NYGX_CDC.17 } }
 			custom_tooltip = NYGX_CDC_papal_do_sth_tt2
 		}
 	}
 	NYGX_CDC_last_crusader = {
-		icon =  kingdom_of_heaven
+		icon = kingdom_of_heaven
 		position = 7
 		trigger = {
 			OR = {
 				owns_or_non_sovereign_subject_of = 358
-				358 = {
-					owner = {
-						war_with = ROOT
-					}
-				}
+				358 = { owner = { war_with = ROOT } }
 			}
 		}
-		provinces_to_highlight = {
-			province_id = 358
-		}
-		required_missions = {
-			NYGX_CDC_doge_trade
-			NYGX_CDC_papal_do_sth
-		}
+		provinces_to_highlight = { province_id = 358 }
+		required_missions = { NYGX_CDC_doge_trade NYGX_CDC_papal_do_sth }
 		effect = {
-			country_event = {
-				id = NYGX_CDC.20
-			}
+			country_event = { id = NYGX_CDC.20 }
 			custom_tooltip = NYGX_CDC_last_crusader_tt
 		}
 	}
 	NYGX_CDC_recover_jerusalem = {
-		icon =  jerusalem
+		icon = jerusalem
 		position = 8
-		trigger = {
-			379 = {
-				owned_by = ROOT
-			}
-		}
-		provinces_to_highlight = {
-			province_id = 379
-		}
-		required_missions = {
-			NYGX_CDC_last_crusader
-		}
+		trigger = { 379 = { owned_by = ROOT } }
+		provinces_to_highlight = { province_id = 379 }
+		required_missions = { NYGX_CDC_last_crusader }
 		effect = {
 			custom_tooltip = EDG_CDC_Form_empire_nation_enable_tt
-
 			custom_tooltip = EDG_SPACE_TT
-			country_event = {
-				id = NYGX_CDC.21
-			}
+			country_event = { id = NYGX_CDC.21 }
 			custom_tooltip = NYGX_CDC_recover_jerusalem_tt
-			
 			custom_tooltip = EDG_SPACE_TT
 			custom_tooltip = EDG_missionary_gain_dip_power_flag_tt
-			set_country_flag = EDG_missionary_gain_dip_power_flag
-
+			hidden_effect = { set_country_flag = EDG_missionary_gain_dip_power_flag }
 			custom_tooltip = EDG_SPACE_TT
 			add_country_modifier = {
 				name = NYGX_CDC_recover_jerusalem_edg_modifier
@@ -1328,30 +1098,18 @@ NYGX_CDC_mission_3 = {
 		}
 	}
 	NYGX_CDC_house_of_knowlegde = {
-		icon =  mission_cradle_of_civilization
+		icon = mission_cradle_of_civilization
 		position = 9
-		trigger = {
-			410 = {
-				owned_by = ROOT
-			}
-		}
-		provinces_to_highlight = {
-			province_id = 410
-		}
-		required_missions = {
-			NYGX_CDC_cario_a_day
-			NYGX_CDC_recover_jerusalem
-			NYGX_CDC_conquer_makka
-		}
+		trigger = { 410 = { owned_by = ROOT } }
+		provinces_to_highlight = { province_id = 410 }
+		required_missions = { NYGX_CDC_cario_a_day NYGX_CDC_recover_jerusalem NYGX_CDC_conquer_makka }
 		effect = {
-			country_event = {
-				id = NYGX_CDC.24
-			}
+			country_event = { id = NYGX_CDC.24 }
 			custom_tooltip = NYGX_CDC_house_of_knowlegde_tt
 		}
 	}
 	NYGX_CDC_holy_world_crusade = {
-		icon =  mng_heavens_will
+		icon = mng_heavens_will
 		position = 10
 		trigger = {
 			has_adm_advisor_3 = yes
@@ -1360,21 +1118,14 @@ NYGX_CDC_mission_3 = {
 				value = 100
 				religion = ROOT
 			}
-			NOT = {
-				great_power_rank = 4
-			}
+			NOT = { great_power_rank = 4 }
 		}
 		provinces_to_highlight = {
 			country_or_non_sovereign_subject_holds = ROOT
-			NOT = {
-				religion = ROOT
-			}
+			NOT = { religion = ROOT }
 		}
-		required_missions = {
-			NYGX_CDC_house_of_knowlegde
-		}
-		effect = {
-			#无限制十字军
+		required_missions = { NYGX_CDC_house_of_knowlegde }
+		effect = { #无限制十字军
 			custom_tooltip = NYGX_CDC_holy_world_crusade_tt
 			add_country_modifier = {
 				name = NYGX_CDC_holy_world_crusade_modifier
@@ -1389,16 +1140,14 @@ NYGX_CDC_mission_4 = {
 	potential = {
 		OR = {
 			tag = CDC
-			AND = {
-				#tag = POL
+			AND = { #tag = POL
 				was_tag = CDC
 			}
 		}
 	}
 	has_country_shield = yes
-
 	NYGX_CDC_fez = {
-		icon =  mission_conquer_tunisia
+		icon = mission_conquer_tunisia
 		position = 3
 		trigger = {
 			owns_or_non_sovereign_subject_of = 343
@@ -1417,31 +1166,23 @@ NYGX_CDC_mission_4 = {
 				area = marrekesh_area
 				area = algiers_area
 			}
-			NOT = {
-				country_or_non_sovereign_subject_holds = ROOT
-			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
 		}
-		required_missions = {
-			NYGX_CDC_defend_fadima
-		}
+		required_missions = { NYGX_CDC_defend_fadima }
 		effect = {
 			custom_tooltip = NYGX_CDC_fez_tt1
 			hidden_effect = {
 				iberia_region = {
-					limit = {
-						NOT = { religion_group = christian }
-					}
+					limit = { NOT = { religion_group = christian } }
 					add_permanent_claim = ROOT
 				}
 			}
-			country_event = {
-				id = NYGX_CDC.11
-			}
+			country_event = { id = NYGX_CDC.11 }
 			custom_tooltip = NYGX_CDC_fez_tt2
 		}
 	}
 	NYGX_CDC_safe_maghreb = {
-		icon =  mission_golden_century
+		icon = mission_golden_century
 		position = 5
 		trigger = {
 			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
@@ -1460,15 +1201,9 @@ NYGX_CDC_mission_4 = {
 				region = maghreb_region
 				region = iberia_region
 			}
-			NOT = {
-				religion_group = ROOT
-			}
+			NOT = { religion_group = ROOT }
 		}
-		required_missions = {
-			NYGX_CDC_fez
-			NYGX_CDC_destory_muwaxide
-			NYGX_CDC_punish_south_taifa
-		}
+		required_missions = { NYGX_CDC_fez NYGX_CDC_destory_muwaxide NYGX_CDC_punish_south_taifa }
 		effect = {
 			341 = {
 				hidden_effect = {
@@ -1481,23 +1216,18 @@ NYGX_CDC_mission_4 = {
 				custom_tooltip = NYGX_CDC_safe_maghreb_tt
 			}
 			maghreb_region = {
-				limit = {
-					country_or_non_sovereign_subject_holds = ROOT
-				}
+				limit = { country_or_non_sovereign_subject_holds = ROOT }
 				add_province_modifier = {
 					name = NYGX_CDC_safe_maghreb_modifier
 					duration = -1
 				}
 			}
-			country_event = {
-				id = NYGX_CDC.12
-			}
+			country_event = { id = NYGX_CDC.12 }
 			custom_tooltip = NYGX_CDC_safe_maghreb_tt2
 		}
 	}
-	
 	NYGX_CDC_trade_with_north = {
-		icon =  mission_pol_revival_krakow
+		icon = mission_pol_revival_krakow
 		position = 7
 		trigger = {
 			339 = {
@@ -1520,12 +1250,8 @@ NYGX_CDC_mission_4 = {
 				country_or_non_sovereign_subject_holds = ROOT
 				has_trade_building_trigger = yes
 			}
-			341 = {
-				is_strongest_trade_power = ROOT
-			}
-			344 = {
-				is_strongest_trade_power = ROOT
-			}
+			341 = { is_strongest_trade_power = ROOT }
+			344 = { is_strongest_trade_power = ROOT }
 			220 = {
 				trade_share = {
 					country = ROOT
@@ -1546,9 +1272,7 @@ NYGX_CDC_mission_4 = {
 				has_trade_building_trigger = yes
 			}
 		}
-		required_missions = {
-			NYGX_CDC_develop_what_we_need
-		}
+		required_missions = { NYGX_CDC_develop_what_we_need }
 		effect = {
 			add_country_modifier = {
 				name = NYGX_CDC_trade_with_north_modifier
@@ -1562,7 +1286,6 @@ NYGX_CDC_mission_4 = {
 					duration = -1
 				}
 			}
-
 			hidden_effect = {
 				every_province = {
 					limit = {
@@ -1580,54 +1303,35 @@ NYGX_CDC_mission_4 = {
 						duration = -1
 					}
 					if = {
-						limit = {
-							NOT = {
-								province_has_center_of_trade_of_level = 2
-							}
-						}
+						limit = { NOT = { province_has_center_of_trade_of_level = 2 } }
 						add_center_of_trade_level = 1
 					}
-					else = {
-						add_base_production = 1
-					}
+					else = { add_base_production = 1 }
 				}
 			}
 		}
 	}
 	NYGX_CDC_conquer_makka = {
-		icon =  mission_into_arabia
+		icon = mission_into_arabia
 		position = 8
 		trigger = {
-			384 = {
-				owned_by = ROOT
-			}
-			385 = {
-				owned_by = ROOT
-			}
+			384 = { owned_by = ROOT }
+			385 = { owned_by = ROOT }
 		}
 		provinces_to_highlight = {
 			OR = {
 				province_id = 384
 				province_id = 385
 			}
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
-		required_missions = {
-			NYGX_CDC_last_crusader
-		}
+		required_missions = { NYGX_CDC_last_crusader }
 		effect = {
-			country_event = {
-				id = NYGX_CDC.22
-			}
+			country_event = { id = NYGX_CDC.22 }
 			custom_tooltip = NYGX_CDC_conquer_makka_tt
-			
-			
 			custom_tooltip = EDG_SPACE_TT
 			custom_tooltip = EDG_missionary_gain_mil_power_flag_tt
-			set_country_flag = EDG_missionary_gain_mil_power_flag
-
+			hidden_effect = { set_country_flag = EDG_missionary_gain_mil_power_flag }
 			custom_tooltip = EDG_SPACE_TT
 			add_country_modifier = {
 				name = NYGX_CDC_conquer_makka_edg_modifier
@@ -1639,104 +1343,89 @@ NYGX_CDC_mission_4 = {
 	# 	icon =  mission_unknown_mission
 	# 	position = 1
 	# 	trigger = {
-			
 	# 	}
 	# 	provinces_to_highlight = {
 	# 	}
 	# 	required_missions = {
 	# 	}
 	# 	effect = {
-			
 	# 	}
 	# }
 	# NYGX_CDC_ = {
 	# 	icon =  mission_unknown_mission
 	# 	position = 1
 	# 	trigger = {
-			
 	# 	}
 	# 	provinces_to_highlight = {
 	# 	}
 	# 	required_missions = {
 	# 	}
 	# 	effect = {
-			
 	# 	}
 	# }
 	# NYGX_CDC_ = {
 	# 	icon =  mission_unknown_mission
 	# 	position = 1
 	# 	trigger = {
-			
 	# 	}
 	# 	provinces_to_highlight = {
 	# 	}
 	# 	required_missions = {
 	# 	}
 	# 	effect = {
-			
 	# 	}
 	# }
 	# NYGX_CDC_ = {
 	# 	icon =  mission_unknown_mission
 	# 	position = 1
 	# 	trigger = {
-			
 	# 	}
 	# 	provinces_to_highlight = {
 	# 	}
 	# 	required_missions = {
 	# 	}
 	# 	effect = {
-			
 	# 	}
 	# }
 	# NYGX_CDC_ = {
 	# 	icon =  mission_unknown_mission
 	# 	position = 1
 	# 	trigger = {
-			
 	# 	}
 	# 	provinces_to_highlight = {
 	# 	}
 	# 	required_missions = {
 	# 	}
 	# 	effect = {
-			
 	# 	}
 	# }
 	# NYGX_CDC_ = {
 	# 	icon =  mission_unknown_mission
 	# 	position = 1
 	# 	trigger = {
-			
 	# 	}
 	# 	provinces_to_highlight = {
 	# 	}
 	# 	required_missions = {
 	# 	}
 	# 	effect = {
-			
 	# 	}
 	# }
 }
-
 NYGX_CDC_mission_5 = {
 	slot = 5
 	generic = no
 	potential = {
 		OR = {
 			tag = CDC
-			AND = {
-				#tag = POL
+			AND = { #tag = POL
 				was_tag = CDC
 			}
 		}
 	}
 	has_country_shield = yes
-
 	NYGX_CDC_a_navy = {
-		icon =  crusader_fleet
+		icon = crusader_fleet
 		position = 1
 		trigger = {
 			OR = {
@@ -1745,25 +1434,19 @@ NYGX_CDC_mission_5 = {
 			}
 			num_of_admirals = 1
 		}
-		provinces_to_highlight = {
-		}
-		required_missions = {
-		}
+		provinces_to_highlight = { }
+		required_missions = { }
 		effect = {
 			add_country_modifier = {
 				name = NYGX_CDC_a_navy_modifier
 				duration = 9125
 			}
-			sicily_area = {
-				add_permanent_claim = ROOT
-			}
-			western_sicily_area = {
-				add_permanent_claim = ROOT
-			}
+			sicily_area = { add_permanent_claim = ROOT }
+			western_sicily_area = { add_permanent_claim = ROOT }
 		}
 	}
 	NYGX_CDC_sicily = {
-		icon =  mission_seize_the_isles
+		icon = mission_seize_the_isles
 		position = 2
 		trigger = {
 			sicily_area = {
@@ -1780,14 +1463,9 @@ NYGX_CDC_mission_5 = {
 				area = sicily_area
 				area = western_sicily_area
 			}
-			NOT = {
-				country_or_non_sovereign_subject_holds = ROOT
-			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
 		}
-		required_missions = {
-			NYGX_CDC_rasie_again
-			NYGX_CDC_a_navy
-		}
+		required_missions = { NYGX_CDC_rasie_again NYGX_CDC_a_navy }
 		effect = {
 			add_country_modifier = {
 				name = NYGX_CDC_sicily_modifier2
@@ -1795,11 +1473,7 @@ NYGX_CDC_mission_5 = {
 			}
 			sicily_area = {
 				if = {
-					limit = {
-						NOT = {
-							has_shipyard_building_trigger = yes
-						}
-					}
+					limit = { NOT = { has_shipyard_building_trigger = yes } }
 					add_building = shipyard
 				}
 				add_province_modifier = {
@@ -1809,11 +1483,7 @@ NYGX_CDC_mission_5 = {
 			}
 			western_sicily_area = {
 				if = {
-					limit = {
-						NOT = {
-							has_shipyard_building_trigger = yes
-						}
-					}
+					limit = { NOT = { has_shipyard_building_trigger = yes } }
 					add_building = shipyard
 				}
 				add_province_modifier = {
@@ -1821,21 +1491,15 @@ NYGX_CDC_mission_5 = {
 					duration = 9125
 				}
 			}
-			corsica_sardinia_area = {
-				add_permanent_claim = ROOT
-			}
-			baleares_area = {
-				add_permanent_claim = ROOT
-			}
+			corsica_sardinia_area = { add_permanent_claim = ROOT }
+			baleares_area = { add_permanent_claim = ROOT }
 			custom_tooltip = " "
-			country_event = {
-				id = NYGX_CDC.8
-			}
+			country_event = { id = NYGX_CDC.8 }
 			custom_tooltip = NYGX_CDC_sicily_tt
 		}
 	}
 	NYGX_CDC_west_dizhonghai_island = {
-		icon =  mission_claim_the_canaries
+		icon = mission_claim_the_canaries
 		position = 3
 		trigger = {
 			num_of_owned_provinces_with = {
@@ -1851,13 +1515,9 @@ NYGX_CDC_mission_5 = {
 				area = corsica_sardinia_area
 				area = baleares_area
 			}
-			NOT = {
-				country_or_non_sovereign_subject_holds = ROOT
-			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
 		}
-		required_missions = {
-			NYGX_CDC_sicily
-		}
+		required_missions = { NYGX_CDC_sicily }
 		effect = {
 			custom_tooltip = NYGX_CDC_west_dizhonghai_island_tt
 			add_country_modifier = {
@@ -1867,34 +1527,14 @@ NYGX_CDC_mission_5 = {
 		}
 	}
 	NYGX_CDC_punish_south_taifa = {
-		icon =  mission_reclaim_andalucia
+		icon = mission_reclaim_andalucia
 		position = 4
 		trigger = {
-			224 = {
-				owner = {
-					religion_group = christian
-				}
-			}
-			223 = {
-				owner = {
-					religion_group = christian
-				}
-			}
-			225 = {
-				owner = {
-					religion_group = christian
-				}
-			}
-			226 = {
-				owner = {
-					religion_group = christian
-				}
-			}
-			1751 = {
-				owner = {
-					religion_group = christian
-				}
-			}
+			224 = { owner = { religion_group = christian } }
+			223 = { owner = { religion_group = christian } }
+			225 = { owner = { religion_group = christian } }
+			226 = { owner = { religion_group = christian } }
+			1751 = { owner = { religion_group = christian } }
 		}
 		provinces_to_highlight = {
 			OR = {
@@ -1904,15 +1544,9 @@ NYGX_CDC_mission_5 = {
 				province_id = 226
 				province_id = 1751
 			}
-			NOT = {
-				owner = {
-					religion_group = christian
-				}
-			}
+			NOT = { owner = { religion_group = christian } }
 		}
-		required_missions = {
-			NYGX_CDC_fez
-		}
+		required_missions = { NYGX_CDC_fez }
 		effect = {
 			custom_tooltip = NYGX_CDC_punish_south_taifa_tt
 			tooltip = {
@@ -1925,12 +1559,8 @@ NYGX_CDC_mission_5 = {
 				iberia_region = {
 					limit = {
 						country_or_non_sovereign_subject_holds = ROOT
-						owner = {
-							religion_group = christian
-						}
-						NOT = {
-							religion = ROOT
-						}
+						owner = { religion_group = christian }
+						NOT = { religion = ROOT }
 					}
 					add_province_modifier = {
 						name = NYGX_CDC_punish_south_taifa_modifier2
@@ -1939,9 +1569,7 @@ NYGX_CDC_mission_5 = {
 				}
 			}
 			if = {
-				limit = {
-					has_country_modifier = NYGX_CDC_11a_modifier
-				}
+				limit = { has_country_modifier = NYGX_CDC_11a_modifier }
 				custom_tooltip = NYGX_CDC_punish_south_taifa_ttyes2
 				hidden_effect = {
 					extend_country_modifier = {
@@ -1950,12 +1578,7 @@ NYGX_CDC_mission_5 = {
 					}
 				}
 			}
-			else = {
-				tooltip = {
-					custom_tooltip = NYGX_CDC_punish_south_taifa_ttno2
-				}
-			}
-			
+			else = { tooltip = { custom_tooltip = NYGX_CDC_punish_south_taifa_ttno2 } }
 			if = {
 				limit = {
 					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
@@ -1984,102 +1607,87 @@ NYGX_CDC_mission_5 = {
 					}
 				}
 			}
-			
 		}
 	}
 	# NYGX_CDC_ = {
 	# 	icon =  mission_unknown_mission
 	# 	position = 1
 	# 	trigger = {
-			
 	# 	}
 	# 	provinces_to_highlight = {
 	# 	}
 	# 	required_missions = {
 	# 	}
 	# 	effect = {
-			
 	# 	}
 	# }
 	# NYGX_CDC_ = {
 	# 	icon =  mission_unknown_mission
 	# 	position = 1
 	# 	trigger = {
-			
 	# 	}
 	# 	provinces_to_highlight = {
 	# 	}
 	# 	required_missions = {
 	# 	}
 	# 	effect = {
-			
 	# 	}
 	# }
 	# NYGX_CDC_ = {
 	# 	icon =  mission_unknown_mission
 	# 	position = 1
 	# 	trigger = {
-			
 	# 	}
 	# 	provinces_to_highlight = {
 	# 	}
 	# 	required_missions = {
 	# 	}
 	# 	effect = {
-			
 	# 	}
 	# }
 	# NYGX_CDC_ = {
 	# 	icon =  mission_unknown_mission
 	# 	position = 1
 	# 	trigger = {
-			
 	# 	}
 	# 	provinces_to_highlight = {
 	# 	}
 	# 	required_missions = {
 	# 	}
 	# 	effect = {
-			
 	# 	}
 	# }
 	# NYGX_CDC_ = {
 	# 	icon =  mission_unknown_mission
 	# 	position = 1
 	# 	trigger = {
-			
 	# 	}
 	# 	provinces_to_highlight = {
 	# 	}
 	# 	required_missions = {
 	# 	}
 	# 	effect = {
-			
 	# 	}
 	# }
 }
-
 NYGX_CDC_mission_5_branch_develop_desert = {
 	slot = 5
 	generic = no
 	potential = {
 		OR = {
 			tag = CDC
-			AND = {
-				#tag = POL
+			AND = { #tag = POL
 				was_tag = CDC
 			}
 		}
 		# has_country_flag = NYGX_CDC_focus_on_ourselves_flag
 		# NOT = {
 		# 	has_country_flag = NYGX_CDC_march_desert_flag
-			
 		# }
 	}
 	has_country_shield = yes
-
 	NYGX_CDC_mercy_to_desert = {
-		icon =  mission_sw_against_the_desert
+		icon = mission_sw_against_the_desert
 		position = 5
 		trigger = {
 			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
@@ -2091,18 +1699,14 @@ NYGX_CDC_mission_5_branch_develop_desert = {
 		provinces_to_highlight = {
 			has_terrain = desert
 			country_or_non_sovereign_subject_holds = ROOT
-			NOT = {
-				num_of_times_improved = 1
-			}
+			NOT = { num_of_times_improved = 1 }
 		}
-		required_missions = {
-		#	NYGX_CDC_fezzan
+		required_missions = { #	NYGX_CDC_fezzan
 		}
 		effect = {
 			add_manpower = 10
 			add_army_tradition = 10
 			add_yearly_sailors = 10
-
 			custom_tooltip = EDG_SPACE_TT
 			custom_tooltip = NYGX_CDC_mercy_to_desert_tt
 			tooltip = {
@@ -2123,16 +1727,12 @@ NYGX_CDC_mission_5_branch_develop_desert = {
 						duration = 9125
 					}
 					if = {
-						limit = {
-							has_country_flag = NYGX_CDC_has_been_develop_desert_prov_flag
-						}
+						limit = { has_province_flag = NYGX_CDC_has_been_develop_desert_prov_flag }
 						add_base_tax = 1
 						add_prosperity = 10
 					}
 				}
 			}
-			
-
 			# change_primary_culture = cosmopolitan_french
 			# custom_tooltip = EDG_SPACE_TT
 			# hidden_effect = {
@@ -2154,34 +1754,26 @@ NYGX_CDC_mission_5_branch_develop_desert = {
 		}
 	}
 	NYGX_CDC_develop_what_we_need = {
-		icon =  mission_conquer_air
+		icon = mission_conquer_air
 		position = 6
-		trigger = {
-			#想写几个顾问，但是想不起来有什么顾问了。
+		trigger = { #想写几个顾问，但是想不起来有什么顾问了。
 			has_adm_advisor_2 = yes
 			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 				value = 30
 				region = maghreb_region
 				num_of_times_improved = 1
-				NOT = {
-					unrest = 0
-				}
+				NOT = { unrest = 0 }
 			}
 		}
 		provinces_to_highlight = {
 			region = maghreb_region
 			NOT = {
 				num_of_times_improved = 1
-				NOT = {
-					unrest = 0
-				}
+				NOT = { unrest = 0 }
 			}
 		}
-		required_missions = {
-			NYGX_CDC_mercy_to_desert
-		}
-		effect = {
-			#我忘了我要加什么机制来着。
+		required_missions = { NYGX_CDC_mercy_to_desert }
+		effect = { #我忘了我要加什么机制来着。
 			#custom_tooltip = NYGX_CDC_develop_what_we_need_tt
 			add_country_modifier = {
 				name = NYGX_CDC_develop_what_we_need_modifier
@@ -2190,7 +1782,7 @@ NYGX_CDC_mission_5_branch_develop_desert = {
 		}
 	}
 	NYGX_CDC_build_church = {
-		icon =  mission_early_game_buildings
+		icon = mission_early_game_buildings
 		position = 7
 		trigger = {
 			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
@@ -2207,16 +1799,12 @@ NYGX_CDC_mission_5_branch_develop_desert = {
 				num_of_times_improved = 1
 			}
 		}
-		required_missions = {
-			NYGX_CDC_develop_what_we_need
-		}
+		required_missions = { NYGX_CDC_develop_what_we_need }
 		effect = {
 			custom_tooltip = NYGX_CDC_build_church_tt
 			hidden_effect = {
 				if = {
-					limit = {
-						has_country_modifier = NYGX_CDC_develop_what_we_need_modifier
-					}
+					limit = { has_country_modifier = NYGX_CDC_develop_what_we_need_modifier }
 					extend_country_modifier = {
 						name = NYGX_CDC_develop_what_we_need_modifier
 						duration = 7300
@@ -2225,26 +1813,22 @@ NYGX_CDC_mission_5_branch_develop_desert = {
 				for = {
 					amount = 30
 					effect = "
-					random_owned_province = {
-						limit = {
-							has_tax_building_trigger = yes
-							NOT = {
-								has_province_flag = has_gain_dev_flag
+						random_owned_province = {
+							limit = {
+								has_tax_building_trigger = yes
+								NOT = { has_province_flag = has_gain_dev_flag }
 							}
+							add_base_tax = 1
+							set_province_flag = has_gain_dev_flag
 						}
-						add_base_tax = 1
-						set_province_flag = has_gain_dev_flag
-					}
 					"
 				}
-				every_province = {
-					clr_province_flag = has_gain_dev_flag
-				}
+				every_province = { clr_province_flag = has_gain_dev_flag }
 			}
 		}
 	}
 	NYGX_CDC_build_workshop = {
-		icon =  mission_pol_develop_countryside
+		icon = mission_pol_develop_countryside
 		position = 8
 		trigger = {
 			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
@@ -2261,12 +1845,8 @@ NYGX_CDC_mission_5_branch_develop_desert = {
 				num_of_times_improved = 1
 			}
 		}
-		required_missions = {
-			NYGX_CDC_build_church
-			NYGX_CDC_trade_with_north
-		}
-		effect = {
-			#种马格里布20%+1
+		required_missions = { NYGX_CDC_build_church NYGX_CDC_trade_with_north }
+		effect = { #种马格里布20%+1
 			custom_tooltip = NYGX_CDC_build_workshop_tt
 			add_country_modifier = {
 				name = NYGX_CDC_build_workshop_modiifer
@@ -2275,7 +1855,7 @@ NYGX_CDC_mission_5_branch_develop_desert = {
 		}
 	}
 	NYGX_CDC_a_land_of_building = {
-		icon =  mission_sword_of_the_reformation
+		icon = mission_sword_of_the_reformation
 		position = 9
 		trigger = {
 			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
@@ -2300,9 +1880,7 @@ NYGX_CDC_mission_5_branch_develop_desert = {
 				}
 			}
 		}
-		required_missions = {
-			NYGX_CDC_build_workshop
-		}
+		required_missions = { NYGX_CDC_build_workshop }
 		effect = {
 			custom_tooltip = NYGX_CDC_a_land_of_building_tt
 			add_country_modifier = {

@@ -281,6 +281,15 @@ country_event = {
 		}
 		ai_chance = {
 			factor = 10
+			modifier = {
+				from = {
+					has_opinion = {
+						who = root
+						value = 100
+					}
+				}
+				factor = 10
+			}
 		}
 	}
 	option = {

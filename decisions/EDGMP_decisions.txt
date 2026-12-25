@@ -1,6 +1,22 @@
 country_decisions = {
+	EDGMP_hidden_decision = {
+		color = { 255 255 255 }
+		potential = { ai = no }
+		allow = { always = yes }
+		effect = {
+			if = {
+				limit = { has_country_flag = EDGMP_hidden_flag }
+				clr_country_flag = EDGMP_hidden_flag
+				custom_tooltip = EDGMP_hidden_flag_tt_show
+			}
+			else = {
+				set_country_flag = EDGMP_hidden_flag
+				custom_tooltip = EDGMP_hidden_flag_tt_hide
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
 	EDGMP_parliament_seats_decision = {
-		major = yes
 		color = { 255 255 255 }
 		potential = {
 			ai = no
@@ -22,9 +38,9 @@ country_decisions = {
 				set_seat_in_parliament = yes
 			}
 		}
+		ai_will_do = { factor = 0 }
 	}
 	EDGMP_state_edict_decision = {
-		major = yes
 		color = { 255 255 255 }
 		potential = {
 			ai = no
@@ -40,9 +56,9 @@ country_decisions = {
 				id = EDGMP_events.1
 			}
 		}
+		ai_will_do = { factor = 0 }
 	}
 	EDGMP_remove_buildings_decision = {
-		major = yes
 		color = { 255 255 255 }
 		potential = {
 			ai = no
@@ -58,9 +74,9 @@ country_decisions = {
 				id = EDGMP_events.2
 			}
 		}
+		ai_will_do = { factor = 0 }
 	}
 	EDGMP_build_buildings_decision = {
-		major = yes
 		color = { 255 255 255 }
 		potential = {
 			ai = no
@@ -76,9 +92,9 @@ country_decisions = {
 				id = EDGMP_events.9
 			}
 		}
+		ai_will_do = { factor = 0 }
 	}
 	EDGMP_find_advisors_decision = {
-		major = yes
 		color = { 255 255 255 }
 		potential = {
 			ai = no
@@ -94,110 +110,60 @@ country_decisions = {
 				id = EDGMP_events.3
 			}
 		}
+		ai_will_do = { factor = 0 }
 	}
-	# EDGMP_choose_hex_decision = {
-	# 	color = {
-	# 		255
-	# 		0
-	# 		0
-	# 	}
-	# 	potential = {
-	# 		ai = no
-	# 		NOT = {
-	# 			has_country_flag = EDGMP_hidden_flag
-	# 		}
-	# 		NOT = {
-	# 			has_country_flag = EDGMP_chosen_hex_flag
-	# 		}
-	# 	}
-	# 	allow = {
-	# 		always = yes
-	# 	}
-	# 	effect = {
-	# 		country_event = {
-	# 			id = EDGMP_events.7
-	# 		}
-	# 	}
-	# }
-	# EDGMP_daily_general_decision = {
-	# 	color = {
-	# 		255
-	# 		0
-	# 		0
-	# 	}
-	# 	potential = {
-	# 		ai = no
-	# 		NOT = {
-	# 			has_country_flag = EDGMP_hidden_flag
-	# 		}
-	# 		has_country_flag = EDGMP_allow_daily_general_flag
-	# 		NOT = {
-	# 			has_country_flag = EDGMP_already_used_daily_general_flag
-	# 		}
-	# 	}
-	# 	allow = {
-	# 		always = yes
-	# 	}
-	# 	effect = {
-	# 		define_general = {
-	# 			shock = 8
-	# 			fire = 8
-	# 			manuever = 8
-	# 			siege = 8
-	# 		}
-	# 		define_general = {
-	# 			shock = 8
-	# 			fire = 8
-	# 			manuever = 8
-	# 			siege = 8
-	# 		}
-	# 		set_country_flag = EDGMP_already_used_daily_general_flag
-	# 	}
-	# }
-	# EDGMP_buff_store_decision = {
-	# 	color = {
-	# 		255
-	# 		0
-	# 		0
-	# 	}
-	# 	potential = {
-	# 		ai = no
-	# 		NOT = {
-	# 			has_country_flag = EDGMP_hidden_flag
-	# 		}
-	# 	}
-	# 	allow = {
-	# 		treasury = 5000
-	# 	}
-	# 	effect = {
-	# 		add_treasury = -5000
-	# 		country_event = {
-	# 			id = EDGMP_events.8
-	# 		}
-	# 	}
-	# }
-	# EDGMP_hidden_feature_decision = {
-	# 	color = {
-	# 		255
-	# 		0
-	# 		0
-	# 	}
-	# 	potential = {
-	# 		ai = no
-	# 	}
-	# 	allow = {
-	# 		always = yes
-	# 	}
-	# 	effect = {
-	# 		if = {
-	# 			limit = {
-	# 				has_country_flag = EDGMP_hidden_flag
-	# 			}
-	# 			clr_country_flag = EDGMP_hidden_flag
-	# 		}
-	# 		else = {
-	# 			set_country_flag = EDGMP_hidden_flag
-	# 		}
-	# 	}
-	# }
+	EDGMP_raise_autonomy_decision = {
+		color = { 255 255 255 }
+		potential = {
+			ai = no
+			NOT = {
+				has_country_flag = EDGMP_hidden_flag
+			}
+		}
+		allow = {
+			always = yes
+		}
+		effect = {
+			country_event = {
+				id = EDGMP_events.7
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDGMP_lower_autonomy_decision = {
+		color = { 255 255 255 }
+		potential = {
+			ai = no
+			NOT = {
+				has_country_flag = EDGMP_hidden_flag
+			}
+		}
+		allow = {
+			always = yes
+		}
+		effect = {
+			country_event = {
+				id = EDGMP_events.8
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDGMP_core_provinces_decision = {
+		color = { 255 255 255 }
+		potential = {
+			ai = no
+			NOT = {
+				has_country_flag = EDGMP_hidden_flag
+			}
+		}
+		allow = {
+			always = yes
+		}
+		effect = {
+			country_event = {
+				id = EDGMP_events.10
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
 }

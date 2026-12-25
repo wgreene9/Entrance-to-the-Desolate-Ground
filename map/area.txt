@@ -911,7 +911,7 @@ moravia_area = {
 }
 
 south_saxony_area = { #4
-	59 61 4744 62 8002 8003
+	59 61 4744  8002 8003
 }
 
 upper_bavaria_area = { #4
@@ -3545,7 +3545,7 @@ northeast_mexico_area = { #5
 }
 
 durango_area = { #3
-    860 4647 4648 4646 4648
+    860 4647 4648 4646 
 }
 
 chihuahua_area = { #4

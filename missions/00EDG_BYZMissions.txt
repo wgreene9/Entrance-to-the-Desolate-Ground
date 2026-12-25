@@ -876,33 +876,7 @@ EDG_BYZ_mission_1 = {
 				set_country_flag = EDG_BYZ_church_to_universty_flag
 				for = {
 					amount = 10
-					effect = "
-						random_owned_province = {
-							limit = {
-								has_tax_building_trigger = yes
-								religion = root
-								culture_group = root
-								development = 25
-								NOT = {
-									has_province_flag = EDG_BYZ_mission_province_flag
-								}
-							}
-							set_province_flag = EDG_BYZ_mission_province_flag
-							if = {
-								limit = { 
-									NOT = {
-										development = 50
-									}
-								}
-								add_or_upgrade_tax_building = yes
-							}
-							else = {
-								remove_building = cathedral
-								remove_building = temple
-								add_building = university
-							}
-						}
-					"
+					effect = "random_owned_province = { limit = { has_tax_building_trigger = yes religion = root culture_group = root development = 25 NOT = { has_province_flag = EDG_BYZ_mission_province_flag } } set_province_flag = EDG_BYZ_mission_province_flag if = { limit = { NOT = { development = 50 } } add_or_upgrade_tax_building = yes } else = { remove_building = cathedral remove_building = temple add_building = university } }"
 				}
 				every_owned_province = {
 					limit = {

@@ -2,13 +2,13 @@ EDG_FDM_penetrate_defense_action = {
 	category = covert
 	require_acceptance = no
 	is_visible = {
-		tag = FDM
-		mission_completed = EDG_FDM_mission_3_2
+		OR = {
+			mission_completed = EDG_KTP_mission_4_3
+			mission_completed = EDG_FDM_mission_3_2
+		}
 	}
 	is_allowed = {
-		FROM = {
-			war_with = ROOT
-		}
+		FROM = { war_with = ROOT }
 		FROM = {
 			has_spy_network_from = {
 				who = ROOT
@@ -28,11 +28,8 @@ EDG_FDM_penetrate_defense_action = {
 			}
 		}
 	}
-	ai_will_do = {
-		always = no
-	}
+	ai_will_do = { always = no }
 }
-
 EDG_FDM_reduce_hostility_action = {
 	category = covert
 	require_acceptance = no
@@ -220,25 +217,16 @@ EDG_FDM_reduce_hostility_action = {
 			}
 		}
 	}
-	ai_will_do = {
-		always = no
-	}
+	ai_will_do = { always = no }
 }
-
 EDG_FDM_convert_religion_action = {
 	category = CALIPH
 	require_acceptance = no
 	is_visible = {
 		tag = FDM
 		mission_completed = EDG_FDM_mission_2_15
-		FROM = {
-			religion_group = ROOT
-		}
-		FROM = {
-			NOT = {
-				religion = ROOT
-			}
-		}
+		FROM = { religion_group = ROOT }
+		FROM = { NOT = { religion = ROOT } }
 	}
 	is_allowed = {
 		check_variable = {
@@ -261,11 +249,7 @@ EDG_FDM_convert_religion_action = {
 			which = EDG_shiite_Caliph_authority_var
 			value = -25
 		}
-		FROM = {
-			change_religion = ROOT
-		}
+		FROM = { change_religion = ROOT }
 	}
-	ai_will_do = {
-		always = no
-	}
+	ai_will_do = { always = no }
 }

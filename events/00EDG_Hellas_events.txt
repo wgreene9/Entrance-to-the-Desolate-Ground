@@ -233,23 +233,7 @@ country_event = { #宿命之战
     }
 }
 
-country_event = { #宿命之战
-    id = EDG_SUG_events.9
-    title = EDG_SUG_events.9_title
-    desc = EDG_SUG_events.9_desc
-    picture = SWORD_OF_OSMAN_eventPicture
-    is_triggered_only = yes
-    fire_only_once = yes
 
-    option = {
-        name = EDG_SUG_events.9.aa
-        add_casus_belli = {
-            target = MHM
-            type = cb_SUG_hellas_at_war
-            months = 120
-            }
-    }
-}
 
 country_event = { #伊利亚特之路
     id = EDG_SUG_events.10

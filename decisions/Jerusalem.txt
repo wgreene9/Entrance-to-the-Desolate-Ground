@@ -3,6 +3,7 @@ country_decisions = {
 	kingdom_of_jerusalem = {
 		major = yes
 		potential = {
+			always = no
 			NOT = { has_country_flag = formed_jerusalem }
 			NOT = { exists = KOJ }
 			NOT = { tag = KNI }

@@ -268,6 +268,15 @@ declarewar = {
 			always = no
 		}
 	}
+	condition = {
+		tooltip = EDG_LKS_AI_CANT_DECLARE_WARS_BEFORE_DISASTER
+		potential = {
+			has_country_flag = EDG_flavorLKS_26_option_1_1_flag
+		}
+		allow = {
+			always = no
+		}
+	}
 	effect = {
 		on_war_declaration_effect = yes
 		if = {
@@ -378,6 +387,35 @@ declarewar = {
 				power_type = EDG_WAL_atrocity
 				value = 5
 			}
+		}
+		if = {
+			limit = {
+				has_country_flag = EDG_flavorLKS_69_option_5_1_flag
+				NOT = {
+					has_country_modifier = EDG_flavorLKS_69_option_6_effect_cooldown_modifier
+				}
+				FROM = {
+					NOT = {
+						religion_group = christian
+					}
+					NOT = {
+						religion_group = pagan
+					}
+				}
+			}
+			EDG_flavorLKS_69_option_6_effect = yes
+		}
+		if = {
+			limit = {
+				has_country_flag = EDG_flavorLKS_69_option_5_1_flag
+				NOT = {
+					has_country_modifier = EDG_flavorLKS_69_option_5_2_modifier
+				}
+			}
+			add_country_modifier = {
+                name = EDG_flavorLKS_69_option_5_2_modifier
+                duration = 3650
+            }
 		}
 	}
 }
@@ -726,6 +764,29 @@ guaranteeaction = {
 				value = 1
 			}
 		}
+		if = {
+			limit = {
+				has_country_flag = EDG_flavorLKS_69_option_3_1_flag
+				FROM = {
+					NOT = {
+						has_truce = ROOT
+					}
+					NOT = {
+						development = 50
+					}
+				}
+			}
+			FROM = {
+				add_opinion = {
+                    who = ROOT
+                    modifier = opinion_EDG_LKS_opinion_3
+                }
+				add_trust = {
+    				who = ROOT
+    				value = 20
+				}
+			}
+		}
 	}
 }
 threaten_war = {
@@ -1040,7 +1101,15 @@ vassalaction = {
 					value = 190
 				}
 			}
-			FROM = { is_at_war = no }
+			OR = {
+				FROM = { is_at_war = no }
+				hidden_trigger = {
+					custom_trigger_tooltip = {
+						name = EDG_flavorLKS_71_option_3_1_flag_tt
+						has_country_flag = EDG_flavorLKS_71_option_3_1_flag
+					}
+				}
+			}
 		}
 	}
 }
@@ -1618,6 +1687,145 @@ callaction = {
 			}
 		}
 	}
+	condition = { #我们拥有骑士精神的勇毅行正义，无畏向邪恶
+		potential = { 
+			FROM = {
+				religion = catholic	
+			}
+			OR = {
+				AND = {
+					OR = {
+						is_in_war = {
+							attacker_leader = LKS
+						}
+						is_in_war = {
+							defender_leader = LKS
+						}
+					}
+					LKS = {
+						has_country_flag = EDG_flavorLKS_71_option_2_1_flag
+						religion = catholic	
+					}
+				}
+				AND = {
+					OR = {
+						is_in_war = {
+							attacker_leader = EN2
+						}
+						is_in_war = {
+							defender_leader = EN2
+						}
+					}
+					EN2 = {
+						has_country_flag = EDG_flavorLKS_71_option_2_1_flag
+						religion = catholic	
+					}
+				}
+				AND = {
+					OR = {
+						is_in_war = {
+							attacker_leader = GBR
+						}
+						is_in_war = {
+							defender_leader = GBR
+						}
+					}
+					GBR = {
+						has_country_flag = EDG_flavorLKS_71_option_2_1_flag
+						religion = catholic	
+					}
+				}
+			}
+		}
+		allow = { 
+			OR = {
+				overlord_of = FROM        
+				is_subject_of = FROM 
+				NOT = {
+					FROM = {
+						religion = catholic	
+					}
+				}
+				tag = LKS
+				tag = EN2
+				tag = GBR 
+			}
+		}
+	}
+	condition = { #我们拥有骑士精神的忠诚于荣誉，言出即誓约
+		potential = { 
+			OR = {
+				FROM = {
+					alliance_with = LKS
+					trust = {
+						who = LKS
+						value = 60
+					}
+				}
+				FROM = {
+					alliance_with = EN2
+					trust = {
+						who = EN2
+						value = 60
+					}
+				}
+				FROM = {
+					alliance_with = GBR
+					trust = {
+						who = GBR
+						value = 60
+					}
+				}
+			}
+			OR = {
+				AND = {
+					is_in_war = {
+						attacker_leader = LKS
+					}
+					LKS = {
+						has_country_flag = EDG_flavorLKS_71_option_1_1_flag
+						is_papal_controller = yes
+						NOT = {
+                			has_country_modifier = dishonoured_alliance
+            			}
+					}
+				}
+				AND = {
+					is_in_war = {
+						attacker_leader = LKS
+					}
+					EN2 = {
+						has_country_flag = EDG_flavorLKS_71_option_1_1_flag
+						is_papal_controller = yes
+						NOT = {
+                			has_country_modifier = dishonoured_alliance
+            			}
+					}
+				}
+				AND = {
+					is_in_war = {
+						attacker_leader = LKS
+					}
+					GBR = {
+						has_country_flag = EDG_flavorLKS_71_option_1_1_flag
+						is_papal_controller = yes
+						NOT = {
+                			has_country_modifier = dishonoured_alliance
+            			}
+					}
+				}
+			}
+		}
+		allow = { 
+			OR = {
+				overlord_of = FROM        
+				is_subject_of = FROM 
+				tag = LKS
+				tag = EN2
+				tag = GBR 
+			}
+		}
+	}
 	effect = {
 		if = {
 			limit = {
@@ -1692,6 +1900,41 @@ support_independence_action = {
 			FROM = {
 				tag = KOK
 			}
+		}
+	}
+	condition = {
+		tooltip = EDG_LKS_We_are_facing_constraints
+		potential = {
+			tag = LKS
+		}
+		allow = {
+			always = no
+		}
+	}
+	condition = {
+		tooltip = EDG_LKS_Loyal_to_the_country
+		potential = {
+			FROM = {
+				overlord = {
+					has_country_flag = EDG_flavorLKS_69_option_4_1_flag
+				}
+			}
+		}
+		allow = {
+			always = no
+		}
+	}
+	condition = {
+		tooltip = EDG_LKS_The_Fourth_Great_Famine_diplomatic_tt
+		potential = {
+			FROM = {
+				overlord = {
+					has_disaster = EDG_LKS_The_Fourth_Great_Famine
+				}
+			}
+		}
+		allow = {
+			always = no
 		}
 	}
 }

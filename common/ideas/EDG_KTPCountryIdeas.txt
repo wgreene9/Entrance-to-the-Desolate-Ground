@@ -1,0 +1,36 @@
+# KTP 专属国家理念；free 使新开局自动采用，成立 KOJ/FRK 的专属决议保留本组。
+# 不限制宗教或政体，避免改宗、世俗化后丢失本国理念资格。
+EDG_KTP_ideas = {
+	start = {
+		infantry_power = 0.20
+		infantry_cost = -0.20
+	}
+	bonus = { discipline = 0.05 }
+	trigger = { tag = KTP }
+	free = yes
+	EDG_KTP_ideas_1 = {
+		missionaries = 1
+		global_missionary_strength = 0.02
+	}
+	EDG_KTP_ideas_2 = {
+		defensiveness = 0.20
+		fort_maintenance_modifier = -0.20
+	}
+	EDG_KTP_ideas_3 = {
+		global_tax_modifier = 0.10
+		global_manpower_modifier = 0.20
+	}
+	EDG_KTP_ideas_4 = {
+		interest = -1
+		trade_efficiency = 0.10
+	}
+	EDG_KTP_ideas_5 = {
+		galley_power = 0.20
+		land_attrition = -0.10
+	}
+	EDG_KTP_ideas_6 = {
+		army_tradition = 0.5
+		manpower_recovery_speed = 0.20
+	}
+	EDG_KTP_ideas_7 = { province_warscore_cost = -0.2 }
+}

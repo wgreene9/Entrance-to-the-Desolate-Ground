@@ -1,0 +1,14 @@
+﻿l_english:
+ EDG_Caliph_authority_value_empty:0 ""
+ EDG_sunni_Caliph_GUI_big_shield_tooltip:0 "[Root.GetNameEDG_sunni_Caliph_GUI_big_shield_tooltip]\n\n§Y<S>m§!ÈTÌ‘ÑS„vCgZžX•SÖS³QŽNbìNŒTbìN„v^—g!^SýVNbåb	g„v§Y<S>m§!wýN„vpeÏ‘ÿÏk§M20§!*N<S>mwýNSO:NbìNÐc›O§M1§!¹p<S>mÈTÌ‘ÑSCgZÿÏkt^gY·ƒ—V§M10§!¹pCgZ09hncbìNŒTbìN„v^SýV°s	g„v<S>mwýNÿbìNS·ƒ—V‚YNHeœgÿ"
+ EDG_sunni_Caliph_authority_bg:0 "[Root.GetEDG_sunni_Caliph_authority_value]"
+ EDG_sunni_Caliph_authority_value_active:0 "[EDG_sunni_Caliph_target.EDG_sunni_Caliph_authority_var.GetValue]"
+ EDG_sunni_Caliph_authority_bg_tt:0 "[Root.GetEDG_sunni_Caliph_authority_bg_tt]"
+ EDG_sunni_Caliph_authority_bg_tt_active:0 "SVMR„v§YÈTÌ‘ÑSCgZ§!:N§Y[EDG_sunni_Caliph_target.EDG_sunni_Caliph_authority_var.GetValue]§!"
+ EDG_sunni_Caliph_authority_bg_tt_die:0 "§Y<S>mÈTÌ‘ÑS§!òTˆm¡N"
+ EDG_shiite_Caliph_GUI_big_shield_tooltip:0 "[Root.GetNameEDG_shiite_Caliph_GUI_big_shield_tooltip]\n\n§YÀNöS>m§!ÈTÌ‘ÑS„vCgZžX•SÖS³QŽNbìNŒTbìN„v^—g!^SýVNbåb	g„v§YÀNöS>m§!wýN„vpeÏ‘ÿÏk§M20§!*NÀNöS>mwýNSO:NbìNÐc›O§M1§!¹pÀNöS>mÈTÌ‘ÑSCgZÿÏkt^gY·ƒ—V§M10§!¹pCgZ09hncbìNŒTbìN„v^SýV°s	g„vÀNöS>mwýNÿbìNS·ƒ—V‚YNHeœgÿ"
+ EDG_shiite_Caliph_authority_bg:0 "[Root.GetEDG_shiite_Caliph_authority_value]"
+ EDG_shiite_Caliph_authority_value_active:0 "[EDG_shiite_Caliph_target.EDG_shiite_Caliph_authority_var.GetValue]"
+ EDG_shiite_Caliph_authority_bg_tt:0 "[Root.GetEDG_shiite_Caliph_authority_bg_tt]"
+ EDG_shiite_Caliph_authority_bg_tt_active:0 "SVMR„v§YÈTÌ‘ÑSCgZ§!:N§Y[EDG_shiite_Caliph_target.EDG_shiite_Caliph_authority_var.GetValue]§!"
+ EDG_shiite_Caliph_authority_bg_tt_die:0 "§YÀNöS>mÈTÌ‘ÑS§!òTˆm¡N"

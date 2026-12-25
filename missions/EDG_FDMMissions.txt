@@ -3,20 +3,14 @@ EDG_FDM_mission_1 = {
 	generic = no
 	ai = yes
 	has_country_shield = yes
-	potential = {
-		tag = FDM
-	}
+	potential = { tag = FDM }
 	EDG_FDM_mission_1_2 = {
 		icon = mission_explore_the_world
 		position = 2
-		required_missions = {
-			EDG_FDM_mission_2_1
-		}
+		required_missions = { EDG_FDM_mission_2_1 }
 		provinces_to_highlight = {
 			area = macaronesia_area
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			num_of_explorers = 1
@@ -32,11 +26,7 @@ EDG_FDM_mission_1 = {
 		}
 		effect = {
 			if = {
-				limit = {
-					any_owned_province = {
-						culture = EDG_FDM_maghrebi_culture
-					}
-				}
+				limit = { any_owned_province = { culture = EDG_FDM_maghrebi_culture } }
 				macaronesia_area = {
 					change_culture = EDG_FDM_maghrebi_culture
 					change_religion = ROOT
@@ -57,9 +47,7 @@ EDG_FDM_mission_1 = {
 	EDG_FDM_mission_1_4 = {
 		icon = mission_the_sultan_of_morocco
 		position = 4
-		required_missions = {
-			EDG_FDM_mission_3_3
-		}
+		required_missions = { EDG_FDM_mission_3_3 }
 		provinces_to_highlight = {
 			OR = {
 				province_id = 4562
@@ -71,14 +59,10 @@ EDG_FDM_mission_1 = {
 				province_id = 343
 				province_id = 2467
 			}
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
-			NOT = {
-				exists = FEZ
-			}
+			NOT = { exists = FEZ }
 			owns_core_province = 4562
 			owns_core_province = 2465
 			owns_core_province = 335
@@ -93,15 +77,11 @@ EDG_FDM_mission_1 = {
 				name = "EDG_FDM_mission_1_4_modifier"
 				duration = 9125
 			}
-			country_event = {
-				id = EDG_FDMEvents.2
-			}
+			country_event = { id = EDG_FDMEvents.2 }
 			custom_tooltip = EDG_SPACE_TT
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_if_we_are_still_under_the_disaster_tt
-				first_limit = "
-					has_disaster = EDG_FDM_path_of_rebirth_disaster
-				"
+				first_limit = "has_disaster = EDG_FDM_path_of_rebirth_disaster"
 				first_effect = "
 					custom_tooltip = EDG_FDM_path_of_rebirth_disaster_bonus_tt_1
 					add_government_power = {
@@ -116,14 +96,10 @@ EDG_FDM_mission_1 = {
 	EDG_FDM_mission_1_6 = {
 		icon = mission_consolidate_the_state
 		position = 6
-		required_missions = {
-			EDG_FDM_mission_2_5
-		}
+		required_missions = { EDG_FDM_mission_2_5 }
 		provinces_to_highlight = {
 			region = iberia_region
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			num_of_owned_provinces_with = {
@@ -131,22 +107,16 @@ EDG_FDM_mission_1 = {
 				region = iberia_region
 			}
 			owns_core_province = 225
-			NOT = {
-				exists = CIE
-			}
+			NOT = { exists = CIE }
 		}
 		effect = {
 			custom_tooltip = EDG_FDM_mission_1_6_tt_1
 			custom_tooltip = EDG_SPACE_TT
-			country_event = {
-				id = EDG_FDMEvents.12
-			}
+			country_event = { id = EDG_FDMEvents.12 }
 			custom_tooltip = EDG_SPACE_TT
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_if_we_are_still_under_the_disaster_tt
-				first_limit = "
-					has_disaster = EDG_FDM_path_of_rebirth_disaster
-				"
+				first_limit = "has_disaster = EDG_FDM_path_of_rebirth_disaster"
 				first_effect = "
 					add_government_power = {
 						mechanic_type = EDG_FDM_path_of_rebirth_mechanic
@@ -160,10 +130,7 @@ EDG_FDM_mission_1 = {
 	EDG_FDM_mission_1_9 = {
 		icon = mam_ethiopia
 		position = 9
-		required_missions = {
-			EDG_FDM_mission_1_6
-			EDG_FDM_mission_3_8
-		}
+		required_missions = { EDG_FDM_mission_1_6 EDG_FDM_mission_3_8 }
 		provinces_to_highlight = {
 			OR = {
 				area = red_sea_coast_area
@@ -172,9 +139,7 @@ EDG_FDM_mission_1 = {
 				area = upper_nubia_area
 				area = sennar_area
 			}
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			num_of_owned_provinces_with = {
@@ -194,9 +159,7 @@ EDG_FDM_mission_1 = {
 				share = -5
 			}
 			custom_tooltip = EDG_SPACE_TT
-			country_event = {
-				id = flavor_mam.105
-			}
+			country_event = { id = flavor_mam.105 }
 			custom_tooltip = flavor_mam.105_tt
 			custom_tooltip = EDG_SPACE_TT
 			add_country_modifier = {
@@ -208,9 +171,7 @@ EDG_FDM_mission_1 = {
 	EDG_FDM_mission_1_10 = {
 		icon = mission_restore_trade_superiority
 		position = 10
-		required_missions = {
-			EDG_FDM_mission_1_9
-		}
+		required_missions = { EDG_FDM_mission_1_9 }
 		provinces_to_highlight = {
 			OR = {
 				area = tigray_area
@@ -221,9 +182,7 @@ EDG_FDM_mission_1 = {
 				area = shewa_area
 				area = hadiya_area
 			}
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			num_of_owned_provinces_with = {
@@ -246,28 +205,18 @@ EDG_FDM_mission_1 = {
 					amount = 10
 					effect = "
 						random_owned_province = {
-							limit = {
-								religion = coptic
-							}
+							limit = { religion = coptic }
 							change_religion = shiite
 						}
 					"
 				}
 			}
 			custom_tooltip = EDG_SPACE_TT
-			unlock_estate_privilege = {
-				estate_privilege = estate_burghers_control_over_the_mint
-			}
+			unlock_estate_privilege = { estate_privilege = estate_burghers_control_over_the_mint }
 			custom_tooltip = EDG_SPACE_TT
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_mission_1_10_tt_2
-				first_limit = "
-					all_country = {
-						NOT = {
-							religion = coptic
-						}
-					}
-				"
+				first_limit = "all_country = { NOT = { religion = coptic } }"
 				first_effect = "
 					add_country_modifier = {
 						name = EDG_FDM_mission_1_10_modifier
@@ -280,9 +229,7 @@ EDG_FDM_mission_1 = {
 	EDG_FDM_mission_1_11 = {
 		icon = mission_unite_west_india
 		position = 11
-		required_missions = {
-			EDG_FDM_mission_1_10
-		}
+		required_missions = { EDG_FDM_mission_1_10 }
 		provinces_to_highlight = {
 			OR = {
 				area = ifat_area
@@ -292,9 +239,7 @@ EDG_FDM_mission_1 = {
 				area = ajuuran_area
 				area = mogadishu_area
 			}
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			num_of_owned_provinces_with = {
@@ -313,9 +258,7 @@ EDG_FDM_mission_1 = {
 			custom_tooltip = EDG_FDM_mission_1_11_tt_1
 			hidden_effect = {
 				africa = {
-					limit = {
-						has_discovered = ROOT
-					}
+					limit = { has_discovered = ROOT }
 					add_permanent_claim = ROOT
 				}
 			}
@@ -324,11 +267,7 @@ EDG_FDM_mission_1 = {
 	EDG_FDM_mission_1_13 = {
 		icon = per_muslim_integration
 		position = 13
-		trigger = {
-			NOT = {
-				has_estate_privilege = estate_EDG_FDM_dynasty_of_minority
-			}
-		}
+		trigger = { NOT = { has_estate_privilege = estate_EDG_FDM_dynasty_of_minority } }
 		effect = {
 			custom_tooltip = EDG_FDM_mission_1_13_tt_1
 			set_country_flag = improved_expansionist_zealotry
@@ -337,9 +276,7 @@ EDG_FDM_mission_1 = {
 	EDG_FDM_mission_1_15 = {
 		icon = mission_secure_hajj_ports
 		position = 15
-		required_missions = {
-			EDG_FDM_mission_2_14
-		}
+		required_missions = { EDG_FDM_mission_2_14 }
 		provinces_to_highlight = {
 			OR = {
 				province_id = 384
@@ -392,15 +329,11 @@ EDG_FDM_mission_1 = {
 	EDG_FDM_mission_1_16 = {
 		icon = per_unify_the_shia_realms
 		position = 16
-		required_missions = {
-			EDG_FDM_mission_1_15
-		}
+		required_missions = { EDG_FDM_mission_1_15 }
 		trigger = {
 			OR = {
 				piety = 0.9
-				NOT = {
-					piety = -0.89
-				}
+				NOT = { piety = -0.89 }
 			}
 		}
 		effect = {
@@ -408,9 +341,7 @@ EDG_FDM_mission_1 = {
 			custom_tooltip = EDG_SPACE_TT
 			simple_dynamic_effect = {
 				first_custom_tooltip = ARB_if_legalism
-				first_limit = "
-					piety = 0.9
-				"
+				first_limit = "piety = 0.9"
 				first_effect = "
 					set_country_flag = ARB_buff_enforce_religious_unity_flag
 					custom_tooltip = ARB_buff_enforce_religious_unity
@@ -418,14 +349,15 @@ EDG_FDM_mission_1 = {
 						if = {
 							limit = { has_ruler_modifier = muslim_enforced_religion }
 							remove_country_modifier = muslim_enforced_religion
-							add_ruler_modifier = { name = muslim_enforced_religion duration = -1 }
+							add_ruler_modifier = {
+								name = muslim_enforced_religion
+								duration = -1
+							}
 						}
 					}
 				"
 				second_custom_tooltip = ARB_if_mysticism
-				second_limit = "
-					NOT = { piety = -0.89 }
-				"
+				second_limit = "NOT = { piety = -0.89 }"
 				second_effect = "
 					custom_tooltip = ARB_grant_access_to_muslim_holy_orders
 					set_country_flag = ARB_grant_access_to_muslim_holy_orders_flag
@@ -436,16 +368,10 @@ EDG_FDM_mission_1 = {
 	EDG_FDM_mission_1_18 = {
 		icon = professional_army
 		position = 18
-		trigger = {
-			num_of_cavalry = 50
-		}
+		trigger = { num_of_cavalry = 50 }
 		effect = {
 			custom_tooltip = EDG_FDM_mission_1_18_tt_1
-			hidden_effect = {
-				enable_estate_effect = {
-					estate = estate_nomadic_tribes
-				}
-			}
+			hidden_effect = { enable_estate_effect = { estate = estate_nomadic_tribes } }
 			custom_tooltip = EDG_SPACE_TT
 			add_country_modifier = {
 				name = "EDG_FDM_mission_1_18_modifier_1"
@@ -457,9 +383,7 @@ EDG_FDM_mission_1 = {
 			}
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_mission_1_18_tt_2
-				first_limit = "
-					has_age_ability = ab_cavalry_armies
-				"
+				first_limit = "has_age_ability = ab_cavalry_armies"
 				first_effect = "
 					custom_tooltip = EDG_FDM_mission_1_18_tt_3
 					set_country_flag = EDG_FDM_mission_1_18_flag
@@ -470,18 +394,14 @@ EDG_FDM_mission_1 = {
 	EDG_FDM_mission_1_19 = {
 		icon = mission_non-western_cavalry_raid
 		position = 19
-		required_missions = {
-			EDG_FDM_mission_1_18
-		}
+		required_missions = { EDG_FDM_mission_1_18 }
 		provinces_to_highlight = {
 			OR = {
 				is_core = CIO
 				is_core = ALX
 				is_core = MAM
 			}
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			primary_culture = al_misr_arabic
@@ -499,9 +419,7 @@ EDG_FDM_mission_1 = {
 			cavalry_fraction = 0.75
 		}
 		effect = {
-			add_army_tradition_or_mil_power = {
-				amount = 15
-			}
+			add_army_tradition_or_mil_power = { amount = 15 }
 			custom_tooltip = EDG_SPACE_TT
 			custom_tooltip = EDG_FDM_mission_1_19_tt_2
 			hidden_effect = {
@@ -518,15 +436,11 @@ EDG_FDM_mission_1 = {
 	EDG_FDM_mission_1_20 = {
 		icon = mission_cossack_cavalry
 		position = 20
-		required_missions = {
-			EDG_FDM_mission_1_19
-		}
+		required_missions = { EDG_FDM_mission_1_19 }
 		trigger = {
 			land_forcelimit = 200
 			num_of_cavalry = 150
-			NOT = {
-				num_of_infantry = 1
-			}
+			NOT = { num_of_infantry = 1 }
 			num_of_regiments_at_full_drill = 75
 		}
 		effect = {
@@ -543,15 +457,10 @@ EDG_FDM_mission_1 = {
 	EDG_FDM_mission_1_21 = {
 		icon = mam_recruit_the_mamluks
 		position = 21
-		required_missions = {
-			EDG_FDM_mission_1_20
-			EDG_FDM_mission_2_20
-		}
+		required_missions = { EDG_FDM_mission_1_20 EDG_FDM_mission_2_20 }
 		provinces_to_highlight = {
 			trade_goods = livestock
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			num_of_owned_provinces_with = {
@@ -582,12 +491,8 @@ EDG_FDM_mission_1 = {
 			custom_tooltip = EDG_SPACE_TT
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_mission_1_23_tt_1
-				first_limit = "
-					has_estate_privilege = estate_nobles_statutory_rights
-				"
-				first_effect = "
-					remove_estate_privilege = estate_nobles_statutory_rights
-				"
+				first_limit = "has_estate_privilege = estate_nobles_statutory_rights"
+				first_effect = "remove_estate_privilege = estate_nobles_statutory_rights"
 			}
 			custom_tooltip = EDG_SPACE_TT
 			add_country_modifier = {
@@ -599,9 +504,7 @@ EDG_FDM_mission_1 = {
 	EDG_FDM_mission_1_24 = {
 		icon = mission_renovate_kannauj
 		position = 24
-		required_missions = {
-			EDG_FDM_mission_1_23
-		}
+		required_missions = { EDG_FDM_mission_1_23 }
 		trigger = {
 			adm_tech = 7
 			has_reform = EDG_FDM_diwan_centralization_reform
@@ -624,10 +527,7 @@ EDG_FDM_mission_1 = {
 	EDG_FDM_mission_1_25 = {
 		icon = a_strong_government
 		position = 25
-		required_missions = {
-			EDG_FDM_mission_1_24
-			EDG_FDM_mission_2_24
-		}
+		required_missions = { EDG_FDM_mission_1_24 EDG_FDM_mission_2_24 }
 		trigger = {
 			num_of_owned_provinces_with = {
 				value = 50
@@ -643,9 +543,7 @@ EDG_FDM_mission_1 = {
 			custom_tooltip = EDG_FDM_mission_1_25_tt_1
 			hidden_effect = {
 				every_owned_province = {
-					limit = {
-						has_building = courthouse
-					}
+					limit = { has_building = courthouse }
 					upgrade_courthouse_building = yes
 				}
 			}
@@ -654,10 +552,7 @@ EDG_FDM_mission_1 = {
 	EDG_FDM_mission_1_26 = {
 		icon = immaculate_government
 		position = 26
-		required_missions = {
-			EDG_FDM_mission_1_25
-			EDG_FDM_mission_2_25
-		}
+		required_missions = { EDG_FDM_mission_1_25 EDG_FDM_mission_2_25 }
 		trigger = {
 			OR = {
 				has_completed_all_reforms_trigger = yes
@@ -679,9 +574,7 @@ EDG_FDM_mission_1 = {
 	EDG_FDM_mission_1_28 = {
 		icon = mission_non-western_cavalry_raid
 		position = 28
-		required_missions = {
-			EDG_FDM_mission_2_27
-		}
+		required_missions = { EDG_FDM_mission_2_27 }
 		provinces_to_highlight = {
 			OR = {
 				culture_group = slavic
@@ -690,9 +583,7 @@ EDG_FDM_mission_1 = {
 				culture_group = south_slavic
 				culture_group = carpathian
 			}
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			num_of_owned_provinces_with = {
@@ -711,9 +602,7 @@ EDG_FDM_mission_1 = {
 			tooltip = {
 				add_treasury = 25
 				add_manpower = 1
-				add_prestige_or_monarch_power = {
-					amount = 2
-				}
+				add_prestige_or_monarch_power = { amount = 2 }
 			}
 			hidden_effect = {
 				every_owned_province = {
@@ -729,9 +618,7 @@ EDG_FDM_mission_1 = {
 					ROOT = {
 						add_treasury = 25
 						add_manpower = 1
-						add_prestige_or_monarch_power = {
-							amount = 2
-						}
+						add_prestige_or_monarch_power = { amount = 2 }
 					}
 				}
 			}
@@ -791,9 +678,7 @@ EDG_FDM_mission_1 = {
 			}
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_mission_3_26_tt_2
-				first_limit = "
-					has_country_modifier = EDG_FDM_mission_3_26_modifier
-				"
+				first_limit = "has_country_modifier = EDG_FDM_mission_3_26_modifier"
 				first_effect = "
 					custom_tooltip = EDG_FDM_mission_3_26_tt_3
 					hidden_effect = {
@@ -810,11 +695,7 @@ EDG_FDM_mission_1 = {
 	EDG_FDM_mission_1_29 = {
 		icon = mission_devastate_christianity
 		position = 29
-		required_missions = {
-			EDG_FDM_mission_1_28
-			EDG_FDM_mission_2_28
-			EDG_FDM_mission_3_28
-		}
+		required_missions = { EDG_FDM_mission_1_28 EDG_FDM_mission_2_28 EDG_FDM_mission_3_28 }
 		provinces_to_highlight = {
 			OR = {
 				culture_group = baltic
@@ -841,37 +722,23 @@ EDG_FDM_mission_1 = {
 		effect = {
 			custom_tooltip = EDG_FDM_mission_1_29_tt_1
 			pick_best_tags = {
-				global_trigger = "
-					religion_group = christian
-				"
+				global_trigger = "religion_group = christian"
 				scale = total_development
 				5 = yes
 				event_target_name = EDG_FDM_mission_1_29_country_target
 			}
 			hidden_effect = {
-				event_target:EDG_FDM_mission_1_29_country_target_1 = {
-					add_stability = -2
-				}
-				event_target:EDG_FDM_mission_1_29_country_target_2 = {
-					add_stability = -2
-				}
-				event_target:EDG_FDM_mission_1_29_country_target_3 = {
-					add_stability = -2
-				}
-				event_target:EDG_FDM_mission_1_29_country_target_4 = {
-					add_stability = -2
-				}
-				event_target:EDG_FDM_mission_1_29_country_target_5 = {
-					add_stability = -2
-				}
+				event_target:EDG_FDM_mission_1_29_country_target_1 = { add_stability = -2 }
+				event_target:EDG_FDM_mission_1_29_country_target_2 = { add_stability = -2 }
+				event_target:EDG_FDM_mission_1_29_country_target_3 = { add_stability = -2 }
+				event_target:EDG_FDM_mission_1_29_country_target_4 = { add_stability = -2 }
+				event_target:EDG_FDM_mission_1_29_country_target_5 = { add_stability = -2 }
 			}
 			custom_tooltip = EDG_SPACE_TT
 			custom_tooltip = EDG_FDM_mission_1_29_tt_2
 			hidden_effect = {
 				every_owned_province = {
-					limit = {
-						continent = europe
-					}
+					limit = { continent = europe }
 					ROOT = {
 						change_variable = {
 							which = EDG_shiite_Caliph_authority_var
@@ -883,9 +750,7 @@ EDG_FDM_mission_1 = {
 			custom_tooltip = EDG_SPACE_TT
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_mission_3_26_tt_2
-				first_limit = "
-					has_country_modifier = EDG_FDM_mission_3_26_modifier
-				"
+				first_limit = "has_country_modifier = EDG_FDM_mission_3_26_modifier"
 				first_effect = "
 					custom_tooltip = EDG_FDM_mission_3_26_tt_3
 					hidden_effect = {
@@ -902,14 +767,10 @@ EDG_FDM_mission_1 = {
 	EDG_FDM_mission_1_30 = {
 		icon = weaken_france
 		position = 30
-		required_missions = {
-			EDG_FDM_mission_1_29
-		}
+		required_missions = { EDG_FDM_mission_1_29 }
 		provinces_to_highlight = {
 			culture_group = french
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			owns = 183
@@ -920,15 +781,11 @@ EDG_FDM_mission_1 = {
 			}
 		}
 		effect = {
-			country_event = {
-				id = EDG_FDMEvents.123
-			}
+			country_event = { id = EDG_FDMEvents.123 }
 			custom_tooltip = EDG_SPACE_TT
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_mission_3_26_tt_2
-				first_limit = "
-					has_country_modifier = EDG_FDM_mission_3_26_modifier
-				"
+				first_limit = "has_country_modifier = EDG_FDM_mission_3_26_modifier"
 				first_effect = "
 					custom_tooltip = EDG_FDM_mission_3_26_tt_3
 					hidden_effect = {
@@ -945,16 +802,10 @@ EDG_FDM_mission_1 = {
 	EDG_FDM_mission_1_31 = {
 		icon = join_the_empire
 		position = 31
-		required_missions = {
-			EDG_FDM_mission_1_30
-			EDG_FDM_mission_2_30
-			EDG_FDM_mission_3_30
-		}
+		required_missions = { EDG_FDM_mission_1_30 EDG_FDM_mission_2_30 EDG_FDM_mission_3_30 }
 		provinces_to_highlight = {
 			culture_group = germanic
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			num_of_owned_provinces_with = {
@@ -964,17 +815,11 @@ EDG_FDM_mission_1 = {
 		}
 		effect = {
 			custom_tooltip = EDG_FDM_mission_1_31_tt_1
-			hidden_effect = {
-				every_owned_province = {
-					clear_rebels = yes
-				}
-			}
+			hidden_effect = { every_owned_province = { clear_rebels = yes } }
 			custom_tooltip = EDG_SPACE_TT
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_mission_3_26_tt_2
-				first_limit = "
-					has_country_modifier = EDG_FDM_mission_3_26_modifier
-				"
+				first_limit = "has_country_modifier = EDG_FDM_mission_3_26_modifier"
 				first_effect = "
 					custom_tooltip = EDG_FDM_mission_3_26_tt_3
 					hidden_effect = {
@@ -989,21 +834,16 @@ EDG_FDM_mission_1 = {
 		}
 	}
 }
-
 EDG_FDM_mission_2 = {
 	slot = 2
 	generic = no
 	ai = yes
 	has_country_shield = yes
-	potential = {
-		tag = FDM
-	}
+	potential = { tag = FDM }
 	EDG_FDM_mission_2_1 = {
 		icon = mission_arabian_ports
 		position = 1
-		provinces_to_highlight = {
-			owned_by = ROOT
-		}
+		provinces_to_highlight = { owned_by = ROOT }
 		trigger = {
 			num_of_admirals = 1
 			num_of_light_ship = 5
@@ -1036,14 +876,10 @@ EDG_FDM_mission_2 = {
 	EDG_FDM_mission_2_3 = {
 		icon = mission_exploration
 		position = 3
-		required_missions = {
-			EDG_FDM_mission_1_2
-		}
+		required_missions = { EDG_FDM_mission_1_2 }
 		provinces_to_highlight = {
 			province_id = 1111
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			1111 = {
@@ -1056,11 +892,7 @@ EDG_FDM_mission_2 = {
 		}
 		effect = {
 			if = {
-				limit = {
-					any_owned_province = {
-						culture = EDG_FDM_maghrebi_culture
-					}
-				}
+				limit = { any_owned_province = { culture = EDG_FDM_maghrebi_culture } }
 				1111 = {
 					change_culture = berber
 					change_religion = ROOT
@@ -1080,19 +912,13 @@ EDG_FDM_mission_2 = {
 			custom_tooltip = EDG_FDM_mission_2_3_tt_1
 			custom_tooltip = EDG_SPACE_TT
 			custom_tooltip = EDG_FDM_mission_2_3_tt_2
-			hidden_effect = {
-				africa_superregion = {
-					discover_country = ROOT
-				}
-			}
+			hidden_effect = { africa_superregion = { discover_country = ROOT } }
 		}
 	}
 	EDG_FDM_mission_2_4 = {
 		icon = mission_reclaim_morocco
 		position = 4
-		required_missions = {
-			EDG_FDM_mission_3_3
-		}
+		required_missions = { EDG_FDM_mission_3_3 }
 		provinces_to_highlight = {
 			OR = {
 				province_id = 344
@@ -1108,14 +934,10 @@ EDG_FDM_mission_2 = {
 				province_id = 1110
 				province_id = 347
 			}
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
-			NOT = {
-				exists = MRK
-			}
+			NOT = { exists = MRK }
 			owns_core_province = 344
 			owns_core_province = 342
 			owns_core_province = 4564
@@ -1134,15 +956,11 @@ EDG_FDM_mission_2 = {
 				name = "EDG_FDM_mission_2_4_modifier"
 				duration = 9125
 			}
-			country_event = {
-				id = EDG_FDMEvents.3
-			}
+			country_event = { id = EDG_FDMEvents.3 }
 			custom_tooltip = EDG_SPACE_TT
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_if_we_are_still_under_the_disaster_tt
-				first_limit = "
-					has_disaster = EDG_FDM_path_of_rebirth_disaster
-				"
+				first_limit = "has_disaster = EDG_FDM_path_of_rebirth_disaster"
 				first_effect = "
 					custom_tooltip = EDG_FDM_path_of_rebirth_disaster_bonus_tt_2
 					add_government_power = {
@@ -1157,12 +975,8 @@ EDG_FDM_mission_2 = {
 	EDG_FDM_mission_2_5 = {
 		icon = mission_subjugate_saurashtra
 		position = 5
-		required_missions = {
-			EDG_FDM_mission_1_4
-		}
-		provinces_to_highlight = {
-			province_id = 1751
-		}
+		required_missions = { EDG_FDM_mission_1_4 }
+		provinces_to_highlight = { province_id = 1751 }
 		trigger = {
 			1751 = {
 				OR = {
@@ -1185,28 +999,18 @@ EDG_FDM_mission_2 = {
 		}
 		effect = {
 			pick_best_tags = {
-				global_trigger = "
-					capital_scope = {
-						region = iberia_region
-					}
-				"
+				global_trigger = "capital_scope = { region = iberia_region }"
 				scale = total_development
 				1 = yes
 				event_target_name = "EDG_FDM_mission_2_5_country_target"
 			}
-			event_target:EDG_FDM_mission_2_5_country_target_1 = {
-				country_event = {
-					id = EDG_FDMEvents.6
-				}
-			}
+			event_target:EDG_FDM_mission_2_5_country_target_1 = { country_event = { id = EDG_FDMEvents.6 } }
 			custom_tooltip = EDG_SPACE_TT
 			custom_tooltip = EDG_FDM_mission_2_5_tt_1
 			custom_tooltip = EDG_SPACE_TT
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_if_we_are_still_under_the_disaster_tt
-				first_limit = "
-					has_disaster = EDG_FDM_path_of_rebirth_disaster
-				"
+				first_limit = "has_disaster = EDG_FDM_path_of_rebirth_disaster"
 				first_effect = "
 					custom_tooltip = EDG_FDM_path_of_rebirth_disaster_bonus_tt_6
 					add_government_power = {
@@ -1221,17 +1025,13 @@ EDG_FDM_mission_2 = {
 	EDG_FDM_mission_2_7 = {
 		icon = arb_sicily
 		position = 7
-		required_missions = {
-			EDG_FDM_mission_3_6
-		}
+		required_missions = { EDG_FDM_mission_3_6 }
 		provinces_to_highlight = {
 			OR = {
 				area = sicily_area
 				area = western_sicily_area
 			}
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			sicily_area = {
@@ -1246,9 +1046,7 @@ EDG_FDM_mission_2 = {
 		effect = {
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_mission_2_7_tt_1
-				first_limit = "
-					overlord_of = SIC
-				"
+				first_limit = "overlord_of = SIC"
 				first_effect = "
 					SIC = {
 						add_liberty_desire = -100
@@ -1279,9 +1077,7 @@ EDG_FDM_mission_2 = {
 			custom_tooltip = EDG_SPACE_TT
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_if_we_are_still_under_the_disaster_tt
-				first_limit = "
-					has_disaster = EDG_FDM_path_of_rebirth_disaster
-				"
+				first_limit = "has_disaster = EDG_FDM_path_of_rebirth_disaster"
 				first_effect = "
 					add_government_power = {
 						mechanic_type = EDG_FDM_path_of_rebirth_mechanic
@@ -1295,18 +1091,14 @@ EDG_FDM_mission_2 = {
 	EDG_FDM_mission_2_9 = {
 		icon = defend_the_city
 		position = 9
-		required_missions = {
-			EDG_FDM_mission_3_8
-		}
+		required_missions = { EDG_FDM_mission_3_8 }
 		provinces_to_highlight = {
 			OR = {
 				area = aleppo_area
 				area = syrian_desert_area
 				area = al_jazira_area
 			}
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			owns_core_province = 377
@@ -1331,17 +1123,13 @@ EDG_FDM_mission_2 = {
 	EDG_FDM_mission_2_10 = {
 		icon = mission_zim_strong_rulership
 		position = 10
-		required_missions = {
-			EDG_FDM_mission_2_9
-		}
+		required_missions = { EDG_FDM_mission_2_9 }
 		provinces_to_highlight = {
 			OR = {
 				area = aydin_area
 				area = cukurova_area
 			}
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			num_of_owned_provinces_with = {
@@ -1366,18 +1154,14 @@ EDG_FDM_mission_2 = {
 	EDG_FDM_mission_2_11 = {
 		icon = mission_thirty_years_war
 		position = 11
-		required_missions = {
-			EDG_FDM_mission_2_10
-		}
+		required_missions = { EDG_FDM_mission_2_10 }
 		provinces_to_highlight = {
 			OR = {
 				area = rum_area
 				area = karaman_area
 				area = dulkadir_area
 			}
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			num_of_owned_provinces_with = {
@@ -1403,15 +1187,10 @@ EDG_FDM_mission_2 = {
 	EDG_FDM_mission_2_12 = {
 		icon = mission_turkish_merchants
 		position = 12
-		required_missions = {
-			EDG_FDM_mission_1_11
-			EDG_FDM_mission_2_11
-		}
+		required_missions = { EDG_FDM_mission_1_11 EDG_FDM_mission_2_11 }
 		provinces_to_highlight = {
 			region = anatolia_region
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			num_of_owned_provinces_with = {
@@ -1429,9 +1208,7 @@ EDG_FDM_mission_2 = {
 	EDG_FDM_mission_2_14 = {
 		icon = mission_saint_basils_cathedral
 		position = 14
-		required_missions = {
-			EDG_FDM_mission_1_13
-		}
+		required_missions = { EDG_FDM_mission_1_13 }
 		trigger = {
 			check_variable = {
 				which = EDG_shiite_Caliph_decree_use_times
@@ -1440,17 +1217,13 @@ EDG_FDM_mission_2 = {
 		}
 		effect = {
 			custom_tooltip = EDG_FDM_mission_2_14_tt_1
-			country_event = {
-				id = EDG_FDMEvents.70
-			}
+			country_event = { id = EDG_FDMEvents.70 }
 		}
 	}
 	EDG_FDM_mission_2_15 = {
 		icon = mission_muslim_administrators
 		position = 15
-		required_missions = {
-			EDG_FDM_mission_2_14
-		}
+		required_missions = { EDG_FDM_mission_2_14 }
 		trigger = {
 			check_variable = {
 				which = EDG_shiite_Caliph_decree_use_times
@@ -1463,15 +1236,9 @@ EDG_FDM_mission_2 = {
 				every_province = {
 					limit = {
 						religion_group = muslim
-						NOT = {
-							owned_by = ROOT
-						}
-						NOT = {
-							is_core = ROOT
-						}
-						NOT = {
-							is_permanent_claim = ROOT
-						}
+						NOT = { owned_by = ROOT }
+						NOT = { is_core = ROOT }
+						NOT = { is_permanent_claim = ROOT }
 					}
 					add_permanent_claim = ROOT
 				}
@@ -1488,17 +1255,12 @@ EDG_FDM_mission_2 = {
 	EDG_FDM_mission_2_16 = {
 		icon = geo_break_the_crescent_2
 		position = 16
-		required_missions = {
-			EDG_FDM_mission_1_15
-			EDG_FDM_mission_2_15
-		}
+		required_missions = { EDG_FDM_mission_1_15 EDG_FDM_mission_2_15 }
 		provinces_to_highlight = {
 			owner = {
 				is_great_power = yes
 				religion_group = muslim
-				NOT = {
-					religion = shiite
-				}
+				NOT = { religion = shiite }
 			}
 		}
 		trigger = {
@@ -1508,9 +1270,7 @@ EDG_FDM_mission_2 = {
 					OR = {
 						is_great_power = no
 						religion = shiite
-						NOT = {
-							religion_group = muslim
-						}
+						NOT = { religion_group = muslim }
 					}
 				}
 			}
@@ -1519,28 +1279,19 @@ EDG_FDM_mission_2 = {
 			every_country = {
 				limit = {
 					religion_group = muslim
-					NOT = {
-						religion = shiite
-					}
+					NOT = { religion = shiite }
 				}
-				country_event = {
-					id = EDG_FDMEvents.23
-				}
+				country_event = { id = EDG_FDMEvents.23 }
 			}
 		}
 	}
 	EDG_FDM_mission_2_17 = {
 		icon = per_unify_islam
 		position = 17
-		required_missions = {
-			EDG_FDM_mission_1_16
-			EDG_FDM_mission_2_16
-		}
+		required_missions = { EDG_FDM_mission_1_16 EDG_FDM_mission_2_16 }
 		provinces_to_highlight = {
 			religion_group = muslim
-			NOT = {
-				religion = shiite
-			}
+			NOT = { religion = shiite }
 		}
 		trigger = {
 			num_of_owned_provinces_with = {
@@ -1555,9 +1306,7 @@ EDG_FDM_mission_2 = {
 					limit = {
 						is_city = yes
 						religion_group = muslim
-						NOT = {
-							religion = shiite
-						}
+						NOT = { religion = shiite }
 					}
 					change_religion = shiite
 				}
@@ -1567,14 +1316,10 @@ EDG_FDM_mission_2 = {
 	EDG_FDM_mission_2_19 = {
 		icon = military_self_reliance
 		position = 19
-		required_missions = {
-			EDG_FDM_mission_1_18
-		}
+		required_missions = { EDG_FDM_mission_1_18 }
 		provinces_to_highlight = {
 			culture = turkish
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			num_of_artillery = 10
@@ -1584,12 +1329,8 @@ EDG_FDM_mission_2 = {
 			}
 			OR = {
 				AND = {
-					NOT = {
-						exists = MHM
-					}
-					NOT = {
-						exists = TUR
-					}
+					NOT = { exists = MHM }
+					NOT = { exists = TUR }
 				}
 				has_won_war_against = {
 					who = MHM
@@ -1619,15 +1360,9 @@ EDG_FDM_mission_2 = {
 	EDG_FDM_mission_2_20 = {
 		icon = mission_son_military_expertise
 		position = 20
-		required_missions = {
-			EDG_FDM_mission_1_19
-			EDG_FDM_mission_2_19
-			EDG_FDM_mission_3_19
-		}
+		required_missions = { EDG_FDM_mission_1_19 EDG_FDM_mission_2_19 EDG_FDM_mission_3_19 }
 		trigger = {
-			num_of_battles = {
-				amount = 100
-			}
+			num_of_battles = { amount = 100 }
 			check_variable = {
 				which = total_land_units_killed
 				value = 250000
@@ -1644,13 +1379,9 @@ EDG_FDM_mission_2 = {
 	EDG_FDM_mission_2_21 = {
 		icon = fra_military_reform
 		position = 21
-		required_missions = {
-			EDG_FDM_mission_2_20
-		}
+		required_missions = { EDG_FDM_mission_2_20 }
 		trigger = {
-			num_of_wars = {
-				amount = 100
-			}
+			num_of_wars = { amount = 100 }
 			check_variable = {
 				which = EDG_FDM_war_won_heretic_and_heathen_var
 				value = 25
@@ -1667,18 +1398,10 @@ EDG_FDM_mission_2 = {
 	EDG_FDM_mission_2_22 = {
 		icon = mission_swedish_military_advise
 		position = 22
-		required_missions = {
-			EDG_FDM_mission_1_21
-			EDG_FDM_mission_2_21
-			EDG_FDM_mission_3_21
-		}
+		required_missions = { EDG_FDM_mission_1_21 EDG_FDM_mission_2_21 EDG_FDM_mission_3_21 }
 		trigger = {
 			army_size = 500
-			all_country = {
-				NOT = {
-					army_size = ROOT
-				}
-			}
+			all_country = { NOT = { army_size = ROOT } }
 		}
 		effect = {
 			custom_tooltip = EDG_FDM_mission_2_22_tt_1
@@ -1688,9 +1411,7 @@ EDG_FDM_mission_2 = {
 	EDG_FDM_mission_2_24 = {
 		icon = appease_the_estates
 		position = 24
-		required_missions = {
-			EDG_FDM_mission_1_23
-		}
+		required_missions = { EDG_FDM_mission_1_23 }
 		trigger = {
 			estate_loyalty = {
 				estate = all
@@ -1700,29 +1421,17 @@ EDG_FDM_mission_2 = {
 				estate = all
 				influence = 60
 			}
-			NOT = {
-				has_estate_privilege = estate_EDG_FDM_dynasty_of_minority
-			}
-			NOT = {
-				has_estate_privilege = estate_EDG_FDM_questioned_sacred_lineage
-			}
-			NOT = {
-				has_estate_privilege = estate_EDG_FDM_army_mired_in_factional_strife
-			}
-			NOT = {
-				has_estate_privilege = estate_EDG_FDM_egyptian_caliphate_without_cairo
-			}
+			NOT = { has_estate_privilege = estate_EDG_FDM_dynasty_of_minority }
+			NOT = { has_estate_privilege = estate_EDG_FDM_questioned_sacred_lineage }
+			NOT = { has_estate_privilege = estate_EDG_FDM_army_mired_in_factional_strife }
+			NOT = { has_estate_privilege = estate_EDG_FDM_egyptian_caliphate_without_cairo }
 		}
-		effect = {
-			custom_tooltip = EDG_FDM_mission_2_24_tt_1
-		}
+		effect = { custom_tooltip = EDG_FDM_mission_2_24_tt_1 }
 	}
 	EDG_FDM_mission_2_25 = {
 		icon = dalmatian_conquest
 		position = 25
-		required_missions = {
-			EDG_FDM_mission_2_24
-		}
+		required_missions = { EDG_FDM_mission_2_24 }
 		trigger = {
 			estate_loyalty = {
 				estate = all
@@ -1746,16 +1455,9 @@ EDG_FDM_mission_2 = {
 	EDG_FDM_mission_2_27 = {
 		icon = mission_conquer_5_states
 		position = 27
-		required_missions = {
-			EDG_FDM_mission_3_26
-		}
-		provinces_to_highlight = {
-		}
-		trigger = {
-			NOT = {
-				has_country_modifier = EDG_FDM_mission_3_26_modifier
-			}
-		}
+		required_missions = { EDG_FDM_mission_3_26 }
+		provinces_to_highlight = { }
+		trigger = { NOT = { has_country_modifier = EDG_FDM_mission_3_26_modifier } }
 		effect = {
 			add_country_modifier = {
 				name = EDG_FDM_mission_3_26_modifier
@@ -1766,17 +1468,13 @@ EDG_FDM_mission_2 = {
 	EDG_FDM_mission_2_28 = {
 		icon = mission_restore_kiev
 		position = 28
-		required_missions = {
-			EDG_FDM_mission_2_27
-		}
+		required_missions = { EDG_FDM_mission_2_27 }
 		provinces_to_highlight = {
 			OR = {
-			    culture_group = latin
-				culture = EDG_FDM_italy_culture
+				culture_group = latin
+				culture = EDG_FDM_italian_culture
 			}
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			owns = 118
@@ -1784,25 +1482,19 @@ EDG_FDM_mission_2 = {
 			PAP = {
 				OR = {
 					exists = no
-					capital_scope = {
-						NOT = {
-							region = italy_region
-						}
-					}
+					capital_scope = { NOT = { region = italy_region } }
 				}
 			}
 			num_of_owned_provinces_with = {
 				value = 40
 				OR = {
-    			    culture_group = latin
-    				culture = EDG_FDM_italian_culture
-    			}
+					culture_group = latin
+					culture = EDG_FDM_italian_culture
+				}
 			}
 		}
 		effect = {
-			country_event = {
-				id = EDG_FDMEvents.128
-			}
+			country_event = { id = EDG_FDMEvents.128 }
 			custom_tooltip = EDG_SPACE_TT
 			add_country_modifier = {
 				name = EDG_FDM_mission_2_28_modifier
@@ -1810,9 +1502,7 @@ EDG_FDM_mission_2 = {
 			}
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_mission_3_26_tt_2
-				first_limit = "
-					has_country_modifier = EDG_FDM_mission_3_26_modifier
-				"
+				first_limit = "has_country_modifier = EDG_FDM_mission_3_26_modifier"
 				first_effect = "
 					custom_tooltip = EDG_FDM_mission_3_26_tt_3
 					hidden_effect = {
@@ -1829,17 +1519,13 @@ EDG_FDM_mission_2 = {
 	EDG_FDM_mission_2_30 = {
 		icon = fra_great_britain
 		position = 30
-		required_missions = {
-			EDG_FDM_mission_1_29
-		}
+		required_missions = { EDG_FDM_mission_1_29 }
 		provinces_to_highlight = {
 			OR = {
 				culture_group = british
 				culture_group = gaelic
 			}
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			owns = 236
@@ -1853,9 +1539,7 @@ EDG_FDM_mission_2 = {
 			}
 		}
 		effect = {
-			country_event = {
-				id = EDG_FDMEvents.124
-			}
+			country_event = { id = EDG_FDMEvents.124 }
 			custom_tooltip = EDG_SPACE_TT
 			add_country_modifier = {
 				name = EDG_FDM_mission_2_30_modifier
@@ -1863,9 +1547,7 @@ EDG_FDM_mission_2 = {
 			}
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_mission_3_26_tt_2
-				first_limit = "
-					has_country_modifier = EDG_FDM_mission_3_26_modifier
-				"
+				first_limit = "has_country_modifier = EDG_FDM_mission_3_26_modifier"
 				first_effect = "
 					custom_tooltip = EDG_FDM_mission_3_26_tt_3
 					hidden_effect = {
@@ -1882,14 +1564,10 @@ EDG_FDM_mission_2 = {
 	EDG_FDM_mission_2_32 = {
 		icon = peace_in_europe
 		position = 32
-		required_missions = {
-			EDG_FDM_mission_1_31
-		}
+		required_missions = { EDG_FDM_mission_1_31 }
 		provinces_to_highlight = {
 			continent = europe
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			num_of_owned_provinces_with = {
@@ -1900,9 +1578,7 @@ EDG_FDM_mission_2 = {
 		effect = {
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_mission_3_26_tt_2
-				first_limit = "
-					has_country_modifier = EDG_FDM_mission_3_26_modifier
-				"
+				first_limit = "has_country_modifier = EDG_FDM_mission_3_26_modifier"
 				first_effect = "
 					remove_country_modifier = EDG_FDM_mission_3_26_modifier
 					add_country_modifier = {
@@ -1914,21 +1590,16 @@ EDG_FDM_mission_2 = {
 		}
 	}
 }
-
 EDG_FDM_mission_3 = {
 	slot = 3
 	generic = no
 	ai = yes
 	has_country_shield = yes
-	potential = {
-		tag = FDM
-	}
+	potential = { tag = FDM }
 	EDG_FDM_mission_3_1 = {
 		icon = dom_ara_remensa_war
 		position = 1
-		provinces_to_highlight = {
-			owned_by = ROOT
-		}
+		provinces_to_highlight = { owned_by = ROOT }
 		trigger = {
 			num_of_generals = 1
 			OR = {
@@ -1937,21 +1608,15 @@ EDG_FDM_mission_3 = {
 			}
 		}
 		effect = {
-			country_event = {
-				id = EDG_FDMEvents.10
-			}
+			country_event = { id = EDG_FDMEvents.10 }
 			custom_tooltip = EDG_SPACE_TT
-			country_event = {
-				id = EDG_FDMEvents.11
-			}
+			country_event = { id = EDG_FDMEvents.11 }
 		}
 	}
 	EDG_FDM_mission_3_2 = {
 		icon = assert_our_sovereignty
 		position = 2
-		required_missions = {
-			EDG_FDM_mission_3_1
-		}
+		required_missions = { EDG_FDM_mission_3_1 }
 		provinces_to_highlight = {
 			OR = {
 				owned_by = CDC
@@ -1993,9 +1658,7 @@ EDG_FDM_mission_3 = {
 	EDG_FDM_mission_3_3 = {
 		icon = shift_the_balance
 		position = 3
-		required_missions = {
-			EDG_FDM_mission_3_2
-		}
+		required_missions = { EDG_FDM_mission_3_2 }
 		provinces_to_highlight = {
 			OR = {
 				is_capital_of = CDC
@@ -2006,17 +1669,13 @@ EDG_FDM_mission_3 = {
 			CDC = {
 				OR = {
 					exists = no
-					capital_scope = {
-						controlled_by = ROOT
-					}
+					capital_scope = { controlled_by = ROOT }
 				}
 			}
 			KTP = {
 				OR = {
 					exists = no
-					capital_scope = {
-						controlled_by = ROOT
-					}
+					capital_scope = { controlled_by = ROOT }
 				}
 			}
 		}
@@ -2026,14 +1685,13 @@ EDG_FDM_mission_3 = {
 				every_country = {
 					limit = {
 						war_with = ROOT
-						NOT = {
-							tag = CDC
-						}
-						NOT = {
-							tag = KTP
-						}
-						NOT = {
-							tag = TRP
+						NOT = { tag = CDC }
+						NOT = { tag = KTP }
+						NOT = { tag = TRP }
+						OR = {
+							alliance_with = CDC
+							alliance_with = KTP
+							alliance_with = AAC
 						}
 					}
 					white_peace = ROOT
@@ -2044,44 +1702,26 @@ EDG_FDM_mission_3 = {
 			custom_tooltip = EDG_SPACE_TT
 			custom_tooltip = EDG_FDM_mission_3_3_tt_3
 			custom_tooltip = EDG_SPACE_TT
-			maghreb_region = {
-				add_permanent_claim = ROOT
-			}
-			egypt_region = {
-				add_permanent_claim = ROOT
-			}
-			mashriq_region = {
-				add_permanent_claim = ROOT
-			}
-			arabia_region = {
-				add_permanent_claim = ROOT
-			}
-			iberia_region = {
-				add_permanent_claim = ROOT
-			}
-			western_sicily_area = {
-				add_permanent_claim = ROOT
-			}
-			sicily_area = {
-				add_permanent_claim = ROOT
-			}
+			maghreb_region = { add_permanent_claim = ROOT }
+			egypt_region = { add_permanent_claim = ROOT }
+			mashriq_region = { add_permanent_claim = ROOT }
+			arabia_region = { add_permanent_claim = ROOT }
+			iberia_region = { add_permanent_claim = ROOT }
+			western_sicily_area = { add_permanent_claim = ROOT }
+			sicily_area = { add_permanent_claim = ROOT }
 		}
 	}
 	EDG_FDM_mission_3_4 = {
 		icon = mission_conquer_tunisia
 		position = 4
-		required_missions = {
-			EDG_FDM_mission_3_3
-		}
+		required_missions = { EDG_FDM_mission_3_3 }
 		provinces_to_highlight = {
 			OR = {
 				area = tunisia_area
 				area = djerba_area
 				area = tripolitania_area
 			}
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			tunisia_area = {
@@ -2106,9 +1746,7 @@ EDG_FDM_mission_3 = {
 				}
 			}
 			custom_tooltip = EDG_SPACE_TT
-			country_event = {
-				id = EDG_FDMEvents.1
-			}
+			country_event = { id = EDG_FDMEvents.1 }
 			custom_tooltip = EDG_SPACE_TT
 			add_country_modifier = {
 				name = "EDG_FDM_mission_3_4_modifier"
@@ -2116,9 +1754,7 @@ EDG_FDM_mission_3 = {
 			}
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_if_we_are_still_under_the_disaster_tt
-				first_limit = "
-					has_disaster = EDG_FDM_path_of_rebirth_disaster
-				"
+				first_limit = "has_disaster = EDG_FDM_path_of_rebirth_disaster"
 				first_effect = "
 					custom_tooltip = EDG_FDM_path_of_rebirth_disaster_bonus_tt_3
 					add_government_power = {
@@ -2133,16 +1769,10 @@ EDG_FDM_mission_3 = {
 	EDG_FDM_mission_3_5 = {
 		icon = nagyszombat_university
 		position = 5
-		required_missions = {
-			EDG_FDM_mission_2_4
-			EDG_FDM_mission_3_4
-			EDG_FDM_mission_4_4
-		}
+		required_missions = { EDG_FDM_mission_2_4 EDG_FDM_mission_3_4 EDG_FDM_mission_4_4 }
 		provinces_to_highlight = {
 			region = maghreb_region
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			num_of_owned_provinces_with = {
@@ -2169,9 +1799,7 @@ EDG_FDM_mission_3 = {
 			custom_tooltip = EDG_SPACE_TT
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_if_we_are_still_under_the_disaster_tt
-				first_limit = "
-					has_disaster = EDG_FDM_path_of_rebirth_disaster
-				"
+				first_limit = "has_disaster = EDG_FDM_path_of_rebirth_disaster"
 				first_effect = "
 					custom_tooltip = EDG_FDM_path_of_rebirth_disaster_bonus_tt_7
 					add_government_power = {
@@ -2186,17 +1814,9 @@ EDG_FDM_mission_3 = {
 	EDG_FDM_mission_3_6 = {
 		icon = mission_city_of_victory_bah
 		position = 6
-		required_missions = {
-			EDG_FDM_mission_2_5
-			EDG_FDM_mission_3_5
-			EDG_FDM_mission_4_5
-		}
-		provinces_to_highlight = {
-			province_id = 361
-		}
-		trigger = {
-			capital = 361
-		}
+		required_missions = { EDG_FDM_mission_2_5 EDG_FDM_mission_3_5 EDG_FDM_mission_4_5 }
+		provinces_to_highlight = { province_id = 361 }
+		trigger = { capital = 361 }
 		effect = {
 			custom_tooltip = EDG_FDM_mission_3_6_tt_1
 			custom_tooltip = EDG_SPACE_TT
@@ -2206,9 +1826,7 @@ EDG_FDM_mission_3 = {
 			}
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_if_we_are_still_under_the_disaster_tt
-				first_limit = "
-					has_disaster = EDG_FDM_path_of_rebirth_disaster
-				"
+				first_limit = "has_disaster = EDG_FDM_path_of_rebirth_disaster"
 				first_effect = "
 					custom_tooltip = EDG_FDM_path_of_rebirth_disaster_bonus_tt_9
 					add_government_power = {
@@ -2223,18 +1841,14 @@ EDG_FDM_mission_3 = {
 	EDG_FDM_mission_3_7 = {
 		icon = jerusalem
 		position = 7
-		required_missions = {
-			EDG_FDM_mission_3_6
-		}
+		required_missions = { EDG_FDM_mission_3_6 }
 		provinces_to_highlight = {
 			OR = {
 				area = syria_area
 				area = palestine_area
 				area = trans_jordan_area
 			}
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			owns_core_province = 379
@@ -2249,15 +1863,9 @@ EDG_FDM_mission_3 = {
 			}
 		}
 		effect = {
-			syria_area = {
-				add_nationalism = -10
-			}
-			palestine_area = {
-				add_nationalism = -10
-			}
-			trans_jordan_area = {
-				add_nationalism = -10
-			}
+			syria_area = { add_nationalism = -10 }
+			palestine_area = { add_nationalism = -10 }
+			trans_jordan_area = { add_nationalism = -10 }
 			custom_tooltip = EDG_SPACE_TT
 			add_country_modifier = {
 				name = "EDG_FDM_mission_3_7_modifier"
@@ -2266,9 +1874,7 @@ EDG_FDM_mission_3 = {
 			custom_tooltip = EDG_SPACE_TT
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_if_we_are_still_under_the_disaster_tt
-				first_limit = "
-					has_disaster = EDG_FDM_path_of_rebirth_disaster
-				"
+				first_limit = "has_disaster = EDG_FDM_path_of_rebirth_disaster"
 				first_effect = "
 					add_government_power = {
 						mechanic_type = EDG_FDM_path_of_rebirth_mechanic
@@ -2282,23 +1888,15 @@ EDG_FDM_mission_3 = {
 	EDG_FDM_mission_3_8 = {
 		icon = mission_fatimid_caliphate
 		position = 8
-		required_missions = {
-			EDG_FDM_mission_2_7
-			EDG_FDM_mission_3_7
-			EDG_FDM_mission_4_7
-		}
+		required_missions = { EDG_FDM_mission_2_7 EDG_FDM_mission_3_7 EDG_FDM_mission_4_7 }
 		provinces_to_highlight = {
 			OR = {
 				region = egypt_region
 				region = maghreb_region
 			}
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
-		trigger = {
-			is_great_power = yes
-		}
+		trigger = { is_great_power = yes }
 		effect = {
 			custom_tooltip = EDG_FDM_path_of_rebirth_disaster_will_end_tt_1
 			custom_tooltip = EDG_SPACE_TT
@@ -2307,24 +1905,12 @@ EDG_FDM_mission_3 = {
 			custom_tooltip = EDG_FDM_mission_3_8_tt_2
 			custom_tooltip = EDG_SPACE_TT
 			set_government_rank = 3
-			anatolia_region = {
-				add_permanent_claim = ROOT
-			}
-			persia_region = {
-				add_permanent_claim = ROOT
-			}
-			horn_of_africa_region = {
-				add_permanent_claim = ROOT
-			}
-			caucasia_region = {
-				add_permanent_claim = ROOT
-			}
-			khorasan_region = {
-				add_permanent_claim = ROOT
-			}
-			country_event = {
-				id = ideagroups.0
-			}
+			anatolia_region = { add_permanent_claim = ROOT }
+			persia_region = { add_permanent_claim = ROOT }
+			horn_of_africa_region = { add_permanent_claim = ROOT }
+			caucasia_region = { add_permanent_claim = ROOT }
+			khorasan_region = { add_permanent_claim = ROOT }
+			country_event = { id = ideagroups.0 }
 			add_country_modifier = {
 				name = "EDG_FDM_mission_3_8_modifier"
 				duration = -1
@@ -2334,33 +1920,21 @@ EDG_FDM_mission_3 = {
 	EDG_FDM_mission_3_9 = {
 		icon = mission_fire_of_london
 		position = 9
-		required_missions = {
-			EDG_FDM_mission_3_8
-		}
+		required_missions = { EDG_FDM_mission_3_8 }
 		provinces_to_highlight = {
 			is_core = HSN
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
-			NOT = {
-				exists = HSN
-			}
+			NOT = { exists = HSN }
 			custom_trigger_tooltip = {
 				tooltip = EDG_FDM_mission_3_9_tt_3
-				owns_all_provinces = {
-					is_core = HSN
-				}
+				owns_all_provinces = { is_core = HSN }
 			}
 		}
 		effect = {
 			custom_tooltip = EDG_FDM_mission_3_9_tt_1
-			hidden_effect = {
-				every_owned_province = {
-					remove_core = HSN
-				}
-			}
+			hidden_effect = { every_owned_province = { remove_core = HSN } }
 			custom_tooltip = EDG_SPACE_TT
 			custom_tooltip = EDG_FDM_mission_3_9_tt_2
 			custom_tooltip = EDG_SPACE_TT
@@ -2373,9 +1947,7 @@ EDG_FDM_mission_3 = {
 	EDG_FDM_mission_3_10 = {
 		icon = per_protect_the_west_iranian
 		position = 10
-		required_missions = {
-			EDG_FDM_mission_3_9
-		}
+		required_missions = { EDG_FDM_mission_3_9 }
 		provinces_to_highlight = {
 			OR = {
 				area = erzurum_area
@@ -2383,9 +1955,7 @@ EDG_FDM_mission_3 = {
 				area = tabriz_area
 				area = shahrizor_area
 			}
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			num_of_owned_provinces_with = {
@@ -2403,9 +1973,7 @@ EDG_FDM_mission_3 = {
 			custom_tooltip = EDG_SPACE_TT
 			custom_tooltip = EDG_FDM_mission_3_10_tt_2
 			custom_tooltip = EDG_SPACE_TT
-			country_event = {
-				id = flavor_turkoman.3
-			}
+			country_event = { id = flavor_turkoman.3 }
 			custom_tooltip = turkoman_maragheh_event_insight_tt
 			custom_tooltip = EDG_SPACE_TT
 			add_country_modifier = {
@@ -2417,24 +1985,16 @@ EDG_FDM_mission_3 = {
 	EDG_FDM_mission_3_11 = {
 		icon = mission_plc_golden_liberty
 		position = 11
-		required_missions = {
-			EDG_FDM_mission_3_10
-		}
+		required_missions = { EDG_FDM_mission_3_10 }
 		provinces_to_highlight = {
 			is_core = ARL
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
-			NOT = {
-				exists = ARL
-			}
+			NOT = { exists = ARL }
 			custom_trigger_tooltip = {
 				tooltip = EDG_FDM_mission_3_11_tt_3
-				owns_all_provinces = {
-					is_core = ARL
-				}
+				owns_all_provinces = { is_core = ARL }
 			}
 		}
 		effect = {
@@ -2452,14 +2012,10 @@ EDG_FDM_mission_3 = {
 	EDG_FDM_mission_3_12 = {
 		icon = mission_the_caucasus_rus
 		position = 12
-		required_missions = {
-			EDG_FDM_mission_3_11
-		}
+		required_missions = { EDG_FDM_mission_3_11 }
 		provinces_to_highlight = {
 			region = caucasia_region
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			num_of_owned_provinces_with = {
@@ -2477,32 +2033,18 @@ EDG_FDM_mission_3 = {
 	EDG_FDM_mission_3_13 = {
 		icon = mission_conquer_malwa_bng
 		position = 13
-		required_missions = {
-			EDG_FDM_mission_2_12
-			EDG_FDM_mission_3_12
-			EDG_FDM_mission_4_12
-		}
-		provinces_to_highlight = {
-		}
-		trigger = {
-			has_country_modifier = unified_islam
-		}
-		effect = {
-			custom_tooltip = EDG_FDM_mission_3_13_tt_1
-		}
+		required_missions = { EDG_FDM_mission_2_12 EDG_FDM_mission_3_12 EDG_FDM_mission_4_12 }
+		provinces_to_highlight = { }
+		trigger = { has_country_modifier = unified_islam }
+		effect = { custom_tooltip = EDG_FDM_mission_3_13_tt_1 }
 	}
 	EDG_FDM_mission_3_14 = {
 		icon = mission_the_roman_sultan
 		position = 14
-		required_missions = {
-			EDG_FDM_mission_1_13
-			EDG_FDM_mission_5_13
-		}
+		required_missions = { EDG_FDM_mission_1_13 EDG_FDM_mission_5_13 }
 		provinces_to_highlight = {
 			religion = shiite
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			is_defender_of_faith = yes
@@ -2516,41 +2058,27 @@ EDG_FDM_mission_3 = {
 				}
 			}
 		}
-		effect = {
-			custom_tooltip = EDG_FDM_mission_3_14_tt_1
-		}
+		effect = { custom_tooltip = EDG_FDM_mission_3_14_tt_1 }
 	}
 	EDG_FDM_mission_3_15 = {
 		icon = per_restore_the_avesta
 		position = 15
-		required_missions = {
-			EDG_FDM_mission_3_14
-		}
-		trigger = {
-			full_idea_group = EDG_caliph_ideas
-		}
+		required_missions = { EDG_FDM_mission_3_14 }
+		trigger = { full_idea_group = EDG_caliph_ideas }
 		effect = {
 			custom_tooltip = EDG_FDM_mission_3_15_tt_1
 			custom_tooltip = EDG_SPACE_TT
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_mission_3_15_tt_2
-				first_limit = "
-					adm_tech = 7
-				"
-				first_effect = "
-					country_event = {
-						id = EDG_FDMEvents.67
-					}
-				"
+				first_limit = "adm_tech = 7"
+				first_effect = "country_event = { id = EDG_FDMEvents.67 }"
 			}
 		}
 	}
 	EDG_FDM_mission_3_16 = {
 		icon = interest_of_holland
 		position = 16
-		required_missions = {
-			EDG_FDM_mission_3_15
-		}
+		required_missions = { EDG_FDM_mission_3_15 }
 		provinces_to_highlight = {
 			OR = {
 				province_id = 384
@@ -2585,20 +2113,14 @@ EDG_FDM_mission_3 = {
 		effect = {
 			custom_tooltip = EDG_FDM_mission_3_16_tt_1
 			custom_tooltip = EDG_SPACE_TT
-			country_event = {
-				id = flavor_mam.23
-			}
+			country_event = { id = flavor_mam.23 }
 			custom_tooltip = flavor_mam.23_tt
 		}
 	}
 	EDG_FDM_mission_3_18 = {
 		icon = mission_rule_of_the_sun
 		position = 18
-		required_missions = {
-			EDG_FDM_mission_2_17
-			EDG_FDM_mission_3_16
-			EDG_FDM_mission_4_17
-		}
+		required_missions = { EDG_FDM_mission_2_17 EDG_FDM_mission_3_16 EDG_FDM_mission_4_17 }
 		trigger = {
 			num_of_owned_provinces_with = {
 				value = 1000
@@ -2615,9 +2137,7 @@ EDG_FDM_mission_3 = {
 	EDG_FDM_mission_3_19 = {
 		icon = army_reforms
 		position = 19
-		required_missions = {
-			EDG_FDM_mission_1_18
-		}
+		required_missions = { EDG_FDM_mission_1_18 }
 		trigger = {
 			estate_loyalty = {
 				estate = estate_nomadic_tribes
@@ -2634,11 +2154,7 @@ EDG_FDM_mission_3 = {
 		}
 		effect = {
 			custom_tooltip = EDG_FDM_mission_3_19_tt_1
-			hidden_effect = {
-				enable_estate_effect = {
-					estate = estate_cossacks
-				}
-			}
+			hidden_effect = { enable_estate_effect = { estate = estate_cossacks } }
 			custom_tooltip = EDG_SPACE_TT
 			add_country_modifier = {
 				name = "EDG_FDM_mission_3_19_modifier"
@@ -2646,23 +2162,15 @@ EDG_FDM_mission_3 = {
 			}
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_mission_3_19_tt_2
-				first_limit = "
-					has_idea_group = EDG_caliph_ideas
-				"
-				first_effect = "
-					country_event = {
-						id = EDG_FDMEvents.67
-					}
-				"
+				first_limit = "has_idea_group = EDG_caliph_ideas"
+				first_effect = "country_event = { id = EDG_FDMEvents.67 }"
 			}
 		}
 	}
 	EDG_FDM_mission_3_20 = {
 		icon = ven_army_republic
 		position = 20
-		required_missions = {
-			EDG_FDM_mission_3_19
-		}
+		required_missions = { EDG_FDM_mission_3_19 }
 		trigger = {
 			estate_loyalty = {
 				estate = estate_nobles
@@ -2701,14 +2209,9 @@ EDG_FDM_mission_3 = {
 	EDG_FDM_mission_3_21 = {
 		icon = mission_mansure_army
 		position = 21
-		required_missions = {
-			EDG_FDM_mission_2_20
-			EDG_FDM_mission_3_20
-		}
+		required_missions = { EDG_FDM_mission_2_20 EDG_FDM_mission_3_20 }
 		trigger = {
-			num_of_battles = {
-				amount = 200
-			}
+			num_of_battles = { amount = 200 }
 			check_variable = {
 				which = EDG_FDM_war_won_heretic_and_heathen_var
 				value = 50
@@ -2729,10 +2232,7 @@ EDG_FDM_mission_3 = {
 	EDG_FDM_mission_3_23 = {
 		icon = mission_ottoman_early_army
 		position = 23
-		required_missions = {
-			EDG_FDM_mission_2_22
-			EDG_FDM_mission_4_22
-		}
+		required_missions = { EDG_FDM_mission_2_22 EDG_FDM_mission_4_22 }
 		trigger = {
 			OR = {
 				is_hegemon_of_type = military_hegemon
@@ -2742,9 +2242,7 @@ EDG_FDM_mission_3 = {
 		effect = {
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_mission_3_23_tt_1
-				first_limit = "
-					is_hegemon_of_type = naval_hegemon
-				"
+				first_limit = "is_hegemon_of_type = naval_hegemon"
 				first_effect = "
 					add_country_modifier = {
 						name = EDG_FDM_mission_3_23_modifier_1
@@ -2752,9 +2250,7 @@ EDG_FDM_mission_3 = {
 					}
 				"
 				second_custom_tooltip = EDG_FDM_mission_3_23_tt_2
-				second_limit = "
-					is_hegemon_of_type = military_hegemon
-				"
+				second_limit = "is_hegemon_of_type = military_hegemon"
 				second_effect = "
 					add_country_modifier = {
 						name = EDG_FDM_mission_3_23_modifier_2
@@ -2767,9 +2263,7 @@ EDG_FDM_mission_3 = {
 	EDG_FDM_mission_3_24 = {
 		icon = mission_tribute_tax
 		position = 24
-		required_missions = {
-			EDG_FDM_mission_5_23
-		}
+		required_missions = { EDG_FDM_mission_5_23 }
 		trigger = {
 			has_global_modifier_value = {
 				which = global_tax_modifier
@@ -2795,11 +2289,8 @@ EDG_FDM_mission_3 = {
 	EDG_FDM_mission_3_26 = {
 		icon = mission_establish_the_black_guard
 		position = 26
-		provinces_to_highlight = {
-		}
-		trigger = {
-			mission_completed = EDG_FDM_mission_3_13
-		}
+		provinces_to_highlight = { }
+		trigger = { mission_completed = EDG_FDM_mission_3_13 }
 		effect = {
 			custom_tooltip = EDG_FDM_mission_3_26_tt_1
 			custom_tooltip = EDG_SPACE_TT
@@ -2818,41 +2309,27 @@ EDG_FDM_mission_3 = {
 	EDG_FDM_mission_3_28 = {
 		icon = mission_plc_purple_phoenix
 		position = 28
-		required_missions = {
-			EDG_FDM_mission_2_27
-		}
+		required_missions = { EDG_FDM_mission_2_27 }
 		provinces_to_highlight = {
 			culture_group = byzantine
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			owns = 151
 			owns = 146
-			NOT = {
-				exists = BYZ
-			}
+			NOT = { exists = BYZ }
 			all_province = {
 				OR = {
-					NOT = {
-						culture_group = byzantine
-					}
+					NOT = { culture_group = byzantine }
 					owned_by = ROOT
 				}
 			}
 		}
 		effect = {
 			custom_tooltip = EDG_FDM_mission_3_28_tt_1
-			hidden_effect = {
-				every_owned_province = {
-					remove_core = BYZ
-				}
-			}
+			hidden_effect = { every_owned_province = { remove_core = BYZ } }
 			custom_tooltip = EDG_SPACE_TT
-			country_event = {
-				id = EDG_FDMEvents.125
-			}
+			country_event = { id = EDG_FDMEvents.125 }
 			custom_tooltip = EDG_SPACE_TT
 			add_country_modifier = {
 				name = EDG_FDM_mission_3_28_modifier
@@ -2860,9 +2337,7 @@ EDG_FDM_mission_3 = {
 			}
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_mission_3_26_tt_2
-				first_limit = "
-					has_country_modifier = EDG_FDM_mission_3_26_modifier
-				"
+				first_limit = "has_country_modifier = EDG_FDM_mission_3_26_modifier"
 				first_effect = "
 					custom_tooltip = EDG_FDM_mission_3_26_tt_3
 					hidden_effect = {
@@ -2879,45 +2354,25 @@ EDG_FDM_mission_3 = {
 	EDG_FDM_mission_3_29 = {
 		icon = mission_humiliate_lubeck
 		position = 29
-		required_missions = {
-			EDG_FDM_mission_5_28
-		}
+		required_missions = { EDG_FDM_mission_5_28 }
 		provinces_to_highlight = {
 			if = {
-				limit = {
-					any_country = {
-						is_or_was_tag = {
-							tag = SHY
-						}
-					}
-				}
-				owner = {
-					is_or_was_tag = {
-						tag = SHY
-					}
-				}
+				limit = { any_country = { is_or_was_tag = { tag = SHY } } }
+				owner = { is_or_was_tag = { tag = SHY } }
 			}
 			else = {
 				region = central_asia_region
-				NOT = {
-					owned_by = ROOT
-				}
+				NOT = { owned_by = ROOT }
 			}
 		}
 		trigger = {
 			owns = 454
 			owns = 476
 			all_country = {
-				NOT = {
-					tag = SHY
-				}
-				NOT = {
-					was_tag = SHY
-				}
+				NOT = { tag = SHY }
+				NOT = { was_tag = SHY }
 			}
-			NOT = {
-				exists = TIM
-			}
+			NOT = { exists = TIM }
 			num_of_owned_provinces_with = {
 				value = 45
 				region = central_asia_region
@@ -2928,11 +2383,7 @@ EDG_FDM_mission_3 = {
 			hidden_effect = {
 				every_owned_province = {
 					every_country_including_inactive = {
-						limit = {
-							is_or_was_tag = {
-								tag = SHY
-							}
-						}
+						limit = { is_or_was_tag = { tag = SHY } }
 						remove_core = PREV
 					}
 				}
@@ -2942,9 +2393,7 @@ EDG_FDM_mission_3 = {
 			custom_tooltip = EDG_SPACE_TT
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_mission_3_26_tt_2
-				first_limit = "
-					has_country_modifier = EDG_FDM_mission_3_26_modifier
-				"
+				first_limit = "has_country_modifier = EDG_FDM_mission_3_26_modifier"
 				first_effect = "
 					custom_tooltip = EDG_FDM_mission_3_26_tt_3
 					hidden_effect = {
@@ -2961,35 +2410,23 @@ EDG_FDM_mission_3 = {
 	EDG_FDM_mission_3_30 = {
 		icon = ger_kaiserreich
 		position = 30
-		required_missions = {
-			EDG_FDM_mission_1_29
-		}
-		provinces_to_highlight = {
-			owned_by = emperor
-		}
+		required_missions = { EDG_FDM_mission_1_29 }
+		provinces_to_highlight = { owned_by = emperor }
 		trigger = {
 			OR = {
-				NOT = {
-					hre_size = 1
-				}
-				AND = {
-					war_score_against = {
-						who = emperor
-						value = 90
-					}
+				NOT = { hre_size = 1 }
+				war_score_against = {
+					who = emperor
+					value = 90
 				}
 			}
 		}
 		effect = {
-			country_event = {
-				id = EDG_FDMEvents.122
-			}
+			country_event = { id = EDG_FDMEvents.122 }
 			custom_tooltip = EDG_SPACE_TT
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_mission_3_26_tt_2
-				first_limit = "
-					has_country_modifier = EDG_FDM_mission_3_26_modifier
-				"
+				first_limit = "has_country_modifier = EDG_FDM_mission_3_26_modifier"
 				first_effect = "
 					custom_tooltip = EDG_FDM_mission_3_26_tt_3
 					hidden_effect = {
@@ -3006,14 +2443,10 @@ EDG_FDM_mission_3 = {
 	EDG_FDM_mission_3_31 = {
 		icon = mission_mongol_peace
 		position = 31
-		required_missions = {
-			EDG_FDM_mission_5_30
-		}
+		required_missions = { EDG_FDM_mission_5_30 }
 		provinces_to_highlight = {
 			region = mongolia_region
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			num_of_owned_provinces_with = {
@@ -3023,17 +2456,11 @@ EDG_FDM_mission_3 = {
 		}
 		effect = {
 			custom_tooltip = EDG_FDM_mission_3_31_tt_1
-			hidden_effect = {
-				every_owned_province = {
-					add_nationalism = -100
-				}
-			}
+			hidden_effect = { every_owned_province = { add_nationalism = -100 } }
 			custom_tooltip = EDG_SPACE_TT
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_mission_3_26_tt_2
-				first_limit = "
-					has_country_modifier = EDG_FDM_mission_3_26_modifier
-				"
+				first_limit = "has_country_modifier = EDG_FDM_mission_3_26_modifier"
 				first_effect = "
 					custom_tooltip = EDG_FDM_mission_3_26_tt_3
 					hidden_effect = {
@@ -3050,10 +2477,7 @@ EDG_FDM_mission_3 = {
 	EDG_FDM_mission_3_33 = {
 		icon = mission_the_roman_sultan
 		position = 33
-		required_missions = {
-			EDG_FDM_mission_2_32
-			EDG_FDM_mission_4_32
-		}
+		required_missions = { EDG_FDM_mission_2_32 EDG_FDM_mission_4_32 }
 		provinces_to_highlight = {
 			OR = {
 				continent = asia
@@ -3061,9 +2485,7 @@ EDG_FDM_mission_3 = {
 				continent = africa
 			}
 			is_city = yes
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			custom_trigger_tooltip = {
@@ -3073,15 +2495,9 @@ EDG_FDM_mission_3 = {
 						is_city = no
 						owned_by = ROOT
 						AND = {
-							NOT = {
-								continent = asia
-							}
-							NOT = {
-								continent = europe
-							}
-							NOT = {
-								continent = africa
-							}
+							NOT = { continent = asia }
+							NOT = { continent = europe }
+							NOT = { continent = africa }
 						}
 					}
 				}
@@ -3095,43 +2511,30 @@ EDG_FDM_mission_3 = {
 		}
 	}
 }
-
 EDG_FDM_mission_4 = {
 	slot = 4
 	generic = no
 	ai = yes
 	has_country_shield = yes
-	potential = {
-		tag = FDM
-	}
+	potential = { tag = FDM }
 	EDG_FDM_mission_4_1 = {
 		icon = mission_traverse_the_sahara
 		position = 1
-		provinces_to_highlight = {
-			province_id = 2448
-		}
+		provinces_to_highlight = { province_id = 2448 }
 		trigger = {
 			army_tradition = 25
 			OR = {
 				mil_tech = 5
 				AND = {
 					mil_tech = 4
-					all_country = {
-						NOT = {
-							mil_tech = 5
-						}
-					}
+					all_country = { NOT = { mil_tech = 5 } }
 				}
 			}
 			owns_core_province = 2448
 		}
 		effect = {
 			if = {
-				limit = {
-					any_owned_province = {
-						culture = EDG_FDM_maghrebi_culture
-					}
-				}
+				limit = { any_owned_province = { culture = EDG_FDM_maghrebi_culture } }
 				2474 = {
 					change_culture = EDG_FDM_maghrebi_culture
 					change_religion = ROOT
@@ -3152,18 +2555,14 @@ EDG_FDM_mission_4 = {
 	EDG_FDM_mission_4_3 = {
 		icon = mission_son_expand_djenne_mosque
 		position = 3
-		required_missions = {
-			EDG_FDM_mission_5_2
-		}
+		required_missions = { EDG_FDM_mission_5_2 }
 		provinces_to_highlight = {
 			OR = {
 				region = sahel_region
 				region = niger_region
 				region = guinea_region
 			}
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			num_of_owned_provinces_with = {
@@ -3179,19 +2578,13 @@ EDG_FDM_mission_4 = {
 			custom_tooltip = EDG_FDM_mission_4_3_tt_1
 			custom_tooltip = EDG_SPACE_TT
 			custom_tooltip = EDG_FDM_mission_4_3_tt_2
-			hidden_effect = {
-				southern_africa_superregion = {
-					discover_country = ROOT
-				}
-			}
+			hidden_effect = { southern_africa_superregion = { discover_country = ROOT } }
 		}
 	}
 	EDG_FDM_mission_4_4 = {
 		icon = mission_raid_the_berbers
 		position = 4
-		required_missions = {
-			EDG_FDM_mission_3_3
-		}
+		required_missions = { EDG_FDM_mission_3_3 }
 		provinces_to_highlight = {
 			OR = {
 				province_id = 336
@@ -3201,24 +2594,16 @@ EDG_FDM_mission_4 = {
 				province_id = 2460
 				province_id = 2466
 			}
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			OR = {
 				AND = {
 					exists = TLC
-					TLC = {
-						all_owned_province = {
-							controlled_by = ROOT
-						}
-					}
+					TLC = { all_owned_province = { controlled_by = ROOT } }
 				}
 				AND = {
-					NOT = {
-						exists = TLC
-					}
+					NOT = { exists = TLC }
 					owns_core_province = 336
 					owns_core_province = 2463
 					owns_core_province = 349
@@ -3227,16 +2612,10 @@ EDG_FDM_mission_4 = {
 			OR = {
 				AND = {
 					exists = TFL
-					TFL = {
-						all_owned_province = {
-							controlled_by = ROOT
-						}
-					}
+					TFL = { all_owned_province = { controlled_by = ROOT } }
 				}
 				AND = {
-					NOT = {
-						exists = TFL
-					}
+					NOT = { exists = TFL }
 					owns_core_province = 346
 					owns_core_province = 2460
 					owns_core_province = 2466
@@ -3248,36 +2627,20 @@ EDG_FDM_mission_4 = {
 				first_custom_tooltip = EDG_FDM_mission_4_4_tt_1
 				first_limit = "
 					exists = TLC
-					TLC = {
-						all_owned_province = {
-							controlled_by = ROOT
-						}
-					}
+					TLC = { all_owned_province = { controlled_by = ROOT } }
 				"
-				first_effect = "
-					inherit = TLC
-				"
-				second_effect = "
-					add_adm_power = 100
-				"
+				first_effect = "inherit = TLC"
+				second_effect = "add_adm_power = 100"
 			}
 			custom_tooltip = EDG_SPACE_TT
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_mission_4_4_tt_2
 				first_limit = "
 					exists = TFL
-					TFL = {
-						all_owned_province = {
-							controlled_by = ROOT
-						}
-					}
+					TFL = { all_owned_province = { controlled_by = ROOT } }
 				"
-				first_effect = "
-					inherit = TFL
-				"
-				second_effect = "
-					add_adm_power = 100
-				"
+				first_effect = "inherit = TFL"
+				second_effect = "add_adm_power = 100"
 			}
 			# 346 = {
 			# 	add_base_production = 4
@@ -3287,15 +2650,11 @@ EDG_FDM_mission_4 = {
 			# 	}
 			# }
 			custom_tooltip = EDG_SPACE_TT
-			country_event = {
-				id = EDG_FDMEvents.4
-			}
+			country_event = { id = EDG_FDMEvents.4 }
 			custom_tooltip = EDG_SPACE_TT
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_if_we_are_still_under_the_disaster_tt
-				first_limit = "
-					has_disaster = EDG_FDM_path_of_rebirth_disaster
-				"
+				first_limit = "has_disaster = EDG_FDM_path_of_rebirth_disaster"
 				first_effect = "
 					custom_tooltip = EDG_FDM_path_of_rebirth_disaster_bonus_tt_4
 					add_government_power = {
@@ -3310,32 +2669,23 @@ EDG_FDM_mission_4 = {
 	EDG_FDM_mission_4_5 = {
 		icon = mission_levantine_restoration
 		position = 5
-		required_missions = {
-			EDG_FDM_mission_5_4
-		}
-		provinces_to_highlight = {
-			region = egypt_region
-		}
+		required_missions = { EDG_FDM_mission_5_4 }
+		provinces_to_highlight = { region = egypt_region }
 		trigger = {
 			custom_trigger_tooltip = {
 				tooltip = EDG_ETH_mission_3_9.condition.tt
 				any_country = {
-					primary_culture = al_misr_arabic
+					NOT = { tag = FYM }
+					capital_scope = { region = egypt_region }
 				}
 			}
 		}
 		effect = {
-			FYM = {
-				country_event = {
-					id = EDG_FDMEvents.7
-				}
-			}
+			FYM = { country_event = { id = EDG_FDMEvents.7 } }
 			custom_tooltip = EDG_SPACE_TT
 			custom_tooltip = EDG_FDM_mission_4_5_tt_1
 			every_country = {
-				limit = {
-					primary_culture = al_misr_arabic
-				}
+				limit = { capital_scope = { region = egypt_region } }
 				reverse_add_casus_belli = {
 					type = cb_annex
 					target = ROOT
@@ -3345,9 +2695,7 @@ EDG_FDM_mission_4 = {
 			custom_tooltip = EDG_SPACE_TT
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_if_we_are_still_under_the_disaster_tt
-				first_limit = "
-					has_disaster = EDG_FDM_path_of_rebirth_disaster
-				"
+				first_limit = "has_disaster = EDG_FDM_path_of_rebirth_disaster"
 				first_effect = "
 					custom_tooltip = EDG_FDM_path_of_rebirth_disaster_bonus_tt_8
 					add_government_power = {
@@ -3362,17 +2710,13 @@ EDG_FDM_mission_4 = {
 	EDG_FDM_mission_4_7 = {
 		icon = mission_heart_of_the_hansa
 		position = 7
-		required_missions = {
-			EDG_FDM_mission_3_6
-		}
+		required_missions = { EDG_FDM_mission_3_6 }
 		provinces_to_highlight = {
 			OR = {
 				area = medina_area
 				area = mecca_area
 			}
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			owns_core_province = 384
@@ -3386,12 +2730,8 @@ EDG_FDM_mission_4 = {
 			}
 		}
 		effect = {
-			medina_area = {
-				add_nationalism = -10
-			}
-			mecca_area = {
-				add_nationalism = -10
-			}
+			medina_area = { add_nationalism = -10 }
+			mecca_area = { add_nationalism = -10 }
 			custom_tooltip = EDG_SPACE_TT
 			add_country_modifier = {
 				name = "EDG_FDM_mission_4_7_modifier"
@@ -3399,9 +2739,7 @@ EDG_FDM_mission_4 = {
 			}
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_if_we_are_still_under_the_disaster_tt
-				first_limit = "
-					has_disaster = EDG_FDM_path_of_rebirth_disaster
-				"
+				first_limit = "has_disaster = EDG_FDM_path_of_rebirth_disaster"
 				first_effect = "
 					add_government_power = {
 						mechanic_type = EDG_FDM_path_of_rebirth_mechanic
@@ -3415,17 +2753,13 @@ EDG_FDM_mission_4 = {
 	EDG_FDM_mission_4_9 = {
 		icon = mam_baghdad
 		position = 9
-		required_missions = {
-			EDG_FDM_mission_3_8
-		}
+		required_missions = { EDG_FDM_mission_3_8 }
 		provinces_to_highlight = {
 			OR = {
 				area = iraq_arabi_area
 				area = basra_area
 			}
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			owns_core_province = 410
@@ -3449,18 +2783,14 @@ EDG_FDM_mission_4 = {
 	EDG_FDM_mission_4_10 = {
 		icon = mam_persia
 		position = 10
-		required_missions = {
-			EDG_FDM_mission_4_9
-		}
+		required_missions = { EDG_FDM_mission_4_9 }
 		provinces_to_highlight = {
 			OR = {
 				area = tabarestan_area
 				area = iraq_e_ajam_area
 				area = azerbaijan_area
 			}
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			num_of_owned_provinces_with = {
@@ -3486,9 +2816,7 @@ EDG_FDM_mission_4 = {
 	EDG_FDM_mission_4_11 = {
 		icon = mission_into_persia_1
 		position = 11
-		required_missions = {
-			EDG_FDM_mission_4_10
-		}
+		required_missions = { EDG_FDM_mission_4_10 }
 		provinces_to_highlight = {
 			OR = {
 				area = luristan_area
@@ -3496,9 +2824,7 @@ EDG_FDM_mission_4 = {
 				area = farsistan_area
 				area = persian_gulf_coast
 			}
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			num_of_owned_provinces_with = {
@@ -3516,24 +2842,17 @@ EDG_FDM_mission_4 = {
 			custom_tooltip = EDG_SPACE_TT
 			custom_tooltip = EDG_FDM_mission_4_11_tt_2
 			custom_tooltip = EDG_SPACE_TT
-			country_event = {
-				id = flavor_mam.114
-			}
+			country_event = { id = flavor_mam.114 }
 			custom_tooltip = flavor_mam.114_tt
 		}
 	}
 	EDG_FDM_mission_4_12 = {
 		icon = per_convert_persia
 		position = 12
-		required_missions = {
-			EDG_FDM_mission_4_11
-			EDG_FDM_mission_5_11
-		}
+		required_missions = { EDG_FDM_mission_4_11 EDG_FDM_mission_5_11 }
 		provinces_to_highlight = {
 			region = persia_region
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			num_of_owned_provinces_with = {
@@ -3551,22 +2870,14 @@ EDG_FDM_mission_4 = {
 	EDG_FDM_mission_4_14 = {
 		icon = mission_dhimmi
 		position = 14
-		required_missions = {
-			EDG_FDM_mission_5_13
-		}
-		trigger = {
-			has_estate_privilege = estate_dhimmi_protected_communities
-		}
-		effect = {
-			custom_tooltip = EDG_FDM_mission_4_14_tt_1
-		}
+		required_missions = { EDG_FDM_mission_5_13 }
+		trigger = { has_estate_privilege = estate_dhimmi_protected_communities }
+		effect = { custom_tooltip = EDG_FDM_mission_4_14_tt_1 }
 	}
 	EDG_FDM_mission_4_15 = {
 		icon = hand-picked_bureaucrats
 		position = 15
-		required_missions = {
-			EDG_FDM_mission_4_14
-		}
+		required_missions = { EDG_FDM_mission_4_14 }
 		trigger = {
 			estate_loyalty = {
 				estate = estate_nobles
@@ -3590,50 +2901,28 @@ EDG_FDM_mission_4 = {
 				has_adm_advisor_3 = yes
 			}
 		}
-		effect = {
-			custom_tooltip = EDG_FDM_mission_4_15_tt_1
-		}
+		effect = { custom_tooltip = EDG_FDM_mission_4_15_tt_1 }
 	}
 	EDG_FDM_mission_4_16 = {
 		icon = mission_educated_people
 		position = 16
-		required_missions = {
-			EDG_FDM_mission_4_15
-			EDG_FDM_mission_5_15
-		}
+		required_missions = { EDG_FDM_mission_4_15 EDG_FDM_mission_5_15 }
 		trigger = {
 			custom_trigger_tooltip = {
 				tooltip = EDG_FDM_mission_4_16_tt_1
 				OR = {
-					all_country = {
-						NOT = {
-							adm_tech = ROOT
-						}
-					}
-					all_country = {
-						NOT = {
-							dip_tech = ROOT
-						}
-					}
-					all_country = {
-						NOT = {
-							mil_tech = ROOT
-						}
-					}
+					all_country = { NOT = { adm_tech = ROOT } }
+					all_country = { NOT = { dip_tech = ROOT } }
+					all_country = { NOT = { mil_tech = ROOT } }
 				}
 			}
 		}
-		effect = {
-			custom_tooltip = EDG_FDM_mission_4_16_tt_2
-		}
+		effect = { custom_tooltip = EDG_FDM_mission_4_16_tt_2 }
 	}
 	EDG_FDM_mission_4_17 = {
 		icon = mission_islamic_golden_age
 		position = 17
-		required_missions = {
-			EDG_FDM_mission_4_16
-			EDG_FDM_mission_5_16
-		}
+		required_missions = { EDG_FDM_mission_4_16 EDG_FDM_mission_5_16 }
 		trigger = {
 			OR = {
 				in_golden_age = yes
@@ -3644,31 +2933,19 @@ EDG_FDM_mission_4 = {
 		effect = {
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_mission_4_17_tt_1
-				first_limit = "
-					in_golden_age = yes
-				"
-				first_effect = "
-					extend_golden_age = 600
-				"
+				first_limit = "in_golden_age = yes"
+				first_effect = "extend_golden_age = 600"
 				second_custom_tooltip = EDG_FDM_mission_4_17_tt_2
-				second_limit = "
-					has_had_golden_age = yes
-				"
-				second_effect = "
-					reset_golden_age = yes
-				"
+				second_limit = "has_had_golden_age = yes"
+				second_effect = "reset_golden_age = yes"
 			}
 		}
 	}
 	EDG_FDM_mission_4_19 = {
 		icon = ven_navy_mission_2
 		position = 19
-		required_missions = {
-			EDG_FDM_mission_5_18
-		}
-		provinces_to_highlight = {
-			province_id = 358
-		}
+		required_missions = { EDG_FDM_mission_5_18 }
+		provinces_to_highlight = { province_id = 358 }
 		trigger = {
 			navy_size = 75
 			358 = {
@@ -3688,9 +2965,7 @@ EDG_FDM_mission_4 = {
 	EDG_FDM_mission_4_20 = {
 		icon = mission_naval_dominance
 		position = 20
-		required_missions = {
-			EDG_FDM_mission_4_19
-		}
+		required_missions = { EDG_FDM_mission_4_19 }
 		provinces_to_highlight = {
 			OR = {
 				province_id = 1751
@@ -3798,17 +3073,10 @@ EDG_FDM_mission_4 = {
 	EDG_FDM_mission_4_22 = {
 		icon = fra_napoleonic_navy
 		position = 22
-		required_missions = {
-			EDG_FDM_mission_4_21
-			EDG_FDM_mission_5_21
-		}
+		required_missions = { EDG_FDM_mission_4_21 EDG_FDM_mission_5_21 }
 		trigger = {
 			navy_size = 250
-			all_country = {
-				NOT = {
-					num_of_heavy_ship = ROOT
-				}
-			}
+			all_country = { NOT = { num_of_heavy_ship = ROOT } }
 		}
 		effect = {
 			custom_tooltip = EDG_FDM_mission_4_22_tt_1
@@ -3818,9 +3086,7 @@ EDG_FDM_mission_4 = {
 	EDG_FDM_mission_4_24 = {
 		icon = mission_modernize_production
 		position = 24
-		required_missions = {
-			EDG_FDM_mission_5_23
-		}
+		required_missions = { EDG_FDM_mission_5_23 }
 		trigger = {
 			num_of_owned_provinces_with = {
 				value = 25
@@ -3829,21 +3095,15 @@ EDG_FDM_mission_4 = {
 		}
 		effect = {
 			custom_tooltip = EDG_FDM_mission_4_24_tt_1
-			tooltip = {
-				upgrade_production_building = yes
-			}
+			tooltip = { upgrade_production_building = yes }
 			hidden_effect = {
 				every_owned_province = {
-					limit = {
-						has_production_building_trigger = yes
-					}
+					limit = { has_production_building_trigger = yes }
 					upgrade_production_building = yes
 				}
 			}
 			custom_tooltip = EDG_SPACE_TT
-			add_years_of_owned_provinces_production_income = {
-				years = 4
-			}
+			add_years_of_owned_provinces_production_income = { years = 4 }
 			custom_tooltip = EDG_SPACE_TT
 			add_ruler_personality = industrious_personality
 		}
@@ -3851,14 +3111,8 @@ EDG_FDM_mission_4 = {
 	EDG_FDM_mission_4_25 = {
 		icon = mission_blood_for_the_gods
 		position = 25
-		required_missions = {
-			EDG_FDM_mission_3_24
-			EDG_FDM_mission_4_24
-			EDG_FDM_mission_5_24
-		}
-		trigger = {
-			monthly_income = 200
-		}
+		required_missions = { EDG_FDM_mission_3_24 EDG_FDM_mission_4_24 EDG_FDM_mission_5_24 }
+		trigger = { monthly_income = 200 }
 		effect = {
 			add_country_modifier = {
 				name = "EDG_FDM_mission_4_25_modifier"
@@ -3869,14 +3123,8 @@ EDG_FDM_mission_4 = {
 	EDG_FDM_mission_4_27 = {
 		icon = per_establish_the_qurchi
 		position = 27
-		required_missions = {
-			EDG_FDM_mission_3_26
-		}
-		trigger = {
-			NOT = {
-				has_country_modifier = EDG_FDM_mission_3_26_modifier
-			}
-		}
+		required_missions = { EDG_FDM_mission_3_26 }
+		trigger = { NOT = { has_country_modifier = EDG_FDM_mission_3_26_modifier } }
 		effect = {
 			add_country_modifier = {
 				name = EDG_FDM_mission_3_26_modifier
@@ -3887,9 +3135,7 @@ EDG_FDM_mission_4 = {
 	EDG_FDM_mission_4_29 = {
 		icon = mission_fall_of_third_rome
 		position = 29
-		required_missions = {
-			EDG_FDM_mission_5_28
-		}
+		required_missions = { EDG_FDM_mission_5_28 }
 		provinces_to_highlight = {
 			OR = {
 				culture_group = hindusthani
@@ -3898,9 +3144,7 @@ EDG_FDM_mission_4 = {
 		}
 		trigger = {
 			owns = 522
-			NOT = {
-				exists = DLH
-			}
+			NOT = { exists = DLH }
 			num_of_owned_provinces_with = {
 				value = 75
 				OR = {
@@ -3916,9 +3160,7 @@ EDG_FDM_mission_4 = {
 			}
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_mission_3_26_tt_2
-				first_limit = "
-					has_country_modifier = EDG_FDM_mission_3_26_modifier
-				"
+				first_limit = "has_country_modifier = EDG_FDM_mission_3_26_modifier"
 				first_effect = "
 					custom_tooltip = EDG_FDM_mission_3_26_tt_3
 					hidden_effect = {
@@ -3935,27 +3177,19 @@ EDG_FDM_mission_4 = {
 	EDG_FDM_mission_4_31 = {
 		icon = jap_conquer_north_china
 		position = 31
-		required_missions = {
-			EDG_FDM_mission_5_30
-		}
-		provinces_to_highlight = {
-			owned_by = event_target:EmperorOfChina
-		}
+		required_missions = { EDG_FDM_mission_5_30 }
+		provinces_to_highlight = { owned_by = event_target:EmperorOfChina }
 		trigger = {
 			OR = {
 				war_score_against = {
 					who = event_target:EmperorOfChina
 					value = 90
 				}
-				all_country = {
-				    is_emperor_of_china = no
-				}
+				all_country = { is_emperor_of_china = no }
 			}
 		}
 		effect = {
-			country_event = {
-				id = EDG_FDMEvents.127
-			}
+			country_event = { id = EDG_FDMEvents.127 }
 			custom_tooltip = EDG_SPACE_TT
 			add_ruler_personality = legendary_conqueror_personality
 			custom_tooltip = EDG_SPACE_TT
@@ -3965,9 +3199,7 @@ EDG_FDM_mission_4 = {
 			}
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_mission_3_26_tt_2
-				first_limit = "
-					has_country_modifier = EDG_FDM_mission_3_26_modifier
-				"
+				first_limit = "has_country_modifier = EDG_FDM_mission_3_26_modifier"
 				first_effect = "
 					custom_tooltip = EDG_FDM_mission_3_26_tt_3
 					hidden_effect = {
@@ -3984,16 +3216,10 @@ EDG_FDM_mission_4 = {
 	EDG_FDM_mission_4_32 = {
 		icon = mission_market_place_with_asian_traders
 		position = 32
-		required_missions = {
-			EDG_FDM_mission_3_31
-			EDG_FDM_mission_4_31
-			EDG_FDM_mission_5_31
-		}
+		required_missions = { EDG_FDM_mission_3_31 EDG_FDM_mission_4_31 EDG_FDM_mission_5_31 }
 		provinces_to_highlight = {
 			continent = asia
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			num_of_owned_provinces_with = {
@@ -4004,9 +3230,7 @@ EDG_FDM_mission_4 = {
 		effect = {
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_mission_3_26_tt_2
-				first_limit = "
-					has_country_modifier = EDG_FDM_mission_3_26_modifier
-				"
+				first_limit = "has_country_modifier = EDG_FDM_mission_3_26_modifier"
 				first_effect = "
 					remove_country_modifier = EDG_FDM_mission_3_26_modifier
 					add_country_modifier = {
@@ -4018,29 +3242,22 @@ EDG_FDM_mission_4 = {
 		}
 	}
 }
-
 EDG_FDM_mission_5 = {
 	slot = 5
 	generic = no
 	ai = yes
 	has_country_shield = yes
-	potential = {
-		tag = FDM
-	}
+	potential = { tag = FDM }
 	EDG_FDM_mission_5_2 = {
 		icon = mission_african_trade_post
 		position = 2
-		required_missions = {
-			EDG_FDM_mission_4_1
-		}
+		required_missions = { EDG_FDM_mission_4_1 }
 		provinces_to_highlight = {
 			OR = {
 				culture_group = maghrebi
 				culture = EDG_FDM_maghrebi_culture
 			}
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			custom_trigger_tooltip = {
@@ -4048,12 +3265,8 @@ EDG_FDM_mission_5 = {
 				all_province = {
 					OR = {
 						AND = {
-							NOT = {
-								culture_group = maghrebi
-							}
-							NOT = {
-								culture = EDG_FDM_maghrebi_culture
-							}
+							NOT = { culture_group = maghrebi }
+							NOT = { culture = EDG_FDM_maghrebi_culture }
 						}
 						owned_by = ROOT
 					}
@@ -4080,9 +3293,7 @@ EDG_FDM_mission_5 = {
 	EDG_FDM_mission_5_4 = {
 		icon = mission_saharan_route
 		position = 4
-		required_missions = {
-			EDG_FDM_mission_3_3
-		}
+		required_missions = { EDG_FDM_mission_3_3 }
 		provinces_to_highlight = {
 			OR = {
 				province_id = 350
@@ -4096,9 +3307,7 @@ EDG_FDM_mission_5 = {
 				province_id = 2449
 				province_id = 2448
 			}
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			owns_core_province = 350
@@ -4117,15 +3326,11 @@ EDG_FDM_mission_5 = {
 				name = "EDG_FDM_mission_5_4_modifier"
 				duration = 9125
 			}
-			country_event = {
-				id = EDG_FDMEvents.5
-			}
+			country_event = { id = EDG_FDMEvents.5 }
 			custom_tooltip = EDG_SPACE_TT
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_if_we_are_still_under_the_disaster_tt
-				first_limit = "
-					has_disaster = EDG_FDM_path_of_rebirth_disaster
-				"
+				first_limit = "has_disaster = EDG_FDM_path_of_rebirth_disaster"
 				first_effect = "
 					custom_tooltip = EDG_FDM_path_of_rebirth_disaster_bonus_tt_5
 					add_government_power = {
@@ -4140,47 +3345,33 @@ EDG_FDM_mission_5 = {
 	EDG_FDM_mission_5_6 = {
 		icon = per_recruit_the_qizilbash
 		position = 6
-		required_missions = {
-			EDG_FDM_mission_4_5
-		}
+		required_missions = { EDG_FDM_mission_4_5 }
 		provinces_to_highlight = {
 			is_core = FYM
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
-			NOT = {
-				exists = FYM
-			}
+			NOT = { exists = FYM }
 			custom_trigger_tooltip = {
 				tooltip = EDG_FDM_mission_5_6_tt_2
-				owns_all_provinces = {
-					is_core = FYM
-				}
+				owns_all_provinces = { is_core = FYM }
 			}
 		}
 		effect = {
 			custom_tooltip = EDG_FDM_mission_5_6_tt_1
 			hidden_effect = {
 				every_province = {
-					limit = {
-						is_core = FYM
-					}
+					limit = { is_core = FYM }
 					remove_core = FYM
 					add_core = ROOT
 				}
 			}
 			custom_tooltip = EDG_SPACE_TT
-			country_event = {
-				id = EDG_FDMEvents.13
-			}
+			country_event = { id = EDG_FDMEvents.13 }
 			custom_tooltip = EDG_SPACE_TT
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_if_we_are_still_under_the_disaster_tt
-				first_limit = "
-					has_disaster = EDG_FDM_path_of_rebirth_disaster
-				"
+				first_limit = "has_disaster = EDG_FDM_path_of_rebirth_disaster"
 				first_effect = "
 					add_government_power = {
 						mechanic_type = EDG_FDM_path_of_rebirth_mechanic
@@ -4194,19 +3385,14 @@ EDG_FDM_mission_5 = {
 	EDG_FDM_mission_5_9 = {
 		icon = mission_arabian_thalassocracy
 		position = 9
-		required_missions = {
-			EDG_FDM_mission_3_8
-			EDG_FDM_mission_5_6
-		}
+		required_missions = { EDG_FDM_mission_3_8 EDG_FDM_mission_5_6 }
 		provinces_to_highlight = {
 			OR = {
 				area = nafud_area
 				area = qasim_area
 				area = yamamah_area
 			}
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			num_of_owned_provinces_with = {
@@ -4226,33 +3412,23 @@ EDG_FDM_mission_5 = {
 				duration = 9125
 			}
 			custom_tooltip = EDG_SPACE_TT
-			add_mercantilism_or_monarch_power = {
-				amount = 2
-			}
+			add_mercantilism_or_monarch_power = { amount = 2 }
 			custom_tooltip = EDG_SPACE_TT
 			custom_tooltip = ORM_UNLOCK_ARABIC_MERCHANTS_BURGHERS_PRIVILEGE
 			set_country_flag = orm_arabic_merchants_flag
 			custom_tooltip = EDG_SPACE_TT
 			country_event_with_option_insight = {
 				id = flavor_ormoma.2
-				option_1 = "
-					custom_tooltip = ORM_BUFF_ARABIC_MERCHANTS_PRIVILEGE_MERCHANT_BUFF
-				"
-				option_2 = "
-					custom_tooltip = ORM_BUFF_ARABIC_MERCHANTS_PRIVILEGE_LIGHT_SHIPS_BUFF
-				"
-				option_3 = "
-					custom_tooltip = ORM_BUFF_ARABIC_MERCHANTS_PRIVILEGE_DIPLOMATIC_BUFF
-				"
+				option_1 = "custom_tooltip = ORM_BUFF_ARABIC_MERCHANTS_PRIVILEGE_MERCHANT_BUFF"
+				option_2 = "custom_tooltip = ORM_BUFF_ARABIC_MERCHANTS_PRIVILEGE_LIGHT_SHIPS_BUFF"
+				option_3 = "custom_tooltip = ORM_BUFF_ARABIC_MERCHANTS_PRIVILEGE_DIPLOMATIC_BUFF"
 			}
 		}
 	}
 	EDG_FDM_mission_5_10 = {
 		icon = mission_arabian_fort
 		position = 10
-		required_missions = {
-			EDG_FDM_mission_5_9
-		}
+		required_missions = { EDG_FDM_mission_5_9 }
 		provinces_to_highlight = {
 			OR = {
 				area = asir_area
@@ -4262,9 +3438,7 @@ EDG_FDM_mission_5 = {
 				area = hadramut_area
 				area = mahra_area
 			}
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			num_of_owned_provinces_with = {
@@ -4280,9 +3454,7 @@ EDG_FDM_mission_5 = {
 			}
 		}
 		effect = {
-			unlock_estate_privilege = {
-				estate_privilege = estate_burghers_hydraulic_rights
-			}
+			unlock_estate_privilege = { estate_privilege = estate_burghers_hydraulic_rights }
 			custom_tooltip = EDG_SPACE_TT
 			custom_tooltip = YEM_upgrade_city_of_sanaa_non_ras
 			set_country_flag = YEM_upgrade_city_of_sanaa_non_ras_flag
@@ -4303,9 +3475,7 @@ EDG_FDM_mission_5 = {
 	EDG_FDM_mission_5_11 = {
 		icon = mission_develop_nevas_port
 		position = 11
-		required_missions = {
-			EDG_FDM_mission_5_10
-		}
+		required_missions = { EDG_FDM_mission_5_10 }
 		provinces_to_highlight = {
 			OR = {
 				area = dhofar_area
@@ -4314,9 +3484,7 @@ EDG_FDM_mission_5 = {
 				area = pirate_coast_area
 				area = bahrain_area
 			}
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			num_of_owned_provinces_with = {
@@ -4332,9 +3500,7 @@ EDG_FDM_mission_5 = {
 		}
 		effect = {
 			custom_tooltip = ARB_unlock_oasis_development
-			hidden_effect = {
-				set_country_flag = ARB_unlock_oasis_development_flag
-			}
+			hidden_effect = { set_country_flag = ARB_unlock_oasis_development_flag }
 			custom_tooltip = EDG_SPACE_TT
 			custom_tooltip = EDG_FDM_mission_5_11_tt_1
 			tooltip = {
@@ -4344,9 +3510,7 @@ EDG_FDM_mission_5 = {
 			}
 			hidden_effect = {
 				every_owned_province = {
-					limit = {
-						culture_group = ROOT
-					}
+					limit = { culture_group = ROOT }
 					add_nationalism = -25
 					add_local_autonomy = -25
 					upgrade_trade_building = yes
@@ -4362,24 +3526,14 @@ EDG_FDM_mission_5 = {
 	EDG_FDM_mission_5_13 = {
 		icon = mission_the_caliph
 		position = 13
-		trigger = {
-			NOT = {
-				has_estate_privilege = estate_EDG_FDM_questioned_sacred_lineage
-			}
-		}
-		effect = {
-			custom_tooltip = EDG_FDM_mission_5_13_tt_1
-		}
+		trigger = { NOT = { has_estate_privilege = estate_EDG_FDM_questioned_sacred_lineage } }
+		effect = { custom_tooltip = EDG_FDM_mission_5_13_tt_1 }
 	}
 	EDG_FDM_mission_5_15 = {
 		icon = mission_mal_more_tolerance_to_heathens
 		position = 15
-		required_missions = {
-			EDG_FDM_mission_4_14
-		}
-		trigger = {
-			innovativeness = 50
-		}
+		required_missions = { EDG_FDM_mission_4_14 }
+		trigger = { innovativeness = 50 }
 		effect = {
 			custom_tooltip = EDG_FDM_mission_5_15_tt_1
 			custom_tooltip = EDG_SPACE_TT
@@ -4390,9 +3544,7 @@ EDG_FDM_mission_5 = {
 	EDG_FDM_mission_5_16 = {
 		icon = per_an_asha_empire
 		position = 16
-		required_missions = {
-			EDG_FDM_mission_5_15
-		}
+		required_missions = { EDG_FDM_mission_5_15 }
 		trigger = {
 			innovativeness = 100
 			is_lacking_institutions = no
@@ -4400,9 +3552,7 @@ EDG_FDM_mission_5 = {
 		effect = {
 			custom_tooltip = EDG_FDM_mission_5_16_tt_1
 			custom_tooltip = EDG_SPACE_TT
-			country_event = {
-				id = flavor_mam.104
-			}
+			country_event = { id = flavor_mam.104 }
 			custom_tooltip = flavor_mam.104_tt
 		}
 	}
@@ -4428,9 +3578,7 @@ EDG_FDM_mission_5 = {
 			custom_tooltip = EDG_FDM_mission_5_18_tt_1
 			hidden_effect = {
 				every_owned_province = {
-					limit = {
-						has_dock_building_trigger = yes
-					}
+					limit = { has_dock_building_trigger = yes }
 					upgrade_dock_building = yes
 				}
 			}
@@ -4438,9 +3586,7 @@ EDG_FDM_mission_5 = {
 			custom_tooltip = EDG_FDM_mission_5_18_tt_2
 			hidden_effect = {
 				every_owned_province = {
-					limit = {
-						has_shipyard_building_trigger = yes
-					}
+					limit = { has_shipyard_building_trigger = yes }
 					upgrade_shipyard_building = yes
 				}
 			}
@@ -4451,12 +3597,8 @@ EDG_FDM_mission_5 = {
 	EDG_FDM_mission_5_19 = {
 		icon = imperial_navy
 		position = 19
-		required_missions = {
-			EDG_FDM_mission_5_18
-		}
-		provinces_to_highlight = {
-			province_id = 365
-		}
+		required_missions = { EDG_FDM_mission_5_18 }
+		provinces_to_highlight = { province_id = 365 }
 		trigger = {
 			navy_size = 75
 			365 = {
@@ -4515,9 +3657,7 @@ EDG_FDM_mission_5 = {
 	EDG_FDM_mission_5_20 = {
 		icon = mission_aragonese_navy
 		position = 20
-		required_missions = {
-			EDG_FDM_mission_5_19
-		}
+		required_missions = { EDG_FDM_mission_5_19 }
 		provinces_to_highlight = {
 			OR = {
 				province_id = 1328
@@ -4528,19 +3668,11 @@ EDG_FDM_mission_5 = {
 		trigger = {
 			calc_true_if = {
 				amount = 4
-				all_trade_node = {
-					is_strongest_trade_power = ROOT
-				}
+				all_trade_node = { is_strongest_trade_power = ROOT }
 			}
-			1328 = {
-				light_ships_in_province = 10
-			}
-			1329 = {
-				light_ships_in_province = 10
-			}
-			4333 = {
-				light_ships_in_province = 10
-			}
+			1328 = { light_ships_in_province = 10 }
+			1329 = { light_ships_in_province = 10 }
+			4333 = { light_ships_in_province = 10 }
 		}
 		effect = {
 			add_country_modifier = {
@@ -4552,13 +3684,8 @@ EDG_FDM_mission_5 = {
 	EDG_FDM_mission_5_21 = {
 		icon = mission_russian_navy
 		position = 21
-		required_missions = {
-			EDG_FDM_mission_4_20
-			EDG_FDM_mission_5_20
-		}
-		provinces_to_highlight = {
-			province_id = 4316
-		}
+		required_missions = { EDG_FDM_mission_4_20 EDG_FDM_mission_5_20 }
+		provinces_to_highlight = { province_id = 4316 }
 		trigger = {
 			navy_size = 200
 			4316 = {
@@ -4578,9 +3705,7 @@ EDG_FDM_mission_5 = {
 	EDG_FDM_mission_5_23 = {
 		icon = mission_african_gold
 		position = 23
-		trigger = {
-			monthly_income = 75
-		}
+		trigger = { monthly_income = 75 }
 		effect = {
 			custom_tooltip = EDG_FDM_mission_5_23_tt_2
 			set_country_flag = EDG_MAM_unlock_special_state_edicts
@@ -4593,9 +3718,7 @@ EDG_FDM_mission_5 = {
 	EDG_FDM_mission_5_24 = {
 		icon = mal_trade_with_europeans
 		position = 24
-		required_missions = {
-			EDG_FDM_mission_5_23
-		}
+		required_missions = { EDG_FDM_mission_5_23 }
 		trigger = {
 			custom_trigger_tooltip = {
 				tooltip = EDG_FDM_mission_5_24_tt_1
@@ -4618,18 +3741,10 @@ EDG_FDM_mission_5 = {
 			custom_tooltip = EDG_FDM_mission_5_24_tt_2
 			set_country_flag = enable_export_grain_dip_action_flag
 			custom_tooltip = EDG_SPACE_TT
-			enable_trading_policy = {
-				policy = maximize_profit_upgraded
-			}
-			enable_trading_policy = {
-				policy = hostile_trading_upgraded
-			}
-			enable_trading_policy = {
-				policy = improve_inland_routes_upgraded
-			}
-			enable_trading_policy = {
-				policy = establish_communities_upgraded
-			}
+			enable_trading_policy = { policy = maximize_profit_upgraded }
+			enable_trading_policy = { policy = hostile_trading_upgraded }
+			enable_trading_policy = { policy = improve_inland_routes_upgraded }
+			enable_trading_policy = { policy = establish_communities_upgraded }
 			custom_tooltip = EDG_SPACE_TT
 			home_trade_node_effect_scope = {
 				add_trade_modifier = {
@@ -4640,18 +3755,14 @@ EDG_FDM_mission_5 = {
 				}
 			}
 			custom_tooltip = EDG_SPACE_TT
-			country_event = {
-				id = flavor_mam.102
-			}
+			country_event = { id = flavor_mam.102 }
 			custom_tooltip = flavor_mam.102_tt
 		}
 	}
 	EDG_FDM_mission_5_25 = {
 		icon = mission_the_golden_city
 		position = 25
-		required_missions = {
-			EDG_FDM_mission_5_24
-		}
+		required_missions = { EDG_FDM_mission_5_24 }
 		trigger = {
 			trade_goods_produced_amount = {
 				trade_goods = grain
@@ -4685,13 +3796,8 @@ EDG_FDM_mission_5 = {
 	EDG_FDM_mission_5_26 = {
 		icon = mission_golden_century
 		position = 26
-		required_missions = {
-			EDG_FDM_mission_4_25
-			EDG_FDM_mission_5_25
-		}
-		trigger = {
-			monthly_income = 500
-		}
+		required_missions = { EDG_FDM_mission_4_25 EDG_FDM_mission_5_25 }
+		trigger = { monthly_income = 500 }
 		effect = {
 			custom_tooltip = EDG_FDM_mission_5_26_tt_1
 			tooltip = {
@@ -4705,14 +3811,10 @@ EDG_FDM_mission_5 = {
 	EDG_FDM_mission_5_28 = {
 		icon = mission_iroquois_the_three_sisters
 		position = 28
-		required_missions = {
-			EDG_FDM_mission_4_27
-		}
+		required_missions = { EDG_FDM_mission_4_27 }
 		provinces_to_highlight = {
 			region = khorasan_region
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			num_of_owned_provinces_with = {
@@ -4726,9 +3828,7 @@ EDG_FDM_mission_5 = {
 			custom_tooltip = EDG_SPACE_TT
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_mission_3_26_tt_2
-				first_limit = "
-					has_country_modifier = EDG_FDM_mission_3_26_modifier
-				"
+				first_limit = "has_country_modifier = EDG_FDM_mission_3_26_modifier"
 				first_effect = "
 					custom_tooltip = EDG_FDM_mission_3_26_tt_3
 					hidden_effect = {
@@ -4745,9 +3845,7 @@ EDG_FDM_mission_5 = {
 	EDG_FDM_mission_5_29 = {
 		icon = Burn_Wooden_Wall
 		position = 29
-		required_missions = {
-			EDG_FDM_mission_5_28
-		}
+		required_missions = { EDG_FDM_mission_5_28 }
 		provinces_to_highlight = {
 			OR = {
 				culture_group = eastern_aryan
@@ -4774,9 +3872,7 @@ EDG_FDM_mission_5 = {
 					amount = 20
 					effect = "
 						random_owned_province = {
-							limit = {
-								religion = hinduism
-							}
+							limit = { religion = hinduism }
 							change_religion = shiite
 						}
 					"
@@ -4785,9 +3881,7 @@ EDG_FDM_mission_5 = {
 			custom_tooltip = EDG_SPACE_TT
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_mission_3_26_tt_2
-				first_limit = "
-					has_country_modifier = EDG_FDM_mission_3_26_modifier
-				"
+				first_limit = "has_country_modifier = EDG_FDM_mission_3_26_modifier"
 				first_effect = "
 					custom_tooltip = EDG_FDM_mission_3_26_tt_3
 					hidden_effect = {
@@ -4804,37 +3898,25 @@ EDG_FDM_mission_5 = {
 	EDG_FDM_mission_5_30 = {
 		icon = mission_buddhist_monk_praying
 		position = 30
-		required_missions = {
-			EDG_FDM_mission_3_29
-			EDG_FDM_mission_4_29
-			EDG_FDM_mission_5_29
-		}
+		required_missions = { EDG_FDM_mission_3_29 EDG_FDM_mission_4_29 EDG_FDM_mission_5_29 }
 		provinces_to_highlight = {
 			region = tibet_region
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			owns = 677
-			NOT = {
-				exists = TIB
-			}
+			NOT = { exists = TIB }
 			num_of_owned_provinces_with = {
 				value = 15
 				region = tibet_region
 			}
 		}
 		effect = {
-			country_event = {
-				id = EDG_FDMEvents.126
-			}
+			country_event = { id = EDG_FDMEvents.126 }
 			custom_tooltip = EDG_SPACE_TT
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_mission_3_26_tt_2
-				first_limit = "
-					has_country_modifier = EDG_FDM_mission_3_26_modifier
-				"
+				first_limit = "has_country_modifier = EDG_FDM_mission_3_26_modifier"
 				first_effect = "
 					custom_tooltip = EDG_FDM_mission_3_26_tt_3
 					hidden_effect = {
@@ -4851,28 +3933,18 @@ EDG_FDM_mission_5 = {
 	EDG_FDM_mission_5_31 = {
 		icon = qng_conquer_south_china
 		position = 31
-		required_missions = {
-			EDG_FDM_mission_5_30
-		}
+		required_missions = { EDG_FDM_mission_5_30 }
 		provinces_to_highlight = {
 			superregion = china_superregion
-			NOT = {
-				owned_by = ROOT
-			}
+			NOT = { owned_by = ROOT }
 		}
 		trigger = {
 			owns = 1816
 			owns = 1821
 			owns = 667
-			NOT = {
-				exists = YUA
-			}
-			NOT = {
-				exists = MNG
-			}
-			NOT = {
-				exists = QNG
-			}
+			NOT = { exists = YUA }
+			NOT = { exists = MNG }
+			NOT = { exists = QNG }
 			num_of_owned_provinces_with = {
 				value = 80
 				superregion = china_superregion
@@ -4888,9 +3960,7 @@ EDG_FDM_mission_5 = {
 			custom_tooltip = EDG_SPACE_TT
 			complex_dynamic_effect = {
 				first_custom_tooltip = EDG_FDM_mission_3_26_tt_2
-				first_limit = "
-					has_country_modifier = EDG_FDM_mission_3_26_modifier
-				"
+				first_limit = "has_country_modifier = EDG_FDM_mission_3_26_modifier"
 				first_effect = "
 					custom_tooltip = EDG_FDM_mission_3_26_tt_3
 					hidden_effect = {

@@ -1,0 +1,97 @@
+# Country scope; shared by the culture decisions and their visibility toggle.
+EDG_KTP_culture_assimilation_available_trigger = {
+	ai = no
+	OR = {
+		tag = KTP
+		was_tag = KTP
+	}
+	mission_completed = EDG_KTP_mission_1_5
+}
+# Country scope; culture is the source culture ID.
+EDG_KTP_culture_assimilation_allow_trigger = {
+	dip_power = 50
+	splendor = 100
+	has_government_mechanic = EDG_KTP_templar_glory_mechanic
+	has_government_power = {
+		mechanic_type = EDG_KTP_templar_glory_mechanic
+		power_type = EDG_KTP_templar_glory
+		value = 10
+	}
+	accepted_culture = $culture$
+	custom_trigger_tooltip = {
+		tooltip = EDG_KTP_assimilate_$culture$_decision_tt_1
+		all_province = {
+			OR = {
+				NOT = { culture = $culture$ }
+				is_city = no
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+	}
+	custom_trigger_tooltip = {
+		tooltip = EDG_KTP_assimilate_$culture$_decision_tt_2
+		NOT = {
+			any_country = {
+				primary_culture = $culture$
+				NOT = { is_subject_of = ROOT }
+			}
+		}
+	}
+}
+EDG_KTP_mission_2_9_adm_idea_group_trigger = {
+	custom_trigger_tooltip = {
+		tooltip = EDG_KTP_mission_2_9_tt_3
+		OR = {
+			has_idea_group = EDG_LOT_ADM_ideas
+			has_idea_group = EDG_caliph_ideas
+			has_idea_group = administrative_ideas
+			has_idea_group = economic_ideas
+			has_idea_group = expansion_ideas
+			has_idea_group = humanist_ideas
+			has_idea_group = infrastructure_ideas
+			has_idea_group = innovativeness_ideas
+			has_idea_group = religious_ideas
+			has_idea_group = rig_universal_ideas
+		}
+	}
+}
+EDG_KTP_mission_2_9_dip_idea_group_trigger = {
+	custom_trigger_tooltip = {
+		tooltip = EDG_KTP_mission_2_9_tt_5
+		OR = {
+			has_idea_group = EDG_Iberian_basic_ideas
+			has_idea_group = EDG_LOT_DIP_ideas
+			has_idea_group = EDG_empire_basic_ideas
+			has_idea_group = court_ideas
+			has_idea_group = diplomatic_ideas
+			has_idea_group = exploration_ideas
+			has_idea_group = influence_ideas
+			has_idea_group = maritime_ideas
+			has_idea_group = spy_ideas
+			has_idea_group = trade_ideas
+		}
+	}
+}
+EDG_KTP_mission_2_9_mil_idea_group_trigger = {
+	custom_trigger_tooltip = {
+		tooltip = EDG_KTP_mission_2_9_tt_7
+		OR = {
+			has_idea_group = EDG_LOT_MIL_ideas
+			has_idea_group = EDG_Peasant_basic_ideas
+			has_idea_group = EDG_Russia_basic_ideas
+			has_idea_group = EDG_TUR_empire_basic_ideas
+			has_idea_group = EDG_occupation_ideas
+			has_idea_group = aristocracy_ideas
+			has_idea_group = defensive_ideas
+			has_idea_group = horde_gov_ideas
+			has_idea_group = indigenous_ideas
+			has_idea_group = mercenary_ideas
+			has_idea_group = naval_ideas
+			has_idea_group = offensive_ideas
+			has_idea_group = plutocracy_ideas
+			has_idea_group = quality_ideas
+			has_idea_group = quantity_ideas
+			has_idea_group = theocracy_gov_ideas
+		}
+	}
+}

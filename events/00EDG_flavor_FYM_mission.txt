@@ -1886,16 +1886,16 @@ country_event = {#高加索白奴
 	option = {#让我们立刻获取一些古拉姆。
 		name = "EDG_flavor_FYM_mission.44.b"
     capital_scope = {
-      janissaries_infantry = ROOT
-      janissaries_infantry = ROOT
-      janissaries_infantry = ROOT
-      janissaries_infantry = ROOT
-      janissaries_infantry = ROOT
-      janissaries_infantry = ROOT
-      janissaries_infantry = ROOT
-      janissaries_infantry = ROOT
-      janissaries_infantry = ROOT
-      janissaries_infantry = ROOT
+      janissary_infantry = ROOT
+      janissary_infantry = ROOT
+      janissary_infantry = ROOT
+      janissary_infantry = ROOT
+      janissary_infantry = ROOT
+      janissary_infantry = ROOT
+      janissary_infantry = ROOT
+      janissary_infantry = ROOT
+      janissary_infantry = ROOT
+      janissary_infantry = ROOT
     }
   }
 }

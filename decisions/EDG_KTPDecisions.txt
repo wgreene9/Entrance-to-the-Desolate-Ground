@@ -1,0 +1,1528 @@
+country_decisions = {
+	EDG_KTP_end_story_chain_decision = {
+		color = { 116 140 154 }
+		potential = { has_country_modifier = EDG_KTPEvents_12_modifier }
+		allow = { has_country_modifier = EDG_KTPEvents_12_modifier }
+		effect = { remove_country_modifier = EDG_KTPEvents_12_modifier }
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_request_papal_funding_decision = {
+		color = { 116 140 154 }
+		major = yes
+		potential = { mission_completed = EDG_KTP_mission_3_5 }
+		allow = {
+			OR = {
+				AND = {
+					is_subject_of = PAP
+					has_government_mechanic = EDG_KTP_papal_suspicion_mechanic
+					NOT = {
+						has_government_power = {
+							mechanic_type = EDG_KTP_papal_suspicion_mechanic
+							power_type = EDG_KTP_papal_suspicion
+							value = 50
+						}
+					}
+				}
+				PAP = { is_subject_of = ROOT }
+			}
+			PAP = { curia_treasury_size = 1000 }
+			custom_trigger_tooltip = {
+				tooltip = decision_once_every_ten_years
+				OR = {
+					NOT = { has_country_flag = EDG_KTP_request_papal_funding_cooldown_flag }
+					had_country_flag = {
+						flag = EDG_KTP_request_papal_funding_cooldown_flag
+						days = 3650
+					}
+				}
+			}
+		}
+		effect = {
+			if = {
+				limit = { is_subject_of = PAP }
+				add_government_power = {
+					mechanic_type = EDG_KTP_papal_suspicion_mechanic
+					power_type = EDG_KTP_papal_suspicion
+					value = 25
+				}
+			}
+			else = { PAP = { add_liberty_desire = 50 } }
+			PAP = { add_curia_treasury = -500 }
+			custom_tooltip = EDG_KTP_request_papal_funding_decision_tt_1
+			hidden_effect = {
+				if = {
+					limit = { monthly_income = 41.667 } # 500 / 12
+					add_years_of_income = 1
+				}
+				else = { add_treasury = 500 }
+				clr_country_flag = EDG_KTP_request_papal_funding_cooldown_flag
+				set_country_flag = EDG_KTP_request_papal_funding_cooldown_flag
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_protect_the_pope_decision = {
+		color = { 116 140 154 }
+		major = yes
+		potential = { mission_completed = EDG_KTP_mission_3_5 }
+		allow = {
+			is_subject_of_type_with_overlord = {
+				who = PAP
+				type = EDG_PAP_knight_order
+			}
+			has_government_mechanic = EDG_KTP_papal_suspicion_mechanic
+			custom_trigger_tooltip = {
+				tooltip = EDG_KTP_protect_the_pope_decision_war_tt
+				PAP = {
+					any_war_enemy_country = {
+						any_war_enemy_country = { # 指定双方主战国，按同一场战争的进攻方战争分数判定。
+							is_in_war = {
+								attacker_leader = PREV
+								defender_leader = THIS
+								defenders = PAP
+								war_score = 26
+							}
+						}
+					}
+				}
+			}
+		}
+		effect = {
+			custom_tooltip = EDG_KTP_protect_the_pope_decision_join_tt
+			hidden_effect = { join_all_defensive_wars_of = PAP }
+			add_government_power = {
+				mechanic_type = EDG_KTP_papal_suspicion_mechanic
+				power_type = EDG_KTP_papal_suspicion
+				value = -25
+			}
+			add_papal_influence = 100
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_arrange_roman_settlement_decision = {
+		color = { 116 140 154 }
+		major = yes
+		potential = {
+			OR = {
+				tag = KTP
+				was_tag = KTP
+			}
+			mission_completed = EDG_KTP_mission_3_15
+			NOT = { has_country_flag = EDG_KTP_roman_settlement_completed_flag }
+			PAP = {
+				is_subject_of = ROOT
+				any_owned_province = { NOT = { province_id = 118 } }
+			}
+		}
+		allow = {
+			PAP = {
+				is_subject_of = ROOT
+				NOT = { liberty_desire = 10 }
+				is_neighbor_of = ROOT
+			}
+		}
+		effect = {
+			hidden_effect = { set_country_flag = EDG_KTP_roman_settlement_completed_flag }
+			PAP = {
+				add_liberty_desire = 100
+				every_owned_province = {
+					limit = { NOT = { province_id = 118 } }
+					cede_province = ROOT
+					add_core = ROOT
+				}
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	EDG_KTP_renegotiate_bank_borders_decision = {
+		color = { 116 140 154 }
+		major = yes
+		potential = {
+			OR = {
+				tag = KTP
+				was_tag = KTP
+			}
+			has_country_flag = EDG_KTP_bank_borders_unlocked_flag
+			NOT = { has_country_flag = EDG_KTP_bank_borders_settled_flag }
+			GEN = {
+				is_subject_of = ROOT
+				is_subject_of_type = EDG_GEN_chartered_bank
+				any_owned_province = { NOT = { province_id = 101 } }
+			}
+		}
+		allow = {
+			GEN = {
+				is_subject_of = ROOT
+				is_subject_of_type = EDG_GEN_chartered_bank
+				owns = 101
+				NOT = { liberty_desire = 10 }
+				is_neighbor_of = ROOT
+			}
+		}
+		effect = {
+			hidden_effect = { set_country_flag = EDG_KTP_bank_borders_settled_flag }
+			GEN = {
+				add_liberty_desire = 100
+				every_owned_province = {
+					limit = { NOT = { province_id = 101 } }
+					cede_province = ROOT
+					add_core = ROOT
+				}
+			}
+		}
+		ai_will_do = { factor = 1 }
+	}
+	EDG_KTP_depose_pope_decision = {
+		color = { 116 140 154 }
+		major = yes
+		potential = {
+			OR = {
+				tag = KTP
+				was_tag = KTP
+			}
+			mission_completed = EDG_KTP_mission_3_15
+			PAP = {
+				is_subject_of = ROOT
+				is_subject_of_type = EDG_KTP_papacy
+			}
+		}
+		allow = { stability = -2 }
+		effect = {
+			add_stability = -1
+			PAP = {
+				add_liberty_desire = 50
+				kill_ruler = yes
+			}
+			add_papal_influence = 100
+		}
+		ai_will_do = { factor = 0 }
+	}
+	# Culture assimilation: visibility and manual conversion.
+	EDG_KTP_toggle_culture_assimilation_decision = {
+		color = { 116 140 154 }
+		potential = { EDG_KTP_culture_assimilation_available_trigger = yes }
+		allow = { }
+		effect = {
+			if = {
+				limit = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+				custom_tooltip = EDG_KTP_toggle_culture_assimilation_decision_tt_1
+				hidden_effect = { clr_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			}
+			else = {
+				custom_tooltip = EDG_KTP_toggle_culture_assimilation_decision_tt_2
+				hidden_effect = { set_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	# germanic
+	EDG_KTP_assimilate_pommeranian_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = pommeranian
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = pommeranian
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = pommeranian } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = pommeranian
+				target = EDG_FRA_pommeranian
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_assimilate_prussian_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = prussian
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = prussian
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = prussian } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = prussian
+				target = EDG_FRA_prussian
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_assimilate_lower_saxon_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = lower_saxon
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = lower_saxon
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = lower_saxon } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = lower_saxon
+				target = EDG_FRA_lower_saxon
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_assimilate_hannoverian_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = hannoverian
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = hannoverian
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = hannoverian } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = hannoverian
+				target = EDG_FRA_hannoverian
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_assimilate_hessian_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = hessian
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = hessian
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = hessian } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = hessian
+				target = EDG_FRA_hessian
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_assimilate_saxon_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = saxon
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = saxon
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = saxon } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = saxon
+				target = EDG_FRA_saxon
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_assimilate_franconian_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = franconian
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = franconian
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = franconian } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = franconian
+				target = EDG_FRA_franconian
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_assimilate_swabian_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = swabian
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = swabian
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = swabian } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = swabian
+				target = EDG_FRA_swabian
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_assimilate_swiss_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = swiss
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = swiss
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = swiss } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = swiss
+				target = EDG_FRA_swiss
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_assimilate_bavarian_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = bavarian
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = bavarian
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = bavarian } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = bavarian
+				target = EDG_FRA_bavarian
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_assimilate_austrian_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = austrian
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = austrian
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = austrian } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = austrian
+				target = EDG_FRA_austrian
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_assimilate_dutch_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = dutch
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = dutch
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = dutch } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = dutch
+				target = EDG_FRA_dutch
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_assimilate_flemish_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = flemish
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = flemish
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = flemish } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = flemish
+				target = EDG_FRA_flemish
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_assimilate_frisian_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = frisian
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = frisian
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = frisian } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = frisian
+				target = EDG_FRA_frisian
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	# latin
+	EDG_KTP_assimilate_lombard_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = lombard
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = lombard
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = lombard } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = lombard
+				target = EDG_FRA_lombard
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_assimilate_tuscan_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = tuscan
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = tuscan
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = tuscan } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = tuscan
+				target = EDG_FRA_tuscan
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_assimilate_sardinian_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = sardinian
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = sardinian
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = sardinian } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = sardinian
+				target = EDG_FRA_sardinian
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_assimilate_romagnan_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = romagnan
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = romagnan
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = romagnan } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = romagnan
+				target = EDG_FRA_romagnan
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_assimilate_ligurian_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = ligurian
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = ligurian
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = ligurian } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = ligurian
+				target = EDG_FRA_ligurian
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_assimilate_venetian_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = venetian
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = venetian
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = venetian } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = venetian
+				target = EDG_FRA_venetian
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_assimilate_dalmatian_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = dalmatian
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = dalmatian
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = dalmatian } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = dalmatian
+				target = EDG_FRA_dalmatian
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_assimilate_neapolitan_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = neapolitan
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = neapolitan
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = neapolitan } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = neapolitan
+				target = EDG_FRA_neapolitan
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_assimilate_piedmontese_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = piedmontese
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = piedmontese
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = piedmontese } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = piedmontese
+				target = EDG_FRA_piedmontese
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_assimilate_umbrian_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = umbrian
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = umbrian
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = umbrian } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = umbrian
+				target = EDG_FRA_umbrian
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_assimilate_sicilian_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = sicilian
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = sicilian
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = sicilian } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = sicilian
+				target = EDG_FRA_sicilian
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_assimilate_maltese_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = maltese
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = maltese
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = maltese } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = maltese
+				target = EDG_FRA_maltese
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	# iberian
+	EDG_KTP_assimilate_EDG_Extremadura_culture_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = EDG_Extremadura_culture
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = EDG_Extremadura_culture
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = EDG_Extremadura_culture } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = EDG_Extremadura_culture
+				target = EDG_FRA_Extremadura_culture
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_assimilate_castillian_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = castillian
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = castillian
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = castillian } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = castillian
+				target = EDG_FRA_castillian
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_assimilate_mexican_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = mexican
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = mexican
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = mexican } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = mexican
+				target = EDG_FRA_mexican
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_assimilate_leonese_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = leonese
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = leonese
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = leonese } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = leonese
+				target = EDG_FRA_leonese
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_assimilate_aragonese_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = aragonese
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = aragonese
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = aragonese } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = aragonese
+				target = EDG_FRA_aragonese
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_assimilate_catalan_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = catalan
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = catalan
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = catalan } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = catalan
+				target = EDG_FRA_catalan
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_assimilate_galician_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = galician
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = galician
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = galician } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = galician
+				target = EDG_FRA_galician
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_assimilate_andalucian_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = andalucian
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = andalucian
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = andalucian } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = andalucian
+				target = EDG_FRA_andalucian
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_assimilate_portugese_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = portugese
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = portugese
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = portugese } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = portugese
+				target = EDG_FRA_portugese
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_assimilate_brazilian_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = brazilian
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = brazilian
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = brazilian } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = brazilian
+				target = EDG_FRA_brazilian
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_assimilate_basque_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = basque
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = basque
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = basque } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = basque
+				target = EDG_FRA_basque
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	# maghrebi
+	EDG_KTP_assimilate_moroccan_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = moroccan
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = moroccan
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = moroccan } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = moroccan
+				target = EDG_KTP_moroccan_culture
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_assimilate_tunisian_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = tunisian
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = tunisian
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = tunisian } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = tunisian
+				target = EDG_KTP_tunisian_culture
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_assimilate_algerian_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = algerian
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = algerian
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = algerian } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = algerian
+				target = EDG_KTP_algerian_culture
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_assimilate_berber_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			culture = berber
+			is_city = yes
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		potential = {
+			EDG_KTP_culture_assimilation_available_trigger = yes
+			NOT = { has_country_flag = EDG_KTP_culture_assimilation_decisions_hidden_flag }
+			any_province = {
+				culture = berber
+				is_city = yes
+			}
+		}
+		allow = { EDG_KTP_culture_assimilation_allow_trigger = { culture = berber } }
+		effect = {
+			EDG_KTP_culture_assimilation_effect = {
+				culture = berber
+				target = EDG_KTP_berber_culture
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_muster_for_battle_decision = {
+		color = { 116 140 154 }
+		potential = { has_reform = EDG_KTP_sergeant_brethren_reform }
+		allow = {
+			mil_power = 50
+			custom_trigger_tooltip = {
+				tooltip = EDG_KTP_muster_for_battle_decision_tt
+				OR = {
+					NOT = { has_country_flag = EDG_KTP_muster_for_battle_cooldown_flag }
+					had_country_flag = {
+						flag = EDG_KTP_muster_for_battle_cooldown_flag
+						days = 3650
+					}
+				}
+			}
+		}
+		effect = {
+			add_mil_power = -50
+			add_country_modifier = {
+				name = EDG_KTP_muster_for_battle_modifier
+				duration = 1825
+			}
+			custom_tooltip = EDG_KTP_muster_for_battle_decision_tt_1
+			hidden_effect = {
+				clr_country_flag = EDG_KTP_muster_for_battle_cooldown_flag
+				set_country_flag = EDG_KTP_muster_for_battle_cooldown_flag
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				is_at_war = no
+			}
+			modifier = {
+				factor = 0
+				NOT = { mil_power = 150 }
+			}
+		}
+	}
+	EDG_KTP_chapter_warfare_decision = {
+		color = { 116 140 154 }
+		potential = { has_reform = EDG_KTP_general_chapter_reform }
+		allow = {
+			custom_trigger_tooltip = {
+				tooltip = EDG_KTP_chapter_statutes_decision_tt
+				OR = {
+					NOT = { has_country_flag = EDG_KTP_chapter_statutes_cooldown_flag }
+					had_country_flag = {
+						flag = EDG_KTP_chapter_statutes_cooldown_flag
+						days = 3650
+					}
+				}
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = EDG_KTP_chapter_warfare_modifier
+				duration = 3650
+			}
+			custom_tooltip = EDG_KTP_chapter_statutes_decision_tt_1
+			hidden_effect = {
+				clr_country_flag = EDG_KTP_chapter_statutes_cooldown_flag
+				set_country_flag = EDG_KTP_chapter_statutes_cooldown_flag
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 3
+				is_at_war = yes
+			}
+		}
+	}
+	EDG_KTP_chapter_commerce_decision = {
+		color = { 116 140 154 }
+		potential = { has_reform = EDG_KTP_general_chapter_reform }
+		allow = {
+			custom_trigger_tooltip = {
+				tooltip = EDG_KTP_chapter_statutes_decision_tt
+				OR = {
+					NOT = { has_country_flag = EDG_KTP_chapter_statutes_cooldown_flag }
+					had_country_flag = {
+						flag = EDG_KTP_chapter_statutes_cooldown_flag
+						days = 3650
+					}
+				}
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = EDG_KTP_chapter_commerce_modifier
+				duration = 3650
+			}
+			custom_tooltip = EDG_KTP_chapter_statutes_decision_tt_1
+			hidden_effect = {
+				clr_country_flag = EDG_KTP_chapter_statutes_cooldown_flag
+				set_country_flag = EDG_KTP_chapter_statutes_cooldown_flag
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 2
+				is_at_war = no
+			}
+		}
+	}
+	EDG_KTP_chapter_mission_decision = {
+		color = { 116 140 154 }
+		potential = { has_reform = EDG_KTP_general_chapter_reform }
+		allow = {
+			custom_trigger_tooltip = {
+				tooltip = EDG_KTP_chapter_statutes_decision_tt
+				OR = {
+					NOT = { has_country_flag = EDG_KTP_chapter_statutes_cooldown_flag }
+					had_country_flag = {
+						flag = EDG_KTP_chapter_statutes_cooldown_flag
+						days = 3650
+					}
+				}
+			}
+		}
+		effect = {
+			add_country_modifier = {
+				name = EDG_KTP_chapter_mission_modifier
+				duration = 3650
+			}
+			custom_tooltip = EDG_KTP_chapter_statutes_decision_tt_1
+			hidden_effect = {
+				clr_country_flag = EDG_KTP_chapter_statutes_cooldown_flag
+				set_country_flag = EDG_KTP_chapter_statutes_cooldown_flag
+			}
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = { any_owned_province = { NOT = { religion = ROOT } } }
+			}
+		}
+	}
+	# 成就决议
+	EDG_KTP_achievement_brotherhood_of_orders_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			OR = {
+				owned_by = KNI
+				owned_by = TEU
+				owned_by = LIV
+			}
+			NOT = { owner = { is_subject_of = ROOT } }
+		}
+		potential = {
+			ai = no
+			OR = {
+				tag = KTP
+				was_tag = KTP
+			}
+			NOT = { has_country_flag = EDG_KTP_achievement_brotherhood_of_orders_decision_flag }
+		}
+		allow = {
+			overlord_of = KNI
+			overlord_of = TEU
+			overlord_of = LIV
+		}
+		effect = {
+			set_country_flag = EDG_KTP_achievement_brotherhood_of_orders_decision_flag
+			add_splendor = 5
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_achievement_remember_the_old_days_decision = {
+		color = { 116 140 154 }
+		potential = {
+			ai = no
+			OR = {
+				tag = KTP
+				was_tag = KTP
+			}
+			NOT = { has_country_flag = EDG_KTP_achievement_remember_the_old_days_decision_flag }
+		}
+		allow = {
+			custom_trigger_tooltip = {
+				tooltip = EDG_KTP_achievement_remember_the_old_days_decision_tt
+				has_country_flag = EDG_KTP_stephen_truth_discovered_flag
+			}
+		}
+		effect = {
+			set_country_flag = EDG_KTP_achievement_remember_the_old_days_decision_flag
+			add_splendor = 5
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_achievement_how_many_divisions_does_the_pope_have_decision = {
+		color = { 116 140 154 }
+		potential = {
+			ai = no
+			OR = {
+				tag = KTP
+				was_tag = KTP
+			}
+			NOT = { has_country_flag = EDG_KTP_achievement_how_many_divisions_does_the_pope_have_decision_flag }
+		}
+		allow = {
+			custom_trigger_tooltip = {
+				tooltip = EDG_KTP_achievement_how_many_divisions_france_tt
+				has_country_flag = EDG_KTP_evil_france_joined_flag
+			}
+			custom_trigger_tooltip = {
+				tooltip = EDG_KTP_achievement_how_many_divisions_emperor_tt
+				has_country_flag = EDG_KTP_evil_emperor_joined_flag
+			}
+			custom_trigger_tooltip = {
+				tooltip = EDG_KTP_achievement_how_many_divisions_rival_tt
+				has_country_flag = EDG_KTP_evil_rival_joined_flag
+				NOT = { has_country_flag = EDG_KTP_evil_rival_refused_flag }
+			}
+			custom_trigger_tooltip = {
+				tooltip = EDG_KTP_achievement_how_many_divisions_victory_tt
+				mission_completed = EDG_KTP_mission_3_15
+			}
+		}
+		effect = {
+			set_country_flag = EDG_KTP_achievement_how_many_divisions_does_the_pope_have_decision_flag
+			add_splendor = 5
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_achievement_black_friday_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			province_id = 183
+			NOT = { controlled_by = ROOT }
+		}
+		potential = {
+			ai = no
+			OR = {
+				tag = KTP
+				was_tag = KTP
+			}
+			NOT = { has_country_flag = EDG_KTP_achievement_black_friday_decision_flag }
+		}
+		allow = {
+			custom_trigger_tooltip = {
+				tooltip = EDG_KTP_achievement_black_friday_decision_tt
+				any_war_enemy_country = {
+					EDG_FRA_trigger = yes
+					ROOT = {
+						war_score_against = {
+							who = PREV
+							value = 80
+						}
+					}
+				}
+			}
+			controls = 183
+		}
+		effect = {
+			set_country_flag = EDG_KTP_achievement_black_friday_decision_flag
+			add_splendor = 5
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_achievement_back_in_business_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = {
+			OR = {
+				AND = {
+					province_id = 321
+					NOT = { owned_by = ROOT }
+				}
+				AND = {
+					owned_by = GEN
+					owner = {
+						OR = {
+							NOT = { is_subject_of = ROOT }
+							NOT = { is_subject_of_type = EDG_GEN_chartered_bank }
+						}
+					}
+				}
+			}
+		}
+		potential = {
+			ai = no
+			OR = {
+				tag = KTP
+				was_tag = KTP
+			}
+			NOT = { has_country_flag = EDG_KTP_achievement_back_in_business_decision_flag }
+		}
+		allow = {
+			owns = 321
+			GEN = {
+				is_subject_of = ROOT
+				is_subject_of_type = EDG_GEN_chartered_bank
+			}
+		}
+		effect = {
+			set_country_flag = EDG_KTP_achievement_back_in_business_decision_flag
+			add_splendor = 5
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_KTP_achievement_no_old_man_of_the_mountain_decision = {
+		color = { 116 140 154 }
+		provinces_to_highlight = { owned_by = FDM }
+		potential = {
+			ai = no
+			OR = {
+				tag = KTP
+				was_tag = KTP
+			}
+			NOT = { has_country_flag = EDG_KTP_achievement_no_old_man_of_the_mountain_decision_flag }
+		}
+		allow = { NOT = { exists = FDM } }
+		effect = {
+			set_country_flag = EDG_KTP_achievement_no_old_man_of_the_mountain_decision_flag
+			add_splendor = 5
+		}
+		ai_will_do = { factor = 0 }
+	}
+}

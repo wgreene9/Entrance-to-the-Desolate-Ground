@@ -1,0 +1,116 @@
+# Contract companies unlocked by the KTP mission tree.
+# Company sizes scale with development and use the game's default size limits.
+merc_EDG_KTP_provencal_free_company = {
+	regiments_per_development = 0.04
+	cavalry_weight = 0.2
+	artillery_weight = 0
+	cost_modifier = 0.90
+	mercenary_desc_key = merc_EDG_KTP_provencal_free_company_desc
+	sprites = {
+		dlc001_amg_sprite_pack
+		dlc049_FRA_sprite_pack
+		dlc028_fra_sprite_pack
+		dlc054_fra_sprite_pack
+		fra_base_sprite_pack
+		westerngfx_sprite_pack
+	}
+	trigger = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+		mission_completed = EDG_KTP_mission_1_5
+		is_allowed_to_recruit_mercenaries = yes
+	}
+	modifier = {
+		land_morale = 0.10
+		reinforce_cost_modifier = -0.20
+	}
+}
+merc_EDG_KTP_saint_george_crossbowmen = {
+	regiments_per_development = 0.03
+	cavalry_weight = 0
+	artillery_weight = 0
+	cost_modifier = 1.10
+	mercenary_desc_key = merc_EDG_KTP_saint_george_crossbowmen_desc
+	sprites = { westerngfx_sprite_pack }
+	trigger = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+		mission_completed = EDG_KTP_mission_1_15
+		is_allowed_to_recruit_mercenaries = yes
+	}
+	modifier = {
+		infantry_power = 0.15
+		recover_army_morale_speed = 0.15
+	}
+}
+merc_EDG_KTP_iberian_frontier_infantry = {
+	regiments_per_development = 0.05
+	cavalry_weight = 0
+	artillery_weight = 0
+	cost_modifier = 1.00
+	mercenary_desc_key = merc_EDG_KTP_iberian_frontier_infantry_desc
+	sprites = {
+		dlc098_nav_sprite_pack
+		dlc020_ara_sprite_pack
+		dlc029_spa_sprite_pack
+		dlc049_SPA_sprite_pack
+		dlc053_spa_sprite_pack
+		westerngfx_sprite_pack
+	}
+	trigger = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+		mission_completed = EDG_KTP_mission_1_16
+		is_allowed_to_recruit_mercenaries = yes
+	}
+	modifier = {
+		shock_damage = 0.10
+		land_attrition = -0.10
+	}
+}
+merc_EDG_KTP_lombard_contract_company = {
+	regiments_per_development = 0.05
+	cavalry_weight = 0.3
+	artillery_weight = 0
+	cost_modifier = 1.15
+	mercenary_desc_key = merc_EDG_KTP_lombard_contract_company_desc
+	sprites = { dlc056_mlo_sprite_pack sav_base_sprite_pack westerngfx_sprite_pack }
+	trigger = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+		mission_completed = EDG_KTP_mission_4_12
+		is_allowed_to_recruit_mercenaries = yes
+	}
+	modifier = {
+		cavalry_power = 0.20
+		shock_damage = 0.05
+	}
+}
+merc_EDG_KTP_swiss_oath_pikemen = {
+	regiments_per_development = 0.04
+	cavalry_weight = 0
+	artillery_weight = 0
+	cost_modifier = 1.30
+	mercenary_desc_key = merc_EDG_KTP_swiss_oath_pikemen_desc
+	sprites = { westerngfx_sprite_pack }
+	trigger = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+		mission_completed = EDG_KTP_mission_5_18
+		is_allowed_to_recruit_mercenaries = yes
+	}
+	modifier = {
+		discipline = 0.05
+		shock_damage_received = -0.10
+	}
+}

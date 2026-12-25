@@ -123,28 +123,46 @@ EDG_SUG_mission_slot_1 = {
         }
         effect = {
             126 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             226 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             2986 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             127 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             1247 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             4735 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             add_country_modifier = {
                 name = edg_hellas_medit_trada
@@ -296,13 +314,19 @@ EDG_SUG_mission_slot_1 = {
                     add_permanent_claim = ROOT
                 }
             387 = {
+            	if = {
                     limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
                     add_permanent_claim = ROOT
-                }
+                
+            	}
+            }
             1215 = {
+            	if = {
                     limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
                     add_permanent_claim = ROOT
-                }
+                
+            	}
+            }
              
         }
     }
@@ -915,24 +939,39 @@ EDG_SUG_mission_slot_3 = {
 				add_permanent_claim = ROOT
             }
             148 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             4702 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             1853 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             112 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             321 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             add_country_modifier = {
                 name = edg_hellas_reconquista
@@ -958,27 +997,7 @@ EDG_SUG_mission_slot_3 = {
                         duration = 3650
                     }
 				"
-				option_2 = "
-					add_country_modifier = {
-                        name = edg_hellas_against_tyranny
-                        duration = 3650
-                    }
-                    318 = {
-                        ROOT = {
-                            infantry = PREV
-                        }
-                    }
-                    318 = {
-                        ROOT = {
-                            infantry = PREV
-                        }
-                    }
-                    318 = {
-                        ROOT = {
-                            infantry = PREV
-                        }
-                    }
-				"
+				option_2 = "add_country_modifier = { name = edg_hellas_against_tyranny duration = 3650 } 318 = { ROOT = { infantry = PREV } } 318 = { ROOT = { infantry = PREV } } 318 = { ROOT = { infantry = PREV } }"
 			}
         }
     }
@@ -1178,48 +1197,81 @@ EDG_SUG_mission_slot_3 = {
 				add_permanent_claim = ROOT
             }
             226 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             1749 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             1751 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             334 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             356 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             1933 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             321 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             122 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             201 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             4316 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             2315 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
         }
     }
@@ -1598,12 +1650,18 @@ EDG_SUG_mission_slot_4 = {
 				add_permanent_claim = ROOT
             }
             2304 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             330 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             country_event_with_option_insight = {
                 id = EDG_SUG_events.18
@@ -1696,20 +1754,32 @@ EDG_SUG_mission_slot_4 = {
                 }
             }
             2026 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             536 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             4415 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             2100 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             central_swahili_coast_area = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
@@ -1792,8 +1862,11 @@ EDG_SUG_mission_slot_4 = {
                 }
             }
             1997 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             
         }
@@ -1996,16 +2069,25 @@ EDG_SUG_mission_slot_5 = {
 				add_permanent_claim = ROOT
             }
             2315 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             2320 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             2321 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             
         }
@@ -2153,40 +2235,67 @@ EDG_SUG_mission_slot_5 = {
                 }
             }
             561 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             2039 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             4475 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             564 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             2686 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             4815 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             597 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             2716 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             4796 = {
+            	if = {
                 limit = { NOT = { is_permanent_claim = ROOT	} NOT = { is_core = ROOT } }
 				add_permanent_claim = ROOT
+            
+            	}
             }
             
         }

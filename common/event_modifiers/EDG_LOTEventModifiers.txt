@@ -1,0 +1,46 @@
+EDG_mission_LOT_2_1_ruler_modifier_1 = {#路德维希的铁腕
+	land_morale = 0.1
+	global_unrest = -2
+	monthly_EDG_LOT_government_power = 0.05
+}
+EDG_mission_LOT_2_1_ruler_modifier_2 = {#镇压梅斯叛乱
+	global_unrest = -2
+	harsh_treatment_cost = -0.33
+}
+EDG_mission_LOT_5_16_ruler_modifier_a = {#保护普世牧首
+	tolerance_heretic = 2
+}
+EDG_mission_LOT_5_16_ruler_modifier_b = {#保护穆斯林
+	tolerance_heathen = 2
+}
+EDG_mission_LOT_2_29_ruler_modifier = {#闻名海外的艺术赞助人
+	prestige = 1
+	idea_cost = -0.05
+}
+EDG_flavor_LOT_mission_50_a_ruler_modifier = {#所有法兰克人的君主
+	prestige = 1
+	land_morale = 0.05
+}
+EDG_flavor_LOT_mission_52_b_ruler_modifier = {#闻名的艺术资助人
+	advisor_cost = -0.1
+	idea_cost = -0.1
+	prestige = 1
+}
+EDG_LOT_disaster_frank_5_a_ruler_modifier = {#「太阳」阿德里安
+	monthly_EDG_LOT_government_power = 0.1
+	land_morale = 0.1
+}
+EDG_flavor_LOT_flavor_39_a_ruler_modifier = {#加布里埃尔「狼心」
+	monthly_EDG_LOT_government_power = 0.1
+	culture_conversion_cost = -0.25
+	culture_conversion_time = -0.25
+}
+EDG_flavor_LOT_mission_11_a_ruler_modifier = {#毋庸置疑的法兰克之王
+	land_morale = 0.1
+	monthly_EDG_LOT_government_power = 0.1
+	diplomatic_upkeep = 4
+}
+EDG_flavor_LOT_mission_2_a_ruler_modifier = {#路德维希七世与七国战争的余波
+	discipline = 0.025
+	army_tradition = 0.5
+}

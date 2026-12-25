@@ -1,0 +1,209 @@
+# Country scope; source and target are explicit culture IDs.
+EDG_KTP_culture_assimilation_effect = {
+	add_dip_power = -50
+	add_splendor = -100
+	add_government_power = {
+		mechanic_type = EDG_KTP_templar_glory_mechanic
+		power_type = EDG_KTP_templar_glory
+		value = -10
+	}
+	custom_tooltip = EDG_KTP_assimilate_$culture$_decision_tt_3
+	hidden_effect = {
+		every_province = {
+			limit = { culture = $culture$ }
+			change_culture = $target$
+		}
+		every_country = {
+			limit = { primary_culture = $culture$ }
+			change_primary_culture = $target$
+		}
+	}
+}
+
+# 前期任务事件的新增奖励；实际选项与任务预览共用定义，数值和地域范围只维护一处。
+# 省份作用域；调用方筛选本国及非独立属国持有的省份。
+EDG_KTP_conquest_pacification_effect = {
+	add_local_autonomy = -25
+	add_nationalism = -10
+}
+
+# 同床异梦；事件 EDG_KTPEvents.19。
+EDG_KTP_mission_1_2_event_reward_effect = {
+	change_government_reform_progress = 50
+}
+
+# 重返普罗旺斯；事件 EDG_KTPEvents.27。
+EDG_KTP_mission_1_5_event_reward_effect = {
+	change_government_reform_progress = 50
+	provence_area = {
+		limit = { country_or_non_sovereign_subject_holds = ROOT }
+		EDG_KTP_conquest_pacification_effect = yes
+	}
+}
+
+# 黄金之路；事件 EDG_KTPEvents.37。
+EDG_KTP_mission_1_10_event_reward_effect = {
+	maghreb_region = {
+		limit = { country_or_non_sovereign_subject_holds = ROOT }
+		EDG_KTP_conquest_pacification_effect = yes
+	}
+}
+
+# 积重难返；事件 EDG_KTPEvents.17。
+EDG_KTP_mission_2_1_event_reward_effect = {
+	change_government_reform_progress = 50
+}
+
+# 长驱直入；事件 EDG_KTPEvents.30。
+EDG_KTP_mission_2_6_event_reward_effect = {
+	algiers_area = {
+		limit = { country_or_non_sovereign_subject_holds = ROOT }
+		EDG_KTP_conquest_pacification_effect = yes
+	}
+	barbary_coast_area = {
+		limit = { country_or_non_sovereign_subject_holds = ROOT }
+		EDG_KTP_conquest_pacification_effect = yes
+	}
+}
+
+# 兵临城下；事件 EDG_KTPEvents.32。
+EDG_KTP_mission_2_7_event_reward_effect = {
+	marrekesh_area = {
+		limit = { country_or_non_sovereign_subject_holds = ROOT }
+		EDG_KTP_conquest_pacification_effect = yes
+	}
+}
+
+# 海峡两岸；事件 EDG_KTPEvents.35。
+EDG_KTP_mission_2_8_event_reward_effect = {
+	334 = {
+		if = {
+			limit = { country_or_non_sovereign_subject_holds = ROOT }
+			EDG_KTP_conquest_pacification_effect = yes
+		}
+	}
+	1751 = {
+		if = {
+			limit = { country_or_non_sovereign_subject_holds = ROOT }
+			EDG_KTP_conquest_pacification_effect = yes
+		}
+	}
+}
+
+# 穷寇必追；事件 EDG_KTPEvents.36。
+EDG_KTP_mission_2_9_event_reward_effect = {
+	change_government_reform_progress = 50
+	western_morocco_area = {
+		limit = { country_or_non_sovereign_subject_holds = ROOT }
+		EDG_KTP_conquest_pacification_effect = yes
+	}
+	southern_morocco_area = {
+		limit = { country_or_non_sovereign_subject_holds = ROOT }
+		EDG_KTP_conquest_pacification_effect = yes
+	}
+	sus_area = {
+		limit = { country_or_non_sovereign_subject_holds = ROOT }
+		EDG_KTP_conquest_pacification_effect = yes
+	}
+}
+
+# 花落谁家；事件 EDG_KTPEvents.23。
+EDG_KTP_mission_4_3_event_reward_effect = {
+	change_government_reform_progress = 50
+}
+
+# 阴晴圆缺；事件 EDG_KTPEvents.26。
+EDG_KTP_mission_4_4_event_reward_effect = {
+	sicily_area = {
+		limit = { country_or_non_sovereign_subject_holds = ROOT }
+		EDG_KTP_conquest_pacification_effect = yes
+	}
+	western_sicily_area = {
+		limit = { country_or_non_sovereign_subject_holds = ROOT }
+		EDG_KTP_conquest_pacification_effect = yes
+	}
+}
+
+# 卷土重来；事件 EDG_KTPEvents.39。
+EDG_KTP_mission_4_6_event_reward_effect = {
+	cyrenaica_area = {
+		limit = { country_or_non_sovereign_subject_holds = ROOT }
+		EDG_KTP_conquest_pacification_effect = yes
+	}
+}
+
+# 故地重游；事件 EDG_KTPEvents.40。
+EDG_KTP_mission_4_7_event_reward_effect = {
+	delta_area = {
+		limit = { country_or_non_sovereign_subject_holds = ROOT }
+		EDG_KTP_conquest_pacification_effect = yes
+	}
+}
+
+# 一雪前耻；事件 EDG_KTPEvents.42。
+EDG_KTP_mission_4_8_event_reward_effect = {
+	bahari_area = {
+		limit = { country_or_non_sovereign_subject_holds = ROOT }
+		EDG_KTP_conquest_pacification_effect = yes
+	}
+	vostani_area = {
+		limit = { country_or_non_sovereign_subject_holds = ROOT }
+		EDG_KTP_conquest_pacification_effect = yes
+	}
+}
+
+# 直指圣城；事件 EDG_KTPEvents.44。
+EDG_KTP_mission_4_9_event_reward_effect = {
+	2315 = {
+		if = {
+			limit = { country_or_non_sovereign_subject_holds = ROOT }
+			EDG_KTP_conquest_pacification_effect = yes
+		}
+	}
+	365 = {
+		if = {
+			limit = { country_or_non_sovereign_subject_holds = ROOT }
+			EDG_KTP_conquest_pacification_effect = yes
+		}
+	}
+	364 = {
+		if = {
+			limit = { country_or_non_sovereign_subject_holds = ROOT }
+			EDG_KTP_conquest_pacification_effect = yes
+		}
+	}
+}
+
+# 夙愿得偿；事件 EDG_KTPEvents.45。
+EDG_KTP_mission_4_10_event_reward_effect = {
+	379 = {
+		if = {
+			limit = { country_or_non_sovereign_subject_holds = ROOT }
+			EDG_KTP_conquest_pacification_effect = yes
+		}
+	}
+}
+
+# 那波利的群山；事件 EDG_KTPEvents.29。
+EDG_KTP_mission_5_5_event_reward_effect = {
+	naples_area = {
+		limit = { country_or_non_sovereign_subject_holds = ROOT }
+		EDG_KTP_conquest_pacification_effect = yes
+	}
+	calabria_area = {
+		limit = { country_or_non_sovereign_subject_holds = ROOT }
+		EDG_KTP_conquest_pacification_effect = yes
+	}
+	apulia_area = {
+		limit = { country_or_non_sovereign_subject_holds = ROOT }
+		EDG_KTP_conquest_pacification_effect = yes
+	}
+}
+
+# 殊途同归；事件 EDG_KTPEvents.46。
+EDG_KTP_mission_5_10_event_reward_effect = {
+	palestine_area = {
+		limit = { country_or_non_sovereign_subject_holds = ROOT }
+		EDG_KTP_conquest_pacification_effect = yes
+	}
+}

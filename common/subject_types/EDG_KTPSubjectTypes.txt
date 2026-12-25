@@ -1,0 +1,46 @@
+# 教廷：骑士团及其继承国保护下的教宗国；宗教中枢收益只由 PAP 提供。
+EDG_KTP_papacy = {
+	copy_from = vassal
+	count = vassal
+	sprite = GFX_EDG_KTP_papacy
+	diplomacy_overlord_sprite = GFX_EDG_KTP_papacy_lead
+	diplomacy_subject_sprite = GFX_EDG_KTP_papacy_am
+	is_potential_overlord = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+		religion = catholic
+	}
+	takes_diplo_slot = no
+	pays_overlord = 0.0
+	base_liberty_desire = -30.0
+	liberty_desire_development_ratio = 0.25
+	can_be_annexed = no
+	can_be_integrated = no
+	can_transfer_in_peace = no
+	seize_territory = no
+	place_relative_on_throne = no
+	enforce_religion = no
+	enforce_culture = no
+	modifier_subject = {
+		modifier = EDG_KTP_papacy_subject_modifier
+		trigger = { tag = PAP }
+	}
+	# 属国作用域；50% 独立倾向及以上不提供宗主奖励。
+	modifier_overlord = {
+		modifier = EDG_KTP_papacy_overlord_modifier
+		trigger = {
+			tag = PAP
+			religion = catholic
+			NOT = { liberty_desire = 50 }
+			overlord = {
+				OR = {
+					tag = KTP
+					was_tag = KTP
+				}
+				religion = catholic
+			}
+		}
+	}
+}

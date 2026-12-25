@@ -1,8 +1,68 @@
 spriteTypes = {
 	spriteType = {
 		name = "GFX_mechanic_EDG_PAP_papal_authority_government"
-		texturefile = "gfx//interface//government_mechanics//mechanic_EDG_PAP_papal_authority_government.dds"
+		texturefile = "gfx/interface/government_mechanics/mechanic_EDG_PAP_papal_authority_government.dds"
 		loadType = "INGAME"
 		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_EDG_PAP_knight_order"
+		texturefile = "gfx/interface/subject_types/EDG_PAP_knight_order.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_PAP_knight_order_am"
+		texturefile = "gfx/interface/subject_types/EDG_PAP_knight_order_am.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_PAP_knight_order_lead"
+		texturefile = "gfx/interface/subject_types/EDG_PAP_knight_order_lead.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_PAP_bishopric"
+		texturefile = "gfx/interface/subject_types/EDG_PAP_bishopric.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_PAP_bishopric_am"
+		texturefile = "gfx/interface/subject_types/EDG_PAP_bishopric_am.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_PAP_bishopric_lead"
+		texturefile = "gfx/interface/subject_types/EDG_PAP_bishopric_lead.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_PAP_administrative_hall"
+		texturefile = "gfx/interface/subject_types/EDG_PAP_administrative_hall.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_PAP_administrative_hall_am"
+		texturefile = "gfx/interface/subject_types/EDG_PAP_administrative_hall_am.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_PAP_administrative_hall_lead"
+		texturefile = "gfx/interface/subject_types/EDG_PAP_administrative_hall_lead.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_PAP_evangelical_colony"
+		texturefile = "gfx/interface/subject_types/EDG_PAP_evangelical_colony.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_PAP_evangelical_colony_am"
+		texturefile = "gfx/interface/subject_types/EDG_PAP_evangelical_colony_am.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_PAP_evangelical_colony_lead"
+		texturefile = "gfx/interface/subject_types/EDG_PAP_evangelical_colony_lead.dds"
+		loadType = "INGAME"
 	}
 }

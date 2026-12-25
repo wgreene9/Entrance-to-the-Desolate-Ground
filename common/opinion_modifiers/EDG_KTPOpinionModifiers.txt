@@ -1,0 +1,10 @@
+# 沿用父 mod opinion/yearly_decay 写法；初始 +25，每年衰减 1。
+EDG_KTP_mission_3_2_modifier_1 = {
+	opinion = 25
+	yearly_decay = 1
+}
+# 保持原有 +25、五年期限，仅使用兄弟之盟的独立名称与 ID。
+EDG_KTP_mission_1_2_modifier = {
+	opinion = 25
+	months = 60
+}

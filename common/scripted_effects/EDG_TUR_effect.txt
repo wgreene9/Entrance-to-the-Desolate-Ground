@@ -29,3 +29,18 @@ EDG_TUR_vassal_decision_special_effect = {
 		}
 	}
 }
+
+EDG_lose_TUR_region_core_effect = {
+    hidden_effect = {
+        every_province = {
+            limit = {
+                OR = {
+                    region = anatolia_region
+                    region = balkan_region
+                }
+                is_core = PREV
+            }
+            remove_core = PREV
+        }
+    }
+}

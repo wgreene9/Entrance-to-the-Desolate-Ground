@@ -1,0 +1,155 @@
+# 同父 mod crusader：crusade_target 为当前十字军目标；两档互斥，和平时均不生效。
+EDG_KTPEvents_39_modifier_1 = {
+	potential = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+		has_country_flag = EDG_KTP_crusading_army_unlocked_flag
+	}
+	trigger = {
+		at_war_with_religious_enemy = yes
+		NOT = { crusade_target = { war_with = ROOT } }
+	}
+	land_morale = 0.10
+	land_maintenance_modifier = -0.10
+}
+EDG_KTPEvents_39_modifier_2 = {
+	potential = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+		has_country_flag = EDG_KTP_crusading_army_unlocked_flag
+	}
+	trigger = { crusade_target = { war_with = ROOT } }
+	land_morale = 0.10
+	land_maintenance_modifier = -0.10
+}
+EDG_KTP_knightly_support_modifier = {
+	potential = { has_reform = EDG_KTP_knightly_seats_reform }
+	trigger = {
+		estate_loyalty = {
+			estate = estate_rig_knightage
+			loyalty = 60
+		}
+	}
+	general_cost = -0.25
+}
+# Each advisor category has one active rank; the three categories stack independently.
+EDG_KTP_clerical_schools_adm_modifier_1 = {
+	potential = { has_reform = EDG_KTP_clerical_schools_reform }
+	trigger = {
+		has_adm_advisor = yes
+		NOT = { has_adm_advisor_2 = yes }
+	}
+	idea_cost = -0.02
+}
+EDG_KTP_clerical_schools_adm_modifier_2 = {
+	potential = { has_reform = EDG_KTP_clerical_schools_reform }
+	trigger = {
+		has_adm_advisor_2 = yes
+		NOT = { has_adm_advisor_3 = yes }
+	}
+	idea_cost = -0.04
+}
+EDG_KTP_clerical_schools_adm_modifier_3 = {
+	potential = { has_reform = EDG_KTP_clerical_schools_reform }
+	trigger = {
+		has_adm_advisor_3 = yes
+		NOT = { has_adm_advisor_4 = yes }
+	}
+	idea_cost = -0.06
+}
+EDG_KTP_clerical_schools_adm_modifier_4 = {
+	potential = { has_reform = EDG_KTP_clerical_schools_reform }
+	trigger = {
+		has_adm_advisor_4 = yes
+		NOT = { has_adm_advisor_5 = yes }
+	}
+	idea_cost = -0.08
+}
+EDG_KTP_clerical_schools_adm_modifier_5 = {
+	potential = { has_reform = EDG_KTP_clerical_schools_reform }
+	trigger = { has_adm_advisor_5 = yes }
+	idea_cost = -0.10
+}
+EDG_KTP_clerical_schools_dip_modifier_1 = {
+	potential = { has_reform = EDG_KTP_clerical_schools_reform }
+	trigger = {
+		has_dip_advisor = yes
+		NOT = { has_dip_advisor_2 = yes }
+	}
+	idea_cost = -0.02
+}
+EDG_KTP_clerical_schools_dip_modifier_2 = {
+	potential = { has_reform = EDG_KTP_clerical_schools_reform }
+	trigger = {
+		has_dip_advisor_2 = yes
+		NOT = { has_dip_advisor_3 = yes }
+	}
+	idea_cost = -0.04
+}
+EDG_KTP_clerical_schools_dip_modifier_3 = {
+	potential = { has_reform = EDG_KTP_clerical_schools_reform }
+	trigger = {
+		has_dip_advisor_3 = yes
+		NOT = { has_dip_advisor_4 = yes }
+	}
+	idea_cost = -0.06
+}
+EDG_KTP_clerical_schools_dip_modifier_4 = {
+	potential = { has_reform = EDG_KTP_clerical_schools_reform }
+	trigger = {
+		has_dip_advisor_4 = yes
+		NOT = { has_dip_advisor_5 = yes }
+	}
+	idea_cost = -0.08
+}
+EDG_KTP_clerical_schools_dip_modifier_5 = {
+	potential = { has_reform = EDG_KTP_clerical_schools_reform }
+	trigger = { has_dip_advisor_5 = yes }
+	idea_cost = -0.10
+}
+EDG_KTP_clerical_schools_mil_modifier_1 = {
+	potential = { has_reform = EDG_KTP_clerical_schools_reform }
+	trigger = {
+		has_mil_advisor = yes
+		NOT = { has_mil_advisor_2 = yes }
+	}
+	idea_cost = -0.02
+}
+EDG_KTP_clerical_schools_mil_modifier_2 = {
+	potential = { has_reform = EDG_KTP_clerical_schools_reform }
+	trigger = {
+		has_mil_advisor_2 = yes
+		NOT = { has_mil_advisor_3 = yes }
+	}
+	idea_cost = -0.04
+}
+EDG_KTP_clerical_schools_mil_modifier_3 = {
+	potential = { has_reform = EDG_KTP_clerical_schools_reform }
+	trigger = {
+		has_mil_advisor_3 = yes
+		NOT = { has_mil_advisor_4 = yes }
+	}
+	idea_cost = -0.06
+}
+EDG_KTP_clerical_schools_mil_modifier_4 = {
+	potential = { has_reform = EDG_KTP_clerical_schools_reform }
+	trigger = {
+		has_mil_advisor_4 = yes
+		NOT = { has_mil_advisor_5 = yes }
+	}
+	idea_cost = -0.08
+}
+EDG_KTP_clerical_schools_mil_modifier_5 = {
+	potential = { has_reform = EDG_KTP_clerical_schools_reform }
+	trigger = { has_mil_advisor_5 = yes }
+	idea_cost = -0.10
+}
+EDG_KTP_credit_investment_modifier = {
+	potential = { has_reform = EDG_KTP_remittance_deeds_reform }
+	trigger = { num_of_loans = 5 }
+	global_trade_goods_size_modifier = 0.10
+}

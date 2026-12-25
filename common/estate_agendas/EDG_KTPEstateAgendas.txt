@@ -1,0 +1,318 @@
+estate_EDG_KTP_agenda_expand_standing_army = {
+	can_select = { NOT = { army_size_percentage = 0.75 } }
+	selection_weight = { factor = 10 }
+	task_requirements = {
+		if = {
+			limit = { has_estate_agenda_auto_completion = { estate = estate_rig_knightage } }
+			has_estate_agenda_auto_completion = { estate = estate_rig_knightage }
+		}
+		else = { army_size_percentage = 0.90 }
+	}
+	task_completed_effect = {
+		add_estate_loyalty = {
+			estate = estate_rig_knightage
+			loyalty = 10
+		}
+		add_army_tradition = 10
+		add_mil_power = 40
+		clr_auto_complete_flag = yes
+	}
+	failing_effect = {
+		add_estate_loyalty_modifier = {
+			estate = estate_rig_knightage
+			desc = EST_VAL_AGENDA_DENIED
+			loyalty = -5
+			duration = 7300
+		}
+		clr_auto_complete_flag = yes
+	}
+	on_invalid = { clr_auto_complete_flag = yes }
+}
+
+estate_EDG_KTP_agenda_rebuild_reserves = {
+	can_select = { NOT = { manpower_percentage = 0.40 } }
+	selection_weight = { factor = 10 }
+	task_requirements = {
+		if = {
+			limit = { has_estate_agenda_auto_completion = { estate = estate_rig_knightage } }
+			has_estate_agenda_auto_completion = { estate = estate_rig_knightage }
+		}
+		else = { manpower_percentage = 0.60 }
+	}
+	task_completed_effect = {
+		add_estate_loyalty = {
+			estate = estate_rig_knightage
+			loyalty = 10
+		}
+		add_mil_power = 50
+		add_country_modifier = {
+			name = EDG_KTP_agenda_rebuild_reserves_modifier
+			duration = 3650
+		}
+		clr_auto_complete_flag = yes
+	}
+	failing_effect = {
+		add_estate_loyalty_modifier = {
+			estate = estate_rig_knightage
+			desc = EST_VAL_AGENDA_DENIED
+			loyalty = -5
+			duration = 7300
+		}
+		clr_auto_complete_flag = yes
+	}
+	on_invalid = { clr_auto_complete_flag = yes }
+}
+
+estate_EDG_KTP_agenda_build_frontier_fort = {
+	can_select = {
+		mil_tech = 1
+		any_owned_province = {
+			is_city = yes
+			controlled_by = ROOT
+			num_free_building_slots = 1
+			NOT = { has_construction = building }
+			NOR = {
+				has_building = fort_15th
+				has_building = fort_16th
+				has_building = fort_17th
+				has_building = fort_18th
+			}
+			OR = {
+				has_port = yes
+				any_neighbor_province = {
+					is_city = yes
+					NOT = { owned_by = ROOT }
+				}
+			}
+		}
+	}
+	selection_weight = { factor = 10 }
+	pre_effect = {
+		random_owned_province = {
+			limit = {
+				is_city = yes
+				controlled_by = ROOT
+				num_free_building_slots = 1
+				NOT = { has_construction = building }
+				NOR = {
+					has_building = fort_15th
+					has_building = fort_16th
+					has_building = fort_17th
+					has_building = fort_18th
+				}
+				OR = {
+					has_port = yes
+					any_neighbor_province = {
+						is_city = yes
+						NOT = { owned_by = ROOT }
+					}
+				}
+			}
+			save_event_target_as = agenda_province
+		}
+	}
+	provinces_to_highlight = { province_id = event_target:agenda_province }
+	task_requirements = {
+		event_target:agenda_province = { owned_by = ROOT }
+		if = {
+			limit = { has_estate_agenda_auto_completion = { estate = estate_rig_knightage } }
+			has_estate_agenda_auto_completion = { estate = estate_rig_knightage }
+		}
+		else = {
+			event_target:agenda_province = {
+				OR = {
+					has_building = fort_15th
+					has_building = fort_16th
+					has_building = fort_17th
+					has_building = fort_18th
+				}
+			}
+		}
+	}
+	fail_if = { event_target:agenda_province = { NOT = { owned_by = ROOT } } }
+	task_completed_effect = {
+		add_estate_loyalty = {
+			estate = estate_rig_knightage
+			loyalty = 10
+		}
+		add_treasury = 200
+		event_target:agenda_province = {
+			add_province_modifier = {
+				name = EDG_KTP_agenda_build_frontier_fort_modifier
+				duration = 5475
+			}
+		}
+		clr_auto_complete_flag = yes
+	}
+	failing_effect = {
+		add_estate_loyalty_modifier = {
+			estate = estate_rig_knightage
+			desc = EST_VAL_AGENDA_DENIED
+			loyalty = -5
+			duration = 7300
+		}
+		clr_auto_complete_flag = yes
+	}
+	on_invalid = { clr_auto_complete_flag = yes }
+}
+
+estate_EDG_KTP_agenda_build_chapter_training_ground = {
+	can_select = {
+		mil_tech = 6
+		any_owned_province = {
+			is_city = yes
+			controlled_by = ROOT
+			num_free_building_slots = 1
+			NOT = { has_construction = building }
+			NOR = {
+				has_building = barracks
+				has_building = training_fields
+				has_building = EDG_station
+			}
+		}
+	}
+	selection_weight = { factor = 10 }
+	pre_effect = {
+		random_owned_province = {
+			limit = {
+				is_city = yes
+				controlled_by = ROOT
+				num_free_building_slots = 1
+				NOT = { has_construction = building }
+				NOR = {
+					has_building = barracks
+					has_building = training_fields
+					has_building = EDG_station
+				}
+			}
+			save_event_target_as = agenda_province
+		}
+	}
+	provinces_to_highlight = { province_id = event_target:agenda_province }
+	task_requirements = {
+		event_target:agenda_province = { owned_by = ROOT }
+		if = {
+			limit = { has_estate_agenda_auto_completion = { estate = estate_rig_knightage } }
+			has_estate_agenda_auto_completion = { estate = estate_rig_knightage }
+		}
+		else = {
+			event_target:agenda_province = {
+				OR = {
+					has_building = barracks
+					has_building = training_fields
+				}
+			}
+		}
+	}
+	fail_if = { event_target:agenda_province = { NOT = { owned_by = ROOT } } }
+	task_completed_effect = {
+		add_estate_loyalty = {
+			estate = estate_rig_knightage
+			loyalty = 10
+		}
+		event_target:agenda_province = {
+			add_base_manpower = 2
+			add_province_modifier = {
+				name = EDG_KTP_agenda_build_chapter_training_ground_modifier
+				duration = 5475
+			}
+		}
+		clr_auto_complete_flag = yes
+	}
+	failing_effect = {
+		add_estate_loyalty_modifier = {
+			estate = estate_rig_knightage
+			desc = EST_VAL_AGENDA_DENIED
+			loyalty = -5
+			duration = 7300
+		}
+		clr_auto_complete_flag = yes
+	}
+	on_invalid = { clr_auto_complete_flag = yes }
+}
+
+estate_EDG_KTP_agenda_restore_local_worship = {
+	can_select = {
+		num_of_missionaries = 1
+		NOR = {
+			religion = confucianism
+			religion = tengri_pagan_reformed
+		}
+		any_owned_province = {
+			is_city = yes
+			controlled_by = ROOT
+			is_owned_by_trade_company = no
+			has_missionary = no
+			missionary_strength = 0.01
+			NOR = {
+				religion = ROOT
+				religion = secondary
+				has_province_modifier = religious_zeal_at_conv
+				has_province_modifier = expelled_minority
+				has_province_modifier = religious_migration
+			}
+		}
+	}
+	selection_weight = { factor = 10 }
+	pre_effect = {
+		random_owned_province = {
+			limit = {
+				is_city = yes
+				controlled_by = ROOT
+				is_owned_by_trade_company = no
+				has_missionary = no
+				missionary_strength = 0.01
+				NOR = {
+					religion = ROOT
+					religion = secondary
+					has_province_modifier = religious_zeal_at_conv
+					has_province_modifier = expelled_minority
+					has_province_modifier = religious_migration
+				}
+			}
+			save_event_target_as = agenda_province
+		}
+	}
+	provinces_to_highlight = { province_id = event_target:agenda_province }
+	task_requirements = {
+		event_target:agenda_province = { owned_by = ROOT }
+		if = {
+			limit = { has_estate_agenda_auto_completion = { estate = estate_rig_knightage } }
+			has_estate_agenda_auto_completion = { estate = estate_rig_knightage }
+		}
+		else = {
+			event_target:agenda_province = {
+				religion = ROOT
+			}
+		}
+	}
+	fail_if = { event_target:agenda_province = { NOT = { owned_by = ROOT } } }
+	task_completed_effect = {
+		add_estate_loyalty = {
+			estate = estate_rig_knightage
+			loyalty = 10
+		}
+		add_adm_power = 40
+		if = {
+			limit = { religion = catholic }
+			add_papal_influence = 20
+		}
+		event_target:agenda_province = {
+			add_province_modifier = {
+				name = EDG_KTP_agenda_restore_local_worship_modifier
+				duration = 3650
+			}
+		}
+		clr_auto_complete_flag = yes
+	}
+	failing_effect = {
+		add_estate_loyalty_modifier = {
+			estate = estate_rig_knightage
+			desc = EST_VAL_AGENDA_DENIED
+			loyalty = -5
+			duration = 7300
+		}
+		clr_auto_complete_flag = yes
+	}
+	on_invalid = { clr_auto_complete_flag = yes }
+}

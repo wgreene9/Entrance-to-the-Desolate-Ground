@@ -1,11 +1,8 @@
-EDG_BAV_religion_disaster = {
-	#安魂曲
+EDG_BAV_religion_disaster = { #安魂曲
 	potential = {
 		EDG_BAV_is_bavarian_country_trigger = yes
 		ai = no
-		NOT = {
-			has_country_flag = EDG_BAV_religion_disaster_ended_flag
-		}
+		NOT = { has_country_flag = EDG_BAV_religion_disaster_ended_flag }
 	}
 	can_start = {
 		custom_trigger_tooltip = {
@@ -17,29 +14,17 @@ EDG_BAV_religion_disaster = {
 			always = yes
 		}
 	}
-	can_stop = {
-		always = no
-	}
+	can_stop = { always = no }
 	can_end = {
 		if = {
-			limit = {
-				ai = no
-			}
+			limit = { ai = no }
 			is_at_war = no
 			stability = 0
-			NOT = {
-				num_of_rebel_armies = 1
-			}
-			NOT = {
-				num_of_rebel_controlled_provinces = 1
-			}
+			NOT = { num_of_rebel_armies = 1 }
+			NOT = { num_of_rebel_controlled_provinces = 1 }
 			all_subject_country = {
-				NOT = {
-					num_of_rebel_armies = 1
-				}
-				NOT = {
-					num_of_rebel_controlled_provinces = 1
-				}
+				NOT = { num_of_rebel_armies = 1 }
+				NOT = { num_of_rebel_controlled_provinces = 1 }
 			}
 			check_variable = {
 				which = EDG_BAV_religion_disaster_variable
@@ -50,9 +35,7 @@ EDG_BAV_religion_disaster = {
 				has_country_flag = EDG_BAV_religion_disaster_can_end_flag
 			}
 		}
-		else = {
-			ai = yes
-		}
+		else = { ai = yes }
 	}
 	progress = {
 		modifier = {
@@ -69,6 +52,7 @@ EDG_BAV_religion_disaster = {
 		religious_unity = -1
 		papal_influence = -100
 	}
+	on_start_effect = { custom_tooltip = EDG_BAV_religion_disaster_story_tt }
 	on_start = EDG_BAV_event.27
 	on_end = EDG_BAV_event.28
 	on_monthly = {
@@ -81,16 +65,13 @@ EDG_BAV_religion_disaster = {
 			30 = EDG_BAV_event.39
 		}
 	}
+	ended_by_country_breaking_to_rebels = no
 }
-
-EDG_BAV_subject_disaster = {
-	#血光之夜
+EDG_BAV_subject_disaster = { #血光之夜
 	potential = {
 		EDG_BAV_is_bavarian_country_trigger = yes
 		ai = no
-		NOT = {
-			has_country_flag = EDG_BAV_subject_disaster_ended_flag
-		}
+		NOT = { has_country_flag = EDG_BAV_subject_disaster_ended_flag }
 	}
 	can_start = {
 		custom_trigger_tooltip = {
@@ -102,9 +83,7 @@ EDG_BAV_subject_disaster = {
 			always = yes
 		}
 	}
-	can_stop = {
-		always = no
-	}
+	can_stop = { always = no }
 	can_end = {
 		is_at_war = no
 		mission_completed = EDG_BAV_6_3_7
@@ -126,6 +105,7 @@ EDG_BAV_subject_disaster = {
 		country_diplomatic_power = -3
 		country_military_power = -3
 	}
+	on_start_effect = { custom_tooltip = EDG_BAV_subject_disaster_story_tt }
 	on_start = EDG_BAV_event.69
 	on_end = EDG_BAV_event.70
 	on_monthly = {
@@ -137,4 +117,5 @@ EDG_BAV_subject_disaster = {
 			25 = EDG_BAV_event.168
 		}
 	}
+	ended_by_country_breaking_to_rebels = no
 }

@@ -137,14 +137,14 @@ EDG_FYM_Caliph_war = {#阿拔斯归来
 	
 	on_monthly = {
 		events = {
-			100 = EDG_FYM_Caliph_war.9
-			100 = EDG_FYM_Caliph_war.3
-			100 = EDG_FYM_Caliph_war.15
-			100 = EDG_FYM_Caliph_war.4
-			100 = EDG_FYM_Caliph_war.5
-			100 = EDG_FYM_Caliph_war.13
+			EDG_FYM_Caliph_war.9
+			EDG_FYM_Caliph_war.3
+			EDG_FYM_Caliph_war.15
+			EDG_FYM_Caliph_war.4
+			EDG_FYM_Caliph_war.5
+			EDG_FYM_Caliph_war.13
 			#100 = EDG_FYM_Caliph_war.18
-			100 = EDG_FYM_Caliph_war.21
+			EDG_FYM_Caliph_war.21
 		}
 		random_events = {
 			1000 = 0

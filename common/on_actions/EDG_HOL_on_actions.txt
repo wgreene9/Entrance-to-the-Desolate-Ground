@@ -6,10 +6,10 @@ on_colony_finished = {
 			}
 		}
 		owner = {
-			add_adm_power = 3
-			add_dip_power = 3
-			add_mil_power = 3
-			add_prestige = 1
+			add_adm_power = 5
+			add_dip_power = 5
+			add_mil_power = 5
+			add_prestige = 2
 		}
 	}
 }
@@ -68,16 +68,16 @@ on_five_year_pulse = {
 	if = {
 		limit = {
 			or = {
+				tag = NED
 				tag = HOL
-				was_tag = HOL
 			}
 		}
-		random_list = {
-			20 = { country_event = { id = EDG_HOL_flavor.1 days = 110 } }
-			20 = { country_event = { id = EDG_HOL_flavor.2 days = 110 } }
-			20 = { country_event = { id = EDG_HOL_flavor.3 days = 110 } }
-			100 = { }
-		}
+	}
+	random_events = {
+		300 = 0
+		100 = EDG_HOL_flavor.1
+		100 = EDG_HOL_flavor.2
+		100 = EDG_HOL_flavor.3
 	}
 }
 
@@ -100,5 +100,19 @@ on_regiment_recruited = {
 			}
 		}
 		add_treasury = 5 
+	}
+}
+
+on_province_culture_converted = {
+	if = {
+		limit = {
+			owner = {
+				has_country_modifier = EDG_HOL_DIDI
+			}
+			any_core_province = {
+				culture = root
+			}
+		}
+		add_prosperity = 50
 	}
 }

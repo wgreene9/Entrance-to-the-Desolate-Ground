@@ -110,7 +110,7 @@ country_event = {#罗马尼亚人反抗[Root.GetAdjective]
       }
   }
   mean_time_to_happen = {
-    months = 36
+    months = 360
   }
   option = {#杀光他们！
     name = "EDG_Romanian_War_of_Independence.2.a"
@@ -121,8 +121,6 @@ country_event = {#罗马尼亚人反抗[Root.GetAdjective]
       spawn_rebels = {
           type = nationalist_rebels
           size = 1
-          win = yes
-          unrest = 20
       }
     }
   }

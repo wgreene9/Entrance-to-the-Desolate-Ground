@@ -40,7 +40,7 @@ merc_EDG_4721_free_company = {#弗里堡自由佣兵团
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		infantry_power = 0.1
 	}
 }
@@ -83,7 +83,7 @@ merc_EDG_1869_free_company = {#苏黎世民兵团
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 	}
 }
 merc_EDG_4722_free_company = {#伊兰茨瑞士营
@@ -125,7 +125,7 @@ merc_EDG_4722_free_company = {#伊兰茨瑞士营
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		discipline = 0.05
 	}
 }
@@ -163,7 +163,7 @@ merc_EDG_68_free_company = {#梅明根城市卫队
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		reinforce_speed = -0.25
 	}
 }
@@ -200,7 +200,7 @@ merc_EDG_1868_free_company = {#奥格斯堡主教卫队
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		reserves_organisation = 0.1
 	}
 }
@@ -236,7 +236,7 @@ merc_EDG_1872_free_company = {#乌尔姆自由市大队
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		shock_damage = 0.1
 	}
 }
@@ -273,7 +273,7 @@ merc_EDG_132_free_company = {#施泰尔马克步兵连
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		#shock_damage = 0.1
 	}
 }
@@ -308,7 +308,7 @@ merc_EDG_4759_free_company = {#上克恩滕团
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		land_attrition = -0.1
 	}
 }
@@ -330,7 +330,7 @@ merc_EDG_64_free_company = {#兰茨胡特火枪手
 			continent = europe
 		}
 		has_global_flag = EDG_HRE_merc_reform_global_flag
-		
+
 		custom_trigger_tooltip = {
 			tooltip = new_mercs_tt
 			has_global_flag = new_european_mercs
@@ -349,7 +349,7 @@ merc_EDG_64_free_company = {#兰茨胡特火枪手
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		fire_damage = 0.1
 	}
 }
@@ -386,7 +386,7 @@ merc_EDG_2957_free_company = {#雷根斯堡独立团
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		fire_damage = 0.1
 	}
 }
@@ -421,7 +421,7 @@ merc_EDG_4715_free_company = {#罗滕堡长枪队
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		shock_damage_received = -0.1
 	}
 }
@@ -456,7 +456,7 @@ merc_EDG_71_free_company = {#安斯巴赫银色大队
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		fire_damage_received = -0.1
 	}
 }
@@ -491,7 +491,7 @@ merc_EDG_1761_free_company = {#普法尔茨行宫伯爵卫队
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		discipline = 0.05
 	}
 }
@@ -526,7 +526,7 @@ merc_EDG_77_free_company = {#海德堡勇士
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		land_morale = 0.1
 	}
 }
@@ -562,14 +562,14 @@ merc_EDG_4710_free_company = {#布雷根茨契约兵团
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		land_morale = -0.1
 	}
 }
 merc_EDG_65_free_company = {#慕尼黑雄狮
     regiments_per_development = 0.05
     home_province = 65 # 慕尼黑
-	cavalry_weight = 0。2
+	cavalry_weight = 0.2
 	cavalry_cap = 4
 	artillery_weight = 0.3
     cost_modifier = 1.2
@@ -598,7 +598,7 @@ merc_EDG_65_free_company = {#慕尼黑雄狮
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		land_morale = 0.1
 		discipline = 0.05
 	}
@@ -620,7 +620,7 @@ merc_EDG_67_free_company = {#纽伦堡审判官
 		capital_scope = {
 			continent = europe
 		}
-		
+
 		custom_trigger_tooltip = {
 			tooltip = new_mercs_tt
 			has_global_flag = new_european_mercs
@@ -639,7 +639,7 @@ merc_EDG_67_free_company = {#纽伦堡审判官
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		land_morale = 0.1
 		discipline = 0.05
 	}
@@ -676,7 +676,7 @@ merc_EDG_70_free_company = {#斯图加特卫队
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		discipline = 0.05
 		shock_damage = 0.1
 	}
@@ -713,7 +713,7 @@ merc_EDG_4712_free_company = {#康斯坦茨自由民
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		discipline = 0.05
 		shock_damage = 0.1
 	}
@@ -750,7 +750,7 @@ merc_EDG_1768_free_company = {#利恩茨冲锋军团
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		discipline = 0.05
 		shock_damage = 0.1
 	}
@@ -761,7 +761,7 @@ merc_EDG_74_free_company = {#巴登边防军
 	cavalry_weight = 0
 	cavalry_cap = 50
 	artillery_weight = 0.3
-    cost_modifiern= 1.2
+    cost_modifier= 1.2
 	sprites = { dlc053_hab_sprite_pack dlc029_hab_sprite_pack hab_base_sprite_pack dlc054_pru_sprite_pack dlc028_bra_sprite_pack pru_base_sprite_pack }
     trigger = {
 		if = {
@@ -773,14 +773,14 @@ merc_EDG_74_free_company = {#巴登边防军
 			continent = europe
 		}
 		has_global_flag = EDG_HRE_merc_reform_global_flag
-		
+
 		custom_trigger_tooltip = {
 			tooltip = new_mercs_tt
 			has_global_flag = new_european_mercs
 		}
 		has_country_flag = allow_all_German_Mercenary_tt_flag
 	}
-	modifier = { 
+	modifier = {
 		discipline = 0.05
 		shock_damage = 0.1
 	}
@@ -791,7 +791,7 @@ merc_EDG_1770_free_company = {#曼哈茨山地兵团
 	cavalry_weight = 0.1
 	cavalry_cap = 50
 	artillery_weight = 0.3
-    cost_modifiern= 1.2
+    cost_modifier= 1.2
 	sprites = { dlc053_hab_sprite_pack dlc029_hab_sprite_pack hab_base_sprite_pack dlc054_pru_sprite_pack dlc028_bra_sprite_pack pru_base_sprite_pack }
     trigger = {
 		if = {
@@ -805,7 +805,7 @@ merc_EDG_1770_free_company = {#曼哈茨山地兵团
 		has_country_flag = allow_all_German_Mercenary_tt_flag
 		has_global_flag = EDG_HRE_merc_reform_global_flag
 	}
-	modifier = { 
+	modifier = {
 		discipline = 0.05
 		shock_damage = 0.1
 	}
@@ -816,7 +816,7 @@ merc_EDG_133_free_company = {#恩斯河陆战队
 	cavalry_weight = 0.1
 	cavalry_cap = 50
 	artillery_weight = 0.3
-    cost_modifiern= 1.2
+    cost_modifier= 1.2
 	sprites = { dlc053_hab_sprite_pack dlc029_hab_sprite_pack hab_base_sprite_pack dlc054_pru_sprite_pack dlc028_bra_sprite_pack pru_base_sprite_pack }
     trigger = {
 		if = {
@@ -829,7 +829,7 @@ merc_EDG_133_free_company = {#恩斯河陆战队
 		}
 		has_country_flag = allow_all_German_Mercenary_tt_flag
 	}
-	modifier = { 
+	modifier = {
 		discipline = 0.05
 		shock_damage = 0.1
 	}
@@ -843,7 +843,7 @@ merc_EDG_266_free_company = {#布拉格选帝侯卫队
 	cavalry_weight = 0.2
 	cavalry_cap = 50
 	artillery_weight = 0.3
-    cost_modifiern= 1.1
+    cost_modifier= 1.1
 	sprites = { dlc053_hab_sprite_pack dlc029_hab_sprite_pack hab_base_sprite_pack dlc054_pru_sprite_pack dlc028_bra_sprite_pack pru_base_sprite_pack }
     trigger = {
 		if = {
@@ -869,7 +869,7 @@ merc_EDG_266_free_company = {#布拉格选帝侯卫队
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		shock_damage = 0.1
 	}
 }
@@ -879,7 +879,7 @@ merc_EDG_57_free_company = {#不伦瑞克独立兵团
 	cavalry_weight = 0.2
 	cavalry_cap = 50
 	artillery_weight = 0.3
-    cost_modifiern= 1.1
+    cost_modifier= 1.1
 	sprites = { dlc053_hab_sprite_pack dlc029_hab_sprite_pack hab_base_sprite_pack dlc054_pru_sprite_pack dlc028_bra_sprite_pack pru_base_sprite_pack }
     trigger = {
 		if = {
@@ -893,7 +893,7 @@ merc_EDG_57_free_company = {#不伦瑞克独立兵团
 		has_country_flag = allow_all_German_Mercenary_tt_flag
 		has_global_flag = EDG_HRE_merc_reform_global_flag
 	}
-	modifier = { 
+	modifier = {
 		shock_damage = 0.1
 	}
 }
@@ -903,7 +903,7 @@ merc_EDG_1758_free_company = {#汉诺威自由军团
 	cavalry_weight = 0.2
 	cavalry_cap = 4
 	artillery_weight = 0.3
-    cost_modifiern= 1.1
+    cost_modifier= 1.1
 	sprites = { dlc053_hab_sprite_pack dlc029_hab_sprite_pack hab_base_sprite_pack dlc054_pru_sprite_pack dlc028_bra_sprite_pack pru_base_sprite_pack }
     trigger = {
 		if = {
@@ -930,7 +930,7 @@ merc_EDG_1758_free_company = {#汉诺威自由军团
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		recover_army_morale_speed = 0.1
 	}
 }
@@ -940,7 +940,7 @@ merc_EDG_267_free_company = {#比尔森山地兵团
 	cavalry_weight = 0.2
 	cavalry_cap = 4
 	artillery_weight = 0.3
-    cost_modifiern= 1.1
+    cost_modifier= 1.1
 	sprites = { dlc053_hab_sprite_pack dlc029_hab_sprite_pack hab_base_sprite_pack dlc054_pru_sprite_pack dlc028_bra_sprite_pack pru_base_sprite_pack }
     trigger = {
 		if = {
@@ -952,7 +952,7 @@ merc_EDG_267_free_company = {#比尔森山地兵团
 			continent = europe
 		}
 		has_global_flag = EDG_HRE_merc_reform_global_flag
-		
+
 		custom_trigger_tooltip = {
 			tooltip = new_mercs_tt
 			has_global_flag = new_european_mercs
@@ -971,7 +971,7 @@ merc_EDG_267_free_company = {#比尔森山地兵团
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		shock_damage_received = -0.1
 	}
 }
@@ -981,7 +981,7 @@ merc_EDG_78_free_company = {#美因茨大主教卫队
 	cavalry_weight = 0.2
 	cavalry_cap = 24
 	artillery_weight = 0.3
-    cost_modifiern= 1.1
+    cost_modifier= 1.1
 	sprites = { dlc053_hab_sprite_pack dlc029_hab_sprite_pack hab_base_sprite_pack dlc054_pru_sprite_pack dlc028_bra_sprite_pack pru_base_sprite_pack }
     trigger = {
 		if = {
@@ -1006,7 +1006,7 @@ merc_EDG_78_free_company = {#美因茨大主教卫队
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		discipline = 0.05
 	}
 }
@@ -1016,7 +1016,7 @@ merc_EDG_1876_free_company = {#法兰克福执政官守备部队
 	cavalry_weight = 0.2
 	cavalry_cap = 14
 	artillery_weight = 0.3
-    cost_modifiern= 1.1
+    cost_modifier= 1.1
 	sprites = { dlc053_hab_sprite_pack dlc029_hab_sprite_pack hab_base_sprite_pack dlc054_pru_sprite_pack dlc028_bra_sprite_pack pru_base_sprite_pack }
     trigger = {
 		if = {
@@ -1042,7 +1042,7 @@ merc_EDG_1876_free_company = {#法兰克福执政官守备部队
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		discipline = 0.05
 	}
 }
@@ -1052,7 +1052,7 @@ merc_EDG_2995_free_company = {#波美拉尼亚自由营
 	cavalry_weight = 0.1
 	cavalry_cap = 45
 	artillery_weight = 0.3
-    cost_modifiern= 1.1
+    cost_modifier= 1.1
 	sprites = { dlc053_hab_sprite_pack dlc029_hab_sprite_pack hab_base_sprite_pack dlc054_pru_sprite_pack dlc028_bra_sprite_pack pru_base_sprite_pack }
     trigger = {
 		if = {
@@ -1081,7 +1081,7 @@ merc_EDG_2995_free_company = {#波美拉尼亚自由营
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		shock_damage = 0.1
 	}
 }
@@ -1091,7 +1091,7 @@ merc_EDG_80_free_company = {#特里尔主教亲兵
 	cavalry_weight = 0.2
 	cavalry_cap = 45
 	artillery_weight = 0.3
-    cost_modifiern= 1.05
+    cost_modifier= 1.05
 	sprites = { dlc053_hab_sprite_pack dlc029_hab_sprite_pack hab_base_sprite_pack dlc054_pru_sprite_pack dlc028_bra_sprite_pack pru_base_sprite_pack }
     trigger = {
 		if = {
@@ -1118,7 +1118,7 @@ merc_EDG_80_free_company = {#特里尔主教亲兵
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		shock_damage = 0.1
 		reinforce_speed = -0.1
 	}
@@ -1129,7 +1129,7 @@ merc_EDG_1878_free_company = {#亚琛都市兵团
 	cavalry_weight = 0.2
 	cavalry_cap = 45
 	artillery_weight = 0.3
-    cost_modifiern= 1.2
+    cost_modifier= 1.2
 	sprites = { dlc053_hab_sprite_pack dlc029_hab_sprite_pack hab_base_sprite_pack dlc054_pru_sprite_pack dlc028_bra_sprite_pack pru_base_sprite_pack }
     trigger = {
 		if = {
@@ -1140,7 +1140,7 @@ merc_EDG_1878_free_company = {#亚琛都市兵团
 		capital_scope = {
 			continent = europe
 		}
-		
+
 		OR = {
 			has_country_flag = allow_all_German_Mercenary_tt_flag
 			#any_country = {
@@ -1155,7 +1155,7 @@ merc_EDG_1878_free_company = {#亚琛都市兵团
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		shock_damage = 0.1
 		discipline = 0.05
 	}
@@ -1166,7 +1166,7 @@ merc_EDG_44_free_company = {#汉堡城市卫队
 	cavalry_weight = 0.2
 	cavalry_cap = 55
 	artillery_weight = 0.3
-    cost_modifiern= 1.25
+    cost_modifier= 1.25
 	sprites = { dlc053_hab_sprite_pack dlc029_hab_sprite_pack hab_base_sprite_pack dlc054_pru_sprite_pack dlc028_bra_sprite_pack pru_base_sprite_pack }
     trigger = {
 		if = {
@@ -1177,7 +1177,7 @@ merc_EDG_44_free_company = {#汉堡城市卫队
 		capital_scope = {
 			continent = europe
 		}
-		
+
 		OR = {
 			has_country_flag = allow_all_German_Mercenary_tt_flag
 			#any_country = {
@@ -1192,7 +1192,7 @@ merc_EDG_44_free_company = {#汉堡城市卫队
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		land_morale = 0.2
 	}
 }
@@ -1202,7 +1202,7 @@ merc_EDG_53_free_company = {#吕讷堡敢死团
 	cavalry_weight = 0.1
 	cavalry_cap = 4
 	artillery_weight = 0.3
-    cost_modifiern= 1.2
+    cost_modifier= 1.2
 	sprites = { dlc053_hab_sprite_pack dlc029_hab_sprite_pack hab_base_sprite_pack dlc054_pru_sprite_pack dlc028_bra_sprite_pack pru_base_sprite_pack }
     trigger = {
 		if = {
@@ -1214,7 +1214,7 @@ merc_EDG_53_free_company = {#吕讷堡敢死团
 			continent = europe
 		}
 		has_government_attribute = EDG_GER_more_mercenary_ability
-		
+
 		custom_trigger_tooltip = {
 			tooltip = new_mercs_tt
 			has_global_flag = new_european_mercs
@@ -1233,7 +1233,7 @@ merc_EDG_53_free_company = {#吕讷堡敢死团
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		land_morale = 0.2
 	}
 }
@@ -1243,7 +1243,7 @@ merc_EDG_45_free_company = {#吕贝克共和国军团
 	cavalry_weight = 0.1
 	cavalry_cap = 4
 	artillery_weight = 0.3
-    cost_modifiern= 1.2
+    cost_modifier= 1.2
 	sprites = { dlc053_hab_sprite_pack dlc029_hab_sprite_pack hab_base_sprite_pack dlc054_pru_sprite_pack dlc028_bra_sprite_pack pru_base_sprite_pack }
     trigger = {
 		if = {
@@ -1254,7 +1254,7 @@ merc_EDG_45_free_company = {#吕贝克共和国军团
 		capital_scope = {
 			continent = europe
 		}
-		
+
 		OR = {
 			has_country_flag = allow_all_German_Mercenary_tt_flag
 			#any_country = {
@@ -1269,7 +1269,7 @@ merc_EDG_45_free_company = {#吕贝克共和国军团
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		land_morale = 0.1
 		shock_damage = 0.1
 	}
@@ -1280,7 +1280,7 @@ merc_EDG_4786_free_company = {#普里格尼茨十二旅
 	cavalry_weight = 0.2
 	cavalry_cap = 45
 	artillery_weight = 0.3
-    cost_modifiern= 1.2
+    cost_modifier= 1.2
 	sprites = { dlc053_hab_sprite_pack dlc029_hab_sprite_pack hab_base_sprite_pack dlc054_pru_sprite_pack dlc028_bra_sprite_pack pru_base_sprite_pack }
     trigger = {
 		if = {
@@ -1292,7 +1292,7 @@ merc_EDG_4786_free_company = {#普里格尼茨十二旅
 			continent = europe
 		}
 		has_global_flag = EDG_HRE_merc_reform_global_flag
-		
+
 		OR = {
 			has_country_flag = allow_all_German_Mercenary_tt_flag
 			#any_country = {
@@ -1307,7 +1307,7 @@ merc_EDG_4786_free_company = {#普里格尼茨十二旅
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		discipline = 0.05
 		fire_damage_received = -0.1
 	}
@@ -1318,7 +1318,7 @@ merc_EDG_51_free_company = {#鲁平步兵团
 	cavalry_weight = 0
 	cavalry_cap = 0
 	artillery_weight = 0.3
-    cost_modifiern= 1.2
+    cost_modifier= 1.2
 	sprites = { dlc053_hab_sprite_pack dlc029_hab_sprite_pack hab_base_sprite_pack dlc054_pru_sprite_pack dlc028_bra_sprite_pack pru_base_sprite_pack }
     trigger = {
 		if = {
@@ -1330,7 +1330,7 @@ merc_EDG_51_free_company = {#鲁平步兵团
 			continent = europe
 		}
 		has_global_flag = EDG_HRE_merc_reform_global_flag
-		
+
 		OR = {
 			has_country_flag = allow_all_German_Mercenary_tt_flag
 			#any_country = {
@@ -1345,7 +1345,7 @@ merc_EDG_51_free_company = {#鲁平步兵团
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		infantry_power = 0.2
 	}
 }
@@ -1355,7 +1355,7 @@ merc_EDG_1759_free_company = {#波茨坦轻步兵连
 	cavalry_weight = 0
 	cavalry_cap = 0
 	artillery_weight = 0.3
-    cost_modifiern= 0.8
+    cost_modifier= 0.8
 	sprites = { dlc053_hab_sprite_pack dlc029_hab_sprite_pack hab_base_sprite_pack dlc054_pru_sprite_pack dlc028_bra_sprite_pack pru_base_sprite_pack }
     trigger = {
 		if = {
@@ -1370,7 +1370,7 @@ merc_EDG_1759_free_company = {#波茨坦轻步兵连
 			has_government_attribute = EDG_GER_more_mercenary_ability
 			has_global_flag = EDG_flavorHAB_mission_20_a_tt_flag
 		}
-		
+
 		OR = {
 			has_country_flag = allow_all_German_Mercenary_tt_flag
 			#any_country = {
@@ -1385,7 +1385,7 @@ merc_EDG_1759_free_company = {#波茨坦轻步兵连
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		shock_damage_received = 0.1
 	}
 }
@@ -1395,7 +1395,7 @@ merc_EDG_2969_free_company = {#施滕贝格射手
 	cavalry_weight = 0.1
 	cavalry_cap = 20
 	artillery_weight = 0.3
-    cost_modifiern= 0.8
+    cost_modifier= 0.8
 	sprites = { dlc053_hab_sprite_pack dlc029_hab_sprite_pack hab_base_sprite_pack dlc054_pru_sprite_pack dlc028_bra_sprite_pack pru_base_sprite_pack }
     trigger = {
 		if = {
@@ -1406,7 +1406,7 @@ merc_EDG_2969_free_company = {#施滕贝格射手
 		capital_scope = {
 			continent = europe
 		}
-		
+
 		custom_trigger_tooltip = {
 			tooltip = new_mercs_tt
 			has_global_flag = new_european_mercs
@@ -1425,7 +1425,7 @@ merc_EDG_2969_free_company = {#施滕贝格射手
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		fire_damage = 0.1
 	}
 }
@@ -1435,7 +1435,7 @@ merc_EDG_85_free_company = {#科隆自由军团
 	cavalry_weight = 0.1
 	cavalry_cap = 20
 	artillery_weight = 0.3
-    cost_modifiern= 0.8
+    cost_modifier= 0.8
 	sprites = { dlc053_hab_sprite_pack dlc029_hab_sprite_pack hab_base_sprite_pack dlc054_pru_sprite_pack dlc028_bra_sprite_pack pru_base_sprite_pack }
     trigger = {
 		if = {
@@ -1447,7 +1447,7 @@ merc_EDG_85_free_company = {#科隆自由军团
 			continent = europe
 		}
 		has_global_flag = EDG_HRE_merc_reform_global_flag
-		
+
 		OR = {
 			has_country_flag = allow_all_German_Mercenary_tt_flag
 			#any_country = {
@@ -1462,7 +1462,7 @@ merc_EDG_85_free_company = {#科隆自由军团
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		fire_damage = -0.1
 	}
 }
@@ -1472,7 +1472,7 @@ merc_EDG_56_free_company = {#奥斯纳布吕克的法兰克人
 	cavalry_weight = 0.1
 	cavalry_cap = 20
 	artillery_weight = 0.3
-    cost_modifiern= 1.2
+    cost_modifier= 1.2
 	sprites = { dlc053_hab_sprite_pack dlc029_hab_sprite_pack hab_base_sprite_pack dlc054_pru_sprite_pack dlc028_bra_sprite_pack pru_base_sprite_pack }
     trigger = {
 		if = {
@@ -1484,7 +1484,7 @@ merc_EDG_56_free_company = {#奥斯纳布吕克的法兰克人
 			continent = europe
 		}
 		has_global_flag = EDG_HRE_merc_reform_global_flag
-		
+
 		OR = {
 			has_country_flag = allow_all_German_Mercenary_tt_flag
 			#any_country = {
@@ -1499,7 +1499,7 @@ merc_EDG_56_free_company = {#奥斯纳布吕克的法兰克人
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		land_morale = 0.1
 		fire_damage = 0.1
 		shock_damage = 0.1
@@ -1511,7 +1511,7 @@ merc_EDG_86_free_company = {#明斯特大主教卫队
 	cavalry_weight = 0.1
 	cavalry_cap = 20
 	artillery_weight = 0.3
-    cost_modifiern= 1.2
+    cost_modifier= 1.2
 	sprites = { dlc053_hab_sprite_pack dlc029_hab_sprite_pack hab_base_sprite_pack dlc054_pru_sprite_pack dlc028_bra_sprite_pack pru_base_sprite_pack }
     trigger = {
 		if = {
@@ -1523,7 +1523,7 @@ merc_EDG_86_free_company = {#明斯特大主教卫队
 			continent = europe
 		}
 		has_global_flag = EDG_flavorHAB_mission_20_a_tt_flag
-		
+
 		OR = {
 			has_country_flag = allow_all_German_Mercenary_tt_flag
 			#any_country = {
@@ -1538,7 +1538,7 @@ merc_EDG_86_free_company = {#明斯特大主教卫队
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		land_morale = 0.1
 		fire_damage = 0.1
 		shock_damage = 0.1
@@ -1550,7 +1550,7 @@ merc_EDG_61_free_company = {#萨克森人军团
 	cavalry_weight = 0.1
 	cavalry_cap = 20
 	artillery_weight = 0.3
-    cost_modifiern= 0.8
+    cost_modifier= 0.8
 	sprites = { dlc053_hab_sprite_pack dlc029_hab_sprite_pack hab_base_sprite_pack dlc054_pru_sprite_pack dlc028_bra_sprite_pack pru_base_sprite_pack }
     trigger = {
 		if = {
@@ -1562,7 +1562,7 @@ merc_EDG_61_free_company = {#萨克森人军团
 			continent = europe
 		}
 		has_government_attribute = EDG_GER_more_mercenary_ability
-		
+
 		OR = {
 			has_country_flag = allow_all_German_Mercenary_tt_flag
 			#any_country = {
@@ -1577,7 +1577,7 @@ merc_EDG_61_free_company = {#萨克森人军团
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		reinforce_speed = -0.25
 	}
 }
@@ -1587,7 +1587,7 @@ merc_EDG_62_free_company = {#莱比锡自由兵团
 	cavalry_weight = 0.1
 	cavalry_cap = 20
 	artillery_weight = 0.3
-    cost_modifiern= 1
+    cost_modifier= 1
 	sprites = { dlc053_hab_sprite_pack dlc029_hab_sprite_pack hab_base_sprite_pack dlc054_pru_sprite_pack dlc028_bra_sprite_pack pru_base_sprite_pack }
     trigger = {
 		if = {
@@ -1599,7 +1599,7 @@ merc_EDG_62_free_company = {#莱比锡自由兵团
 			continent = europe
 		}
 		has_global_flag = EDG_HRE_merc_reform_global_flag
-		
+
 		custom_trigger_tooltip = {
 			tooltip = new_mercs_tt
 			has_global_flag = new_european_mercs
@@ -1618,7 +1618,7 @@ merc_EDG_62_free_company = {#莱比锡自由兵团
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		reinforce_speed = -0.25
 		discipline = 0.05
 	}
@@ -1629,7 +1629,7 @@ merc_EDG_58_free_company = {#安哈尔特黑鹰大队
 	cavalry_weight = 0.2
 	cavalry_cap = 20
 	artillery_weight = 0.3
-    cost_modifiern= 1
+    cost_modifier= 1
 	sprites = { dlc053_hab_sprite_pack dlc029_hab_sprite_pack hab_base_sprite_pack dlc054_pru_sprite_pack dlc028_bra_sprite_pack pru_base_sprite_pack }
     trigger = {
 		if = {
@@ -1640,7 +1640,7 @@ merc_EDG_58_free_company = {#安哈尔特黑鹰大队
 		capital_scope = {
 			continent = europe
 		}
-		
+
 		OR = {
 			has_country_flag = allow_all_German_Mercenary_tt_flag
 			#any_country = {
@@ -1655,7 +1655,7 @@ merc_EDG_58_free_company = {#安哈尔特黑鹰大队
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		reinforce_speed = -0.25
 		infantry_power = 0.1
 	}
@@ -1666,7 +1666,7 @@ merc_EDG_4141_free_company = {#迪特马尔申自由军团
 	cavalry_weight = 0.2
 	cavalry_cap = 20
 	artillery_weight = 0.3
-    cost_modifiern= 1.2
+    cost_modifier= 1.2
 	sprites = { dlc053_hab_sprite_pack dlc029_hab_sprite_pack hab_base_sprite_pack dlc054_pru_sprite_pack dlc028_bra_sprite_pack pru_base_sprite_pack }
     trigger = {
 		if = {
@@ -1678,7 +1678,7 @@ merc_EDG_4141_free_company = {#迪特马尔申自由军团
 			continent = europe
 		}
 		has_global_flag = EDG_HRE_merc_reform_global_flag
-		
+
 		OR = {
 			has_country_flag = allow_all_German_Mercenary_tt_flag
 			#any_country = {
@@ -1693,7 +1693,7 @@ merc_EDG_4141_free_company = {#迪特马尔申自由军团
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		land_morale = 0.1
 		infantry_power = 0.1
 	}
@@ -1704,7 +1704,7 @@ merc_EDG_82_free_company = {#威斯特法伦十一蓝色旅
 	cavalry_weight = 0.1
 	cavalry_cap = 20
 	artillery_weight = 0.3
-    cost_modifiern= 1.2
+    cost_modifier= 1.2
 	sprites = { dlc053_hab_sprite_pack dlc029_hab_sprite_pack hab_base_sprite_pack dlc054_pru_sprite_pack dlc028_bra_sprite_pack pru_base_sprite_pack }
     trigger = {
 		if = {
@@ -1715,7 +1715,7 @@ merc_EDG_82_free_company = {#威斯特法伦十一蓝色旅
 		capital_scope = {
 			continent = europe
 		}
-		
+
 		OR = {
 			has_country_flag = allow_all_German_Mercenary_tt_flag
 			#any_country = {
@@ -1730,7 +1730,7 @@ merc_EDG_82_free_company = {#威斯特法伦十一蓝色旅
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		shock_damage = 0.1
 		shock_damage_received = -0.1
 	}
@@ -1741,7 +1741,7 @@ merc_EDG_4743_free_company = {#魏玛兄弟会
 	cavalry_weight = 0.1
 	cavalry_cap = 20
 	artillery_weight = 0.3
-    cost_modifiern= 1.2
+    cost_modifier= 1.2
 	sprites = { dlc053_hab_sprite_pack dlc029_hab_sprite_pack hab_base_sprite_pack dlc054_pru_sprite_pack dlc028_bra_sprite_pack pru_base_sprite_pack }
     trigger = {
 		if = {
@@ -1752,7 +1752,7 @@ merc_EDG_4743_free_company = {#魏玛兄弟会
 		capital_scope = {
 			continent = europe
 		}
-		
+
 		OR = {
 			has_country_flag = allow_all_German_Mercenary_tt_flag
 			#any_country = {
@@ -1767,7 +1767,7 @@ merc_EDG_4743_free_company = {#魏玛兄弟会
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		shock_damage = 0.1
 		shock_damage_received = -0.1
 	}
@@ -1778,7 +1778,7 @@ merc_EDG_55_free_company = {#奥尔登堡边境卫队
 	cavalry_weight = 0.1
 	cavalry_cap = 20
 	artillery_weight = 0.3
-    cost_modifiern= 1.2
+    cost_modifier= 1.2
 	sprites = { dlc053_hab_sprite_pack dlc029_hab_sprite_pack hab_base_sprite_pack dlc054_pru_sprite_pack dlc028_bra_sprite_pack pru_base_sprite_pack }
     trigger = {
 		if = {
@@ -1791,7 +1791,7 @@ merc_EDG_55_free_company = {#奥尔登堡边境卫队
 		}
 		has_global_flag = EDG_HRE_merc_reform_global_flag
 		has_government_attribute = EDG_GER_more_mercenary_ability
-		
+
 		OR = {
 			has_country_flag = allow_all_German_Mercenary_tt_flag
 			#any_country = {
@@ -1806,7 +1806,7 @@ merc_EDG_55_free_company = {#奥尔登堡边境卫队
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		shock_damage = 0.1
 		shock_damage_received = -0.1
 	}
@@ -1817,7 +1817,7 @@ merc_EDG_1874_free_company = {#不莱梅主教亲兵
 	cavalry_weight = 0.2
 	cavalry_cap = 20
 	artillery_weight = 0.3
-    cost_modifiern= 0.75
+    cost_modifier= 0.75
 	sprites = { dlc053_hab_sprite_pack dlc029_hab_sprite_pack hab_base_sprite_pack dlc054_pru_sprite_pack dlc028_bra_sprite_pack pru_base_sprite_pack }
     trigger = {
 		if = {
@@ -1829,7 +1829,7 @@ merc_EDG_1874_free_company = {#不莱梅主教亲兵
 			continent = europe
 		}
 		has_global_flag = EDG_HRE_merc_reform_global_flag
-		
+
 		OR = {
 			has_country_flag = allow_all_German_Mercenary_tt_flag
 			#any_country = {
@@ -1844,7 +1844,7 @@ merc_EDG_1874_free_company = {#不莱梅主教亲兵
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		reinforce_speed = -0.25
 	}
 }
@@ -1854,7 +1854,7 @@ merc_EDG_1858_free_company = {#斯德丁民兵团
 	cavalry_weight = 0.2
 	cavalry_cap = 20
 	artillery_weight = 0.3
-    cost_modifiern= 0.75
+    cost_modifier= 0.75
 	sprites = { dlc053_hab_sprite_pack dlc029_hab_sprite_pack hab_base_sprite_pack dlc054_pru_sprite_pack dlc028_bra_sprite_pack pru_base_sprite_pack }
     trigger = {
 		if = {
@@ -1867,7 +1867,7 @@ merc_EDG_1858_free_company = {#斯德丁民兵团
 		}
 		has_global_flag = EDG_HRE_merc_reform_global_flag
 		has_government_attribute = EDG_GER_more_mercenary_ability
-		
+
 		OR = {
 			has_country_flag = allow_all_German_Mercenary_tt_flag
 			#any_country = {
@@ -1882,7 +1882,7 @@ merc_EDG_1858_free_company = {#斯德丁民兵团
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		reinforce_speed = -0.25
 	}
 }
@@ -1892,7 +1892,7 @@ merc_EDG_1775_free_company = {#荷尔斯泰因协和部队
 	cavalry_weight = 0.2
 	cavalry_cap = 3
 	artillery_weight = 0.3
-    cost_modifiern= 1
+    cost_modifier= 1
 	sprites = { dlc053_hab_sprite_pack dlc029_hab_sprite_pack hab_base_sprite_pack dlc054_pru_sprite_pack dlc028_bra_sprite_pack pru_base_sprite_pack }
     trigger = {
 		if = {
@@ -1904,7 +1904,7 @@ merc_EDG_1775_free_company = {#荷尔斯泰因协和部队
 			continent = europe
 		}
 		has_global_flag = EDG_HRE_merc_reform_global_flag
-		
+
 		custom_trigger_tooltip = {
 			tooltip = new_mercs_tt
 			has_global_flag = new_european_mercs
@@ -1923,7 +1923,7 @@ merc_EDG_1775_free_company = {#荷尔斯泰因协和部队
 			}
 		}
 	}
-	modifier = { 
+	modifier = {
 		reinforce_speed = -0.25
 		land_morale = 0.1
 	}

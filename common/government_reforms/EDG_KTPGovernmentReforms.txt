@@ -1,0 +1,252 @@
+# KTP 政体与君主制／神权制共享改革；层级注册见 common/governments/00_governments.txt。
+# 剧情授予贫苦骑士、圣座守护人与福音之剑；新增共享改革由玩家按层级选择。
+EDG_KTP_poor_knights_of_christ_and_temple_of_solomon_reform = {
+	icon = EDG_KTP_poor_knights_of_christ_and_temple_of_solomon_reform
+	allow_normal_conversion = yes
+	lock_level_when_selected = yes
+	valid_for_nation_designer = no
+	potential = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+	}
+	trigger = {
+		OR = {
+			has_reform = EDG_KTP_poor_knights_of_christ_and_temple_of_solomon_reform
+			have_had_reform = EDG_KTP_poor_knights_of_christ_and_temple_of_solomon_reform
+		}
+	}
+	modifiers = {
+		governing_capacity = 100
+		army_tradition = 0.5
+		yearly_army_professionalism = 0.005
+		land_morale = 0.10
+		missionaries = 1
+		cb_on_religious_enemies = yes
+	}
+	rulers_can_be_generals = yes
+	heirs_can_be_generals = yes
+	government_abilities = { EDG_KTP_templar_glory_mechanic }
+	custom_attributes = {
+		monastic_order = yes
+		enables_estate_rig_knightage = yes
+	}
+}
+# 圣座守护人（Papal Protector）：圣座承认与团务监督。
+EDG_KTP_papal_protector_reform = {
+	icon = EDG_KTP_papal_protector_reform
+	allow_normal_conversion = yes
+	lock_level_when_selected = yes
+	valid_for_nation_designer = no
+	potential = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+		NOT = { mission_completed = EDG_KTP_mission_3_15 }
+	}
+	trigger = {
+		OR = {
+			has_reform = EDG_KTP_papal_protector_reform
+			have_had_reform = EDG_KTP_papal_protector_reform
+		}
+	}
+	modifiers = {
+		papal_influence = 2
+		devotion = 1
+		improve_relation_modifier = 0.20
+	}
+	government_abilities = { EDG_KTP_papal_suspicion_mechanic }
+}
+EDG_KTP_sword_of_gospel_reform = {
+	icon = EDG_KTP_sword_of_gospel_reform
+	allow_normal_conversion = yes
+	valid_for_nation_designer = no
+	potential = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+	}
+	trigger = {
+		OR = {
+			has_reform = EDG_KTP_sword_of_gospel_reform
+			have_had_reform = EDG_KTP_sword_of_gospel_reform
+		}
+	}
+	modifiers = {
+		global_missionary_strength = 0.02
+		devotion = 1
+		papal_influence = 1
+	}
+	custom_attributes = { EDG_KTP_sword_and_gospel_battle_reward = yes }
+}
+# Secular successor government. The Order retains its own internal institutions.
+EDG_KTP_overseas_empire_reform = {
+	icon = EDG_KTP_overseas_empire_reform
+	allow_normal_conversion = yes
+	lock_level_when_selected = yes
+	valid_for_nation_designer = no
+	fixed_rank = 3
+	potential = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+	}
+	trigger = {
+		OR = {
+			has_reform = EDG_KTP_overseas_empire_reform
+			have_had_reform = EDG_KTP_overseas_empire_reform
+		}
+	}
+	modifiers = {
+		core_creation = -0.15
+		governing_capacity_modifier = 0.25
+		reform_progress_growth = 0.25
+	}
+	rulers_can_be_generals = yes
+	heirs_can_be_generals = yes
+	government_abilities = { EDG_KTP_templar_glory_mechanic }
+	custom_attributes = {
+		monastic_order = yes
+		enables_estate_rig_knightage = yes
+	}
+}
+# 前中期共享改革。
+EDG_KTP_knightly_seats_reform = {
+	icon = EDG_KTP_knightly_seats_reform
+	allow_normal_conversion = yes
+	valid_for_nation_designer = no
+	potential = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+		OR = {
+			government = monarchy
+			government = theocracy
+		}
+	}
+	modifiers = {
+		rig_knightage_loyalty_modifier = 0.05
+		land_forcelimit_modifier = 0.10
+		army_tradition = 0.5
+	}
+	custom_attributes = { EDG_KTP_knightly_support = yes }
+	ai = { factor = 100 }
+}
+EDG_KTP_clerical_schools_reform = {
+	icon = EDG_KTP_clerical_schools_reform
+	allow_normal_conversion = yes
+	valid_for_nation_designer = no
+	potential = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+		OR = {
+			government = monarchy
+			government = theocracy
+		}
+	}
+	modifiers = {
+		advisor_cost = -0.20
+		global_institution_spread = 0.25
+	}
+	custom_attributes = { EDG_KTP_scholastic_counsel = yes }
+	ai = { factor = 100 }
+}
+EDG_KTP_sergeant_brethren_reform = {
+	icon = EDG_KTP_sergeant_brethren_reform
+	allow_normal_conversion = yes
+	valid_for_nation_designer = no
+	potential = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+		OR = {
+			government = monarchy
+			government = theocracy
+		}
+	}
+	modifiers = {
+		infantry_power = 0.20
+		land_morale = 0.10
+	}
+	custom_attributes = { EDG_KTP_muster_for_battle = yes }
+	removed_effect = { remove_country_modifier = EDG_KTP_muster_for_battle_modifier }
+	ai = { factor = 100 }
+}
+EDG_KTP_peace_of_the_baptized_reform = {
+	icon = EDG_KTP_peace_of_the_baptized_reform
+	allow_normal_conversion = yes
+	valid_for_nation_designer = no
+	potential = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+		OR = {
+			government = monarchy
+			government = theocracy
+		}
+	}
+	modifiers = {
+		global_missionary_strength = 0.02
+		missionaries = 1
+		manpower_in_true_faith_provinces = 0.15
+	}
+	custom_attributes = { EDG_KTP_baptism_peace = yes }
+	ai = { factor = 100 }
+}
+EDG_KTP_general_chapter_reform = {
+	icon = EDG_KTP_general_chapter_reform
+	allow_normal_conversion = yes
+	valid_for_nation_designer = no
+	potential = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+		OR = {
+			government = monarchy
+			government = theocracy
+		}
+	}
+	modifiers = {
+		all_estate_loyalty_equilibrium = 0.05
+		reform_progress_growth = 0.15
+	}
+	custom_attributes = { EDG_KTP_chapter_statutes = yes }
+	removed_effect = {
+		remove_country_modifier = EDG_KTP_chapter_warfare_modifier
+		remove_country_modifier = EDG_KTP_chapter_commerce_modifier
+		remove_country_modifier = EDG_KTP_chapter_mission_modifier
+	}
+	ai = { factor = 100 }
+}
+EDG_KTP_remittance_deeds_reform = {
+	icon = EDG_KTP_remittance_deeds_reform
+	allow_normal_conversion = yes
+	valid_for_nation_designer = no
+	potential = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+		OR = {
+			government = monarchy
+			government = theocracy
+		}
+	}
+	modifiers = {
+		trade_efficiency = 0.15
+		trade_steering = 0.15
+		interest = -0.5
+	}
+	custom_attributes = { EDG_KTP_credit_investment = yes }
+	ai = { factor = 100 }
+}

@@ -5,9 +5,7 @@ country_decisions = {
 		potential = {
 			normal_or_historical_nations = yes
 			was_never_end_game_tag_trigger = yes
-			NOT = {
-				has_country_flag = formed_TUR_flag
-			}
+			NOT = { has_country_flag = formed_TUR_flag }
 			OR = {
 				ai = no
 				is_playing_custom_nation = no
@@ -16,27 +14,15 @@ country_decisions = {
 				is_free_or_tributary_trigger = yes
 				ai = no
 			}
-			NOT = {
-				tag = POL
-			}
-			NOT = {
-				tag = RUS
-			}
+			NOT = { tag = POL }
+			NOT = { tag = RUS }
 			OR = {
-				NOT = {
-					exists = TUR
-				}
+				NOT = { exists = TUR }
 				ai = no
 			}
-			NOT = {
-				tag = PAP
-			}
-			NOT = {
-				tag = HLR
-			}
-			NOT = {
-				tag = KAR
-			}
+			NOT = { tag = PAP }
+			NOT = { tag = HLR }
+			NOT = { tag = KAR }
 			OR = {
 				TAG = MHM
 				TAG = AYD
@@ -61,28 +47,20 @@ country_decisions = {
 		}
 		provinces_to_highlight = {
 			OR = {
-				province_id = 149				# 埃迪尔内
-				province_id = 326				# 安卡拉
-				province_id = 4309				# 士麦那
-				province_id = 317				# 许达文迪加尔
-				province_id = 1846				# 阿马西亚
+				province_id = 149 # 埃迪尔内
+				province_id = 326 # 安卡拉
+				province_id = 4309 # 士麦那
+				province_id = 317 # 许达文迪加尔
+				province_id = 1846 # 阿马西亚
 			}
 			OR = {
-				NOT = {
-					owned_by = ROOT
-				}
-				NOT = {
-					is_core = ROOT
-				}
+				NOT = { owned_by = ROOT }
+				NOT = { is_core = ROOT }
 			}
 		}
 		allow = {
-			NOT = {
-				exists = TUR
-			}
-			NOT = {
-				has_reform = states_general_reform
-			}
+			NOT = { exists = TUR }
+			NOT = { has_reform = states_general_reform }
 			is_free_or_tributary_trigger = yes
 			is_nomad = no
 			is_at_war = no
@@ -92,47 +70,37 @@ country_decisions = {
 					is_year = 1500
 					total_development = 500
 					OR = {
-						NOT = {
-							exists = MHM
-						}
+						NOT = { exists = MHM }
 						tag = MHM
 					}
 					OR = {
-						NOT = {
-							exists = AYD
-						}
+						NOT = { exists = AYD }
 						tag = AYD
 					}
 					OR = {
-						NOT = {
-							exists = ERE
-						}
+						NOT = { exists = ERE }
 						tag = ERE
 					}
 					OR = {
-						NOT = {
-							exists = MEN
-						}
+						NOT = { exists = MEN }
 						tag = MEN
 					}
 					OR = {
-						NOT = {
-							exists = GRM
-						}
+						NOT = { exists = GRM }
 						tag = GRM
 					}
 					AND = {
-						owns_core_province = 149						# 埃迪尔内
-						owns_core_province = 4309						# 士麦那
-						owns_core_province = 317						# 许达文迪加尔
+						owns_core_province = 149 # 埃迪尔内
+						owns_core_province = 4309 # 士麦那
+						owns_core_province = 317 # 许达文迪加尔
 					}
 				}
 				AND = {
-					owns_core_province = 149					# 埃迪尔内
-					owns_core_province = 326					# 安卡拉
-					owns_core_province = 4309					# 士麦那
-					owns_core_province = 317					# 许达文迪加尔
-					owns_core_province = 1846					# 阿马西亚
+					owns_core_province = 149 # 埃迪尔内
+					owns_core_province = 326 # 安卡拉
+					owns_core_province = 4309 # 士麦那
+					owns_core_province = 317 # 许达文迪加尔
+					owns_core_province = 1846 # 阿马西亚
 				}
 			}
 		}
@@ -142,52 +110,32 @@ country_decisions = {
 			swap_non_generic_missions = yes
 			remove_non_electors_emperors_from_empire_effect = yes
 			if = {
-				limit = {
-					is_revolutionary = no
-				}
+				limit = { is_revolutionary = no }
 				if = {
-					limit = {
-						NOT = {
-							government = monarchy
-						}
-					}
+					limit = { NOT = { government = monarchy } }
 					change_government_to_monarchy = yes
 				}
 				add_government_reform = ottoman_government
 			}
 			if = {
-				limit = {
-					NOT = {
-						government_rank = 2
-					}
-				}
+				limit = { NOT = { government_rank = 2 } }
 				set_government_rank = 2
 			}
 			add_government_reform = EDG_ottoman_empire_government
 			if = {
-				limit = {
-					has_custom_ideas = no
-				}
-				country_event = {
-					id = ideagroups.1
-				}				#Swap Ideas
+				limit = { has_custom_ideas = no }
+				country_event = { id = ideagroups.1 } #Swap Ideas
 			}
 			set_country_flag = formed_TUR_flag
-			add_prestige_or_monarch_power = {
-				amount = 25
-			}
-			country_event = {
-				id = EDG_flavor_TUR.0
-			}
+			add_prestige_or_monarch_power = { amount = 25 }
+			country_event = { id = EDG_flavor_TUR.0 }
 			hidden_effect = {
 				every_country = {
 					limit = {
 						is_subject_of = ROOT
 						is_eyalet_trigger = yes
 					}
-					change_country_color = {
-						country = ROOT
-					}
+					change_country_color = { country = ROOT }
 				}
 			}
 		}
@@ -205,11 +153,11 @@ country_decisions = {
 				}
 				NOT = {
 					calc_true_if = {
-						owns_core_province = 149						# 埃迪尔内
-						owns_core_province = 326						# 安卡拉
-						owns_core_province = 4309						# 士麦那
-						owns_core_province = 317						# 许达文迪加尔
-						owns_core_province = 1846						# 阿马西亚
+						owns_core_province = 149 # 埃迪尔内
+						owns_core_province = 326 # 安卡拉
+						owns_core_province = 4309 # 士麦那
+						owns_core_province = 317 # 许达文迪加尔
+						owns_core_province = 1846 # 阿马西亚
 					}
 				}
 			}
@@ -225,9 +173,7 @@ country_decisions = {
 				tag = TUR
 				tag = MHM
 			}
-			NOT = {
-				has_country_flag = EDG_TUR_disable_MAM_flag
-			}
+			NOT = { has_country_flag = EDG_TUR_disable_MAM_flag }
 		}
 		allow = {
 			NOT = { has_reform = EDG_Tax_Inclusive_reform }
@@ -260,17 +206,15 @@ country_decisions = {
 			custom_tooltip = EDG_TUR_disable_MAM_decision.tooltip
 			hidden_effect = {
 				every_province = {
-					limit = { country_or_non_sovereign_subject_holds = root }
+					limit = { country_or_non_sovereign_subject_holds = ROOT }
 					remove_province_modifier = EDG_flavorMAM_4_a_province_modifier
 				}
 			}
-			EGY = {
-				remove_country_modifier = tur_mamlukian_administration
-			}
+			EGY = { remove_country_modifier = tur_mamlukian_administration }
 			random_province = {
 				limit = {
 					region = anatolia_region
-					country_or_non_sovereign_subject_holds = root
+					country_or_non_sovereign_subject_holds = ROOT
 				}
 				spawn_rebels = {
 					size = 4
@@ -280,7 +224,7 @@ country_decisions = {
 			random_province = {
 				limit = {
 					region = egypt_region
-					country_or_non_sovereign_subject_holds = root
+					country_or_non_sovereign_subject_holds = ROOT
 				}
 				spawn_rebels = {
 					size = 4
@@ -290,7 +234,7 @@ country_decisions = {
 			random_province = {
 				limit = {
 					region = egypt_region
-					country_or_non_sovereign_subject_holds = root
+					country_or_non_sovereign_subject_holds = ROOT
 				}
 				spawn_rebels = {
 					size = 5
@@ -300,7 +244,7 @@ country_decisions = {
 			random_province = {
 				limit = {
 					region = egypt_region
-					country_or_non_sovereign_subject_holds = root
+					country_or_non_sovereign_subject_holds = ROOT
 				}
 				spawn_rebels = {
 					size = 6
@@ -312,9 +256,7 @@ country_decisions = {
 			factor = 0.25
 			modifier = {
 				factor = 0
-				NOT = {
-					adm_power = 200
-				}
+				NOT = { adm_power = 200 }
 			}
 		}
 	}
@@ -324,23 +266,18 @@ country_decisions = {
 		potential = {
 			OR = {
 				AND = {
-					NOT = {was_tag = MEN} 
+					NOT = { was_tag = MEN }
 					tag = RUM
 				}
 				tag = TUR
 			}
-			
-			NOT = {
-				has_country_flag = had_EDG_TUR_competely_reform
-			}
+			NOT = { has_country_flag = had_EDG_TUR_competely_reform }
 		}
 		allow = {
 			adm_power = 100
 			has_reform = EDG_Mahmud_reform
 			has_reform = EDG_Tanqimate_reform
-			NOT = {
-				tax_income_percentage = 0.35
-			}
+			NOT = { tax_income_percentage = 0.35 }
 			if = {
 				limit = {
 					development_in_provinces = {
@@ -361,15 +298,9 @@ country_decisions = {
 			factor = 1
 			modifier = {
 				factor = 0
-				NOT = {
-					adm_power = 200
-				}
-				NOT = {
-					has_reform = EDG_Mahmud_reform
-				}
-				NOT = {
-					has_reform = EDG_Tanqimate_reform
-				}
+				NOT = { adm_power = 200 }
+				NOT = { has_reform = EDG_Mahmud_reform }
+				NOT = { has_reform = EDG_Tanqimate_reform }
 			}
 		}
 	}
@@ -381,12 +312,8 @@ country_decisions = {
 				tag = RUM
 				tag = TUR
 			}
-			NOT = {
-				has_country_modifier = EDG_TUR_adm_tech_6_Economic_reform_modifier
-			}
-			NOT = {
-				has_country_flag = has_EDG_TUR_adm_tech_6_Economic_reform
-			}
+			NOT = { has_country_modifier = EDG_TUR_adm_tech_6_Economic_reform_modifier }
+			NOT = { has_country_flag = has_EDG_TUR_adm_tech_6_Economic_reform }
 		}
 		allow = {
 			adm_power = 100
@@ -399,9 +326,7 @@ country_decisions = {
 				add_base_production = 1
 				add_base_manpower = 1
 				area = {
-					limit = {
-						owned_by = ROOT
-					}
+					limit = { owned_by = ROOT }
 					add_province_modifier = {
 						name = "EDG_City_Tax_bloom"
 						duration = 7300
@@ -418,24 +343,18 @@ country_decisions = {
 			factor = 1
 			modifier = {
 				factor = 0
-				NOT = {
-					adm_power = 200
-				}
+				NOT = { adm_power = 200 }
 			}
 		}
 	}
 	EDG_janisary_1_modifier_decision = {
 		major = yes
 		color = { 238 87 0 }
-		potential = {
-			has_estate = estate_janissaries
-		}
+		potential = { has_estate = estate_janissaries }
 		allow = {
 			has_estate = estate_janissaries
 			mil_power = 50
-			NOT = {
-				has_country_modifier = EDG_janisary_1_modifier
-			}
+			NOT = { has_country_modifier = EDG_janisary_1_modifier }
 		}
 		effect = {
 			add_mil_power = -50
@@ -444,22 +363,16 @@ country_decisions = {
 				duration = 3650
 			}
 		}
-		ai_will_do = {
-			factor = 0
-		}
+		ai_will_do = { factor = 0 }
 	}
 	EDG_janisary_2_modifier_decision = {
 		major = yes
 		color = { 238 87 0 }
-		potential = {
-			has_estate = estate_janissaries
-		}
+		potential = { has_estate = estate_janissaries }
 		allow = {
 			has_estate = estate_janissaries
 			mil_power = 50
-			NOT = {
-				has_country_modifier = EDG_janisary_2_modifier
-			}
+			NOT = { has_country_modifier = EDG_janisary_2_modifier }
 		}
 		effect = {
 			add_mil_power = -50
@@ -468,21 +381,15 @@ country_decisions = {
 				duration = 3650
 			}
 		}
-		ai_will_do = {
-			factor = 0
-		}
+		ai_will_do = { factor = 0 }
 	}
-	EDG_janisary_3_modifier_decision = {#扩大梅赫特尔军乐队
+	EDG_janisary_3_modifier_decision = { #扩大梅赫特尔军乐队
 		major = yes
 		color = { 238 87 0 }
-		potential = {
-			has_country_flag = EDG_janisary_3_modifier_decision_enable_flag
-		}
+		potential = { has_country_flag = EDG_janisary_3_modifier_decision_enable_flag }
 		allow = {
 			mil_power = 50
-			NOT = {
-				has_country_modifier = EDG_janisary_3_modifier
-			}
+			NOT = { has_country_modifier = EDG_janisary_3_modifier }
 		}
 		effect = {
 			add_mil_power = -50
@@ -491,11 +398,9 @@ country_decisions = {
 				duration = 3650
 			}
 		}
-		ai_will_do = {
-			factor = 0
-		}
+		ai_will_do = { factor = 0 }
 	}
-	EDG_TUR_MISSION_VEN_decision = {#威尼斯外交
+	EDG_TUR_MISSION_VEN_decision = { #威尼斯外交
 		major = yes
 		color = { 238 87 0 }
 		potential = {
@@ -504,9 +409,7 @@ country_decisions = {
 		}
 		allow = {
 			if = {
-				limit = {
-					exists = VEN
-				}
+				limit = { exists = VEN }
 				VEN = {
 					OR = {
 						AND = {
@@ -542,14 +445,10 @@ country_decisions = {
 			set_country_flag = EDG_TUR_MISSION_VEN_decision_flag
 			add_navy_tradition = 15
 			if = {
-				limit = {
-					exists = VEN
-				}
+				limit = { exists = VEN }
 				custom_tooltip = tur_venetian_relations_at
 				if = {
-					limit = {
-						VEN = { alliance_with = ROOT }
-					}
+					limit = { VEN = { alliance_with = ROOT } }
 					custom_tooltip = BONUS_REWARD_YES
 				}
 				else = { custom_tooltip = BONUS_REWARD_NO }
@@ -613,15 +512,12 @@ country_decisions = {
 				}
 			}
 		}
-		ai_will_do = {
-			factor = 0
-		}
+		ai_will_do = { factor = 0 }
 	}
-	
-	EDG_Usurping_the_sunni_Caliphate_modifier_decision = {#篡夺逊尼派哈里发
+	EDG_Usurping_the_sunni_Caliphate_modifier_decision = { #篡夺逊尼派哈里发
 		major = yes
 		color = { 238 87 0 }
-        provinces_to_highlight = {
+		provinces_to_highlight = {
 			OR = {
 				has_province_modifier = EDG_Abbasid_Caliphate_province_modifier
 				AND = {
@@ -639,21 +535,19 @@ country_decisions = {
 		potential = {
 			NOT = { has_country_flag = EDG_Usurping_the_sunni_Caliphate_modifier_decision_flag }
 			tag = TUR
-            event_target:EDG_sunni_Caliph_target = {
-                exists = yes
-            }
+			if = {
+				limit = { has_saved_global_event_target = EDG_sunni_Caliph_target }
+				event_target:EDG_sunni_Caliph_target = { exists = yes }
+			}
+			else = { always = no }
 			religion_group = muslim
 			NOT = { has_country_flag = EDG_sunni_Caliph_interacting_flag }
 		}
-		allow = {
-			EDG_sunni_Caliph_ability_trigger = yes
-		}
+		allow = { EDG_sunni_Caliph_ability_trigger = yes }
 		effect = {
 			set_country_flag = EDG_Usurping_the_sunni_Caliphate_modifier_decision_flag
 			custom_tooltip = EDG_Usurping_the_sunni_Caliphate_modifier_decision_tt
-			add_prestige_or_monarch_power = {
-				amount = 100
-			}
+			add_prestige_or_monarch_power = { amount = 100 }
 			add_country_modifier = {
 				name = EDG_Usurping_the_sunni_Caliphate_modifier
 				duration = -1
@@ -666,16 +560,12 @@ country_decisions = {
 			}
 			clr_global_flag = EDG_sunni_Caliph_moving_global_flag
 		}
-		ai_will_do = {
-			factor = 400
-		}
+		ai_will_do = { factor = 400 }
 	}
-
-	
-	EDG_TUR_unified_islam_decision = {#一主一国
+	EDG_TUR_unified_islam_decision = { #一主一国
 		major = yes
 		color = { 238 87 0 }
-        provinces_to_highlight = {
+		provinces_to_highlight = {
 			OR = {
 				province_id = 504
 				province_id = 225
@@ -690,16 +580,14 @@ country_decisions = {
 				province_id = 454
 				province_id = 347
 				province_id = 388
-				province_id = 400				
+				province_id = 400
 			}
-			OR = {
-				NOT = { country_or_non_sovereign_subject_holds = ROOT }
-			}
+			OR = { NOT = { country_or_non_sovereign_subject_holds = ROOT } }
 		}
 		potential = {
 			tag = TUR
 			religion_group = muslim
-			not = { has_country_flag = EDG_TUR_unified_islam_decision_flag }
+			NOT = { has_country_flag = EDG_TUR_unified_islam_decision_flag }
 		}
 		allow = {
 			religion_group = muslim
@@ -726,16 +614,12 @@ country_decisions = {
 				duration = -1
 			}
 		}
-		ai_will_do = {
-			factor = 0
-		}
+		ai_will_do = { factor = 0 }
 	}
-
-	
-	EDG_TUR_hamochi_decision = {#摩哈赤战役
+	EDG_TUR_hamochi_decision = { #摩哈赤战役
 		major = yes
 		color = { 238 87 0 }
-        provinces_to_highlight = {
+		provinces_to_highlight = {
 			OR = {
 				area = transdanubia_area
 				area = alfold_area
@@ -743,9 +627,7 @@ country_decisions = {
 				area = transylvania_area
 				area = southern_transylvania_area
 			}
-			OR = {
-				NOT = { country_or_non_sovereign_subject_holds = ROOT }
-			}
+			OR = { NOT = { country_or_non_sovereign_subject_holds = ROOT } }
 		}
 		potential = {
 			tag = TUR
@@ -757,12 +639,12 @@ country_decisions = {
 				defensive_war_with = ROOT
 				NOT = {
 					war_score_against = {
-					who = root
-					value = -80
+						who = ROOT
+						value = -80
 					}
 				}
 				num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
-					or = {
+					OR = {
 						area = transdanubia_area
 						area = alfold_area
 						area = slovakia_area
@@ -778,7 +660,7 @@ country_decisions = {
 			random_country = {
 				limit = {
 					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
-						or = {
+						OR = {
 							area = transdanubia_area
 							area = alfold_area
 							area = slovakia_area
@@ -792,61 +674,54 @@ country_decisions = {
 			}
 			tooltip = {
 				add_dip_power = -200
-				transdanubia_area = { 
-				  limit = { country_or_non_sovereign_subject_holds = FROM }
-				  cede_province = ROOT 
+				transdanubia_area = {
+					limit = { country_or_non_sovereign_subject_holds = FROM }
+					cede_province = ROOT
 				}
-				alfold_area = { 
-				  limit = { country_or_non_sovereign_subject_holds = FROM }
-				  cede_province = ROOT 
+				alfold_area = {
+					limit = { country_or_non_sovereign_subject_holds = FROM }
+					cede_province = ROOT
 				}
-				slovakia_area = { 
-				  limit = { country_or_non_sovereign_subject_holds = FROM }
-				  cede_province = ROOT 
+				slovakia_area = {
+					limit = { country_or_non_sovereign_subject_holds = FROM }
+					cede_province = ROOT
 				}
-				transylvania_area = { 
-				  limit = { country_or_non_sovereign_subject_holds = FROM }
-				  cede_province = ROOT 
+				transylvania_area = {
+					limit = { country_or_non_sovereign_subject_holds = FROM }
+					cede_province = ROOT
 				}
-				southern_transylvania_area = { 
-				  limit = { country_or_non_sovereign_subject_holds = FROM }
-				  cede_province = ROOT 
+				southern_transylvania_area = {
+					limit = { country_or_non_sovereign_subject_holds = FROM }
+					cede_province = ROOT
 				}
 			}
 		}
-		ai_will_do = {
-			factor = 0
-		}
+		ai_will_do = { factor = 0 }
 	}
-	
-
-
-	EDG_TUR_the_silk_road_decision = {#振兴里海贸易
+	EDG_TUR_the_silk_road_decision = { #振兴里海贸易
 		major = yes
 		color = { 238 87 0 }
-        provinces_to_highlight = {
-			area = tabarestan_area 
+		provinces_to_highlight = {
+			area = tabarestan_area
 			NOT = { country_or_non_sovereign_subject_holds = ROOT }
 		}
 		potential = {
-			not = { has_country_flag = EDG_TUR_the_silk_road_decision_flag }
+			NOT = { has_country_flag = EDG_TUR_the_silk_road_decision_flag }
 			tag = TUR
 			has_country_flag = EDG_Mission_TUR_conquest_2_mission_2_5_flag
 		}
 		allow = {
 			treasury = 3000
-			tabarestan_area = { 
-				type = all 
-				country_or_non_sovereign_subject_holds = ROOT 
+			tabarestan_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
 			}
-			if = { 
-				limit = { has_dlc = "Dharma" } 
-				4341 = { province_has_center_of_trade_of_level = 3 } 
+			if = {
+				limit = { has_dlc = "Dharma" }
+				4341 = { province_has_center_of_trade_of_level = 3 }
 			}
-			else = { 
-				4341 = { base_production = 12 } 
-			}
-			4341 = { has_trade_building_trigger = yes } 
+			else = { 4341 = { base_production = 12 } }
+			4341 = { has_trade_building_trigger = yes }
 		}
 		effect = {
 			set_country_flag = EDG_TUR_the_silk_road_decision_flag
@@ -859,19 +734,14 @@ country_decisions = {
 				}
 			}
 		}
-		ai_will_do = {
-			factor = 0
-		}
+		ai_will_do = { factor = 0 }
 	}
-
-	EDG_TUR_tur_imperial_fabrics = {#帝国丝织品
+	EDG_TUR_tur_imperial_fabrics = { #帝国丝织品
 		major = yes
 		color = { 238 87 0 }
-        provinces_to_highlight = {
-			
-		}
+		provinces_to_highlight = { }
 		potential = {
-			not = { has_country_flag = EDG_TUR_tur_imperial_fabrics }
+			NOT = { has_country_flag = EDG_TUR_tur_imperial_fabrics }
 			tag = TUR
 			has_country_flag = EDG_Mission_TUR_conquest_2_mission_2_5_flag
 		}
@@ -896,28 +766,28 @@ country_decisions = {
 				trade_goods = dyes
 				value = yes
 			}
-			1320 = { 
+			1320 = {
 				trade_share = {
-					country = ROOT 
-					share = 80 
+					country = ROOT
+					share = 80
 				}
 			}
-			377 = { 
+			377 = {
 				trade_share = {
-					country = ROOT 
-					share = 75 
+					country = ROOT
+					share = 75
 				}
 			}
-			358 = { 
+			358 = {
 				trade_share = {
-					country = ROOT 
-					share = 75 
+					country = ROOT
+					share = 75
 				}
 			}
-			4341 = { 
+			4341 = {
 				trade_share = {
-					country = ROOT 
-					share = 75 
+					country = ROOT
+					share = 75
 				}
 			}
 		}
@@ -927,24 +797,20 @@ country_decisions = {
 				id = flavor_tur.252
 				insight_tooltip = INSIGHT_JUST_TOOLTIP
 				effect_tooltip = "
-				custom_tooltip = tur_25_goods_fabrics_tt
-				add_country_modifier = { 
-					name = tur_golden_silk_modifier
-					duration = -1 
-				}"
+					custom_tooltip = tur_25_goods_fabrics_tt
+					add_country_modifier = {
+						name = tur_golden_silk_modifier
+						duration = -1
+					}
+				"
 			}
 		}
-		ai_will_do = {
-			factor = 0
-		}
+		ai_will_do = { factor = 0 }
 	}
-
-
-
-	EDG_TUR_trade_with_india_decision = {#涉足印度贸易
+	EDG_TUR_trade_with_india_decision = { #涉足印度贸易
 		major = yes
 		color = { 238 87 0 }
-        provinces_to_highlight = {
+		provinces_to_highlight = {
 			OR = {
 				AND = {
 					province_id = 4346
@@ -994,7 +860,7 @@ country_decisions = {
 			}
 		}
 		potential = {
-			not = { has_country_flag = EDG_TUR_trade_with_india_decision_flag }
+			NOT = { has_country_flag = EDG_TUR_trade_with_india_decision_flag }
 			tag = TUR
 			has_country_flag = EDG_Mission_TUR_conquest_2_mission_4_7_flag
 		}
@@ -1034,17 +900,17 @@ country_decisions = {
 				}
 			}
 			OR = {
-				any_ally = { 
+				any_ally = {
 					capital_scope = { superregion = india_superregion }
-					has_opinion = { 
-						who = ROOT 
-						value = 150 
+					has_opinion = {
+						who = ROOT
+						value = 150
 					}
 					if = {
 						limit = { has_dlc = "Leviathan" }
-						trust = { 
-							who = ROOT 
-							value = 80 
+						trust = {
+							who = ROOT
+							value = 80
 						}
 					}
 				}
@@ -1062,16 +928,12 @@ country_decisions = {
 				insight_tooltip = tur_trade_with_india_at
 			}
 		}
-		ai_will_do = {
-			factor = 0
-		}
+		ai_will_do = { factor = 0 }
 	}
-
-
-	EDG_TUR_trade_with_indonesia_decision = {#控制香料贸易
+	EDG_TUR_trade_with_indonesia_decision = { #控制香料贸易
 		major = yes
 		color = { 238 87 0 }
-        provinces_to_highlight = {
+		provinces_to_highlight = {
 			OR = {
 				province_id = 1343
 				province_id = 1357
@@ -1085,7 +947,7 @@ country_decisions = {
 			}
 		}
 		potential = {
-			not = { has_country_flag = EDG_TUR_trade_with_indonesia_decision_flag }
+			NOT = { has_country_flag = EDG_TUR_trade_with_indonesia_decision_flag }
 			tag = TUR
 			has_country_flag = EDG_Mission_TUR_conquest_2_mission_4_7_flag
 		}
@@ -1134,21 +996,15 @@ country_decisions = {
 				duration = 7300
 			}
 		}
-		ai_will_do = {
-			factor = 0
-		}
+		ai_will_do = { factor = 0 }
 	}
-
-
-	EDG_TUR_Recruiting_Tatar_cavalry_decision = {#征募鞑靼骑兵
+	EDG_TUR_Recruiting_Tatar_cavalry_decision = { #征募鞑靼骑兵
 		major = yes
 		color = { 238 87 0 }
-		potential = {
-			has_country_flag = EDG_Mission_TUR_conquest_2_mission_4_5_flag
-		}
+		potential = { has_country_flag = EDG_Mission_TUR_conquest_2_mission_4_5_flag }
 		allow = {
 			mil_power = 50
-			not = { has_country_modifier = EDG_TUR_Recruiting_Tatar_cavalry_decision_in_10_years_modifier }
+			NOT = { has_country_modifier = EDG_TUR_Recruiting_Tatar_cavalry_decision_in_10_years_modifier }
 		}
 		effect = {
 			add_mil_power = -50
@@ -1158,64 +1014,46 @@ country_decisions = {
 				duration = 3650
 			}
 		}
-		ai_will_do = {
-			factor = 0
-		}
+		ai_will_do = { factor = 0 }
 	}
-	EDG_TUR_Reward_Tatar_cavalry_decision = {#封赏鞑靼藩属
+	EDG_TUR_Reward_Tatar_cavalry_decision = { #封赏鞑靼藩属
 		major = yes
 		color = { 238 87 0 }
-		potential = {
-			has_country_flag = EDG_Mission_TUR_conquest_2_mission_4_5_flag
-		}
+		potential = { has_country_flag = EDG_Mission_TUR_conquest_2_mission_4_5_flag }
 		allow = {
 			mil_power = 25
 			any_country = {
-				is_subject_of = root
+				is_subject_of = ROOT
 				culture_group = tartar
-				not = { has_country_modifier = EDG_TUR_Reward_Tatar_cavalry_decision_in_10_years_modifier }
+				NOT = { has_country_modifier = EDG_TUR_Reward_Tatar_cavalry_decision_in_10_years_modifier }
 			}
 		}
 		effect = {
 			add_years_of_income = -0.35
 			custom_tooltip = EDG_TUR_Reward_Tatar_cavalry_decision_tt
 			every_country = {
-				limit ={
-					is_subject_of = root
+				limit = {
+					is_subject_of = ROOT
 					culture_group = tartar
 				}
-				hidden_effect = {
-					root = { add_mil_power = -25 }
-				}
+				hidden_effect = { ROOT = { add_mil_power = -25 } }
 				add_country_modifier = {
 					name = "EDG_TUR_Reward_Tatar_cavalry_decision_in_10_years_modifier"
 					duration = 3650
 				}
 			}
 		}
-		ai_will_do = {
-			factor = 0
-		}
+		ai_will_do = { factor = 0 }
 	}
-
-
 	#发展度计划
-	
-	EDG_TUR_Regional_development_decision_hidden = {#隐藏决议
+	EDG_TUR_Regional_development_decision_hidden = { #隐藏决议
 		color = { 238 87 0 }
-		provinces_to_highlight = {
-		}
-		potential = {
-			has_country_flag = EDG_MISSION_TUR_reform_4_21_decision_flag
-		}
-		allow = {
-			
-		}
+		provinces_to_highlight = { }
+		potential = { has_country_flag = EDG_MISSION_TUR_reform_4_21_decision_flag }
+		allow = { }
 		effect = {
 			if = {
-				limit = {
-					has_country_flag = EDG_TUR_Regional_development_decision_hidden_flag
-				}
+				limit = { has_country_flag = EDG_TUR_Regional_development_decision_hidden_flag }
 				clr_country_flag = EDG_TUR_Regional_development_decision_hidden_flag
 				custom_tooltip = EDG_TUR_Regional_development_decision_hidden_flag_tt_no
 			}
@@ -1224,298 +1062,592 @@ country_decisions = {
 				custom_tooltip = EDG_TUR_Regional_development_decision_hidden_flag_tt_yes
 			}
 		}
-		ai_will_do = {
-			factor = 0
-		}
+		ai_will_do = { factor = 0 }
 	}
-	EDG_TUR_Regional_development_decision_hudavendigar_area = {#城市化
+	EDG_TUR_Regional_development_decision_hudavendigar_area = { #城市化
 		major = yes
 		color = { 238 87 0 }
-        provinces_to_highlight = {
-			area = hudavendigar_area 
-			or = { NOT = { owned_by = ROOT } NOT = { num_of_buildings_in_province = 3 } NOT = { development = 15 } NOT = { is_prosperous = yes } }
+		provinces_to_highlight = {
+			area = hudavendigar_area
+			OR = {
+				NOT = { owned_by = ROOT }
+				NOT = { num_of_buildings_in_province = 3 }
+				NOT = { development = 15 }
+				NOT = { is_prosperous = yes }
+			}
 		}
 		potential = {
 			has_country_flag = EDG_MISSION_TUR_reform_4_21_decision_flag
-			not = { has_country_flag = EDG_TUR_Regional_development_decision_hidden_flag }
-			not = { has_country_flag = EDG_TUR_Regional_development_decision_hudavendigar_area_flag }
-		}
-		allow = { hudavendigar_area = { type = all num_of_buildings_in_province = 3 development = 15 	is_prosperous = yes } }
-		effect = { set_country_flag = EDG_TUR_Regional_development_decision_hudavendigar_area_flag
-			hudavendigar_area = { add_province_modifier = { name = EDG_TUR_Regional_development_decision_province_modifier duration = -1 } } }
-		ai_will_do = { factor = 0 }
-	}
-	EDG_TUR_Regional_development_decision_aydin_area = {#城市化
-		major = yes
-		color = { 238 87 0 }
-        provinces_to_highlight = {
-			area = aydin_area
-			or = { NOT = { owned_by = ROOT } NOT = { num_of_buildings_in_province = 3 } NOT = { development = 15 } NOT = { is_prosperous = yes } }
-		}
-		potential = {
-			has_country_flag = EDG_MISSION_TUR_reform_4_21_decision_flag
-			not = { has_country_flag = EDG_TUR_Regional_development_decision_hidden_flag }
-			not = { has_country_flag = EDG_TUR_Regional_development_decision_aydin_area_flag }
-		}
-		allow = { aydin_area = { type = all num_of_buildings_in_province = 3 development = 15 	is_prosperous = yes } }
-		effect = { set_country_flag = EDG_TUR_Regional_development_decision_aydin_area_flag
-			aydin_area = { add_province_modifier = { name = EDG_TUR_Regional_development_decision_province_modifier duration = -1 } } }
-		ai_will_do = { factor = 0 }
-	}
-	EDG_TUR_Regional_development_decision_karaman_area = {#城市化
-		major = yes
-		color = { 238 87 0 }
-        provinces_to_highlight = {
-			area = karaman_area 
-			or = { NOT = { owned_by = ROOT } NOT = { num_of_buildings_in_province = 3 } NOT = { development = 15 } NOT = { is_prosperous = yes } }
-		}
-		potential = {
-			has_country_flag = EDG_MISSION_TUR_reform_4_21_decision_flag
-			not = { has_country_flag = EDG_TUR_Regional_development_decision_hidden_flag }
-			not = { has_country_flag = EDG_TUR_Regional_development_decision_karaman_area_flag }
-		}
-		allow = { karaman_area = { type = all num_of_buildings_in_province = 3 development = 15 	is_prosperous = yes } }
-		effect = { set_country_flag = EDG_TUR_Regional_development_decision_karaman_area_flag
-			karaman_area = { add_province_modifier = { name = EDG_TUR_Regional_development_decision_province_modifier duration = -1 } } }
-		ai_will_do = { factor = 0 }
-	}
-	EDG_TUR_Regional_development_decision_rum_area = {#城市化
-		major = yes
-		color = { 238 87 0 }
-        provinces_to_highlight = {
-			area = rum_area 
-			or = { NOT = { owned_by = ROOT } NOT = { num_of_buildings_in_province = 3 } NOT = { development = 15 } NOT = { is_prosperous = yes } }
-		}
-		potential = {
-			has_country_flag = EDG_MISSION_TUR_reform_4_21_decision_flag
-			not = { has_country_flag = EDG_TUR_Regional_development_decision_hidden_flag }
-			not = { has_country_flag = EDG_TUR_Regional_development_decision_rum_area_flag }
-		}
-		allow = { rum_area = { type = all num_of_buildings_in_province = 3 development = 15 	is_prosperous = yes } }
-		effect = { set_country_flag = EDG_TUR_Regional_development_decision_rum_area_flag
-			rum_area = { add_province_modifier = { name = EDG_TUR_Regional_development_decision_province_modifier duration = -1 } } }
-		ai_will_do = { factor = 0 }
-	}
-	EDG_TUR_Regional_development_decision_kastamonu_area = {#城市化
-		major = yes
-		color = { 238 87 0 }
-        provinces_to_highlight = {
-			area = kastamonu_area 
-			or = { NOT = { owned_by = ROOT } NOT = { num_of_buildings_in_province = 3 } NOT = { development = 15 } NOT = { is_prosperous = yes } }
-		}
-		potential = {
-			has_country_flag = EDG_MISSION_TUR_reform_4_21_decision_flag
-			not = { has_country_flag = EDG_TUR_Regional_development_decision_hidden_flag }
-			not = { has_country_flag = EDG_TUR_Regional_development_decision_kastamonu_area_flag }
-		}
-		allow = { kastamonu_area = { type = all num_of_buildings_in_province = 3 development = 15 	is_prosperous = yes } }
-		effect = { set_country_flag = EDG_TUR_Regional_development_decision_kastamonu_area_flag
-			kastamonu_area = { add_province_modifier = { name = EDG_TUR_Regional_development_decision_province_modifier duration = -1 } } }
-		ai_will_do = { factor = 0 }
-	}
-	EDG_TUR_Regional_development_decision_erzurum_area = {#城市化
-		major = yes
-		color = { 238 87 0 }
-        provinces_to_highlight = {
-			area = erzurum_area 
-			or = { NOT = { owned_by = ROOT } NOT = { num_of_buildings_in_province = 3 } NOT = { development = 15 } NOT = { is_prosperous = yes } }
-		}
-		potential = {
-			has_country_flag = EDG_MISSION_TUR_reform_4_21_decision_flag
-			not = { has_country_flag = EDG_TUR_Regional_development_decision_hidden_flag }
-			not = { has_country_flag = EDG_TUR_Regional_development_decision_erzurum_area_flag }
-		}
-		allow = { erzurum_area = { type = all num_of_buildings_in_province = 3 development = 15 	is_prosperous = yes } }
-		effect = { set_country_flag = EDG_TUR_Regional_development_decision_erzurum_area_flag
-			erzurum_area = { add_province_modifier = { name = EDG_TUR_Regional_development_decision_province_modifier duration = -1 } } }
-		ai_will_do = { factor = 0 }
-	}
-	EDG_TUR_Regional_development_decision_north_kurdistan_area = {#城市化
-		major = yes
-		color = { 238 87 0 }
-        provinces_to_highlight = {
-			area = north_kurdistan_area 
-			or = { NOT = { owned_by = ROOT } NOT = { num_of_buildings_in_province = 3 } NOT = { development = 15 } NOT = { is_prosperous = yes } }
-		}
-		potential = {
-			has_country_flag = EDG_MISSION_TUR_reform_4_21_decision_flag
-			not = { has_country_flag = EDG_TUR_Regional_development_decision_hidden_flag }
-			not = { has_country_flag = EDG_TUR_Regional_development_decision_north_kurdistan_area_flag }
-		}
-		allow = { north_kurdistan_area = { type = all num_of_buildings_in_province = 3 development = 15 	is_prosperous = yes } }
-		effect = { set_country_flag = EDG_TUR_Regional_development_decision_north_kurdistan_area_flag
-			north_kurdistan_area = { add_province_modifier = { name = EDG_TUR_Regional_development_decision_province_modifier duration = -1 } } }
-		ai_will_do = { factor = 0 }
-	}
-	EDG_TUR_Regional_development_decision_dulkadir_area = {#城市化
-		major = yes
-		color = { 238 87 0 }
-        provinces_to_highlight = {
-			area = dulkadir_area 
-			or = { NOT = { owned_by = ROOT } NOT = { num_of_buildings_in_province = 3 } NOT = { development = 15 } NOT = { is_prosperous = yes } }
-		}
-		potential = {
-			has_country_flag = EDG_MISSION_TUR_reform_4_21_decision_flag
-			not = { has_country_flag = EDG_TUR_Regional_development_decision_hidden_flag }
-			not = { has_country_flag = EDG_TUR_Regional_development_decision_dulkadir_area_flag }
-		}
-		allow = { dulkadir_area = { type = all num_of_buildings_in_province = 3 development = 15 	is_prosperous = yes } }
-		effect = { set_country_flag = EDG_TUR_Regional_development_decision_dulkadir_area_flag
-			dulkadir_area = { add_province_modifier = { name = EDG_TUR_Regional_development_decision_province_modifier duration = -1 } } }
-		ai_will_do = { factor = 0 }
-	}
-	EDG_TUR_Regional_development_decision_cukurova_area = {#城市化
-		major = yes
-		color = { 238 87 0 }
-        provinces_to_highlight = {
-			area = cukurova_area 
-			or = { NOT = { owned_by = ROOT } NOT = { num_of_buildings_in_province = 3 } NOT = { development = 15 } NOT = { is_prosperous = yes } }
-		}
-		potential = {
-			has_country_flag = EDG_MISSION_TUR_reform_4_21_decision_flag
-			not = { has_country_flag = EDG_TUR_Regional_development_decision_hidden_flag }
-			not = { has_country_flag = EDG_TUR_Regional_development_decision_cukurova_area_flag }
-		}
-		allow = { cukurova_area = { type = all num_of_buildings_in_province = 3 development = 15 	is_prosperous = yes } }
-		effect = { set_country_flag = EDG_TUR_Regional_development_decision_cukurova_area_flag
-			cukurova_area = { add_province_modifier = { name = EDG_TUR_Regional_development_decision_province_modifier duration = -1 } } }
-		ai_will_do = { factor = 0 }
-	}
-	EDG_TUR_Regional_development_decision_ankara_area = {#城市化
-		major = yes
-		color = { 238 87 0 }
-        provinces_to_highlight = {
-			area = ankara_area 
-			or = { NOT = { owned_by = ROOT } NOT = { num_of_buildings_in_province = 3 } NOT = { development = 15 } NOT = { is_prosperous = yes } }
-		}
-		potential = {
-			has_country_flag = EDG_MISSION_TUR_reform_4_21_decision_flag
-			not = { has_country_flag = EDG_TUR_Regional_development_decision_hidden_flag }
-			not = { has_country_flag = EDG_TUR_Regional_development_decision_ankara_area_flag }
-		}
-		allow = { ankara_area = { type = all num_of_buildings_in_province = 3 development = 15 	is_prosperous = yes } }
-		effect = { set_country_flag = EDG_TUR_Regional_development_decision_ankara_area_flag
-			ankara_area = { add_province_modifier = { name = EDG_TUR_Regional_development_decision_province_modifier duration = -1 } } }
-		ai_will_do = { factor = 0 }
-	}
-	EDG_TUR_Regional_development_decision_aegean_archipelago_area = {#城市化
-		major = yes
-		color = { 238 87 0 }
-        provinces_to_highlight = {
-			area = aegean_archipelago_area 
-			or = { NOT = { owned_by = ROOT } NOT = { num_of_buildings_in_province = 3 } NOT = { development = 15 } NOT = { is_prosperous = yes } }
-		}
-		potential = {
-			has_country_flag = EDG_MISSION_TUR_reform_4_21_decision_flag
-			not = { has_country_flag = EDG_TUR_Regional_development_decision_hidden_flag }
-			not = { has_country_flag = EDG_TUR_Regional_development_decision_aegean_archipelago_area_flag }
-		}
-		allow = { aegean_archipelago_area = { type = all num_of_buildings_in_province = 3 development = 15 	is_prosperous = yes } }
-		effect = { set_country_flag = EDG_TUR_Regional_development_decision_aegean_archipelago_area_flag
-			aegean_archipelago_area = { add_province_modifier = { name = EDG_TUR_Regional_development_decision_province_modifier duration = -1 } } }
-		ai_will_do = { factor = 0 }
-	}
-	EDG_TUR_Regional_development_decision_germiyan_area = {#城市化
-		major = yes
-		color = { 238 87 0 }
-        provinces_to_highlight = {
-			area = germiyan_area 
-			or = { NOT = { owned_by = ROOT } NOT = { num_of_buildings_in_province = 3 } NOT = { development = 15 } NOT = { is_prosperous = yes } }
-		}
-		potential = {
-			has_country_flag = EDG_MISSION_TUR_reform_4_21_decision_flag
-			not = { has_country_flag = EDG_TUR_Regional_development_decision_hidden_flag }
-			not = { has_country_flag = EDG_TUR_Regional_development_decision_germiyan_area_flag }
-		}
-		allow = { germiyan_area = { type = all num_of_buildings_in_province = 3 development = 15 	is_prosperous = yes } }
-		effect = { set_country_flag = EDG_TUR_Regional_development_decision_germiyan_area_flag
-			germiyan_area = { add_province_modifier = { name = EDG_TUR_Regional_development_decision_province_modifier duration = -1 } } }
-		ai_will_do = { factor = 0 }
-	}
-
-	
-	EDG_TUR_Regional_development_decision_macedonia_area = {#城市化
-		major = yes
-		color = { 238 87 0 }
-        provinces_to_highlight = {
-			area = macedonia_area 
-			or = { NOT = { owned_by = ROOT } NOT = { num_of_buildings_in_province = 3 } NOT = { development = 15 } NOT = { is_prosperous = yes } }
-		}
-		potential = {
-			has_country_flag = EDG_MISSION_TUR_reform_4_21_decision_flag
-			not = { has_country_flag = EDG_TUR_Regional_development_decision_hidden_flag }
-			not = { has_country_flag = EDG_TUR_Regional_development_decision_macedonia_area_flag }
-		}
-		allow = { macedonia_area = { type = all num_of_buildings_in_province = 3 development = 15 	is_prosperous = yes } }
-		effect = { set_country_flag = EDG_TUR_Regional_development_decision_macedonia_area_flag
-			macedonia_area = { add_province_modifier = { name = EDG_TUR_Regional_development_decision_province_modifier duration = -1 } } }
-		ai_will_do = { factor = 0 }
-	}
-	EDG_TUR_Regional_development_decision_northern_greece_area = {#城市化
-		major = yes
-		color = { 238 87 0 }
-        provinces_to_highlight = {
-			area = northern_greece_area 
-			or = { NOT = { owned_by = ROOT } NOT = { num_of_buildings_in_province = 3 } NOT = { development = 15 } NOT = { is_prosperous = yes } }
-		}
-		potential = {
-			has_country_flag = EDG_MISSION_TUR_reform_4_21_decision_flag
-			not = { has_country_flag = EDG_TUR_Regional_development_decision_hidden_flag }
-			not = { has_country_flag = EDG_TUR_Regional_development_decision_northern_greece_area_flag }
-		}
-		allow = { northern_greece_area = { type = all num_of_buildings_in_province = 3 development = 15 	is_prosperous = yes } }
-		effect = { set_country_flag = EDG_TUR_Regional_development_decision_northern_greece_area_flag
-			northern_greece_area = { add_province_modifier = { name = EDG_TUR_Regional_development_decision_province_modifier duration = -1 } } }
-		ai_will_do = { factor = 0 }
-	}
-	EDG_TUR_Regional_development_decision_morea_area = {#城市化
-		major = yes
-		color = { 238 87 0 }
-        provinces_to_highlight = {
-			area = morea_area 
-			or = { NOT = { owned_by = ROOT } NOT = { num_of_buildings_in_province = 3 } NOT = { development = 15 } NOT = { is_prosperous = yes } }
-		}
-		potential = {
-			has_country_flag = EDG_MISSION_TUR_reform_4_21_decision_flag
-			not = { has_country_flag = EDG_TUR_Regional_development_decision_hidden_flag }
-			not = { has_country_flag = EDG_TUR_Regional_development_decision_morea_area_flag }
-		}
-		allow = { morea_area = { type = all num_of_buildings_in_province = 3 development = 15 	is_prosperous = yes } }
-		effect = { set_country_flag = EDG_TUR_Regional_development_decision_morea_area_flag
-			morea_area = { add_province_modifier = { name = EDG_TUR_Regional_development_decision_province_modifier duration = -1 } } }
-		ai_will_do = { factor = 0 }
-	}
-	EDG_TUR_Regional_development_decision_thrace_area = {#城市化
-		major = yes
-		color = { 238 87 0 }
-        provinces_to_highlight = {
-			area = thrace_area 
-			or = { NOT = { owned_by = ROOT } NOT = { num_of_buildings_in_province = 3 } NOT = { development = 15 } NOT = { is_prosperous = yes } }
-		}
-		potential = {
-			has_country_flag = EDG_MISSION_TUR_reform_4_21_decision_flag
-			not = { has_country_flag = EDG_TUR_Regional_development_decision_hidden_flag }
-			not = { has_country_flag = EDG_TUR_Regional_development_decision_thrace_area_flag }
-		}
-		allow = { thrace_area = { type = all num_of_buildings_in_province = 3 development = 15 	is_prosperous = yes } }
-		effect = { set_country_flag = EDG_TUR_Regional_development_decision_thrace_area_flag
-			thrace_area = { add_province_modifier = { name = EDG_TUR_Regional_development_decision_province_modifier duration = -1 } } }
-		ai_will_do = { factor = 0 }
-	}
-
-
-
-
-	#四帝国之柱
-	EDG_TUR_censorship_1_decision = {#审查国家机构
-		major = yes
-		color = { 238 87 0 }
-		potential = {
-			has_country_flag = EDG_MISSION_TUR_reform_3_26_flag
+			NOT = { has_country_flag = EDG_TUR_Regional_development_decision_hidden_flag }
+			NOT = { has_country_flag = EDG_TUR_Regional_development_decision_hudavendigar_area_flag }
 		}
 		allow = {
+			hudavendigar_area = {
+				type = all
+				num_of_buildings_in_province = 3
+				development = 15
+				is_prosperous = yes
+			}
+		}
+		effect = {
+			set_country_flag = EDG_TUR_Regional_development_decision_hudavendigar_area_flag
+			hudavendigar_area = {
+				add_province_modifier = {
+					name = EDG_TUR_Regional_development_decision_province_modifier
+					duration = -1
+				}
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_TUR_Regional_development_decision_aydin_area = { #城市化
+		major = yes
+		color = { 238 87 0 }
+		provinces_to_highlight = {
+			area = aydin_area
+			OR = {
+				NOT = { owned_by = ROOT }
+				NOT = { num_of_buildings_in_province = 3 }
+				NOT = { development = 15 }
+				NOT = { is_prosperous = yes }
+			}
+		}
+		potential = {
+			has_country_flag = EDG_MISSION_TUR_reform_4_21_decision_flag
+			NOT = { has_country_flag = EDG_TUR_Regional_development_decision_hidden_flag }
+			NOT = { has_country_flag = EDG_TUR_Regional_development_decision_aydin_area_flag }
+		}
+		allow = {
+			aydin_area = {
+				type = all
+				num_of_buildings_in_province = 3
+				development = 15
+				is_prosperous = yes
+			}
+		}
+		effect = {
+			set_country_flag = EDG_TUR_Regional_development_decision_aydin_area_flag
+			aydin_area = {
+				add_province_modifier = {
+					name = EDG_TUR_Regional_development_decision_province_modifier
+					duration = -1
+				}
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_TUR_Regional_development_decision_karaman_area = { #城市化
+		major = yes
+		color = { 238 87 0 }
+		provinces_to_highlight = {
+			area = karaman_area
+			OR = {
+				NOT = { owned_by = ROOT }
+				NOT = { num_of_buildings_in_province = 3 }
+				NOT = { development = 15 }
+				NOT = { is_prosperous = yes }
+			}
+		}
+		potential = {
+			has_country_flag = EDG_MISSION_TUR_reform_4_21_decision_flag
+			NOT = { has_country_flag = EDG_TUR_Regional_development_decision_hidden_flag }
+			NOT = { has_country_flag = EDG_TUR_Regional_development_decision_karaman_area_flag }
+		}
+		allow = {
+			karaman_area = {
+				type = all
+				num_of_buildings_in_province = 3
+				development = 15
+				is_prosperous = yes
+			}
+		}
+		effect = {
+			set_country_flag = EDG_TUR_Regional_development_decision_karaman_area_flag
+			karaman_area = {
+				add_province_modifier = {
+					name = EDG_TUR_Regional_development_decision_province_modifier
+					duration = -1
+				}
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_TUR_Regional_development_decision_rum_area = { #城市化
+		major = yes
+		color = { 238 87 0 }
+		provinces_to_highlight = {
+			area = rum_area
+			OR = {
+				NOT = { owned_by = ROOT }
+				NOT = { num_of_buildings_in_province = 3 }
+				NOT = { development = 15 }
+				NOT = { is_prosperous = yes }
+			}
+		}
+		potential = {
+			has_country_flag = EDG_MISSION_TUR_reform_4_21_decision_flag
+			NOT = { has_country_flag = EDG_TUR_Regional_development_decision_hidden_flag }
+			NOT = { has_country_flag = EDG_TUR_Regional_development_decision_rum_area_flag }
+		}
+		allow = {
+			rum_area = {
+				type = all
+				num_of_buildings_in_province = 3
+				development = 15
+				is_prosperous = yes
+			}
+		}
+		effect = {
+			set_country_flag = EDG_TUR_Regional_development_decision_rum_area_flag
+			rum_area = {
+				add_province_modifier = {
+					name = EDG_TUR_Regional_development_decision_province_modifier
+					duration = -1
+				}
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_TUR_Regional_development_decision_kastamonu_area = { #城市化
+		major = yes
+		color = { 238 87 0 }
+		provinces_to_highlight = {
+			area = kastamonu_area
+			OR = {
+				NOT = { owned_by = ROOT }
+				NOT = { num_of_buildings_in_province = 3 }
+				NOT = { development = 15 }
+				NOT = { is_prosperous = yes }
+			}
+		}
+		potential = {
+			has_country_flag = EDG_MISSION_TUR_reform_4_21_decision_flag
+			NOT = { has_country_flag = EDG_TUR_Regional_development_decision_hidden_flag }
+			NOT = { has_country_flag = EDG_TUR_Regional_development_decision_kastamonu_area_flag }
+		}
+		allow = {
+			kastamonu_area = {
+				type = all
+				num_of_buildings_in_province = 3
+				development = 15
+				is_prosperous = yes
+			}
+		}
+		effect = {
+			set_country_flag = EDG_TUR_Regional_development_decision_kastamonu_area_flag
+			kastamonu_area = {
+				add_province_modifier = {
+					name = EDG_TUR_Regional_development_decision_province_modifier
+					duration = -1
+				}
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_TUR_Regional_development_decision_erzurum_area = { #城市化
+		major = yes
+		color = { 238 87 0 }
+		provinces_to_highlight = {
+			area = erzurum_area
+			OR = {
+				NOT = { owned_by = ROOT }
+				NOT = { num_of_buildings_in_province = 3 }
+				NOT = { development = 15 }
+				NOT = { is_prosperous = yes }
+			}
+		}
+		potential = {
+			has_country_flag = EDG_MISSION_TUR_reform_4_21_decision_flag
+			NOT = { has_country_flag = EDG_TUR_Regional_development_decision_hidden_flag }
+			NOT = { has_country_flag = EDG_TUR_Regional_development_decision_erzurum_area_flag }
+		}
+		allow = {
+			erzurum_area = {
+				type = all
+				num_of_buildings_in_province = 3
+				development = 15
+				is_prosperous = yes
+			}
+		}
+		effect = {
+			set_country_flag = EDG_TUR_Regional_development_decision_erzurum_area_flag
+			erzurum_area = {
+				add_province_modifier = {
+					name = EDG_TUR_Regional_development_decision_province_modifier
+					duration = -1
+				}
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_TUR_Regional_development_decision_north_kurdistan_area = { #城市化
+		major = yes
+		color = { 238 87 0 }
+		provinces_to_highlight = {
+			area = north_kurdistan_area
+			OR = {
+				NOT = { owned_by = ROOT }
+				NOT = { num_of_buildings_in_province = 3 }
+				NOT = { development = 15 }
+				NOT = { is_prosperous = yes }
+			}
+		}
+		potential = {
+			has_country_flag = EDG_MISSION_TUR_reform_4_21_decision_flag
+			NOT = { has_country_flag = EDG_TUR_Regional_development_decision_hidden_flag }
+			NOT = { has_country_flag = EDG_TUR_Regional_development_decision_north_kurdistan_area_flag }
+		}
+		allow = {
+			north_kurdistan_area = {
+				type = all
+				num_of_buildings_in_province = 3
+				development = 15
+				is_prosperous = yes
+			}
+		}
+		effect = {
+			set_country_flag = EDG_TUR_Regional_development_decision_north_kurdistan_area_flag
+			north_kurdistan_area = {
+				add_province_modifier = {
+					name = EDG_TUR_Regional_development_decision_province_modifier
+					duration = -1
+				}
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_TUR_Regional_development_decision_dulkadir_area = { #城市化
+		major = yes
+		color = { 238 87 0 }
+		provinces_to_highlight = {
+			area = dulkadir_area
+			OR = {
+				NOT = { owned_by = ROOT }
+				NOT = { num_of_buildings_in_province = 3 }
+				NOT = { development = 15 }
+				NOT = { is_prosperous = yes }
+			}
+		}
+		potential = {
+			has_country_flag = EDG_MISSION_TUR_reform_4_21_decision_flag
+			NOT = { has_country_flag = EDG_TUR_Regional_development_decision_hidden_flag }
+			NOT = { has_country_flag = EDG_TUR_Regional_development_decision_dulkadir_area_flag }
+		}
+		allow = {
+			dulkadir_area = {
+				type = all
+				num_of_buildings_in_province = 3
+				development = 15
+				is_prosperous = yes
+			}
+		}
+		effect = {
+			set_country_flag = EDG_TUR_Regional_development_decision_dulkadir_area_flag
+			dulkadir_area = {
+				add_province_modifier = {
+					name = EDG_TUR_Regional_development_decision_province_modifier
+					duration = -1
+				}
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_TUR_Regional_development_decision_cukurova_area = { #城市化
+		major = yes
+		color = { 238 87 0 }
+		provinces_to_highlight = {
+			area = cukurova_area
+			OR = {
+				NOT = { owned_by = ROOT }
+				NOT = { num_of_buildings_in_province = 3 }
+				NOT = { development = 15 }
+				NOT = { is_prosperous = yes }
+			}
+		}
+		potential = {
+			has_country_flag = EDG_MISSION_TUR_reform_4_21_decision_flag
+			NOT = { has_country_flag = EDG_TUR_Regional_development_decision_hidden_flag }
+			NOT = { has_country_flag = EDG_TUR_Regional_development_decision_cukurova_area_flag }
+		}
+		allow = {
+			cukurova_area = {
+				type = all
+				num_of_buildings_in_province = 3
+				development = 15
+				is_prosperous = yes
+			}
+		}
+		effect = {
+			set_country_flag = EDG_TUR_Regional_development_decision_cukurova_area_flag
+			cukurova_area = {
+				add_province_modifier = {
+					name = EDG_TUR_Regional_development_decision_province_modifier
+					duration = -1
+				}
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_TUR_Regional_development_decision_ankara_area = { #城市化
+		major = yes
+		color = { 238 87 0 }
+		provinces_to_highlight = {
+			area = ankara_area
+			OR = {
+				NOT = { owned_by = ROOT }
+				NOT = { num_of_buildings_in_province = 3 }
+				NOT = { development = 15 }
+				NOT = { is_prosperous = yes }
+			}
+		}
+		potential = {
+			has_country_flag = EDG_MISSION_TUR_reform_4_21_decision_flag
+			NOT = { has_country_flag = EDG_TUR_Regional_development_decision_hidden_flag }
+			NOT = { has_country_flag = EDG_TUR_Regional_development_decision_ankara_area_flag }
+		}
+		allow = {
+			ankara_area = {
+				type = all
+				num_of_buildings_in_province = 3
+				development = 15
+				is_prosperous = yes
+			}
+		}
+		effect = {
+			set_country_flag = EDG_TUR_Regional_development_decision_ankara_area_flag
+			ankara_area = {
+				add_province_modifier = {
+					name = EDG_TUR_Regional_development_decision_province_modifier
+					duration = -1
+				}
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_TUR_Regional_development_decision_aegean_archipelago_area = { #城市化
+		major = yes
+		color = { 238 87 0 }
+		provinces_to_highlight = {
+			area = aegean_archipelago_area
+			OR = {
+				NOT = { owned_by = ROOT }
+				NOT = { num_of_buildings_in_province = 3 }
+				NOT = { development = 15 }
+				NOT = { is_prosperous = yes }
+			}
+		}
+		potential = {
+			has_country_flag = EDG_MISSION_TUR_reform_4_21_decision_flag
+			NOT = { has_country_flag = EDG_TUR_Regional_development_decision_hidden_flag }
+			NOT = { has_country_flag = EDG_TUR_Regional_development_decision_aegean_archipelago_area_flag }
+		}
+		allow = {
+			aegean_archipelago_area = {
+				type = all
+				num_of_buildings_in_province = 3
+				development = 15
+				is_prosperous = yes
+			}
+		}
+		effect = {
+			set_country_flag = EDG_TUR_Regional_development_decision_aegean_archipelago_area_flag
+			aegean_archipelago_area = {
+				add_province_modifier = {
+					name = EDG_TUR_Regional_development_decision_province_modifier
+					duration = -1
+				}
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_TUR_Regional_development_decision_germiyan_area = { #城市化
+		major = yes
+		color = { 238 87 0 }
+		provinces_to_highlight = {
+			area = germiyan_area
+			OR = {
+				NOT = { owned_by = ROOT }
+				NOT = { num_of_buildings_in_province = 3 }
+				NOT = { development = 15 }
+				NOT = { is_prosperous = yes }
+			}
+		}
+		potential = {
+			has_country_flag = EDG_MISSION_TUR_reform_4_21_decision_flag
+			NOT = { has_country_flag = EDG_TUR_Regional_development_decision_hidden_flag }
+			NOT = { has_country_flag = EDG_TUR_Regional_development_decision_germiyan_area_flag }
+		}
+		allow = {
+			germiyan_area = {
+				type = all
+				num_of_buildings_in_province = 3
+				development = 15
+				is_prosperous = yes
+			}
+		}
+		effect = {
+			set_country_flag = EDG_TUR_Regional_development_decision_germiyan_area_flag
+			germiyan_area = {
+				add_province_modifier = {
+					name = EDG_TUR_Regional_development_decision_province_modifier
+					duration = -1
+				}
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_TUR_Regional_development_decision_macedonia_area = { #城市化
+		major = yes
+		color = { 238 87 0 }
+		provinces_to_highlight = {
+			area = macedonia_area
+			OR = {
+				NOT = { owned_by = ROOT }
+				NOT = { num_of_buildings_in_province = 3 }
+				NOT = { development = 15 }
+				NOT = { is_prosperous = yes }
+			}
+		}
+		potential = {
+			has_country_flag = EDG_MISSION_TUR_reform_4_21_decision_flag
+			NOT = { has_country_flag = EDG_TUR_Regional_development_decision_hidden_flag }
+			NOT = { has_country_flag = EDG_TUR_Regional_development_decision_macedonia_area_flag }
+		}
+		allow = {
+			macedonia_area = {
+				type = all
+				num_of_buildings_in_province = 3
+				development = 15
+				is_prosperous = yes
+			}
+		}
+		effect = {
+			set_country_flag = EDG_TUR_Regional_development_decision_macedonia_area_flag
+			macedonia_area = {
+				add_province_modifier = {
+					name = EDG_TUR_Regional_development_decision_province_modifier
+					duration = -1
+				}
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_TUR_Regional_development_decision_northern_greece_area = { #城市化
+		major = yes
+		color = { 238 87 0 }
+		provinces_to_highlight = {
+			area = northern_greece_area
+			OR = {
+				NOT = { owned_by = ROOT }
+				NOT = { num_of_buildings_in_province = 3 }
+				NOT = { development = 15 }
+				NOT = { is_prosperous = yes }
+			}
+		}
+		potential = {
+			has_country_flag = EDG_MISSION_TUR_reform_4_21_decision_flag
+			NOT = { has_country_flag = EDG_TUR_Regional_development_decision_hidden_flag }
+			NOT = { has_country_flag = EDG_TUR_Regional_development_decision_northern_greece_area_flag }
+		}
+		allow = {
+			northern_greece_area = {
+				type = all
+				num_of_buildings_in_province = 3
+				development = 15
+				is_prosperous = yes
+			}
+		}
+		effect = {
+			set_country_flag = EDG_TUR_Regional_development_decision_northern_greece_area_flag
+			northern_greece_area = {
+				add_province_modifier = {
+					name = EDG_TUR_Regional_development_decision_province_modifier
+					duration = -1
+				}
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_TUR_Regional_development_decision_morea_area = { #城市化
+		major = yes
+		color = { 238 87 0 }
+		provinces_to_highlight = {
+			area = morea_area
+			OR = {
+				NOT = { owned_by = ROOT }
+				NOT = { num_of_buildings_in_province = 3 }
+				NOT = { development = 15 }
+				NOT = { is_prosperous = yes }
+			}
+		}
+		potential = {
+			has_country_flag = EDG_MISSION_TUR_reform_4_21_decision_flag
+			NOT = { has_country_flag = EDG_TUR_Regional_development_decision_hidden_flag }
+			NOT = { has_country_flag = EDG_TUR_Regional_development_decision_morea_area_flag }
+		}
+		allow = {
+			morea_area = {
+				type = all
+				num_of_buildings_in_province = 3
+				development = 15
+				is_prosperous = yes
+			}
+		}
+		effect = {
+			set_country_flag = EDG_TUR_Regional_development_decision_morea_area_flag
+			morea_area = {
+				add_province_modifier = {
+					name = EDG_TUR_Regional_development_decision_province_modifier
+					duration = -1
+				}
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	EDG_TUR_Regional_development_decision_thrace_area = { #城市化
+		major = yes
+		color = { 238 87 0 }
+		provinces_to_highlight = {
+			area = thrace_area
+			OR = {
+				NOT = { owned_by = ROOT }
+				NOT = { num_of_buildings_in_province = 3 }
+				NOT = { development = 15 }
+				NOT = { is_prosperous = yes }
+			}
+		}
+		potential = {
+			has_country_flag = EDG_MISSION_TUR_reform_4_21_decision_flag
+			NOT = { has_country_flag = EDG_TUR_Regional_development_decision_hidden_flag }
+			NOT = { has_country_flag = EDG_TUR_Regional_development_decision_thrace_area_flag }
+		}
+		allow = {
+			thrace_area = {
+				type = all
+				num_of_buildings_in_province = 3
+				development = 15
+				is_prosperous = yes
+			}
+		}
+		effect = {
+			set_country_flag = EDG_TUR_Regional_development_decision_thrace_area_flag
+			thrace_area = {
+				add_province_modifier = {
+					name = EDG_TUR_Regional_development_decision_province_modifier
+					duration = -1
+				}
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+	#四帝国之柱
+	EDG_TUR_censorship_1_decision = { #审查国家机构
+		major = yes
+		color = { 238 87 0 }
+		potential = { has_country_flag = EDG_MISSION_TUR_reform_3_26_flag }
+		allow = {
 			dip_power = 100
-			not = { has_country_modifier = EDG_TUR_censorship_1_decision_modifier }
+			NOT = { has_country_modifier = EDG_TUR_censorship_1_decision_modifier }
 		}
 		effect = {
 			add_dip_power = -100
@@ -1525,17 +1657,15 @@ country_decisions = {
 				duration = 3650
 			}
 		}
-		ai_will_do = { 	factor = 0 }
+		ai_will_do = { factor = 0 }
 	}
-	EDG_TUR_censorship_2_decision = {#审查军事组织
+	EDG_TUR_censorship_2_decision = { #审查军事组织
 		major = yes
 		color = { 238 87 0 }
-		potential = {
-			has_country_flag = EDG_MISSION_TUR_reform_3_26_flag
-		}
+		potential = { has_country_flag = EDG_MISSION_TUR_reform_3_26_flag }
 		allow = {
 			mil_power = 100
-			not = { has_country_modifier = EDG_TUR_censorship_2_decision_modifier }
+			NOT = { has_country_modifier = EDG_TUR_censorship_2_decision_modifier }
 		}
 		effect = {
 			add_mil_power = -100
@@ -1545,17 +1675,15 @@ country_decisions = {
 				duration = 3650
 			}
 		}
-		ai_will_do = { 	factor = 0 }
+		ai_will_do = { factor = 0 }
 	}
-	EDG_TUR_censorship_3_decision = {#审查行政机关
+	EDG_TUR_censorship_3_decision = { #审查行政机关
 		major = yes
 		color = { 238 87 0 }
-		potential = {
-			has_country_flag = EDG_MISSION_TUR_reform_3_26_flag
-		}
+		potential = { has_country_flag = EDG_MISSION_TUR_reform_3_26_flag }
 		allow = {
 			adm_power = 100
-			not = { has_country_modifier = EDG_TUR_censorship_3_decision_modifier }
+			NOT = { has_country_modifier = EDG_TUR_censorship_3_decision_modifier }
 		}
 		effect = {
 			add_adm_power = -100
@@ -1565,19 +1693,15 @@ country_decisions = {
 				duration = 3650
 			}
 		}
-		ai_will_do = { 	factor = 0 }
+		ai_will_do = { factor = 0 }
 	}
-
-	
-	EDG_TUR_dimaer_get_decision = {#设置蒂玛尔领地
+	EDG_TUR_dimaer_get_decision = { #设置蒂玛尔领地
 		major = yes
 		color = { 238 87 0 }
-		potential = {
-			has_country_flag = EDG_TUR_Kapikulu_enable_flag
-		}
+		potential = { has_country_flag = EDG_TUR_Kapikulu_enable_flag }
 		allow = {
 			crown_land_share = 30
-			not = { has_country_modifier = EDG_TUR_dimaer_get_decision_in_10_years_modifier }
+			NOT = { has_country_modifier = EDG_TUR_dimaer_get_decision_in_10_years_modifier }
 		}
 		effect = {
 			change_variable = {
@@ -1594,24 +1718,20 @@ country_decisions = {
 				hidden = yes
 			}
 		}
-		ai_will_do = { 	factor = 0 }
+		ai_will_do = { factor = 0 }
 	}
-
-	
-	EDG_TUR_ruler_tiele_padisha_decision = {#以帕迪沙为主头衔
+	EDG_TUR_ruler_tiele_padisha_decision = { #以帕迪沙为主头衔
 		major = yes
 		color = { 238 87 0 }
 		potential = {
 			has_country_modifier = EDG_Usurping_the_sunni_Caliphate_modifier
-			not = { has_country_flag = EDG_TUR_ruler_tiele_padisha_decision_flag }
+			NOT = { has_country_flag = EDG_TUR_ruler_tiele_padisha_decision_flag }
 		}
-		allow = {
-			has_country_modifier = EDG_Usurping_the_sunni_Caliphate_modifier
-		}
+		allow = { has_country_modifier = EDG_Usurping_the_sunni_Caliphate_modifier }
 		effect = {
 			set_country_flag = EDG_TUR_ruler_tiele_padisha_decision_flag
 			custom_tooltip = EDG_TUR_ruler_tiele_padisha_decision_flag_tt
 		}
-		ai_will_do = { 	factor = 0 }
+		ai_will_do = { factor = 0 }
 	}
 }

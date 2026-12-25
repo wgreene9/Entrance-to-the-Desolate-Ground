@@ -1,0 +1,5779 @@
+# KTP 任务树；事件奖励见 events/EDG_KTPEvents.txt，持续能力见 on_actions 与外交行动文件。
+# 任务 ID 统一为 EDG_KTP_mission_列_行，列对应 slot，行对应 position。
+# 圣座疑心：仅罗马之旅下方（position 6—10）的18项任务结算；末尾五行经济任务不参与。
+# 任务专属本地化、修正、触发器、效果和标记沿用任务 ID 前缀；共享组件使用语义名称。
+# 国家：KTP 圣殿骑士团；CDC 突尼西亚；TRP 的黎波里；FDM 法蒂玛；PAP 教皇国；GEN 热那亚。
+EDG_KTP_mission_1 = {
+	slot = 1
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		custom_trigger_tooltip = {
+			tooltip = EDG_KTP_condition_order_identity_tt
+			OR = {
+				tag = KTP
+				was_tag = KTP
+			}
+		}
+	}
+	EDG_KTP_mission_1_2 = {
+		icon = the_viennese_waltz
+		position = 2
+		required_missions = { EDG_KTP_mission_2_1 }
+		provinces_to_highlight = {
+			owned_by = CDC
+			is_capital = yes
+		}
+		trigger = {
+			OR = {
+				AND = {
+					has_disaster = EDG_KTP_the_tidefall_day_disaster
+					alliance_with = CDC
+					has_opinion = {
+						who = CDC
+						value = 100
+					}
+				}
+				custom_trigger_tooltip = {
+					tooltip = EDG_KTP_the_tidefall_day_disaster_cdc_betrayal_tt
+					CDC = { has_country_flag = EDG_KTP_the_tidefall_day_disaster_cdc_betrayal_flag }
+				}
+			}
+		}
+		effect = {
+			complex_dynamic_effect_without_alternative = {
+				first_custom_tooltip = EDG_KTP_mission_1_2_tt_2
+				first_limit = "exists = CDC"
+				first_effect = "
+					CDC = { remove_fow = 120 }
+					custom_tooltip = EDG_SPACE_TT
+					add_spy_network_in = {
+						who = CDC
+						value = 100
+					}
+				"
+				second_custom_tooltip = EDG_KTP_mission_1_2_tt_3
+				second_limit = "
+					NOT = { CDC = { has_country_flag = EDG_KTP_the_tidefall_day_disaster_cdc_betrayal_flag } }
+					NOT = { has_global_flag = EDG_KTP_the_tidefall_day_disaster_ended_flag }
+				"
+				second_effect = "
+					add_opinion = {
+						who = CDC
+						modifier = EDG_KTP_mission_1_2_modifier
+					}
+					reverse_add_opinion = {
+						who = CDC
+						modifier = EDG_KTP_mission_1_2_modifier
+					}
+				"
+			}
+			custom_tooltip = EDG_SPACE_TT
+			# 断盟后跳过重申盟约事件，原有外交点数直接结算。
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_mission_1_2_tt_4
+				first_limit = "
+					exists = CDC
+					alliance_with = CDC
+					CDC = {
+						NOT = {
+							custom_trigger_tooltip = {
+								tooltip = EDG_KTP_the_tidefall_day_disaster_cdc_betrayal_tt
+								has_country_flag = EDG_KTP_the_tidefall_day_disaster_cdc_betrayal_flag
+							}
+						}
+					}
+				"
+				first_effect = "
+					country_event_with_insight = {
+						id = EDG_KTPEvents.19
+						insight_tooltip = EDG_KTP_mission_1_2_tt_1
+					}
+					custom_tooltip = EDG_SPACE_TT
+					custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+					tooltip = {
+						EDG_KTP_mission_1_2_event_reward_effect = yes
+						add_dip_power = 25
+					}
+				"
+				second_custom_tooltip = EDG_KTP_mission_1_2_tt_5
+				second_limit = "
+					NOT = {
+						AND = {
+							exists = CDC
+							alliance_with = CDC
+							CDC = {
+								NOT = {
+									custom_trigger_tooltip = {
+										tooltip = EDG_KTP_the_tidefall_day_disaster_cdc_betrayal_tt
+										has_country_flag = EDG_KTP_the_tidefall_day_disaster_cdc_betrayal_flag
+									}
+								}
+							}
+						}
+					}
+				"
+				second_effect = "EDG_KTP_mission_1_2_event_reward_effect = yes add_dip_power = 25"
+			}
+		}
+	}
+	EDG_KTP_mission_1_5 = { # 重返普罗旺斯
+		icon = mission_trade_with_cathay
+		position = 5
+		required_missions = { EDG_KTP_mission_2_4 }
+		provinces_to_highlight = { # 范围：普罗旺斯。
+			area = provence_area
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = { # 范围：普罗旺斯。
+			provence_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			custom_tooltip = EDG_KTP_mission_1_5_tt_2
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_mission_1_5_tt_3
+			custom_tooltip = EDG_SPACE_TT
+			country_event_with_insight = {
+				id = EDG_KTPEvents.27
+				insight_tooltip = EDG_KTP_mission_1_5_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				EDG_KTP_mission_1_5_event_reward_effect = yes
+				add_prestige = 15
+				add_adm_power = 50
+				custom_tooltip = EDG_SPACE_TT
+				add_country_modifier = {
+					name = EDG_KTPEvents_27_modifier
+					duration = 5475
+				}
+			}
+		}
+	}
+	EDG_KTP_mission_1_7 = { # 贸易支线：长驱直入 → 恢复商贸
+		icon = mission_dominate_home_trade_node
+		position = 7
+		required_missions = { EDG_KTP_mission_2_6 }
+		provinces_to_highlight = {
+			region = maghreb_region
+			country_or_non_sovereign_subject_holds = ROOT
+			has_port = yes
+			NOT = {
+				OR = {
+					has_building = marketplace
+					has_building = trade_depot
+					has_building = stock_exchange
+				}
+			}
+			ROOT = {
+				NOT = {
+					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+						value = 3
+						region = maghreb_region
+						has_port = yes
+						OR = {
+							has_building = marketplace
+							has_building = trade_depot
+							has_building = stock_exchange
+						}
+					}
+				}
+			}
+		}
+		trigger = {
+			num_of_light_ship = 10
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 3
+				region = maghreb_region
+				has_port = yes
+				OR = {
+					has_building = marketplace
+					has_building = trade_depot
+					has_building = stock_exchange
+				}
+			}
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.31
+				insight_tooltip = EDG_KTP_mission_1_7_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				custom_tooltip = EDG_KTP_mission_1_7_tt_3
+				add_country_modifier = {
+					name = EDG_KTP_mission_1_7_modifier
+					duration = -1
+				}
+				custom_tooltip = EDG_SPACE_TT
+				add_dip_power = 50
+				custom_tooltip = EDG_SPACE_TT
+				add_country_modifier = {
+					name = EDG_KTPEvents_31_modifier
+					duration = 7300
+				}
+			}
+			custom_tooltip = EDG_SPACE_TT
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_if_we_are_still_papal_knight_order_tt
+				first_limit = "
+					is_subject_of_type_with_overlord = {
+						who = PAP
+						type = EDG_PAP_knight_order
+					}
+					has_government_mechanic = EDG_KTP_papal_suspicion_mechanic
+				"
+				first_effect = "
+					add_government_power = {
+						mechanic_type = EDG_KTP_papal_suspicion_mechanic
+						power_type = EDG_KTP_papal_suspicion
+						value = 2.5
+					}
+				"
+			}
+		}
+	}
+	EDG_KTP_mission_1_8 = { # 经济支线：恢复商贸、兵临城下 → 变废为宝 → 黄金之路
+		icon = develop_provence
+		position = 8
+		required_missions = {
+			EDG_KTP_mission_1_7
+			EDG_KTP_mission_2_7
+		}
+		provinces_to_highlight = {
+			region = maghreb_region
+			country_or_non_sovereign_subject_holds = ROOT
+			NOT = {
+				AND = {
+					OR = {
+						has_building = workshop
+						has_building = counting_house
+					}
+					NOT = { devastation = 1 }
+				}
+			}
+			ROOT = {
+				NOT = {
+					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+						value = 3
+						region = maghreb_region
+						OR = {
+							has_building = workshop
+							has_building = counting_house
+						}
+						NOT = { devastation = 1 }
+					}
+				}
+			}
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 3
+				region = maghreb_region
+				OR = {
+					has_building = workshop
+					has_building = counting_house
+				}
+				NOT = { devastation = 1 }
+			}
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.33
+				insight_tooltip = EDG_KTP_mission_1_8_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				custom_tooltip = EDG_KTP_mission_1_8_tt_3
+				custom_tooltip = EDG_SPACE_TT
+				every_owned_province = {
+					limit = { # 范围：马格里布区域。
+						region = maghreb_region
+						OR = {
+							has_building = workshop
+							has_building = counting_house
+						}
+						NOT = { devastation = 1 }
+					}
+					add_province_modifier = {
+						name = EDG_KTPEvents_33_modifier
+						duration = 5475
+					}
+				}
+				custom_tooltip = EDG_SPACE_TT
+				add_adm_power = 50
+			}
+			custom_tooltip = EDG_SPACE_TT
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_if_we_are_still_papal_knight_order_tt
+				first_limit = "
+					is_subject_of_type_with_overlord = {
+						who = PAP
+						type = EDG_PAP_knight_order
+					}
+					has_government_mechanic = EDG_KTP_papal_suspicion_mechanic
+				"
+				first_effect = "
+					add_government_power = {
+						mechanic_type = EDG_KTP_papal_suspicion_mechanic
+						power_type = EDG_KTP_papal_suspicion
+						value = 2.5
+					}
+				"
+			}
+		}
+	}
+	EDG_KTP_mission_1_10 = { # 经济支线终点：工坊与商路复兴，并贯通北非西部
+		icon = mission_entrepot_of_india
+		position = 10
+		required_missions = {
+			EDG_KTP_mission_1_8
+			EDG_KTP_mission_2_9
+		}
+		provinces_to_highlight = {
+			OR = {
+				area = tunisia_area
+				area = djerba_area
+				area = kabylia_area
+				area = algiers_area
+				area = hautes_plaines_area
+				area = north_saharan_area
+				area = tafilalt_area
+				area = sus_area
+				area = marrekesh_area
+				area = ouled_nail_area
+				area = northern_morocco_area
+				area = southern_morocco_area
+				area = western_morocco_area
+				area = tripolitania_area
+				area = barbary_coast_area
+				province_id = 2448
+				province_id = 2449
+				province_id = 4567
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = { # 马格里布1444.11.11开局城市；全地区均为城市时使用area，费赞仅列开局城市。
+			tunisia_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			djerba_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			kabylia_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			algiers_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			hautes_plaines_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			north_saharan_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			tafilalt_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			sus_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			marrekesh_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			ouled_nail_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			northern_morocco_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			southern_morocco_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			western_morocco_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			tripolitania_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			barbary_coast_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			2448 = { country_or_non_sovereign_subject_holds = ROOT }
+			2449 = { country_or_non_sovereign_subject_holds = ROOT }
+			4567 = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.37
+				insight_tooltip = EDG_KTP_mission_1_10_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				EDG_KTP_mission_1_10_event_reward_effect = yes
+				custom_tooltip = EDG_KTP_mission_1_10_tt_2
+				custom_tooltip = EDG_SPACE_TT
+				add_stability = 1
+				add_adm_power = 100
+				custom_tooltip = EDG_SPACE_TT
+				add_country_modifier = {
+					name = EDG_KTPEvents_37_modifier
+					duration = -1
+				}
+			}
+			custom_tooltip = EDG_SPACE_TT
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_if_we_are_still_papal_knight_order_tt
+				first_limit = "
+					is_subject_of_type_with_overlord = {
+						who = PAP
+						type = EDG_PAP_knight_order
+					}
+					has_government_mechanic = EDG_KTP_papal_suspicion_mechanic
+				"
+				first_effect = "
+					add_government_power = {
+						mechanic_type = EDG_KTP_papal_suspicion_mechanic
+						power_type = EDG_KTP_papal_suspicion
+						value = 2.5
+					}
+				"
+			}
+		}
+	}
+	# 第11—20行：各任务分别触发奖励事件，并展示与事件一致的奖励预览。
+	# 整肃团风；第12行，第1列。
+	EDG_KTP_mission_1_12 = {
+		icon = regents_contracts
+		position = 12
+		required_missions = { EDG_KTP_mission_3_11 }
+		provinces_to_highlight = { always = no }
+		trigger = {
+			has_disaster = EDG_KTP_the_distance_between_us_and_evil_disaster
+			NOT = { corruption = 5 }
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.60
+				insight_tooltip = EDG_KTP_mission_1_12_tt_2
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				change_estate_land_share = {
+					estate = estate_church
+					share = -10
+				}
+				add_estate_loyalty = {
+					estate = estate_church
+					loyalty = -40
+				}
+				add_estate_influence_modifier = {
+					estate = estate_church
+					influence = -25
+					duration = 7300
+					desc = EDG_KTP_mission_1_12_title
+				}
+				custom_tooltip = EDG_SPACE_TT
+				add_corruption = -2
+				add_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+				custom_tooltip = EDG_SPACE_TT
+				add_country_modifier = {
+					name = EDG_KTPEvents_60_modifier
+					duration = 5475
+				}
+			}
+		}
+	}
+	# 重组修会；第14行，第1列。
+	EDG_KTP_mission_1_14 = {
+		icon = mission_united_knight_order
+		position = 14
+		required_missions = { EDG_KTP_mission_1_12 }
+		provinces_to_highlight = { always = no }
+		trigger = {
+			has_disaster = EDG_KTP_the_distance_between_us_and_evil_disaster
+			stability = 0
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.73
+				insight_tooltip = EDG_KTP_mission_1_14_tt_3
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				change_government_reform_progress = 100
+				custom_tooltip = EDG_SPACE_TT
+				custom_tooltip = EDG_KTPEvents.73.1.tt
+				hidden_effect = {
+					random_owned_province = {
+						limit = {
+							is_capital = no
+							controlled_by = ROOT
+							religion = catholic
+						}
+						spawn_rebels = {
+							type = catholic_rebels
+							size = 1
+						}
+					}
+				}
+				custom_tooltip = EDG_SPACE_TT
+				add_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+				custom_tooltip = EDG_SPACE_TT
+				add_country_modifier = {
+					name = EDG_KTPEvents_73_modifier
+					duration = -1
+				}
+			}
+		}
+	}
+	# 八方来援；第15行，第1列。
+	EDG_KTP_mission_1_15 = {
+		icon = mission_diplomatic_relation
+		position = 15
+		required_missions = { EDG_KTP_mission_1_14 }
+		provinces_to_highlight = { always = no }
+		trigger = {
+			stability = 1
+			custom_trigger_tooltip = {
+				tooltip = EDG_KTP_mission_1_15_tt_1
+				num_of_allies = 2
+				calc_true_if = {
+					all_ally = {
+						has_opinion = {
+							who = ROOT
+							value = 100
+						}
+					}
+					amount = 2
+				}
+			}
+		}
+		effect = {
+			custom_tooltip = EDG_KTP_mission_1_15_tt_3
+			custom_tooltip = EDG_SPACE_TT
+			country_event_with_insight = {
+				id = EDG_KTPEvents.81
+				insight_tooltip = EDG_KTP_mission_1_15_tt_2
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				add_years_of_income = 0.5
+				add_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+				custom_tooltip = EDG_SPACE_TT
+				add_country_modifier = {
+					name = EDG_KTPEvents_81_modifier
+					duration = 7300
+				}
+			}
+		}
+	}
+	# 另一片天地；第16行，第1列。
+	EDG_KTP_mission_1_16 = {
+		icon = mission_new_kingdom_of_granada
+		position = 16
+		required_missions = {
+			EDG_KTP_mission_1_15
+			EDG_KTP_mission_3_15
+		}
+		provinces_to_highlight = {
+			OR = {
+				area = lower_andalucia_area
+				area = upper_andalucia_area
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 6
+				OR = {
+					area = lower_andalucia_area
+					area = upper_andalucia_area
+				}
+			}
+		}
+		effect = {
+			custom_tooltip = EDG_KTP_mission_1_16_tt_3
+			custom_tooltip = EDG_SPACE_TT
+			country_event_with_insight = {
+				id = EDG_KTPEvents.83
+				insight_tooltip = EDG_KTP_mission_1_16_tt_2
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				every_province = {
+					limit = {
+						OR = {
+							area = lower_andalucia_area
+							area = upper_andalucia_area
+						}
+						country_or_non_sovereign_subject_holds = ROOT
+						controlled_by = owner
+						OR = {
+							owned_by = ROOT
+							owner = { NOT = { liberty_desire = 50 } }
+						}
+					}
+					add_province_modifier = {
+						name = EDG_KTPEvents_83_modifier
+						duration = 7300
+					}
+				}
+				# 尚无符合条件的省份时，仍保留完整奖励预览。
+				if = {
+					limit = {
+						NOT = {
+							any_province = {
+								OR = {
+									area = lower_andalucia_area
+									area = upper_andalucia_area
+								}
+								country_or_non_sovereign_subject_holds = ROOT
+								controlled_by = owner
+								OR = {
+									owned_by = ROOT
+									owner = { NOT = { liberty_desire = 50 } }
+								}
+							}
+						}
+					}
+					custom_tooltip = EDG_KTP_mission_1_16_tt_4
+				}
+				custom_tooltip = EDG_SPACE_TT
+				add_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+				if = {
+					limit = { NOT = { has_government_mechanic = EDG_KTP_templar_glory_mechanic } }
+					custom_tooltip = EDG_KTP_mission_1_16_tt_5
+				}
+			}
+		}
+	}
+	# 胜利会师；第18行，第1列。
+	EDG_KTP_mission_1_18 = {
+		icon = king_of_the_franks
+		position = 18
+		required_missions = { EDG_KTP_mission_2_17 }
+		provinces_to_highlight = {
+			OR = {
+				area = provence_area
+				area = guyenne_area
+				area = languedoc_area
+				area = massif_central_area
+				area = savoy_dauphine_area
+				area = pyrenees_area
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 15
+				OR = {
+					area = provence_area
+					area = guyenne_area
+					area = languedoc_area
+					area = massif_central_area
+					area = savoy_dauphine_area
+					area = pyrenees_area
+				}
+			}
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.88
+				insight_tooltip = EDG_KTP_mission_1_18_tt_2
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				custom_tooltip = EDG_KTPEvents.88.1.tt
+				hidden_effect = { set_country_flag = EDG_KTP_mission_1_18_glory_reward_flag }
+				custom_tooltip = EDG_SPACE_TT
+				add_country_modifier = {
+					name = EDG_KTPEvents_88_modifier
+					duration = 7300
+				}
+			}
+		}
+	}
+	EDG_KTP_mission_1_22 = {
+		icon = prosper_in_piedmont
+		position = 22
+		required_missions = { EDG_KTP_mission_2_21 }
+		provinces_to_highlight = {
+			country_or_non_sovereign_subject_holds = ROOT
+			is_city = yes
+			OR = {
+				AND = {
+					NOT = {
+						AND = {
+							is_city = yes
+							is_state = yes
+							is_core = ROOT
+							development = 10
+							NOT = { local_autonomy = 25 }
+						}
+					}
+					ROOT = {
+						NOT = {
+							num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+								value = 7
+								is_city = yes
+								is_state = yes
+								is_core = ROOT
+								development = 10
+								NOT = { local_autonomy = 25 }
+							}
+						}
+					}
+				}
+			}
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 7
+				is_city = yes
+				is_state = yes
+				is_core = ROOT
+				development = 10
+				NOT = { local_autonomy = 25 }
+			}
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.101
+				insight_tooltip = EDG_KTP_mission_1_22_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				custom_tooltip = EDG_KTPEvents.101.1.tt
+				hidden_effect = {
+					for = {
+						amount = 6
+						effect = "
+							random_owned_province = {
+								limit = {
+									AND = {
+										is_city = yes
+										is_state = yes
+										is_core = ROOT
+										development = 10
+										NOT = { local_autonomy = 25 }
+									}
+									NOT = { has_province_modifier = EDG_KTPEvents_101_modifier }
+								}
+								add_permanent_province_modifier = {
+									name = EDG_KTPEvents_101_modifier
+									duration = -1
+								}
+							}
+						"
+					}
+				}
+			}
+			custom_tooltip = EDG_SPACE_TT
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_econ_overlord_event_tt
+				first_limit = "is_subject = yes"
+				first_effect = "
+					if = {
+						limit = { is_subject = yes }
+						overlord = {
+							tooltip = {
+								country_event = {
+									id = EDG_KTPEvents.102
+									days = 1
+								}
+								custom_tooltip = EDG_SPACE_TT
+								custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+								add_adm_power = 100
+								add_country_modifier = {
+									name = EDG_KTPEvents_102_modifier
+									duration = 7300
+								}
+							}
+						}
+					}
+					else = { custom_tooltip = EDG_KTP_mission_1_22_tt_2 }
+				"
+			}
+			hidden_effect = {
+				if = {
+					limit = { is_subject = yes }
+					overlord = {
+						country_event = {
+							id = EDG_KTPEvents.102
+							days = 1
+						}
+					}
+				}
+			}
+		}
+	}
+	EDG_KTP_mission_1_23 = {
+		icon = mission_pol_breadbasket_europe
+		position = 23
+		required_missions = { EDG_KTP_mission_1_22 }
+		provinces_to_highlight = {
+			country_or_non_sovereign_subject_holds = ROOT
+			is_city = yes
+			OR = {
+				AND = {
+					OR = {
+						trade_goods = grain
+						trade_goods = fish
+						trade_goods = livestock
+					}
+					NOT = {
+						AND = {
+							is_city = yes
+							OR = {
+								trade_goods = grain
+								trade_goods = fish
+								trade_goods = livestock
+							}
+							base_production = 8
+							OR = {
+								has_building = workshop
+								has_building = counting_house
+							}
+						}
+					}
+					ROOT = {
+						NOT = {
+							num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+								value = 4
+								is_city = yes
+								OR = {
+									trade_goods = grain
+									trade_goods = fish
+									trade_goods = livestock
+								}
+								base_production = 8
+								OR = {
+									has_building = workshop
+									has_building = counting_house
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 4
+				is_city = yes
+				OR = {
+					trade_goods = grain
+					trade_goods = fish
+					trade_goods = livestock
+				}
+				base_production = 8
+				OR = {
+					has_building = workshop
+					has_building = counting_house
+				}
+			}
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.109
+				insight_tooltip = EDG_KTP_mission_1_23_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				custom_tooltip = EDG_KTPEvents.109.1.tt
+				hidden_effect = {
+					every_owned_province = { clr_province_flag = EDG_KTP_econ_g_selection_flag }
+					for = {
+						amount = 3
+						effect = "
+							random_owned_province = {
+								limit = {
+									AND = {
+										is_city = yes
+										OR = {
+											trade_goods = grain
+											trade_goods = fish
+											trade_goods = livestock
+										}
+										base_production = 8
+										OR = {
+											has_building = workshop
+											has_building = counting_house
+										}
+									}
+									NOT = { has_province_flag = EDG_KTP_econ_g_selection_flag }
+								}
+								set_province_flag = EDG_KTP_econ_g_selection_flag
+								add_base_production = 1
+							}
+						"
+					}
+					every_owned_province = { clr_province_flag = EDG_KTP_econ_g_selection_flag }
+				}
+				custom_tooltip = EDG_SPACE_TT
+				add_country_modifier = {
+					name = EDG_KTPEvents_109_modifier
+					duration = 7300
+				}
+			}
+			custom_tooltip = EDG_SPACE_TT
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_econ_overlord_event_tt
+				first_limit = "is_subject = yes"
+				first_effect = "
+					if = {
+						limit = { is_subject = yes }
+						overlord = {
+							tooltip = {
+								country_event = {
+									id = EDG_KTPEvents.110
+									days = 1
+								}
+								custom_tooltip = EDG_SPACE_TT
+								custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+								add_treasury = 150
+								add_country_modifier = {
+									name = EDG_KTPEvents_110_modifier
+									duration = 7300
+								}
+							}
+						}
+					}
+					else = { custom_tooltip = EDG_KTP_mission_1_23_tt_2 }
+				"
+			}
+			hidden_effect = {
+				if = {
+					limit = { is_subject = yes }
+					overlord = {
+						country_event = {
+							id = EDG_KTPEvents.110
+							days = 1
+						}
+					}
+				}
+			}
+		}
+	}
+	EDG_KTP_mission_1_24 = {
+		icon = hand-picked_bureaucrats
+		position = 24
+		required_missions = {
+			EDG_KTP_mission_1_23
+			EDG_KTP_mission_2_23
+		}
+		provinces_to_highlight = {
+			country_or_non_sovereign_subject_holds = ROOT
+			is_city = yes
+			OR = {
+				AND = {
+					NOT = {
+						AND = {
+							is_city = yes
+							OR = {
+								has_building = courthouse
+								has_building = town_hall
+							}
+						}
+					}
+					ROOT = {
+						NOT = {
+							num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+								value = 9
+								is_city = yes
+								OR = {
+									has_building = courthouse
+									has_building = town_hall
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 9
+				is_city = yes
+				OR = {
+					has_building = courthouse
+					has_building = town_hall
+				}
+			}
+			NOT = { num_of_loans = 1 }
+			NOT = { corruption = 1 }
+			NOT = { inflation = 2 }
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.119
+				insight_tooltip = EDG_KTP_mission_1_24_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				custom_tooltip = EDG_KTPEvents.119.1.tt
+				hidden_effect = {
+					for = {
+						amount = 8
+						effect = "
+							random_owned_province = {
+								limit = {
+									AND = {
+										is_city = yes
+										OR = {
+											has_building = courthouse
+											has_building = town_hall
+										}
+									}
+									NOT = { has_province_modifier = EDG_KTPEvents_119_modifier }
+								}
+								add_permanent_province_modifier = {
+									name = EDG_KTPEvents_119_modifier
+									duration = -1
+								}
+							}
+						"
+					}
+				}
+				custom_tooltip = EDG_SPACE_TT
+				add_adm_power = 100
+			}
+			custom_tooltip = EDG_SPACE_TT
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_econ_overlord_event_tt
+				first_limit = "is_subject = yes"
+				first_effect = "
+					if = {
+						limit = { is_subject = yes }
+						overlord = {
+							tooltip = {
+								country_event = {
+									id = EDG_KTPEvents.120
+									days = 1
+								}
+								custom_tooltip = EDG_SPACE_TT
+								custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+								add_adm_power = 100
+								add_country_modifier = {
+									name = EDG_KTPEvents_120_modifier
+									duration = -1
+								}
+							}
+						}
+					}
+					else = { custom_tooltip = EDG_KTP_mission_1_24_tt_2 }
+				"
+			}
+			hidden_effect = {
+				if = {
+					limit = { is_subject = yes }
+					overlord = {
+						country_event = {
+							id = EDG_KTPEvents.120
+							days = 1
+						}
+					}
+				}
+			}
+		}
+	}
+}
+EDG_KTP_mission_2 = {
+	slot = 2
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		custom_trigger_tooltip = {
+			tooltip = EDG_KTP_condition_order_identity_tt
+			OR = {
+				tag = KTP
+				was_tag = KTP
+			}
+		}
+	}
+	EDG_KTP_mission_2_1 = {
+		icon = mission_state_manufactories
+		position = 1
+		provinces_to_highlight = { always = no }
+		trigger = {
+			army_reformer = 1
+			OR = {
+				national_focus = MIL
+				has_estate_privilege = estate_nobles_nobility_primacy
+			}
+			OR = {
+				army_size_percentage = 1
+				army_size = 15
+			}
+		}
+		effect = {
+			add_mil_power = 50
+			add_army_tradition = 10
+			custom_tooltip = EDG_SPACE_TT
+			add_country_modifier = {
+				name = EDG_KTP_mission_2_1_modifier
+				duration = 3650
+			}
+			custom_tooltip = EDG_SPACE_TT
+			country_event_with_insight = {
+				id = EDG_KTPEvents.17
+				insight_tooltip = EDG_KTP_mission_2_1_tt_2
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				EDG_KTP_mission_2_1_event_reward_effect = yes
+				add_prestige_or_monarch_power = { amount = 25 }
+				custom_tooltip = EDG_SPACE_TT
+				add_country_modifier = {
+					name = EDG_KTPEvents_17_modifier
+					duration = 3650
+				}
+			}
+		}
+	}
+	EDG_KTP_mission_2_3 = {
+		icon = mission_abolish_mestnichestvo
+		position = 3
+		required_missions = {
+			EDG_KTP_mission_1_2
+			EDG_KTP_mission_3_2
+		}
+		provinces_to_highlight = { always = no }
+		trigger = {
+			OR = {
+				AND = {
+					is_monarch_leader = yes
+					NOT = { manpower_percentage = 0.1 }
+				}
+				custom_trigger_tooltip = {
+					tooltip = EDG_KTP_the_tidefall_day_disaster_cdc_betrayal_tt
+					CDC = { has_country_flag = EDG_KTP_the_tidefall_day_disaster_cdc_betrayal_flag }
+				}
+			}
+		}
+		effect = { # 范围：利古里亚。
+			liguria_area = {
+				limit = { NOT = { country_or_non_sovereign_subject_holds = ROOT } }
+				add_permanent_claim = ROOT
+			}
+			custom_tooltip = EDG_SPACE_TT
+			add_treasury = 300
+			add_manpower = 20
+			custom_tooltip = EDG_SPACE_TT
+			add_country_modifier = {
+				name = EDG_KTP_mission_2_3_modifier
+				duration = 3650
+			}
+			custom_tooltip = EDG_SPACE_TT
+			#热那亚的传统友谊
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_mission_2_3_tt_2
+				first_limit = "
+					OR = {
+						is_rival = GEN
+						is_enemy = GEN
+					}
+				"
+				first_effect = "
+					custom_tooltip = EDG_KTP_mission_2_3_tt_3
+					remove_rival = GEN
+					GEN = { remove_rival = ROOT }
+				"
+			}
+			custom_tooltip = EDG_SPACE_TT
+			country_event_with_insight = {
+				id = EDG_KTPEvents.22
+				insight_tooltip = EDG_KTP_mission_2_3_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				add_historical_friend = GEN
+				GEN = { add_historical_friend = ROOT }
+				add_opinion = {
+					who = GEN
+					modifier = sent_gift
+				}
+				reverse_add_opinion = {
+					who = GEN
+					modifier = sent_gift
+				}
+			}
+		}
+	}
+	EDG_KTP_mission_2_4 = {
+		icon = confront_the_lombards
+		position = 4
+		required_missions = { EDG_KTP_mission_2_3 }
+		provinces_to_highlight = {
+			OR = {
+				AND = {
+					owned_by = GEN
+					is_capital = yes
+				}
+				AND = {
+					ROOT = { NOT = { exists = GEN } }
+					area = liguria_area
+					NOT = { country_or_non_sovereign_subject_holds = ROOT }
+				}
+			}
+		}
+		trigger = {
+			OR = {
+				AND = {
+					exists = GEN
+					OR = {
+						overlord_of = GEN
+						AND = {
+							alliance_with = GEN
+							reverse_has_opinion = {
+								who = GEN
+								value = 190
+							}
+							GEN = {
+								is_subject = no
+								trust = {
+									who = ROOT
+									value = 90
+								}
+							}
+							army_strength = {
+								who = GEN
+								value = 2
+							}
+						}
+					}
+				}
+				AND = {
+					NOT = { exists = GEN }
+					101 = { country_or_non_sovereign_subject_holds = ROOT }
+					liguria_area = {
+						type = all
+						country_or_non_sovereign_subject_holds = ROOT
+					}
+				}
+			}
+		}
+		effect = {
+			provence_area = {
+				limit = { NOT = { is_permanent_claim = ROOT } }
+				add_permanent_claim = ROOT
+			}
+			savoy_dauphine_area = {
+				limit = { NOT = { is_permanent_claim = ROOT } }
+				add_permanent_claim = ROOT
+			}
+			custom_tooltip = EDG_SPACE_TT
+			#更紧密的联系？
+			country_event_with_insight = {
+				id = EDG_KTPEvents.24
+				insight_tooltip = EDG_KTP_mission_2_4_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				custom_tooltip = EDG_KTP_event_choose_one_preview_tt
+				custom_tooltip = EVENT_INSIGHT_OPT_1
+				complex_dynamic_effect = {
+					first_custom_tooltip = EDG_KTP_mission_2_4_tt_4
+					first_limit = "exists = GEN"
+					first_effect = "custom_tooltip = EDG_KTP_mission_2_4_tt_2"
+					second_custom_tooltip = EDG_KTP_mission_2_4_tt_5
+					second_limit = "NOT = { exists = GEN }"
+					second_effect = "custom_tooltip = EDG_KTP_mission_2_4_tt_3"
+				}
+				custom_tooltip = EDG_SPACE_TT
+				custom_tooltip = EDG_KTPEvents.24.1.tt
+				custom_tooltip = EDG_KTP_renegotiate_bank_borders_decision_tt
+				custom_tooltip = EDG_SPACE_TT
+				add_dip_power = 50
+				add_country_modifier = {
+					name = EDG_KTPEvents_24_modifier
+					duration = 3650
+				}
+				custom_tooltip = EDG_SPACE_TT
+				custom_tooltip = EVENT_INSIGHT_OPT_2
+				add_prestige = 25
+			}
+		}
+	}
+	EDG_KTP_mission_2_6 = { # 西征主线起点：罗马之旅 → 特莱姆森 → 非斯 → 海峡 → 大西洋海岸 → 西境全土
+		icon = mission_consolidate_the_state
+		position = 6
+		required_missions = { EDG_KTP_mission_3_5 }
+		provinces_to_highlight = {
+			OR = { # 范围：阿尔及尔地区。
+				area = algiers_area
+				# 范围：巴巴里海岸。
+				area = barbary_coast_area
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = { # 范围：阿尔及尔地区。
+			algiers_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			# 范围：巴巴里海岸。
+			barbary_coast_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.30
+				insight_tooltip = EDG_KTP_mission_2_6_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				custom_tooltip = EDG_KTP_event_common_rewards_preview_tt
+				EDG_KTP_mission_2_6_event_reward_effect = yes
+				custom_tooltip = EDG_SPACE_TT
+				algiers_area = {
+					limit = { country_or_non_sovereign_subject_holds = ROOT }
+					add_province_modifier = {
+						name = EDG_KTPEvents_30_modifier_1
+						duration = 5475
+					}
+				}
+				barbary_coast_area = {
+					limit = { country_or_non_sovereign_subject_holds = ROOT }
+					add_province_modifier = {
+						name = EDG_KTPEvents_30_modifier_1
+						duration = 5475
+					}
+				}
+				add_adm_power = 50
+				custom_tooltip = EDG_SPACE_TT
+				custom_tooltip = EDG_KTP_event_choose_one_preview_tt
+				custom_tooltip = EVENT_INSIGHT_OPT_1
+				add_country_modifier = {
+					name = EDG_KTPEvents_30_modifier_2
+					duration = -1
+				}
+				custom_tooltip = EDG_SPACE_TT
+				custom_tooltip = EVENT_INSIGHT_OPT_2
+				add_country_modifier = {
+					name = EDG_KTPEvents_30_modifier_3
+					duration = -1
+				}
+			}
+			custom_tooltip = EDG_SPACE_TT
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_mission_2_6_tt_4
+				first_limit = "
+					custom_trigger_tooltip = {
+						tooltip = EDG_KTP_mission_2_6_tt_3
+						has_country_flag = EDG_KTP_caliph_denounced_flag
+					}
+				"
+				first_effect = "
+					add_country_modifier = {
+						name = EDG_KTP_mission_2_6_modifier
+						duration = -1
+					}
+				"
+			}
+			custom_tooltip = EDG_SPACE_TT
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_if_we_are_still_papal_knight_order_tt
+				first_limit = "
+					is_subject_of_type_with_overlord = {
+						who = PAP
+						type = EDG_PAP_knight_order
+					}
+					has_government_mechanic = EDG_KTP_papal_suspicion_mechanic
+				"
+				first_effect = "
+					add_government_power = {
+						mechanic_type = EDG_KTP_papal_suspicion_mechanic
+						power_type = EDG_KTP_papal_suspicion
+						value = 2.5
+					}
+				"
+			}
+		}
+	}
+	EDG_KTP_mission_2_7 = {
+		icon = a_show_of_strength
+		position = 7
+		required_missions = { EDG_KTP_mission_2_6 }
+		provinces_to_highlight = {
+			OR = { # 范围：马拉喀什地区。
+				area = marrekesh_area
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = { # 范围：马拉喀什地区。
+			marrekesh_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.32
+				insight_tooltip = EDG_KTP_mission_2_7_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				custom_tooltip = EDG_KTP_event_common_rewards_preview_tt
+				EDG_KTP_mission_2_7_event_reward_effect = yes
+				custom_tooltip = EDG_SPACE_TT
+				custom_tooltip = EDG_KTPEvents.32.1.tt
+				hidden_effect = { set_country_flag = EDG_KTP_mission_2_7_glory_reward_flag }
+			}
+			custom_tooltip = EDG_SPACE_TT
+			tooltip = {
+				custom_tooltip = EDG_KTP_event_choose_one_preview_tt
+				custom_tooltip = EVENT_INSIGHT_OPT_1
+				# 范围：马拉喀什地区。
+				marrekesh_area = {
+					limit = { country_or_non_sovereign_subject_holds = ROOT }
+					add_province_modifier = {
+						name = EDG_KTPEvents_32_modifier_1
+						duration = 7300
+					}
+				}
+				# 范围：摩洛哥北部。
+				northern_morocco_area = {
+					limit = { country_or_non_sovereign_subject_holds = ROOT }
+					add_province_modifier = {
+						name = EDG_KTPEvents_32_modifier_1
+						duration = 7300
+					}
+				}
+				custom_tooltip = EDG_SPACE_TT
+				custom_tooltip = EVENT_INSIGHT_OPT_2
+				# 范围：马拉喀什地区。
+				marrekesh_area = {
+					limit = { country_or_non_sovereign_subject_holds = ROOT }
+					add_province_modifier = {
+						name = EDG_KTPEvents_32_modifier_2
+						duration = 7300
+					}
+				}
+				# 范围：摩洛哥北部。
+				northern_morocco_area = {
+					limit = { country_or_non_sovereign_subject_holds = ROOT }
+					add_province_modifier = {
+						name = EDG_KTPEvents_32_modifier_2
+						duration = 7300
+					}
+				}
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_mission_2_7_tt_2
+			custom_tooltip = EDG_SPACE_TT
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_if_we_are_still_papal_knight_order_tt
+				first_limit = "
+					is_subject_of_type_with_overlord = {
+						who = PAP
+						type = EDG_PAP_knight_order
+					}
+					has_government_mechanic = EDG_KTP_papal_suspicion_mechanic
+				"
+				first_effect = "
+					add_government_power = {
+						mechanic_type = EDG_KTP_papal_suspicion_mechanic
+						power_type = EDG_KTP_papal_suspicion
+						value = 2.5
+					}
+				"
+			}
+		}
+	}
+	EDG_KTP_mission_2_8 = { # 西征主线：夺取海峡南岸港口；舰队建设另走支线
+		icon = adriatic_access
+		position = 8
+		required_missions = { EDG_KTP_mission_2_7 }
+		provinces_to_highlight = {
+			OR = { # 省份：丹吉尔。
+				province_id = 334
+				# 省份：休达。
+				province_id = 1751
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = { # 省份：丹吉尔。
+			334 = { country_or_non_sovereign_subject_holds = ROOT }
+			# 省份：休达。
+			1751 = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		effect = {
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_mission_2_8_tt_8
+				first_limit = "NOT = { has_global_flag = IBR_conflict_end_flag }"
+				first_effect = "
+					hidden_effect = { set_country_flag = EDG_KTP_iberian_struggle_joined_flag }
+					custom_tooltip = EDG_KTP_mission_2_8_tt_4
+				"
+				second_custom_tooltip = EDG_KTP_mission_2_8_tt_9
+				second_limit = "
+					has_global_flag = IBR_conflict_end_flag
+					any_country = {
+						has_country_flag = FOI_unify_iberia_country_flag
+						religion = catholic
+					}
+				"
+				second_effect = "custom_tooltip = EDG_KTP_mission_2_8_tt_11"
+				third_custom_tooltip = EDG_KTP_mission_2_8_tt_10
+				third_limit = "
+					has_global_flag = IBR_conflict_end_flag
+					NOT = {
+						any_country = {
+							has_country_flag = FOI_unify_iberia_country_flag
+							religion = catholic
+						}
+					}
+				"
+				third_effect = "iberia_region = { add_permanent_claim = ROOT }"
+			}
+			hidden_effect = {
+				if = {
+					limit = {
+						has_global_flag = IBR_conflict_end_flag
+						any_country = {
+							has_country_flag = FOI_unify_iberia_country_flag
+							religion = catholic
+						}
+					}
+					random_country = {
+						limit = {
+							custom_trigger_tooltip = {
+								tooltip = EDG_KTP_mission_2_8_tt_6
+								has_country_flag = FOI_unify_iberia_country_flag
+							}
+							religion = catholic
+						}
+						create_alliance = ROOT
+						add_historical_friend = ROOT
+						add_country_modifier = {
+							name = EDG_KTP_mission_2_8_modifier
+							duration = -1
+						}
+						ROOT = {
+							add_historical_friend = PREV
+							add_country_modifier = {
+								name = EDG_KTP_mission_2_8_modifier
+								duration = -1
+							}
+						}
+					}
+				}
+			}
+			custom_tooltip = EDG_SPACE_TT
+			add_dip_power = 75
+			custom_tooltip = EDG_SPACE_TT
+			country_event_with_insight = {
+				id = EDG_KTPEvents.35
+				insight_tooltip = EDG_KTP_mission_2_8_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				EDG_KTP_mission_2_8_event_reward_effect = yes
+				custom_tooltip = EDG_KTP_mission_2_8_tt_7
+			}
+			custom_tooltip = EDG_SPACE_TT
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_if_we_are_still_papal_knight_order_tt
+				first_limit = "
+					is_subject_of_type_with_overlord = {
+						who = PAP
+						type = EDG_PAP_knight_order
+					}
+					has_government_mechanic = EDG_KTP_papal_suspicion_mechanic
+				"
+				first_effect = "
+					add_government_power = {
+						mechanic_type = EDG_KTP_papal_suspicion_mechanic
+						power_type = EDG_KTP_papal_suspicion
+						value = 2.5
+					}
+				"
+			}
+		}
+	}
+	EDG_KTP_mission_2_9 = {
+		icon = mission_gunpowder_warfare
+		position = 9
+		required_missions = { EDG_KTP_mission_2_8 }
+		provinces_to_highlight = {
+			OR = { # 范围：摩洛哥西部。
+				area = western_morocco_area
+				# 范围：摩洛哥南部。
+				area = southern_morocco_area
+				# 范围：苏斯。
+				area = sus_area
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = { # 范围：摩洛哥西部。
+			western_morocco_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			# 范围：摩洛哥南部。
+			southern_morocco_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			# 范围：苏斯。
+			sus_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.36
+				insight_tooltip = EDG_KTP_mission_2_9_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				EDG_KTP_mission_2_9_event_reward_effect = yes
+				add_navy_tradition = 10
+				custom_tooltip = EDG_SPACE_TT
+				add_country_modifier = {
+					name = EDG_KTPEvents_36_modifier
+					duration = 7300
+				}
+			}
+			custom_tooltip = EDG_SPACE_TT
+			complex_dynamic_effect_without_alternative = {
+				first_custom_tooltip = EDG_KTP_mission_2_9_tt_3
+				first_limit = "EDG_KTP_mission_2_9_adm_idea_group_trigger = yes"
+				first_effect = "
+					add_country_modifier = {
+						name = EDG_KTP_mission_2_9_modifier_1
+						duration = -1
+					}
+				"
+				second_custom_tooltip = EDG_KTP_mission_2_9_tt_5
+				second_limit = "EDG_KTP_mission_2_9_dip_idea_group_trigger = yes"
+				second_effect = "
+					add_country_modifier = {
+						name = EDG_KTP_mission_2_9_modifier_2
+						duration = -1
+					}
+				"
+				third_custom_tooltip = EDG_KTP_mission_2_9_tt_7
+				third_limit = "EDG_KTP_mission_2_9_mil_idea_group_trigger = yes"
+				third_effect = "
+					add_country_modifier = {
+						name = EDG_KTP_mission_2_9_modifier_3
+						duration = -1
+					}
+				"
+			}
+			custom_tooltip = EDG_SPACE_TT
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_if_we_are_still_papal_knight_order_tt
+				first_limit = "
+					is_subject_of_type_with_overlord = {
+						who = PAP
+						type = EDG_PAP_knight_order
+					}
+					has_government_mechanic = EDG_KTP_papal_suspicion_mechanic
+				"
+				first_effect = "
+					add_government_power = {
+						mechanic_type = EDG_KTP_papal_suspicion_mechanic
+						power_type = EDG_KTP_papal_suspicion
+						value = 2.5
+					}
+				"
+			}
+		}
+	}
+	EDG_KTP_mission_2_10 = { # 西境治理支线：商路与海峡到手后，恢复秩序并设立团辖区
+		icon = mission_into_persia_1
+		position = 10
+		required_missions = { EDG_KTP_mission_2_9 }
+		provinces_to_highlight = {
+			OR = {
+				AND = {
+					OR = {
+						area = tunisia_area
+						area = djerba_area
+						area = kabylia_area
+						area = algiers_area
+						area = hautes_plaines_area
+						area = north_saharan_area
+						area = tafilalt_area
+						area = sus_area
+						area = marrekesh_area
+						area = ouled_nail_area
+						area = northern_morocco_area
+						area = southern_morocco_area
+						area = western_morocco_area
+						area = tripolitania_area
+						area = barbary_coast_area
+						province_id = 2448
+						province_id = 2449
+						province_id = 4567
+					}
+					NOT = { country_or_non_sovereign_subject_holds = ROOT }
+				}
+				AND = {
+					OR = {
+						province_id = 336
+						province_id = 343
+						province_id = 334
+					}
+					devastation = 10
+				}
+			}
+		}
+		trigger = {
+			stability = 1
+			devotion = 60
+			is_at_war = no
+			# 省份：特莱姆森、非斯、丹吉尔。
+			336 = { NOT = { devastation = 10 } }
+			343 = { NOT = { devastation = 10 } }
+			334 = { NOT = { devastation = 10 } }
+			# 马格里布1444.11.11开局城市；全地区均为城市时使用area，费赞仅列开局城市。
+			tunisia_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			djerba_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			kabylia_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			algiers_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			hautes_plaines_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			north_saharan_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			tafilalt_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			sus_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			marrekesh_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			ouled_nail_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			northern_morocco_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			southern_morocco_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			western_morocco_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			tripolitania_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			barbary_coast_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			2448 = { country_or_non_sovereign_subject_holds = ROOT }
+			2449 = { country_or_non_sovereign_subject_holds = ROOT }
+			4567 = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		effect = {
+			custom_tooltip = EDG_KTP_mission_2_10_tt_3
+			custom_tooltip = EDG_SPACE_TT
+			country_event_with_insight = {
+				id = EDG_KTPEvents.38
+				insight_tooltip = EDG_KTP_mission_2_10_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				add_adm_power = 50
+				custom_tooltip = EDG_SPACE_TT
+				add_country_modifier = {
+					name = EDG_KTPEvents_38_modifier
+					duration = -1
+				}
+			}
+			custom_tooltip = EDG_SPACE_TT
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_if_we_are_still_papal_knight_order_tt
+				first_limit = "
+					is_subject_of_type_with_overlord = {
+						who = PAP
+						type = EDG_PAP_knight_order
+					}
+					has_government_mechanic = EDG_KTP_papal_suspicion_mechanic
+				"
+				first_effect = "
+					add_government_power = {
+						mechanic_type = EDG_KTP_papal_suspicion_mechanic
+						power_type = EDG_KTP_papal_suspicion
+						value = 2.5
+					}
+				"
+			}
+		}
+	}
+	# 第11—20行：各任务分别触发奖励事件，并展示与事件一致的奖励预览。
+	# 枕戈待旦；第13行，第2列。
+	EDG_KTP_mission_2_13 = {
+		icon = mission_assemble_an_army
+		position = 13
+		required_missions = { EDG_KTP_mission_1_12 }
+		provinces_to_highlight = { always = no }
+		trigger = {
+			has_disaster = EDG_KTP_the_distance_between_us_and_evil_disaster
+			army_size_percentage = 0.7
+			manpower_percentage = 0.25
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.71
+				insight_tooltip = EDG_KTP_mission_2_13_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				custom_tooltip = EDG_KTPEvents.71.1.tt
+				hidden_effect = { set_country_flag = EDG_KTP_mission_2_13_glory_reward_flag }
+				add_country_modifier = {
+					name = EDG_KTPEvents_71_modifier_1
+					duration = -1
+				}
+				custom_tooltip = EDG_SPACE_TT
+				add_army_professionalism = 0.005
+				custom_tooltip = EDG_SPACE_TT
+				add_country_modifier = {
+					name = EDG_KTPEvents_71_modifier
+					duration = 1825
+				}
+			}
+		}
+	}
+	# 封锁海岸；第14行，第2列。
+	EDG_KTP_mission_2_14 = {
+		icon = mission_galleys_in_port
+		position = 14
+		required_missions = {
+			EDG_KTP_mission_2_13
+			EDG_KTP_mission_3_13
+		}
+		provinces_to_highlight = {
+			has_port = yes
+			owner = { war_with = ROOT }
+			NOT = {
+				OR = {
+					is_blockaded_by = ROOT
+					controlled_by = ROOT
+				}
+			}
+		}
+		trigger = {
+			has_disaster = EDG_KTP_the_distance_between_us_and_evil_disaster
+			war_with = PAP
+			if = {
+				limit = {
+					calc_true_if = {
+						amount = 3
+						all_province = {
+							has_port = yes
+							owner = { war_with = ROOT }
+						}
+					}
+				}
+				calc_true_if = {
+					amount = 3
+					all_province = {
+						has_port = yes
+						owner = { war_with = ROOT }
+						OR = {
+							is_blockaded_by = ROOT
+							controlled_by = ROOT
+						}
+					}
+				}
+			}
+			else = {
+				all_province = {
+					OR = {
+						has_port = no
+						NOT = { owner = { war_with = ROOT } }
+						is_blockaded_by = ROOT
+						controlled_by = ROOT
+					}
+				}
+			}
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.74
+				insight_tooltip = EDG_KTP_mission_2_14_tt_2
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				custom_tooltip = EDG_KTPEvents.74.1.tt
+				hidden_effect = { set_country_flag = EDG_KTP_mission_2_14_glory_reward_flag }
+				add_country_modifier = {
+					name = EDG_KTPEvents_74_modifier_1
+					duration = -1
+				}
+				custom_tooltip = EDG_SPACE_TT
+				add_country_modifier = {
+					name = EDG_KTPEvents_74_modifier
+					duration = 5475
+				}
+			}
+		}
+	}
+	# 兵抵比利牛斯；第17行，第2列。
+	EDG_KTP_mission_2_17 = {
+		icon = mission_imperial_spain
+		position = 17
+		required_missions = { EDG_KTP_mission_1_16 }
+		provinces_to_highlight = {
+			OR = {
+				area = aragon_area
+				area = catalonia_area
+				area = basque_country
+				area = asturias_area
+				area = leon_area
+				area = galicia_area
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 15
+				OR = {
+					area = aragon_area
+					area = catalonia_area
+					area = basque_country
+					area = asturias_area
+					area = leon_area
+					area = galicia_area
+				}
+			}
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.85
+				insight_tooltip = EDG_KTP_mission_2_17_tt_2
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				add_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+				custom_tooltip = EDG_SPACE_TT
+				add_country_modifier = {
+					name = EDG_KTPEvents_85_modifier
+					duration = -1
+				}
+			}
+		}
+	}
+	# 落叶归根；第19行，第2列。
+	EDG_KTP_mission_2_19 = {
+		icon = centralize_france
+		position = 19
+		required_missions = { EDG_KTP_mission_1_18 }
+		provinces_to_highlight = {
+			region = france_region
+			NOT = {
+				OR = {
+					area = provence_area
+					area = guyenne_area
+					area = languedoc_area
+					area = massif_central_area
+					area = savoy_dauphine_area
+					area = pyrenees_area
+				}
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 20
+				region = france_region
+				NOT = {
+					OR = {
+						area = provence_area
+						area = guyenne_area
+						area = languedoc_area
+						area = massif_central_area
+						area = savoy_dauphine_area
+						area = pyrenees_area
+					}
+				}
+			}
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.91
+				insight_tooltip = EDG_KTP_mission_2_19_tt_2
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				complex_dynamic_effect = {
+					first_custom_tooltip = EDG_KTP_mission_2_19_tt_3
+					first_limit = "
+						183 = {
+							country_or_non_sovereign_subject_holds = ROOT
+							controlled_by = owner
+							OR = {
+								owned_by = ROOT
+								owner = { NOT = { liberty_desire = 50 } }
+							}
+						}
+					"
+					first_effect = "
+						183 = {
+							add_base_tax = 2
+							add_base_production = 2
+							add_base_manpower = 2
+						}
+					"
+				}
+				custom_tooltip = EDG_SPACE_TT
+				add_country_modifier = {
+					name = EDG_KTPEvents_91_modifier
+					duration = -1
+				}
+			}
+		}
+	}
+	EDG_KTP_mission_2_21 = {
+		icon = mission_high_income
+		position = 21
+		provinces_to_highlight = {
+			country_or_non_sovereign_subject_holds = ROOT
+			is_city = yes
+			OR = {
+				AND = {
+					NOT = {
+						AND = {
+							is_city = yes
+							is_state = yes
+							is_core = ROOT
+						}
+					}
+					ROOT = {
+						NOT = {
+							num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+								value = 4
+								is_city = yes
+								is_state = yes
+								is_core = ROOT
+							}
+						}
+					}
+				}
+			}
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 4
+				is_city = yes
+				is_state = yes
+				is_core = ROOT
+			}
+			stability = 1
+			monthly_income = 6
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.97
+				insight_tooltip = EDG_KTP_mission_2_21_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				add_adm_power = 75
+				add_country_modifier = {
+					name = EDG_KTPEvents_97_modifier
+					duration = 7300
+				}
+			}
+			custom_tooltip = EDG_SPACE_TT
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_econ_overlord_event_tt
+				first_limit = "is_subject = yes"
+				first_effect = "
+					if = {
+						limit = { is_subject = yes }
+						overlord = {
+							tooltip = {
+								country_event = {
+									id = EDG_KTPEvents.98
+									days = 1
+								}
+								custom_tooltip = EDG_SPACE_TT
+								custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+								add_treasury = 100
+								add_adm_power = 50
+							}
+						}
+					}
+					else = { custom_tooltip = EDG_KTP_mission_2_21_tt_2 }
+				"
+			}
+			hidden_effect = {
+				if = {
+					limit = { is_subject = yes }
+					overlord = {
+						country_event = {
+							id = EDG_KTPEvents.98
+							days = 1
+						}
+					}
+				}
+			}
+		}
+	}
+	EDG_KTP_mission_2_22 = {
+		icon = medici_bank_ledgers
+		position = 22
+		required_missions = { EDG_KTP_mission_2_21 }
+		provinces_to_highlight = {
+			country_or_non_sovereign_subject_holds = ROOT
+			is_city = yes
+			OR = {
+				AND = {
+					NOT = {
+						AND = {
+							is_city = yes
+							is_state = yes
+							is_core = ROOT
+							OR = {
+								has_building = temple
+								has_building = cathedral
+							}
+						}
+					}
+					ROOT = {
+						NOT = {
+							num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+								value = 4
+								is_city = yes
+								is_state = yes
+								is_core = ROOT
+								OR = {
+									has_building = temple
+									has_building = cathedral
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 4
+				is_city = yes
+				is_state = yes
+				is_core = ROOT
+				OR = {
+					has_building = temple
+					has_building = cathedral
+				}
+			}
+			monthly_income = 8
+			NOT = { inflation = 4 }
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.103
+				insight_tooltip = EDG_KTP_mission_2_22_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				add_adm_power = 75
+				add_country_modifier = {
+					name = EDG_KTPEvents_103_modifier
+					duration = 7300
+				}
+			}
+			custom_tooltip = EDG_SPACE_TT
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_econ_overlord_event_tt
+				first_limit = "is_subject = yes"
+				first_effect = "
+					if = {
+						limit = { is_subject = yes }
+						overlord = {
+							tooltip = {
+								country_event = {
+									id = EDG_KTPEvents.104
+									days = 1
+								}
+								custom_tooltip = EDG_SPACE_TT
+								custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+								add_adm_power = 50
+								add_country_modifier = {
+									name = EDG_KTPEvents_104_modifier
+									duration = 7300
+								}
+							}
+						}
+					}
+					else = { custom_tooltip = EDG_KTP_mission_2_22_tt_2 }
+				"
+			}
+			hidden_effect = {
+				if = {
+					limit = { is_subject = yes }
+					overlord = {
+						country_event = {
+							id = EDG_KTPEvents.104
+							days = 1
+						}
+					}
+				}
+			}
+		}
+	}
+	EDG_KTP_mission_2_23 = {
+		icon = fund_the_monasteries
+		position = 23
+		required_missions = {
+			EDG_KTP_mission_1_22
+			EDG_KTP_mission_2_22
+		}
+		provinces_to_highlight = {
+			country_or_non_sovereign_subject_holds = ROOT
+			is_city = yes
+			OR = {
+				AND = {
+					NOT = {
+						AND = {
+							is_city = yes
+							is_state = yes
+							is_core = ROOT
+							OR = {
+								has_building = temple
+								has_building = cathedral
+							}
+							OR = {
+								has_building = workshop
+								has_building = counting_house
+							}
+						}
+					}
+					ROOT = {
+						NOT = {
+							num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+								value = 6
+								is_city = yes
+								is_state = yes
+								is_core = ROOT
+								OR = {
+									has_building = temple
+									has_building = cathedral
+								}
+								OR = {
+									has_building = workshop
+									has_building = counting_house
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 6
+				is_city = yes
+				is_state = yes
+				is_core = ROOT
+				OR = {
+					has_building = temple
+					has_building = cathedral
+				}
+				OR = {
+					has_building = workshop
+					has_building = counting_house
+				}
+			}
+			monthly_income = 18
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.111
+				insight_tooltip = EDG_KTP_mission_2_23_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				add_treasury = 150
+				add_country_modifier = {
+					name = EDG_KTPEvents_111_modifier
+					duration = 7300
+				}
+			}
+			custom_tooltip = EDG_SPACE_TT
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_econ_overlord_event_tt
+				first_limit = "is_subject = yes"
+				first_effect = "
+					if = {
+						limit = { is_subject = yes }
+						overlord = {
+							tooltip = {
+								country_event = {
+									id = EDG_KTPEvents.112
+									days = 1
+								}
+								custom_tooltip = EDG_SPACE_TT
+								custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+								add_treasury = 150
+								add_country_modifier = {
+									name = EDG_KTPEvents_112_modifier
+									duration = 7300
+								}
+							}
+						}
+					}
+					else = { custom_tooltip = EDG_KTP_mission_2_23_tt_2 }
+				"
+			}
+			hidden_effect = {
+				if = {
+					limit = { is_subject = yes }
+					overlord = {
+						country_event = {
+							id = EDG_KTPEvents.112
+							days = 1
+						}
+					}
+				}
+			}
+		}
+	}
+}
+EDG_KTP_mission_3 = {
+	slot = 3
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		custom_trigger_tooltip = {
+			tooltip = EDG_KTP_condition_order_identity_tt
+			OR = {
+				tag = KTP
+				was_tag = KTP
+			}
+		}
+	}
+	EDG_KTP_mission_3_2 = {
+		icon = invest_in_the_provinces
+		position = 2
+		provinces_to_highlight = {
+			owned_by = PAP
+			is_capital = yes
+		}
+		trigger = {
+			OR = {
+				NOT = { exists = PAP }
+				reverse_has_opinion = {
+					who = PAP
+					value = 75
+				}
+			}
+		}
+		effect = {
+			add_papal_influence = 100
+			custom_tooltip = EDG_SPACE_TT
+			#万全之策
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_mission_3_2_tt_2
+				first_limit = "exists = PAP"
+				first_effect = "
+					add_historical_friend = PAP
+					PAP = {
+						add_historical_friend = ROOT
+						add_opinion = {
+							who = ROOT
+							modifier = EDG_KTP_mission_3_2_modifier_1
+						}
+						add_country_modifier = {
+							name = EDG_KTP_mission_3_2_modifier_2
+							duration = -1
+						}
+					}
+				"
+			}
+			custom_tooltip = EDG_SPACE_TT
+			country_event_with_insight = {
+				id = EDG_KTPEvents.20
+				insight_tooltip = EDG_KTP_mission_3_2_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				add_papal_influence = 50
+				custom_tooltip = EDG_SPACE_TT
+				add_country_modifier = {
+					name = EDG_KTP_mission_3_2_modifier_2
+					duration = -1
+				}
+			}
+		}
+	}
+	EDG_KTP_mission_3_4 = {
+		icon = settle_north_america
+		position = 4
+		required_missions = {
+			EDG_KTP_mission_4_3
+			EDG_KTP_mission_2_3
+		}
+		provinces_to_highlight = {
+			owner = {
+				custom_trigger_tooltip = {
+					tooltip = EDG_KTP_mission_3_4_tt_3
+					OR = {
+						AND = {
+							tag = CDC
+							KTP = { war_with = CDC }
+						}
+						AND = {
+							tag = TRP
+							KTP = { war_with = TRP }
+						}
+						AND = {
+							tag = FDM
+							KTP = { war_with = FDM }
+						}
+					}
+				}
+				ROOT = {
+					NOT = {
+						war_score_against = {
+							who = PREV
+							value = 80
+						}
+					}
+				}
+			}
+			NOT = { controlled_by = ROOT }
+		}
+		trigger = {
+			has_disaster = EDG_KTP_the_tidefall_day_disaster
+			is_subject = no
+			OR = {
+				NOT = { exists = CDC }
+				war_score_against = {
+					who = CDC
+					value = 80
+				}
+			}
+			OR = {
+				NOT = { exists = TRP }
+				war_score_against = {
+					who = TRP
+					value = 80
+				}
+			}
+			OR = {
+				NOT = { exists = FDM }
+				war_score_against = {
+					who = FDM
+					value = 80
+				}
+			}
+		}
+		effect = {
+			add_war_exhaustion = -2
+			custom_tooltip = EDG_KTP_mission_3_4_tt_7
+			tooltip = {
+				add_province_modifier = {
+					name = EDG_KTP_mission_3_4_modifier
+					duration = 3650
+				}
+			}
+			hidden_effect = {
+				every_province = {
+					limit = {
+						owner = {
+							OR = {
+								tag = CDC
+								tag = TRP
+								tag = FDM
+							}
+							war_with = ROOT
+						}
+					}
+					add_permanent_claim = ROOT
+					cede_province = ROOT
+					add_province_modifier = {
+						name = EDG_KTP_mission_3_4_modifier
+						duration = 3650
+					}
+				}
+			}
+			custom_tooltip = EDG_SPACE_TT
+			country_event_with_insight = {
+				id = EDG_KTPEvents.25
+				insight_tooltip = EDG_KTP_mission_3_4_tt_2
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				complex_dynamic_effect = {
+					first_custom_tooltip = EDG_KTP_mission_3_4_tt_9
+					first_limit = "government = theocracy"
+					first_effect = "
+						add_government_reform = EDG_KTP_poor_knights_of_christ_and_temple_of_solomon_reform
+						custom_tooltip = EDG_KTP_mission_3_4_tt_8
+					"
+				}
+			}
+		}
+	}
+	EDG_KTP_mission_3_5 = {
+		icon = counter_reformation
+		position = 5
+		required_missions = { EDG_KTP_mission_3_4 }
+		provinces_to_highlight = {
+			owned_by = PAP
+			is_capital = yes
+		}
+		trigger = {
+			is_subject = no
+			OR = {
+				NOT = { exists = PAP }
+				AND = {
+					alliance_with = PAP
+					reverse_has_opinion = {
+						who = PAP
+						value = 190
+					}
+				}
+			}
+		}
+		effect = { #彻夜长谈
+			country_event_with_insight = {
+				id = EDG_KTPEvents.28
+				insight_tooltip = EDG_KTP_mission_3_5_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_request_papal_funding_decision_tt
+			custom_tooltip = EDG_KTP_protect_the_pope_decision_tt
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				complex_dynamic_effect = {
+					first_custom_tooltip = EDG_KTP_mission_3_5_tt_3
+					first_limit = "
+						exists = PAP
+						PAP = { NOT = { is_subject_of = ROOT } }
+					"
+					first_effect = "
+						# ROOT 是赴罗马的骑士团；新类型保留自主外交与战争，并接受圣座的宗主保护。
+						PAP = {
+							create_subject = {
+								subject_type = EDG_PAP_knight_order
+								subject = ROOT
+							}
+						}
+					"
+				}
+				custom_tooltip = EDG_SPACE_TT
+				complex_dynamic_effect = {
+					first_custom_tooltip = EDG_KTP_mission_3_5_tt_4
+					first_limit = "government = theocracy"
+					first_effect = "
+						add_government_reform = EDG_KTP_papal_protector_reform
+						custom_tooltip = EDG_KTP_mission_3_5_tt_2
+					"
+				}
+				custom_tooltip = EDG_SPACE_TT
+				complex_dynamic_effect_without_alternative = {
+					first_custom_tooltip = EDG_KTP_mission_3_5_tt_5
+					first_limit = "exists = PAP government = theocracy"
+					first_effect = "custom_tooltip = EDG_KTPEvents.28.1.tt"
+				}
+				custom_tooltip = EDG_SPACE_TT
+				# 范围：马格里布。
+				maghreb_region = { add_permanent_claim = ROOT }
+				custom_tooltip = EDG_SPACE_TT
+				# 东征通路：昔兰尼加、尼罗河下游、西奈与巴勒斯坦。
+				cyrenaica_area = { add_permanent_claim = ROOT }
+				delta_area = { add_permanent_claim = ROOT }
+				bahari_area = { add_permanent_claim = ROOT }
+				vostani_area = { add_permanent_claim = ROOT }
+				# 省份：苏伊士、西奈。
+				2315 = { add_permanent_claim = ROOT }
+				365 = { add_permanent_claim = ROOT }
+				palestine_area = { add_permanent_claim = ROOT }
+			}
+		}
+	}
+	EDG_KTP_mission_3_7 = { # 独立改革支线：罗马之旅 → 神圣行军，不作为征服前置
+		icon = fra_golden_march
+		position = 7
+		required_missions = { EDG_KTP_mission_3_5 }
+		provinces_to_highlight = { always = no }
+		trigger = {
+			religion = catholic
+			stability = 1
+			devotion = 60
+			reform_level = 5
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.47
+				insight_tooltip = EDG_KTP_mission_3_7_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				complex_dynamic_effect = {
+					first_custom_tooltip = EDG_KTP_mission_3_7_tt_3
+					first_limit = "government = theocracy"
+					first_effect = "
+						add_government_reform = EDG_KTP_sword_of_gospel_reform
+						add_devotion = 10
+					"
+				}
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_mission_3_7_tt_2
+			custom_tooltip = EDG_SPACE_TT
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_if_we_are_still_papal_knight_order_tt
+				first_limit = "
+					is_subject_of_type_with_overlord = {
+						who = PAP
+						type = EDG_PAP_knight_order
+					}
+					has_government_mechanic = EDG_KTP_papal_suspicion_mechanic
+				"
+				first_effect = "
+					add_government_power = {
+						mechanic_type = EDG_KTP_papal_suspicion_mechanic
+						power_type = EDG_KTP_papal_suspicion
+						value = 2.5
+					}
+				"
+			}
+		}
+	}
+	EDG_KTP_mission_3_10 = { # 东西征主线汇合：穷寇必追、直指圣城 → 旧酒新瓶
+		icon = mission_knight
+		position = 10
+		required_missions = {
+			EDG_KTP_mission_2_9
+			EDG_KTP_mission_3_7
+			EDG_KTP_mission_4_9
+		}
+		provinces_to_highlight = { always = no }
+		trigger = {
+			devotion = 75
+			stability = 1
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.48
+				insight_tooltip = EDG_KTP_mission_3_10_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				custom_tooltip = EDG_KTP_event_choose_one_preview_tt
+				custom_tooltip = EVENT_INSIGHT_OPT_1
+				add_army_tradition = 10
+				custom_tooltip = EDG_KTP_military_reform_next_tt
+				custom_tooltip = EDG_SPACE_TT
+				custom_tooltip = EVENT_INSIGHT_OPT_2
+				add_army_professionalism = 0.005
+				custom_tooltip = EDG_KTP_military_reform_next_tt
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_mission_3_10_tt_2
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_mission_3_10_tt_3
+			custom_tooltip = EDG_SPACE_TT
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_if_we_are_still_papal_knight_order_tt
+				first_limit = "
+					is_subject_of_type_with_overlord = {
+						who = PAP
+						type = EDG_PAP_knight_order
+					}
+					has_government_mechanic = EDG_KTP_papal_suspicion_mechanic
+				"
+				first_effect = "
+					add_government_power = {
+						mechanic_type = EDG_KTP_papal_suspicion_mechanic
+						power_type = EDG_KTP_papal_suspicion
+						value = 2.5
+					}
+				"
+			}
+		}
+	}
+	# 第11—20行：各任务分别触发奖励事件，并展示与事件一致的奖励预览。
+	# 功高震主；第11行，第3列。
+	EDG_KTP_mission_3_11 = {
+		icon = influence_the_church
+		position = 11
+		required_missions = {
+			EDG_KTP_mission_1_10
+			EDG_KTP_mission_2_10
+			EDG_KTP_mission_3_10
+			EDG_KTP_mission_4_10
+			EDG_KTP_mission_5_10
+		}
+		provinces_to_highlight = { always = no }
+		trigger = {
+			is_subject_of_type_with_overlord = {
+				who = PAP
+				type = EDG_PAP_knight_order
+			}
+			has_government_mechanic = EDG_KTP_papal_suspicion_mechanic
+			NOT = {
+				has_government_power = {
+					mechanic_type = EDG_KTP_papal_suspicion_mechanic
+					power_type = EDG_KTP_papal_suspicion
+					value = 100
+				}
+			}
+		}
+		effect = {
+			custom_tooltip = EDG_KTP_mission_3_11_tt_1
+			custom_tooltip = EDG_SPACE_TT
+			country_event_with_insight = {
+				id = EDG_KTPEvents.58
+				insight_tooltip = EDG_KTP_mission_3_11_tt_2
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				add_government_power = {
+					mechanic_type = EDG_KTP_papal_suspicion_mechanic
+					power_type = EDG_KTP_papal_suspicion
+					value = 100
+				}
+			}
+		}
+	}
+	# 以剑作答；第13行，第3列。
+	EDG_KTP_mission_3_13 = {
+		icon = mission_teutonic_knights
+		position = 13
+		required_missions = {
+			EDG_KTP_mission_1_12
+			EDG_KTP_mission_4_12
+		}
+		provinces_to_highlight = { always = no }
+		trigger = {
+			has_disaster = EDG_KTP_the_distance_between_us_and_evil_disaster
+			war_with = PAP
+			num_of_transport = 15
+			army_size_percentage = 0.7
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.72
+				insight_tooltip = EDG_KTP_mission_3_13_tt_2
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				custom_tooltip = EDG_KTPEvents.72.1.tt
+				hidden_effect = { set_country_flag = EDG_KTP_mission_3_13_glory_reward_flag }
+				custom_tooltip = EDG_SPACE_TT
+				add_manpower = 20
+				custom_tooltip = EDG_SPACE_TT
+				add_country_modifier = {
+					name = EDG_KTPEvents_72_modifier
+					duration = 3650
+				}
+			}
+		}
+	}
+	# 罗马之行；第15行，第3列。
+	EDG_KTP_mission_3_15 = {
+		icon = support_the_orders
+		position = 15
+		required_missions = {
+			EDG_KTP_mission_1_14
+			EDG_KTP_mission_2_14
+			EDG_KTP_mission_4_14
+		}
+		provinces_to_highlight = {
+			owned_by = PAP
+			is_capital = yes
+			NOT = { controlled_by = ROOT }
+		}
+		trigger = {
+			has_disaster = EDG_KTP_the_distance_between_us_and_evil_disaster
+			war_with = PAP
+			war_score_against = {
+				who = PAP
+				value = 80
+			}
+			PAP = { capital_scope = { controlled_by = ROOT } }
+		}
+		effect = {
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_mission_3_15_tt_2
+				first_limit = "has_country_modifier = EDG_KTPEvents_64_modifier_1"
+				first_effect = "
+					add_years_of_income = -0.25
+					remove_country_modifier = EDG_KTPEvents_64_modifier_1
+				"
+			}
+			custom_tooltip = EDG_SPACE_TT
+			add_prestige = 20
+			add_war_exhaustion = -2
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_mission_3_15_tt_3
+			custom_tooltip = EDG_KTP_depose_pope_unlocked_tt
+			custom_tooltip = EDG_SPACE_TT
+			country_event_with_insight = {
+				id = EDG_KTPEvents.77
+				insight_tooltip = EDG_KTP_mission_3_15_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				white_peace = PAP
+				hidden_effect = {
+					if = {
+						limit = { is_subject_of = PAP }
+						PAP = { free_vassal = ROOT }
+					}
+				}
+				create_subject = {
+					subject = PAP
+					subject_type = EDG_KTP_papacy
+				}
+				PAP = { add_liberty_desire = -25 }
+				set_country_flag = EDG_papal_subjugation_free_flag
+				remove_government_reform = EDG_KTP_papal_protector_reform
+				custom_tooltip = EDG_SPACE_TT
+				iberia_region = {
+					limit = { NOT = { is_permanent_claim = ROOT } }
+					add_permanent_claim = ROOT
+				}
+				italy_region = {
+					limit = { NOT = { is_permanent_claim = ROOT } }
+					add_permanent_claim = ROOT
+				}
+				france_region = {
+					limit = { NOT = { is_permanent_claim = ROOT } }
+					add_permanent_claim = ROOT
+				}
+				low_countries_region = {
+					limit = { NOT = { is_permanent_claim = ROOT } }
+					add_permanent_claim = ROOT
+				}
+				north_german_region = {
+					limit = { NOT = { is_permanent_claim = ROOT } }
+					add_permanent_claim = ROOT
+				}
+				south_german_region = {
+					limit = { NOT = { is_permanent_claim = ROOT } }
+					add_permanent_claim = ROOT
+				}
+				custom_tooltip = EDG_SPACE_TT
+				add_stability = 1
+				add_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+				custom_tooltip = EDG_SPACE_TT
+				add_country_modifier = {
+					name = EDG_KTPEvents_77_modifier
+					duration = -1
+				}
+			}
+		}
+	}
+	# 诸岛之链；第17行，第3列。
+	EDG_KTP_mission_3_17 = {
+		icon = mission_mediterranean_islands
+		position = 17
+		required_missions = { EDG_KTP_mission_4_16 }
+		provinces_to_highlight = {
+			OR = {
+				area = corsica_sardinia_area
+				area = baleares_area
+				area = sicily_area
+				area = western_sicily_area
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 8
+				OR = {
+					area = corsica_sardinia_area
+					area = baleares_area
+					area = sicily_area
+					area = western_sicily_area
+				}
+			}
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.86
+				insight_tooltip = EDG_KTP_mission_3_17_tt_2
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				custom_tooltip = EDG_KTPEvents.86.1.tt
+				hidden_effect = { set_country_flag = EDG_KTP_mission_3_17_glory_reward_flag }
+				custom_tooltip = EDG_SPACE_TT
+				add_country_modifier = {
+					name = EDG_KTPEvents_86_modifier
+					duration = -1
+				}
+			}
+		}
+	}
+	# 伦巴底之歌；第18行，第3列。
+	EDG_KTP_mission_3_18 = {
+		icon = mission_conquer_north_italy
+		position = 18
+		required_missions = { EDG_KTP_mission_3_17 }
+		provinces_to_highlight = {
+			OR = {
+				area = emilia_romagna_area
+				area = lombardy_area
+				area = venetia_area
+				area = piedmont_area
+				area = liguria_area
+				area = po_valley_area
+				area = tuscany_area
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 15
+				OR = {
+					area = emilia_romagna_area
+					area = lombardy_area
+					area = venetia_area
+					area = piedmont_area
+					area = liguria_area
+					area = po_valley_area
+					area = tuscany_area
+				}
+			}
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.89
+				insight_tooltip = EDG_KTP_mission_3_18_tt_2
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				emilia_romagna_area = {
+					limit = { country_or_non_sovereign_subject_holds = ROOT }
+					add_province_modifier = {
+						name = EDG_KTPEvents_89_modifier
+						duration = 7300
+					}
+				}
+				lombardy_area = {
+					limit = { country_or_non_sovereign_subject_holds = ROOT }
+					add_province_modifier = {
+						name = EDG_KTPEvents_89_modifier
+						duration = 7300
+					}
+				}
+				venetia_area = {
+					limit = { country_or_non_sovereign_subject_holds = ROOT }
+					add_province_modifier = {
+						name = EDG_KTPEvents_89_modifier
+						duration = 7300
+					}
+				}
+				piedmont_area = {
+					limit = { country_or_non_sovereign_subject_holds = ROOT }
+					add_province_modifier = {
+						name = EDG_KTPEvents_89_modifier
+						duration = 7300
+					}
+				}
+				liguria_area = {
+					limit = { country_or_non_sovereign_subject_holds = ROOT }
+					add_province_modifier = {
+						name = EDG_KTPEvents_89_modifier
+						duration = 7300
+					}
+				}
+				po_valley_area = {
+					limit = { country_or_non_sovereign_subject_holds = ROOT }
+					add_province_modifier = {
+						name = EDG_KTPEvents_89_modifier
+						duration = 7300
+					}
+				}
+				tuscany_area = {
+					limit = { country_or_non_sovereign_subject_holds = ROOT }
+					add_province_modifier = {
+						name = EDG_KTPEvents_89_modifier
+						duration = 7300
+					}
+				}
+				custom_tooltip = EDG_SPACE_TT
+				complex_dynamic_effect = {
+					first_custom_tooltip = EDG_KTP_mission_3_18_tt_3
+					first_limit = "NOT = { has_institution = renaissance }"
+					first_effect = "
+						capital_scope = {
+							add_institution_embracement = {
+								which = renaissance
+								value = 100
+							}
+						}
+					"
+				}
+				custom_tooltip = EDG_SPACE_TT
+				add_country_modifier = {
+					name = EDG_KTP_lombard_scholarship_modifier
+					duration = 7300
+				}
+				add_country_modifier = {
+					name = EDG_KTPEvents_89_modifier_1
+					duration = -1
+				}
+			}
+		}
+	}
+	# 骑士团的世俗化；第19行，第3列。
+	EDG_KTP_mission_3_19 = {
+		icon = mission_plc_governance_act
+		position = 19
+		required_missions = { EDG_KTP_mission_3_18 }
+		provinces_to_highlight = {
+			owned_by = ROOT
+			NOT = {
+				OR = {
+					has_building = courthouse
+					has_building = town_hall
+				}
+			}
+		}
+		trigger = {
+			num_of_owned_provinces_with = {
+				value = 50
+				OR = {
+					has_building = courthouse
+					has_building = town_hall
+				}
+			}
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.92
+				insight_tooltip = EDG_KTP_mission_3_19_tt_2
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				change_government_reform_progress = 100
+				add_country_modifier = {
+					name = EDG_KTPEvents_92_modifier_1
+					duration = -1
+				}
+				custom_tooltip = EDG_SPACE_TT
+				custom_tooltip = EDG_KTP_event_choose_one_preview_tt
+				custom_tooltip = EVENT_INSIGHT_OPT_1
+				add_country_modifier = {
+					name = EDG_KTP_central_accounts_modifier
+					duration = -1
+				}
+				custom_tooltip = EDG_SPACE_TT
+				custom_tooltip = EVENT_INSIGHT_OPT_2
+				add_country_modifier = {
+					name = EDG_KTP_provincial_delegates_modifier
+					duration = -1
+				}
+				custom_tooltip = EDG_SPACE_TT
+				custom_tooltip = EDG_KTP_administrative_chain_tt
+			}
+		}
+	}
+	# 海外帝国；第20行，第3列。
+	EDG_KTP_mission_3_20 = {
+		icon = a_real_roman_empire
+		position = 20
+		required_missions = {
+			EDG_KTP_mission_2_19
+			EDG_KTP_mission_3_19
+			EDG_KTP_mission_4_19
+		}
+		provinces_to_highlight = {
+			OR = {
+				region = france_region
+				region = low_countries_region
+				region = south_german_region
+				region = italy_region
+				region = maghreb_region
+				region = iberia_region
+			}
+			NOT = { owned_by = ROOT }
+		}
+		trigger = {
+			is_great_power = yes
+			NOT = { great_power_rank = 2 }
+			num_of_owned_provinces_with = {
+				value = 200
+				OR = {
+					region = france_region
+					region = low_countries_region
+					region = south_german_region
+					region = italy_region
+					region = maghreb_region
+					region = iberia_region
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = EDG_KTP_administration_completed_tt
+				OR = {
+					has_country_modifier = EDG_KTP_unified_courts_modifier
+					has_country_modifier = EDG_KTP_local_statutes_modifier
+				}
+			}
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.95
+				insight_tooltip = EDG_KTP_mission_3_20_tt_2
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				change_tag = FRK
+				change_government = monarchy
+				add_government_reform = EDG_KTP_overseas_empire_reform
+				set_country_flag = formed_EDG_Frankish_flag
+				custom_tooltip = EDG_SPACE_TT
+				complex_dynamic_effect = {
+					first_custom_tooltip = EDG_KTP_mission_3_20_tt_3
+					first_limit = "has_custom_ideas = no"
+					first_effect = "country_event = { id = ideagroups.1 }"
+				}
+				custom_tooltip = EDG_SPACE_TT
+				add_adm_power = 100
+				add_dip_power = 100
+				add_mil_power = 100
+				custom_tooltip = EDG_SPACE_TT
+				add_country_modifier = {
+					name = EDG_KTPEvents_95_modifier
+					duration = -1
+				}
+				add_country_modifier = {
+					name = centralization_modifier
+					duration = 7300
+				}
+				custom_tooltip = EDG_SPACE_TT
+				country_event = {
+					id = EDG_KTPEvents.96
+					days = 30
+				}
+			}
+		}
+	}
+	EDG_KTP_mission_3_23 = {
+		icon = saxon_manufacturing
+		position = 23
+		required_missions = {
+			EDG_KTP_mission_2_22
+			EDG_KTP_mission_4_22
+		}
+		provinces_to_highlight = {
+			country_or_non_sovereign_subject_holds = ROOT
+			is_city = yes
+			OR = {
+				AND = {
+					NOT = {
+						AND = {
+							is_city = yes
+							OR = {
+								has_building = wharf
+								has_building = weapons
+								has_building = textile
+								has_building = plantations
+								has_building = tradecompany
+								has_building = farm_estate
+								has_building = mills
+								has_building = furnace
+							}
+						}
+					}
+					ROOT = {
+						NOT = {
+							num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+								value = 4
+								is_city = yes
+								OR = {
+									has_building = wharf
+									has_building = weapons
+									has_building = textile
+									has_building = plantations
+									has_building = tradecompany
+									has_building = farm_estate
+									has_building = mills
+									has_building = furnace
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 4
+				is_city = yes
+				OR = {
+					has_building = wharf
+					has_building = weapons
+					has_building = textile
+					has_building = plantations
+					has_building = tradecompany
+					has_building = farm_estate
+					has_building = mills
+					has_building = furnace
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = EDG_KTP_mission_3_23_tt_3
+				variable_arithmetic_trigger = {
+					export_to_variable = {
+						which = EDG_KTP_econ_income_value_variable
+						value = monthly_income
+					}
+					export_to_variable = {
+						which = EDG_KTP_econ_income_share_variable
+						value = trigger_value:production_income_percentage
+					}
+					multiply_variable = {
+						which = EDG_KTP_econ_income_value_variable
+						which = EDG_KTP_econ_income_share_variable
+					}
+					check_variable = {
+						which = EDG_KTP_econ_income_value_variable
+						value = 10
+					}
+				}
+			}
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.113
+				insight_tooltip = EDG_KTP_mission_3_23_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				custom_tooltip = EDG_KTPEvents.113.1.tt
+				hidden_effect = {
+					every_owned_province = { clr_province_flag = EDG_KTP_econ_i_selection_flag }
+					for = {
+						amount = 3
+						effect = "
+							random_owned_province = {
+								limit = {
+									AND = {
+										is_city = yes
+										OR = {
+											has_building = wharf
+											has_building = weapons
+											has_building = textile
+											has_building = plantations
+											has_building = tradecompany
+											has_building = farm_estate
+											has_building = mills
+											has_building = furnace
+										}
+									}
+									NOT = { has_province_flag = EDG_KTP_econ_i_selection_flag }
+								}
+								set_province_flag = EDG_KTP_econ_i_selection_flag
+								add_base_production = 1
+							}
+						"
+					}
+					every_owned_province = { clr_province_flag = EDG_KTP_econ_i_selection_flag }
+				}
+				custom_tooltip = EDG_SPACE_TT
+				add_country_modifier = {
+					name = EDG_KTPEvents_113_modifier
+					duration = 7300
+				}
+			}
+			custom_tooltip = EDG_SPACE_TT
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_econ_overlord_event_tt
+				first_limit = "is_subject = yes"
+				first_effect = "
+					if = {
+						limit = { is_subject = yes }
+						overlord = {
+							tooltip = {
+								country_event = {
+									id = EDG_KTPEvents.114
+									days = 1
+								}
+								custom_tooltip = EDG_SPACE_TT
+								custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+								add_treasury = 100
+								add_country_modifier = {
+									name = EDG_KTPEvents_114_modifier
+									duration = 7300
+								}
+							}
+						}
+					}
+					else = { custom_tooltip = EDG_KTP_mission_3_23_tt_2 }
+				"
+			}
+			hidden_effect = {
+				if = {
+					limit = { is_subject = yes }
+					overlord = {
+						country_event = {
+							id = EDG_KTPEvents.114
+							days = 1
+						}
+					}
+				}
+			}
+		}
+	}
+	EDG_KTP_mission_3_24 = {
+		icon = dominant_economy
+		position = 24
+		required_missions = {
+			EDG_KTP_mission_2_23
+			EDG_KTP_mission_3_23
+			EDG_KTP_mission_4_23
+		}
+		provinces_to_highlight = { always = no }
+		trigger = {
+			treasury = 1000
+			monthly_income = 35
+			NOT = { num_of_loans = 1 }
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.121
+				insight_tooltip = EDG_KTP_mission_3_24_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				add_adm_power = 100
+				add_country_modifier = {
+					name = EDG_KTPEvents_121_modifier
+					duration = -1
+				}
+			}
+			custom_tooltip = EDG_SPACE_TT
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_econ_overlord_event_tt
+				first_limit = "is_subject = yes"
+				first_effect = "
+					if = {
+						limit = { is_subject = yes }
+						overlord = {
+							tooltip = {
+								country_event = {
+									id = EDG_KTPEvents.122
+									days = 1
+								}
+								custom_tooltip = EDG_SPACE_TT
+								custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+								add_treasury = 200
+								add_country_modifier = {
+									name = EDG_KTPEvents_122_modifier
+									duration = -1
+								}
+							}
+						}
+					}
+					else = { custom_tooltip = EDG_KTP_mission_3_24_tt_2 }
+				"
+			}
+			hidden_effect = {
+				if = {
+					limit = { is_subject = yes }
+					overlord = {
+						country_event = {
+							id = EDG_KTPEvents.122
+							days = 1
+						}
+					}
+				}
+			}
+		}
+	}
+	EDG_KTP_mission_3_25 = {
+		icon = mission_the_golden_city
+		position = 25
+		required_missions = {
+			EDG_KTP_mission_1_24
+			EDG_KTP_mission_3_24
+			EDG_KTP_mission_5_24
+		}
+		provinces_to_highlight = { always = no }
+		trigger = {
+			total_development = 300
+			monthly_income = 45
+			is_at_war = no
+			NOT = { liberty_desire = 15 }
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.125
+				insight_tooltip = EDG_KTP_mission_3_25_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				add_country_modifier = {
+					name = EDG_KTPEvents_125_modifier
+					duration = -1
+				}
+			}
+			custom_tooltip = EDG_SPACE_TT
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_econ_overlord_event_tt
+				first_limit = "is_subject = yes"
+				first_effect = "
+					if = {
+						limit = { is_subject = yes }
+						overlord = {
+							tooltip = {
+								country_event = {
+									id = EDG_KTPEvents.126
+									days = 1
+								}
+								custom_tooltip = EDG_SPACE_TT
+								custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+								add_country_modifier = {
+									name = EDG_KTPEvents_126_modifier
+									duration = -1
+								}
+							}
+						}
+					}
+					else = { custom_tooltip = EDG_KTP_mission_3_25_tt_2 }
+				"
+			}
+			hidden_effect = {
+				if = {
+					limit = { is_subject = yes }
+					overlord = {
+						country_event = {
+							id = EDG_KTPEvents.126
+							days = 1
+						}
+					}
+				}
+			}
+		}
+	}
+}
+EDG_KTP_mission_4 = {
+	slot = 4
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		custom_trigger_tooltip = {
+			tooltip = EDG_KTP_condition_order_identity_tt
+			OR = {
+				tag = KTP
+				was_tag = KTP
+			}
+		}
+	}
+	EDG_KTP_mission_4_1 = {
+		icon = mission_humiliate_provence
+		position = 1
+		provinces_to_highlight = {
+			owned_by = ROOT
+			is_core = TRP
+		}
+		trigger = { has_disaster = EDG_KTP_the_tidefall_day_disaster }
+		effect = {
+			add_stability = 1
+			add_prestige_or_monarch_power = { amount = 25 }
+			custom_tooltip = EDG_SPACE_TT
+			add_country_modifier = {
+				name = EDG_KTP_mission_4_1_modifier
+				duration = 3650
+			}
+			custom_tooltip = EDG_SPACE_TT
+			#穆斯林的怒火
+			country_event_with_insight = {
+				id = EDG_KTPEvents.18
+				insight_tooltip = EDG_KTP_mission_4_1_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				custom_tooltip = EDG_KTP_mission_4_1_tt_3
+				custom_tooltip = EDG_SPACE_TT
+				add_army_tradition = 10
+			}
+		}
+	}
+	EDG_KTP_mission_4_3 = {
+		icon = the_latin_empire
+		position = 3
+		required_missions = {
+			EDG_KTP_mission_5_2
+			EDG_KTP_mission_3_2
+		}
+		provinces_to_highlight = { always = no }
+		trigger = {
+			OR = {
+				NOT = { exists = CDC }
+				war_with = CDC
+			}
+		}
+		effect = { # 范围：西西里东部。
+			sicily_area = {
+				limit = { NOT = { country_or_non_sovereign_subject_holds = ROOT } }
+				add_permanent_claim = ROOT
+			}
+			# 范围：西西里西部。
+			western_sicily_area = {
+				limit = { NOT = { country_or_non_sovereign_subject_holds = ROOT } }
+				add_permanent_claim = ROOT
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_mission_4_3_tt_1
+			hidden_effect = {
+				every_owned_province = {
+					limit = { fort_level = 1 }
+					add_province_modifier = {
+						name = local_fortress
+						duration = 3650
+					}
+				}
+			}
+			tooltip = {
+				add_province_modifier = {
+					name = local_fortress
+					duration = 3650
+				}
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_FDM_mission_3_2_tt_2
+			custom_tooltip = EDG_SPACE_TT
+			#骑士团永不倒下！
+			country_event_with_insight = {
+				id = EDG_KTPEvents.23
+				insight_tooltip = EDG_KTP_mission_4_3_tt_2
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				EDG_KTP_mission_4_3_event_reward_effect = yes
+				add_army_tradition = 10
+				add_manpower = 20
+			}
+		}
+	}
+	EDG_KTP_mission_4_4 = { # 阴晴圆缺
+		icon = answer_the_roman_question
+		position = 4
+		required_missions = { EDG_KTP_mission_4_3 }
+		provinces_to_highlight = {
+			OR = { # 范围：西西里东部。
+				area = sicily_area
+				# 范围：西西里西部。
+				area = western_sicily_area
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = { # 范围：西西里东部。
+			sicily_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			# 范围：西西里西部。
+			western_sicily_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = { # 范围：那波利。
+			naples_area = {
+				limit = {
+					NOT = { owned_by = ROOT }
+					NOT = { is_permanent_claim = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+			# 范围：卡拉布里亚。
+			calabria_area = {
+				limit = {
+					NOT = { owned_by = ROOT }
+					NOT = { is_permanent_claim = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+			# 范围：阿普利亚。
+			apulia_area = {
+				limit = {
+					NOT = { owned_by = ROOT }
+					NOT = { is_permanent_claim = ROOT }
+				}
+				add_permanent_claim = ROOT
+			}
+			custom_tooltip = EDG_SPACE_TT
+			country_event_with_insight = {
+				id = EDG_KTPEvents.26
+				insight_tooltip = EDG_KTP_mission_4_4_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				custom_tooltip = EDG_KTP_event_common_rewards_preview_tt
+				EDG_KTP_mission_4_4_event_reward_effect = yes
+				custom_tooltip = EDG_SPACE_TT
+				sicily_area = {
+					limit = { country_or_non_sovereign_subject_holds = ROOT }
+					add_province_modifier = {
+						name = EDG_KTPEvents_26_modifier
+						duration = 7300
+					}
+				}
+				western_sicily_area = {
+					limit = { country_or_non_sovereign_subject_holds = ROOT }
+					add_province_modifier = {
+						name = EDG_KTPEvents_26_modifier
+						duration = 7300
+					}
+				}
+				add_navy_tradition = 10
+				add_dip_power = 50
+				custom_tooltip = EDG_SPACE_TT
+				custom_tooltip = EDG_KTP_event_choose_one_preview_tt
+				custom_tooltip = EVENT_INSIGHT_OPT_1
+				custom_tooltip = EDG_KTP_event_no_additional_reward_preview_tt
+				custom_tooltip = EDG_SPACE_TT
+				custom_tooltip = EVENT_INSIGHT_OPT_2
+				complex_dynamic_effect = {
+					first_custom_tooltip = EDG_KTP_mission_4_4_tt_2
+					first_limit = "
+						owns = 126
+						treasury = 500
+						# 马耳他；原生伟大工程条件区分零级与至少一级，避免已有二/三级时扣款。
+						126 = {
+							OR = {
+								has_great_project = {
+									type = malta_forts
+									tier = 0
+								}
+								has_great_project = {
+									type = malta_forts
+									tier = 1
+								}
+							}
+							NOT = {
+								has_great_project = {
+									type = malta_forts
+									tier = 2
+								}
+							}
+						}
+					"
+					first_effect = "custom_tooltip = EDG_KTP_mission_4_4_tt_3"
+				}
+			}
+		}
+	}
+	EDG_KTP_mission_4_6 = { # 东征主线起点：罗马之旅 → 昔兰尼加 → 亚历山大 → 开罗 → 西奈 → 耶路撒冷
+		icon = mission_control_the_ganges_delta
+		position = 6
+		required_missions = { EDG_KTP_mission_3_5 }
+		provinces_to_highlight = {
+			OR = { # 范围：昔兰尼加。
+				area = cyrenaica_area
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = { # 范围：昔兰尼加。
+			cyrenaica_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.39
+				insight_tooltip = EDG_KTP_mission_4_6_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				EDG_KTP_mission_4_6_event_reward_effect = yes
+				custom_tooltip = EDG_KTP_mission_4_6_tt_2
+				custom_tooltip = EDG_SPACE_TT
+				add_mil_power = 50
+				custom_tooltip = EDG_SPACE_TT
+				add_country_modifier = {
+					name = EDG_KTPEvents_39_modifier_3
+					duration = 5475
+				}
+			}
+			custom_tooltip = EDG_SPACE_TT
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_if_we_are_still_papal_knight_order_tt
+				first_limit = "
+					is_subject_of_type_with_overlord = {
+						who = PAP
+						type = EDG_PAP_knight_order
+					}
+					has_government_mechanic = EDG_KTP_papal_suspicion_mechanic
+				"
+				first_effect = "
+					add_government_power = {
+						mechanic_type = EDG_KTP_papal_suspicion_mechanic
+						power_type = EDG_KTP_papal_suspicion
+						value = 2.5
+					}
+				"
+			}
+		}
+	}
+	EDG_KTP_mission_4_7 = {
+		icon = mission_engelbrekt
+		position = 7
+		required_missions = { EDG_KTP_mission_4_6 }
+		provinces_to_highlight = {
+			OR = { # 范围：尼罗河三角洲。
+				area = delta_area
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = { # 范围：尼罗河三角洲。
+			delta_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			358 = {
+				add_devastation = -20
+				add_province_modifier = {
+					name = EDG_KTP_mission_4_7_modifier
+					duration = -1
+				}
+			}
+			custom_tooltip = EDG_SPACE_TT
+			country_event_with_insight = {
+				id = EDG_KTPEvents.40
+				insight_tooltip = EDG_KTP_mission_4_7_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				EDG_KTP_mission_4_7_event_reward_effect = yes
+				custom_tooltip = EDG_KTP_mission_4_7_tt_3
+				custom_tooltip = EDG_SPACE_TT
+				# 省份：亚历山大。
+				add_dip_power = 75
+			}
+			custom_tooltip = EDG_SPACE_TT
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_if_we_are_still_papal_knight_order_tt
+				first_limit = "
+					is_subject_of_type_with_overlord = {
+						who = PAP
+						type = EDG_PAP_knight_order
+					}
+					has_government_mechanic = EDG_KTP_papal_suspicion_mechanic
+				"
+				first_effect = "
+					add_government_power = {
+						mechanic_type = EDG_KTP_papal_suspicion_mechanic
+						power_type = EDG_KTP_papal_suspicion
+						value = 2.5
+					}
+				"
+			}
+		}
+	}
+	EDG_KTP_mission_4_8 = {
+		icon = Burn_Wooden_Wall
+		position = 8
+		required_missions = { EDG_KTP_mission_4_7 }
+		provinces_to_highlight = {
+			OR = { # 范围：巴哈里地区。
+				area = bahari_area
+				# 范围：伍斯塔尼地区。
+				area = vostani_area
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = { # 范围：巴哈里地区。
+			bahari_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			# 范围：伍斯塔尼地区。
+			vostani_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.42
+				insight_tooltip = EDG_KTP_mission_4_8_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				EDG_KTP_mission_4_8_event_reward_effect = yes
+				add_army_tradition = 10
+				add_mil_power = 100
+				custom_tooltip = EDG_SPACE_TT
+				add_country_modifier = {
+					name = EDG_KTPEvents_42_modifier
+					duration = -1
+				}
+			}
+			custom_tooltip = EDG_SPACE_TT
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_if_we_are_still_papal_knight_order_tt
+				first_limit = "
+					is_subject_of_type_with_overlord = {
+						who = PAP
+						type = EDG_PAP_knight_order
+					}
+					has_government_mechanic = EDG_KTP_papal_suspicion_mechanic
+				"
+				first_effect = "
+					add_government_power = {
+						mechanic_type = EDG_KTP_papal_suspicion_mechanic
+						power_type = EDG_KTP_papal_suspicion
+						value = 2.5
+					}
+				"
+			}
+		}
+	}
+	EDG_KTP_mission_4_9 = {
+		icon = jerusalem
+		position = 9
+		required_missions = { EDG_KTP_mission_4_8 }
+		provinces_to_highlight = {
+			OR = { # 省份：苏伊士。
+				province_id = 2315
+				# 省份：西奈。
+				province_id = 365
+				# 省份：加沙。
+				province_id = 364
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = { # 省份：苏伊士。
+			2315 = { country_or_non_sovereign_subject_holds = ROOT }
+			# 省份：西奈。
+			365 = { country_or_non_sovereign_subject_holds = ROOT }
+			# 省份：加沙。
+			364 = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.44
+				insight_tooltip = EDG_KTP_mission_4_9_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				EDG_KTP_mission_4_9_event_reward_effect = yes
+				custom_tooltip = EDG_KTPEvents.44.1.tt
+				hidden_effect = { set_country_flag = EDG_KTP_mission_4_9_glory_reward_flag }
+			}
+			custom_tooltip = EDG_SPACE_TT
+			tooltip = {
+				add_country_modifier = {
+					name = EDG_KTPEvents_44_modifier
+					duration = 7300
+				}
+			}
+			custom_tooltip = EDG_SPACE_TT
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_if_we_are_still_papal_knight_order_tt
+				first_limit = "
+					is_subject_of_type_with_overlord = {
+						who = PAP
+						type = EDG_PAP_knight_order
+					}
+					has_government_mechanic = EDG_KTP_papal_suspicion_mechanic
+				"
+				first_effect = "
+					add_government_power = {
+						mechanic_type = EDG_KTP_papal_suspicion_mechanic
+						power_type = EDG_KTP_papal_suspicion
+						value = 2.5
+					}
+				"
+			}
+		}
+	}
+	EDG_KTP_mission_4_10 = { # 东征主线终点：直接拥有耶路撒冷核心并控制城池；信仰与安定转入朝圣支线
+		icon = mission_rb_control_electors
+		position = 10
+		required_missions = { EDG_KTP_mission_4_9 }
+		provinces_to_highlight = {
+			province_id = 379
+			OR = {
+				NOT = { owned_by = ROOT }
+				NOT = { is_core = ROOT }
+				NOT = { controlled_by = ROOT }
+				has_siege = yes
+			}
+		}
+		trigger = { # 省份：耶路撒冷。
+			owns_core_province = 379
+			# 省份：耶路撒冷。
+			379 = {
+				controlled_by = ROOT
+				has_siege = no
+			}
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.45
+				insight_tooltip = EDG_KTP_mission_4_10_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				EDG_KTP_mission_4_10_event_reward_effect = yes
+				add_prestige = 25
+				add_devotion = 20
+				add_adm_power = 100
+				custom_tooltip = EDG_SPACE_TT
+				add_country_modifier = {
+					name = EDG_KTPEvents_45_modifier
+					duration = -1
+				}
+			}
+			custom_tooltip = EDG_SPACE_TT
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_if_we_are_still_papal_knight_order_tt
+				first_limit = "
+					is_subject_of_type_with_overlord = {
+						who = PAP
+						type = EDG_PAP_knight_order
+					}
+					has_government_mechanic = EDG_KTP_papal_suspicion_mechanic
+				"
+				first_effect = "
+					add_government_power = {
+						mechanic_type = EDG_KTP_papal_suspicion_mechanic
+						power_type = EDG_KTP_papal_suspicion
+						value = 2.5
+					}
+				"
+			}
+		}
+	}
+	# 第11—20行：各任务分别触发奖励事件，并展示与事件一致的奖励预览。
+	# 最后通牒；第12行，第4列。
+	EDG_KTP_mission_4_12 = {
+		icon = control_the_church
+		position = 12
+		required_missions = { EDG_KTP_mission_3_11 }
+		provinces_to_highlight = { always = no }
+		trigger = {
+			has_disaster = EDG_KTP_the_distance_between_us_and_evil_disaster
+			is_subject_of = PAP
+		}
+		effect = {
+			custom_tooltip = EDG_KTP_mission_4_12_tt_3
+			custom_tooltip = EDG_SPACE_TT
+			country_event_with_insight = {
+				id = EDG_KTPEvents.61
+				insight_tooltip = EDG_KTP_mission_4_12_tt_2
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				custom_tooltip = EDG_KTPEvents.61.1.tt
+				hidden_effect = {
+					PAP = {
+						country_event = {
+							id = EDG_KTPEvents.62
+							days = 1
+						}
+					}
+				}
+				custom_tooltip = EDG_SPACE_TT
+				add_dip_power = 50
+				add_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+				custom_tooltip = EDG_SPACE_TT
+				add_country_modifier = {
+					name = EDG_KTPEvents_61_modifier
+					duration = 3650
+				}
+			}
+		}
+	}
+	# 公开对抗；第14行，第4列。
+	EDG_KTP_mission_4_14 = {
+		icon = mission_fall_of_third_rome
+		position = 14
+		required_missions = { EDG_KTP_mission_3_13 }
+		provinces_to_highlight = { always = no }
+		trigger = {
+			has_disaster = EDG_KTP_the_distance_between_us_and_evil_disaster
+			war_with = PAP
+			custom_trigger_tooltip = {
+				tooltip = EDG_KTP_mission_4_14_tt_1
+				NOT = {
+					check_variable = {
+						which = EDG_KTP_evil_interventions_pending_variable
+						value = 1
+					}
+				}
+			}
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.75
+				insight_tooltip = EDG_KTP_mission_4_14_tt_2
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				custom_tooltip = EDG_KTPEvents.75.1.tt
+				hidden_effect = { set_country_flag = EDG_KTP_mission_4_14_glory_reward_flag }
+				custom_tooltip = EDG_SPACE_TT
+				add_dip_power = 50
+				custom_tooltip = EDG_SPACE_TT
+				complex_dynamic_effect = {
+					first_custom_tooltip = EDG_KTP_mission_4_14_tt_3
+					first_limit = "government = theocracy"
+					first_effect = "add_devotion = 20"
+				}
+			}
+		}
+	}
+	# 永恒之城；第16行，第4列。
+	EDG_KTP_mission_4_16 = {
+		icon = a_roman_empire
+		position = 16
+		required_missions = {
+			EDG_KTP_mission_3_15
+			EDG_KTP_mission_5_15
+		}
+		provinces_to_highlight = { province_id = 118 }
+		trigger = {
+			PAP = { is_subject_of = ROOT }
+			118 = {
+				owned_by = PAP
+				development = 40
+				num_of_buildings_in_province = 5
+			}
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.84
+				insight_tooltip = EDG_KTP_mission_4_16_tt_2
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				118 = {
+					add_permanent_province_modifier = {
+						name = EDG_KTPEvents_84_modifier
+						duration = -1
+					}
+				}
+				PAP = {
+					add_country_modifier = {
+						name = EDG_KTP_roman_curia_modifier
+						duration = -1
+					}
+				}
+				add_country_modifier = {
+					name = EDG_KTP_roman_patronage_modifier
+					duration = -1
+				}
+				custom_tooltip = EDG_SPACE_TT
+				add_country_modifier = {
+					name = EDG_KTPEvents_84_modifier_1
+					duration = -1
+				}
+			}
+		}
+	}
+	# 伪帝伏诛；第19行，第4列。
+	EDG_KTP_mission_4_19 = {
+		icon = the_crown_of_lothair
+		position = 19
+		required_missions = {
+			EDG_KTP_mission_3_18
+			EDG_KTP_mission_5_18
+		}
+		provinces_to_highlight = {
+			is_capital = yes
+			owner = { is_emperor = yes }
+		}
+		trigger = {
+			OR = {
+				NOT = { hre_size = 1 }
+				AND = {
+					war_with = emperor
+					war_score_against = {
+						who = emperor
+						value = 80
+					}
+					emperor = { capital_scope = { controlled_by = ROOT } }
+				}
+			}
+		}
+		effect = {
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_mission_4_19_tt_1
+				first_limit = "NOT = { hre_size = 1 }"
+				first_effect = "
+					add_country_modifier = {
+						name = EDG_KTP_mission_4_19_modifier
+						duration = -1
+					}
+				"
+				second_custom_tooltip = EDG_KTP_mission_4_19_tt_2
+				second_limit = "hre_size = 1"
+				second_effect = "
+					dismantle_hre = yes
+					tooltip = { country_event = { id = hre_event.15 } }
+				"
+			}
+		}
+	}
+	EDG_KTP_mission_4_21 = {
+		icon = mission_industrial_forging
+		position = 21
+		provinces_to_highlight = {
+			country_or_non_sovereign_subject_holds = ROOT
+			is_city = yes
+			OR = {
+				AND = {
+					NOT = {
+						AND = {
+							is_city = yes
+							OR = {
+								has_building = workshop
+								has_building = counting_house
+							}
+							NOT = { devastation = 10 }
+						}
+					}
+					ROOT = {
+						NOT = {
+							num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+								value = 5
+								is_city = yes
+								OR = {
+									has_building = workshop
+									has_building = counting_house
+								}
+								NOT = { devastation = 10 }
+							}
+						}
+					}
+				}
+			}
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 5
+				is_city = yes
+				OR = {
+					has_building = workshop
+					has_building = counting_house
+				}
+				NOT = { devastation = 10 }
+			}
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.99
+				insight_tooltip = EDG_KTP_mission_4_21_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				custom_tooltip = EDG_KTPEvents.99.1.tt
+				hidden_effect = {
+					for = {
+						amount = 4
+						effect = "
+							random_owned_province = {
+								limit = {
+									AND = {
+										is_city = yes
+										OR = {
+											has_building = workshop
+											has_building = counting_house
+										}
+										NOT = { devastation = 10 }
+									}
+									NOT = { has_province_modifier = EDG_KTPEvents_99_modifier }
+								}
+								add_province_modifier = {
+									name = EDG_KTPEvents_99_modifier
+									duration = 7300
+								}
+							}
+						"
+					}
+				}
+				custom_tooltip = EDG_SPACE_TT
+				add_adm_power = 50
+			}
+			custom_tooltip = EDG_SPACE_TT
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_econ_overlord_event_tt
+				first_limit = "is_subject = yes"
+				first_effect = "
+					if = {
+						limit = { is_subject = yes }
+						overlord = {
+							tooltip = {
+								country_event = {
+									id = EDG_KTPEvents.100
+									days = 1
+								}
+								custom_tooltip = EDG_SPACE_TT
+								custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+								add_treasury = 100
+								add_country_modifier = {
+									name = EDG_KTPEvents_100_modifier
+									duration = 7300
+								}
+							}
+						}
+					}
+					else = { custom_tooltip = EDG_KTP_mission_4_21_tt_2 }
+				"
+			}
+			hidden_effect = {
+				if = {
+					limit = { is_subject = yes }
+					overlord = {
+						country_event = {
+							id = EDG_KTPEvents.100
+							days = 1
+						}
+					}
+				}
+			}
+		}
+	}
+	EDG_KTP_mission_4_22 = {
+		icon = purely_for_commerce
+		position = 22
+		required_missions = { EDG_KTP_mission_4_21 }
+		provinces_to_highlight = {
+			country_or_non_sovereign_subject_holds = ROOT
+			is_city = yes
+			OR = {
+				AND = {
+					NOT = {
+						AND = {
+							is_city = yes
+							OR = {
+								has_building = wharf
+								has_building = weapons
+								has_building = textile
+								has_building = plantations
+								has_building = tradecompany
+								has_building = farm_estate
+								has_building = mills
+								has_building = furnace
+							}
+						}
+					}
+					ROOT = {
+						NOT = {
+							num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+								value = 2
+								is_city = yes
+								OR = {
+									has_building = wharf
+									has_building = weapons
+									has_building = textile
+									has_building = plantations
+									has_building = tradecompany
+									has_building = farm_estate
+									has_building = mills
+									has_building = furnace
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 2
+				is_city = yes
+				OR = {
+					has_building = wharf
+					has_building = weapons
+					has_building = textile
+					has_building = plantations
+					has_building = tradecompany
+					has_building = farm_estate
+					has_building = mills
+					has_building = furnace
+				}
+			}
+			num_of_loans = 1
+			monthly_income = 12
+			NOT = { inflation = 4 }
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.105
+				insight_tooltip = EDG_KTP_mission_4_22_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				add_treasury = 200
+				add_country_modifier = {
+					name = EDG_KTPEvents_105_modifier
+					duration = 7300
+				}
+			}
+			custom_tooltip = EDG_SPACE_TT
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_econ_overlord_event_tt
+				first_limit = "is_subject = yes"
+				first_effect = "
+					if = {
+						limit = { is_subject = yes }
+						overlord = {
+							tooltip = {
+								country_event = {
+									id = EDG_KTPEvents.106
+									days = 1
+								}
+								custom_tooltip = EDG_SPACE_TT
+								custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+								add_treasury = 100
+								add_dip_power = 50
+							}
+						}
+					}
+					else = { custom_tooltip = EDG_KTP_mission_4_22_tt_2 }
+				"
+			}
+			hidden_effect = {
+				if = {
+					limit = { is_subject = yes }
+					overlord = {
+						country_event = {
+							id = EDG_KTPEvents.106
+							days = 1
+						}
+					}
+				}
+			}
+		}
+	}
+	EDG_KTP_mission_4_23 = {
+		icon = mission_indian_trade_company
+		position = 23
+		required_missions = {
+			EDG_KTP_mission_4_22
+			EDG_KTP_mission_5_22
+		}
+		provinces_to_highlight = {
+			country_or_non_sovereign_subject_holds = ROOT
+			is_city = yes
+			OR = {
+				AND = {
+					has_port = yes
+					NOT = {
+						AND = {
+							is_city = yes
+							has_port = yes
+							OR = {
+								has_building = marketplace
+								has_building = trade_depot
+								has_building = stock_exchange
+							}
+							OR = {
+								has_building = dock
+								has_building = drydock
+							}
+						}
+					}
+					ROOT = {
+						NOT = {
+							num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+								value = 4
+								is_city = yes
+								has_port = yes
+								OR = {
+									has_building = marketplace
+									has_building = trade_depot
+									has_building = stock_exchange
+								}
+								OR = {
+									has_building = dock
+									has_building = drydock
+								}
+							}
+						}
+					}
+				}
+				AND = {
+					province_has_center_of_trade_of_level = 1
+					NOT = { province_has_center_of_trade_of_level = 2 }
+					ROOT = {
+						NOT = {
+							num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+								value = 2
+								is_city = yes
+								province_has_center_of_trade_of_level = 2
+							}
+						}
+					}
+				}
+			}
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 4
+				is_city = yes
+				has_port = yes
+				OR = {
+					has_building = marketplace
+					has_building = trade_depot
+					has_building = stock_exchange
+				}
+				OR = {
+					has_building = dock
+					has_building = drydock
+				}
+			}
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 2
+				is_city = yes
+				province_has_center_of_trade_of_level = 2
+			}
+			num_of_light_ship = 12
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.115
+				insight_tooltip = EDG_KTP_mission_4_23_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				add_country_modifier = {
+					name = EDG_KTPEvents_115_modifier
+					duration = 7300
+				}
+			}
+			custom_tooltip = EDG_SPACE_TT
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_econ_overlord_event_tt
+				first_limit = "is_subject = yes"
+				first_effect = "
+					if = {
+						limit = { is_subject = yes }
+						overlord = {
+							tooltip = {
+								country_event = {
+									id = EDG_KTPEvents.116
+									days = 1
+								}
+								custom_tooltip = EDG_SPACE_TT
+								custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+								add_dip_power = 75
+								add_country_modifier = {
+									name = EDG_KTPEvents_116_modifier
+									duration = 7300
+								}
+							}
+						}
+					}
+					else = { custom_tooltip = EDG_KTP_mission_4_23_tt_2 }
+				"
+			}
+			hidden_effect = {
+				if = {
+					limit = { is_subject = yes }
+					overlord = {
+						country_event = {
+							id = EDG_KTPEvents.116
+							days = 1
+						}
+					}
+				}
+			}
+		}
+	}
+}
+EDG_KTP_mission_5 = {
+	slot = 5
+	generic = no
+	ai = yes
+	has_country_shield = yes
+	potential = {
+		custom_trigger_tooltip = {
+			tooltip = EDG_KTP_condition_order_identity_tt
+			OR = {
+				tag = KTP
+				was_tag = KTP
+			}
+		}
+	}
+	EDG_KTP_mission_5_2 = {
+		icon = mission_interfaith_relations
+		position = 2
+		required_missions = { EDG_KTP_mission_4_1 }
+		provinces_to_highlight = {
+			owner = { war_with = ROOT }
+			NOT = { controlled_by = ROOT }
+		}
+		trigger = {
+			custom_trigger_tooltip = {
+				tooltip = EDG_KTP_mission_5_2_tt_2
+				any_country = {
+					war_with = ROOT
+					ROOT = {
+						war_score_against = {
+							who = PREV
+							value = 50
+						}
+					}
+				}
+			}
+		}
+		effect = {
+			every_owned_province = { infantry = ROOT }
+			custom_tooltip = EDG_SPACE_TT
+			add_estate_loyalty = {
+				estate = all
+				loyalty = 10
+			}
+			custom_tooltip = EDG_SPACE_TT
+			#我们...胜利了？
+			country_event_with_insight = {
+				id = EDG_KTPEvents.21
+				insight_tooltip = EDG_KTP_mission_5_2_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				custom_tooltip = EDG_KTPEvents.21.1.tt
+				custom_tooltip = EDG_SPACE_TT
+				add_stability = 1
+				add_prestige_or_monarch_power = { amount = 25 }
+			}
+		}
+	}
+	EDG_KTP_mission_5_5 = { # 那波利的群山
+		icon = mission_portuguese_interference
+		position = 5
+		required_missions = { EDG_KTP_mission_4_4 }
+		provinces_to_highlight = {
+			OR = { # 范围：那波利。
+				area = naples_area
+				# 范围：卡拉布里亚。
+				area = calabria_area
+				# 范围：阿普利亚。
+				area = apulia_area
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = { # 范围：那波利。
+			naples_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			# 范围：卡拉布里亚。
+			calabria_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			# 范围：阿普利亚。
+			apulia_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.29
+				insight_tooltip = EDG_KTP_mission_5_5_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				EDG_KTP_mission_5_5_event_reward_effect = yes
+				custom_tooltip = EDG_KTP_mission_5_5_tt_2
+				custom_tooltip = EDG_SPACE_TT
+				add_army_tradition = 10
+				add_mil_power = 50
+				custom_tooltip = EDG_SPACE_TT
+				add_country_modifier = {
+					name = EDG_KTPEvents_29_modifier
+					duration = 7300
+				}
+			}
+		}
+	}
+	EDG_KTP_mission_5_7 = { # 海军支线：卷土重来 → 乘风破浪 → 未雨绸缪 → 殊途同归
+		icon = challenge_spanish_power
+		position = 7
+		required_missions = { EDG_KTP_mission_4_6 }
+		provinces_to_highlight = {
+			owned_by = ROOT
+			has_port = yes
+		}
+		trigger = {
+			num_of_transport = 10
+			OR = {
+				num_of_galley = 15
+				num_of_heavy_ship = 5
+			}
+			num_of_admirals = 1
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.41
+				insight_tooltip = EDG_KTP_mission_5_7_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				custom_tooltip = EDG_KTP_mission_5_7_tt_2
+				add_country_modifier = {
+					name = EDG_KTPEvents_41_modifier_2
+					duration = -1
+				}
+				custom_tooltip = EDG_SPACE_TT
+				add_navy_tradition = 10
+				custom_tooltip = EDG_SPACE_TT
+				add_country_modifier = {
+					name = EDG_KTPEvents_41_modifier
+					duration = 5475
+				}
+			}
+			custom_tooltip = EDG_SPACE_TT
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_if_we_are_still_papal_knight_order_tt
+				first_limit = "
+					is_subject_of_type_with_overlord = {
+						who = PAP
+						type = EDG_PAP_knight_order
+					}
+					has_government_mechanic = EDG_KTP_papal_suspicion_mechanic
+				"
+				first_effect = "
+					add_government_power = {
+						mechanic_type = EDG_KTP_papal_suspicion_mechanic
+						power_type = EDG_KTP_papal_suspicion
+						value = 2.5
+					}
+				"
+			}
+		}
+	}
+	EDG_KTP_mission_5_8 = { # 补给支线：舰队与亚历山大港就绪后修建粮仓，不阻挡开罗方向进军
+		icon = mission_rb_take_gibraltar
+		position = 8
+		required_missions = {
+			EDG_KTP_mission_5_7
+			EDG_KTP_mission_4_7
+		}
+		provinces_to_highlight = {
+			OR = {
+				area = cyrenaica_area
+				area = delta_area
+			}
+			has_port = yes
+			NOT = {
+				AND = {
+					country_or_non_sovereign_subject_holds = ROOT
+					OR = {
+						has_building = dock
+						has_building = drydock
+					}
+					NOT = { devastation = 10 }
+				}
+			}
+			ROOT = {
+				NOT = {
+					num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+						value = 3
+						OR = {
+							area = cyrenaica_area
+							area = delta_area
+						}
+						has_port = yes
+						OR = {
+							has_building = dock
+							has_building = drydock
+						}
+						NOT = { devastation = 10 }
+					}
+				}
+			}
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 3
+				OR = {
+					area = cyrenaica_area
+					area = delta_area
+				}
+				has_port = yes
+				OR = {
+					has_building = dock
+					has_building = drydock
+				}
+				NOT = { devastation = 10 }
+			}
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.43
+				insight_tooltip = EDG_KTP_mission_5_8_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				custom_tooltip = EDG_KTP_mission_5_8_tt_3
+				add_country_modifier = {
+					name = EDG_KTP_mission_5_8_modifier
+					duration = -1
+				}
+				custom_tooltip = EDG_SPACE_TT
+				# 范围：昔兰尼加。
+				cyrenaica_area = {
+					limit = {
+						country_or_non_sovereign_subject_holds = ROOT
+						has_port = yes
+					}
+					add_province_modifier = {
+						name = EDG_KTPEvents_43_modifier
+						duration = 7300
+					}
+				}
+				# 范围：尼罗河三角洲。
+				delta_area = {
+					limit = {
+						country_or_non_sovereign_subject_holds = ROOT
+						has_port = yes
+					}
+					add_province_modifier = {
+						name = EDG_KTPEvents_43_modifier
+						duration = 7300
+					}
+				}
+				custom_tooltip = EDG_SPACE_TT
+				add_adm_power = 50
+			}
+			custom_tooltip = EDG_SPACE_TT
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_if_we_are_still_papal_knight_order_tt
+				first_limit = "
+					is_subject_of_type_with_overlord = {
+						who = PAP
+						type = EDG_PAP_knight_order
+					}
+					has_government_mechanic = EDG_KTP_papal_suspicion_mechanic
+				"
+				first_effect = "
+					add_government_power = {
+						mechanic_type = EDG_KTP_papal_suspicion_mechanic
+						power_type = EDG_KTP_papal_suspicion
+						value = 2.5
+					}
+				"
+			}
+		}
+	}
+	EDG_KTP_mission_5_10 = { # 朝圣支线终点：取得圣城并完成补给、传教和恢复；不依赖同排主线任务完成
+		icon = mission_mnd_khm_restore_angkor
+		position = 10
+		required_missions = {
+			EDG_KTP_mission_5_8
+			EDG_KTP_mission_4_9
+		}
+		provinces_to_highlight = {
+			OR = {
+				AND = {
+					area = palestine_area
+					NOT = { country_or_non_sovereign_subject_holds = ROOT }
+				}
+				AND = {
+					province_id = 379
+					OR = {
+						NOT = { owned_by = ROOT }
+						NOT = { is_core = ROOT }
+						NOT = { controlled_by = ROOT }
+						has_siege = yes
+						NOT = { religion = catholic }
+						NOT = {
+							OR = {
+								has_building = temple
+								has_building = cathedral
+							}
+						}
+						devastation = 1
+						unrest = 1
+					}
+				}
+				AND = {
+					province_id = 364
+					devastation = 10
+				}
+			}
+		}
+		trigger = { # 省份：耶路撒冷。
+			owns_core_province = 379
+			# 范围：巴勒斯坦。
+			palestine_area = {
+				type = all
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+			# 省份：耶路撒冷。
+			379 = {
+				owned_by = ROOT
+				controlled_by = ROOT
+				has_siege = no
+				religion = catholic
+				OR = {
+					has_building = temple
+					has_building = cathedral
+				}
+				NOT = { devastation = 1 }
+				NOT = { unrest = 1 }
+			}
+			# 省份：加沙。
+			364 = { NOT = { devastation = 10 } }
+			is_at_war = no
+			stability = 1
+		}
+		effect = {
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_mission_5_10_tt_2
+				first_limit = "
+					379 = {
+						OR = {
+							has_great_project = {
+								type = holy_city_jerusalem
+								tier = 0
+							}
+							has_great_project = {
+								type = holy_city_jerusalem
+								tier = 1
+							}
+						}
+						NOT = {
+							has_great_project = {
+								type = holy_city_jerusalem
+								tier = 3
+							}
+						}
+					}
+				"
+				first_effect = "custom_tooltip = EDG_KTP_mission_5_10_tt_3"
+			}
+			hidden_effect = {
+				if = {
+					limit = {
+						379 = {
+							OR = {
+								has_great_project = {
+									type = holy_city_jerusalem
+									tier = 0
+								}
+								has_great_project = {
+									type = holy_city_jerusalem
+									tier = 1
+								}
+							}
+							NOT = {
+								has_great_project = {
+									type = holy_city_jerusalem
+									tier = 3
+								}
+							}
+						}
+					}
+					379 = {
+						if = {
+							limit = {
+								has_great_project = {
+									type = holy_city_jerusalem
+									tier = 2
+								}
+							}
+							add_great_project_tier = {
+								type = holy_city_jerusalem
+								tier = 1
+							}
+						}
+						else_if = {
+							limit = {
+								has_great_project = {
+									type = holy_city_jerusalem
+									tier = 1
+								}
+							}
+							add_great_project_tier = {
+								type = holy_city_jerusalem
+								tier = 2
+							}
+						}
+						else = {
+							add_great_project_tier = {
+								type = holy_city_jerusalem
+								tier = 3
+							}
+						}
+					}
+				}
+			}
+			custom_tooltip = EDG_SPACE_TT
+			country_event_with_insight = {
+				id = EDG_KTPEvents.46
+				insight_tooltip = EDG_KTP_mission_5_10_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				EDG_KTP_mission_5_10_event_reward_effect = yes # 省份：耶路撒冷。
+				379 = {
+					add_province_modifier = {
+						name = EDG_KTPEvents_46_modifier
+						duration = -1
+					}
+				}
+				custom_tooltip = EDG_SPACE_TT
+				add_papal_influence = 50
+				add_prestige = 10
+			}
+			custom_tooltip = EDG_SPACE_TT
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_if_we_are_still_papal_knight_order_tt
+				first_limit = "
+					is_subject_of_type_with_overlord = {
+						who = PAP
+						type = EDG_PAP_knight_order
+					}
+					has_government_mechanic = EDG_KTP_papal_suspicion_mechanic
+				"
+				first_effect = "
+					add_government_power = {
+						mechanic_type = EDG_KTP_papal_suspicion_mechanic
+						power_type = EDG_KTP_papal_suspicion
+						value = 2.5
+					}
+				"
+			}
+		}
+	}
+	# 第11—20行：各任务分别触发奖励事件，并展示与事件一致的奖励预览。
+	# 战后重建；第13行，第5列。
+	EDG_KTP_mission_5_13 = {
+		icon = prosperity_for_all
+		position = 13
+		required_missions = { EDG_KTP_mission_4_12 }
+		provinces_to_highlight = {
+			owned_by = ROOT
+			devastation = 0.001
+		}
+		trigger = {
+			NOT = { has_disaster = EDG_KTP_the_distance_between_us_and_evil_disaster }
+			NOT = { any_owned_province = { devastation = 0.001 } }
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.79
+				insight_tooltip = EDG_KTP_mission_5_13_tt_2
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				add_country_modifier = {
+					name = EDG_KTP_reconstruction_devastation_modifier
+					duration = -1
+				}
+				custom_tooltip = EDG_SPACE_TT
+				add_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+				custom_tooltip = EDG_SPACE_TT
+				add_country_modifier = {
+					name = EDG_KTPEvents_79_modifier
+					duration = 5475
+				}
+			}
+		}
+	}
+	# 百废待兴；第14行，第5列。
+	EDG_KTP_mission_5_14 = {
+		icon = renaissance_city
+		position = 14
+		required_missions = { EDG_KTP_mission_5_13 }
+		provinces_to_highlight = {
+			owned_by = ROOT
+			is_state = yes
+			is_state_core = ROOT
+			is_prosperous = no
+		}
+		trigger = {
+			num_of_owned_provinces_with = {
+				value = 25
+				is_state = yes
+				is_state_core = ROOT
+				is_prosperous = yes
+			}
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.80
+				insight_tooltip = EDG_KTP_mission_5_14_tt_2
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				custom_tooltip = EDG_KTP_all_states_prosperity_tt
+				hidden_effect = {
+					every_owned_province = { clr_province_flag = EDG_KTP_prosperity_visited_flag }
+					every_owned_province = {
+						limit = {
+							is_state = yes
+							NOT = { has_province_flag = EDG_KTP_prosperity_visited_flag }
+						}
+						add_prosperity = 25
+						every_province_in_state = {
+							limit = { owned_by = ROOT }
+							set_province_flag = EDG_KTP_prosperity_visited_flag
+						}
+					}
+					every_owned_province = { clr_province_flag = EDG_KTP_prosperity_visited_flag }
+				}
+				custom_tooltip = EDG_SPACE_TT
+				add_country_modifier = {
+					name = EDG_KTP_reconstruction_prosperity_modifier
+					duration = 7300
+				}
+				custom_tooltip = EDG_SPACE_TT
+				add_country_modifier = {
+					name = EDG_KTPEvents_80_modifier_1
+					duration = -1
+				}
+			}
+		}
+	}
+	# 贯通南北；第15行，第5列。
+	EDG_KTP_mission_5_15 = {
+		icon = crusader_fleet
+		position = 15
+		required_missions = { EDG_KTP_mission_5_14 }
+		provinces_to_highlight = {
+			country_or_non_sovereign_subject_holds = ROOT
+			OR = {
+				OR = {
+					area = tunisia_area
+					area = djerba_area
+					area = tripolitania_area
+				}
+				OR = {
+					area = western_sicily_area
+					area = sicily_area
+					area = naples_area
+					area = calabria_area
+					area = apulia_area
+				}
+			}
+			NOT = {
+				OR = {
+					has_building = dock
+					has_building = drydock
+				}
+			}
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 5
+				OR = {
+					area = tunisia_area
+					area = djerba_area
+					area = tripolitania_area
+				}
+				OR = {
+					has_building = dock
+					has_building = drydock
+				}
+			}
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 5
+				OR = {
+					area = western_sicily_area
+					area = sicily_area
+					area = naples_area
+					area = calabria_area
+					area = apulia_area
+				}
+				OR = {
+					has_building = dock
+					has_building = drydock
+				}
+			}
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.82
+				insight_tooltip = EDG_KTP_mission_5_15_tt_2
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				complex_dynamic_effect_without_alternative = {
+					first_custom_tooltip = EDG_KTP_mission_5_15_tt_3
+					first_limit = "341 = { country_or_non_sovereign_subject_holds = ROOT }"
+					first_effect = "
+						341 = {
+							add_permanent_province_modifier = {
+								name = EDG_KTPEvents_82_modifier_1
+								duration = -1
+							}
+						}
+					"
+					second_custom_tooltip = EDG_KTP_mission_5_15_tt_4
+					second_limit = "354 = { country_or_non_sovereign_subject_holds = ROOT }"
+					second_effect = "
+						354 = {
+							add_permanent_province_modifier = {
+								name = EDG_KTPEvents_82_modifier_1
+								duration = -1
+							}
+						}
+					"
+				}
+				custom_tooltip = EDG_SPACE_TT
+				101 = {
+					add_trade_modifier = {
+						who = ROOT
+						duration = -1
+						power = 50
+						key = EDG_KTP_north_south_trade
+					}
+				}
+				custom_tooltip = EDG_SPACE_TT
+				add_country_modifier = {
+					name = EDG_KTPEvents_82_modifier_2
+					duration = 7300
+				}
+				add_country_modifier = {
+					name = EDG_KTPEvents_82_modifier_3
+					duration = -1
+				}
+			}
+		}
+	}
+	# 山门洞开；第17行，第5列。
+	EDG_KTP_mission_5_17 = {
+		icon = the_alpine_wall
+		position = 17
+		required_missions = { EDG_KTP_mission_4_16 }
+		provinces_to_highlight = {
+			OR = {
+				area = tirol_area
+				province_id = 205
+				province_id = 1871
+				province_id = 1873
+				province_id = 4719
+				province_id = 4722
+			}
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 5
+				OR = {
+					area = tirol_area
+					province_id = 205
+					province_id = 1871
+					province_id = 1873
+					province_id = 4719
+					province_id = 4722
+				}
+			}
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.87
+				insight_tooltip = EDG_KTP_mission_5_17_tt_2
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				every_province = {
+					limit = {
+						OR = {
+							area = tirol_area
+							province_id = 205
+							province_id = 1871
+							province_id = 1873
+							province_id = 4719
+							province_id = 4722
+						}
+						country_or_non_sovereign_subject_holds = ROOT
+						controlled_by = owner
+						OR = {
+							owned_by = ROOT
+							owner = { NOT = { liberty_desire = 50 } }
+						}
+					}
+					add_permanent_province_modifier = {
+						name = EDG_KTPEvents_87_modifier
+						duration = -1
+					}
+				}
+				custom_tooltip = EDG_SPACE_TT
+				add_country_modifier = {
+					name = EDG_KTP_alpine_mercenaries_modifier
+					duration = -1
+				}
+				custom_tooltip = EDG_SPACE_TT
+				custom_tooltip = EDG_KTPEvents.87.1.tt
+				hidden_effect = { set_country_flag = EDG_KTP_mission_5_17_glory_reward_flag }
+			}
+		}
+	}
+	# 雷蒂亚之舞；第18行，第5列。
+	EDG_KTP_mission_5_18 = {
+		icon = the_imperial_border
+		position = 18
+		required_missions = { EDG_KTP_mission_5_17 }
+		provinces_to_highlight = {
+			region = south_german_region
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 30
+				region = south_german_region
+			}
+		}
+		effect = {
+			custom_tooltip = EDG_KTP_mission_5_18_tt_2
+			custom_tooltip = EDG_SPACE_TT
+			country_event_with_insight = {
+				id = EDG_KTPEvents.90
+				insight_tooltip = EDG_KTP_mission_5_18_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				custom_tooltip = EDG_KTPEvents.90.1.tt
+				hidden_effect = { set_country_flag = EDG_KTP_mission_5_18_glory_reward_flag }
+				custom_tooltip = EDG_SPACE_TT
+				add_country_modifier = {
+					name = EDG_KTPEvents_90_modifier
+					duration = -1
+				}
+			}
+		}
+	}
+	EDG_KTP_mission_5_22 = {
+		icon = sources_of_trade
+		position = 22
+		required_missions = { EDG_KTP_mission_4_21 }
+		provinces_to_highlight = {
+			country_or_non_sovereign_subject_holds = ROOT
+			is_city = yes
+			OR = {
+				AND = {
+					NOT = {
+						AND = {
+							is_city = yes
+							OR = {
+								has_building = workshop
+								has_building = counting_house
+							}
+							OR = {
+								has_building = marketplace
+								has_building = trade_depot
+								has_building = stock_exchange
+							}
+						}
+					}
+					ROOT = {
+						NOT = {
+							num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+								value = 5
+								is_city = yes
+								OR = {
+									has_building = workshop
+									has_building = counting_house
+								}
+								OR = {
+									has_building = marketplace
+									has_building = trade_depot
+									has_building = stock_exchange
+								}
+							}
+						}
+					}
+				}
+				AND = {
+					province_has_center_of_trade_of_level = 1
+					NOT = { province_has_center_of_trade_of_level = 2 }
+					ROOT = {
+						NOT = {
+							num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+								value = 1
+								is_city = yes
+								province_has_center_of_trade_of_level = 2
+							}
+						}
+					}
+				}
+			}
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 5
+				is_city = yes
+				OR = {
+					has_building = workshop
+					has_building = counting_house
+				}
+				OR = {
+					has_building = marketplace
+					has_building = trade_depot
+					has_building = stock_exchange
+				}
+			}
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 1
+				is_city = yes
+				province_has_center_of_trade_of_level = 2
+			}
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.107
+				insight_tooltip = EDG_KTP_mission_5_22_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				custom_tooltip = EDG_KTPEvents.107.1.tt
+				hidden_effect = {
+					for = {
+						amount = 3
+						effect = "
+							random_owned_province = {
+								limit = {
+									AND = {
+										is_city = yes
+										OR = {
+											has_building = workshop
+											has_building = counting_house
+										}
+										OR = {
+											has_building = marketplace
+											has_building = trade_depot
+											has_building = stock_exchange
+										}
+									}
+									NOT = { has_province_modifier = EDG_KTPEvents_107_modifier }
+								}
+								add_province_modifier = {
+									name = EDG_KTPEvents_107_modifier
+									duration = 7300
+								}
+							}
+						"
+					}
+				}
+				custom_tooltip = EDG_SPACE_TT
+				add_dip_power = 75
+			}
+			custom_tooltip = EDG_SPACE_TT
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_econ_overlord_event_tt
+				first_limit = "is_subject = yes"
+				first_effect = "
+					if = {
+						limit = { is_subject = yes }
+						overlord = {
+							tooltip = {
+								country_event = {
+									id = EDG_KTPEvents.108
+									days = 1
+								}
+								custom_tooltip = EDG_SPACE_TT
+								custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+								add_dip_power = 75
+								add_mercantilism = 1
+							}
+						}
+					}
+					else = { custom_tooltip = EDG_KTP_mission_5_22_tt_2 }
+				"
+			}
+			hidden_effect = {
+				if = {
+					limit = { is_subject = yes }
+					overlord = {
+						country_event = {
+							id = EDG_KTPEvents.108
+							days = 1
+						}
+					}
+				}
+			}
+		}
+	}
+	EDG_KTP_mission_5_23 = {
+		icon = support_the_bulk_trades
+		position = 23
+		required_missions = { EDG_KTP_mission_5_22 }
+		provinces_to_highlight = {
+			country_or_non_sovereign_subject_holds = ROOT
+			is_city = yes
+			OR = {
+				AND = {
+					has_port = yes
+					NOT = {
+						AND = {
+							is_city = yes
+							has_port = yes
+							OR = {
+								has_building = dock
+								has_building = drydock
+							}
+							OR = {
+								has_building = shipyard
+								has_building = grand_shipyard
+							}
+						}
+					}
+					ROOT = {
+						NOT = {
+							num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+								value = 5
+								is_city = yes
+								has_port = yes
+								OR = {
+									has_building = dock
+									has_building = drydock
+								}
+								OR = {
+									has_building = shipyard
+									has_building = grand_shipyard
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 5
+				is_city = yes
+				has_port = yes
+				OR = {
+					has_building = dock
+					has_building = drydock
+				}
+				OR = {
+					has_building = shipyard
+					has_building = grand_shipyard
+				}
+			}
+			num_of_light_ship = 15
+			num_of_transport = 10
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.117
+				insight_tooltip = EDG_KTP_mission_5_23_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				add_country_modifier = {
+					name = EDG_KTPEvents_117_modifier
+					duration = 7300
+				}
+			}
+			custom_tooltip = EDG_SPACE_TT
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_econ_overlord_event_tt
+				first_limit = "is_subject = yes"
+				first_effect = "
+					if = {
+						limit = { is_subject = yes }
+						overlord = {
+							tooltip = {
+								country_event = {
+									id = EDG_KTPEvents.118
+									days = 1
+								}
+								custom_tooltip = EDG_SPACE_TT
+								custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+								add_country_modifier = {
+									name = EDG_KTPEvents_118_modifier
+									duration = 7300
+								}
+							}
+						}
+					}
+					else = { custom_tooltip = EDG_KTP_mission_5_23_tt_2 }
+				"
+			}
+			hidden_effect = {
+				if = {
+					limit = { is_subject = yes }
+					overlord = {
+						country_event = {
+							id = EDG_KTPEvents.118
+							days = 1
+						}
+					}
+				}
+			}
+		}
+	}
+	EDG_KTP_mission_5_24 = {
+		icon = mission_hanseatic_city
+		position = 24
+		required_missions = {
+			EDG_KTP_mission_4_23
+			EDG_KTP_mission_5_23
+		}
+		provinces_to_highlight = {
+			country_or_non_sovereign_subject_holds = ROOT
+			is_city = yes
+			OR = {
+				AND = {
+					has_port = yes
+					province_has_center_of_trade_of_level = 1
+					NOT = {
+						AND = {
+							is_city = yes
+							has_port = yes
+							province_has_center_of_trade_of_level = 2
+						}
+					}
+					ROOT = {
+						NOT = {
+							num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+								value = 3
+								is_city = yes
+								has_port = yes
+								province_has_center_of_trade_of_level = 2
+							}
+						}
+					}
+				}
+			}
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				value = 3
+				is_city = yes
+				has_port = yes
+				province_has_center_of_trade_of_level = 2
+			}
+			num_of_light_ship = 18
+			custom_trigger_tooltip = {
+				tooltip = EDG_KTP_mission_5_24_tt_3
+				variable_arithmetic_trigger = {
+					export_to_variable = {
+						which = EDG_KTP_econ_income_value_variable
+						value = monthly_income
+					}
+					export_to_variable = {
+						which = EDG_KTP_econ_income_share_variable
+						value = trigger_value:trade_income_percentage
+					}
+					multiply_variable = {
+						which = EDG_KTP_econ_income_value_variable
+						which = EDG_KTP_econ_income_share_variable
+					}
+					check_variable = {
+						which = EDG_KTP_econ_income_value_variable
+						value = 12
+					}
+				}
+			}
+		}
+		effect = {
+			country_event_with_insight = {
+				id = EDG_KTPEvents.123
+				insight_tooltip = EDG_KTP_mission_5_24_tt_1
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+			tooltip = {
+				add_dip_power = 100
+				add_country_modifier = {
+					name = EDG_KTPEvents_123_modifier
+					duration = -1
+				}
+			}
+			custom_tooltip = EDG_SPACE_TT
+			complex_dynamic_effect = {
+				first_custom_tooltip = EDG_KTP_econ_overlord_event_tt
+				first_limit = "is_subject = yes"
+				first_effect = "
+					if = {
+						limit = { is_subject = yes }
+						overlord = {
+							tooltip = {
+								country_event = {
+									id = EDG_KTPEvents.124
+									days = 1
+								}
+								custom_tooltip = EDG_SPACE_TT
+								custom_tooltip = EDG_KTP_event_effect_preview_header_tt
+								add_dip_power = 100
+								add_country_modifier = {
+									name = EDG_KTPEvents_124_modifier
+									duration = -1
+								}
+							}
+						}
+					}
+					else = { custom_tooltip = EDG_KTP_mission_5_24_tt_2 }
+				"
+			}
+			hidden_effect = {
+				if = {
+					limit = { is_subject = yes }
+					overlord = {
+						country_event = {
+							id = EDG_KTPEvents.124
+							days = 1
+						}
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,36 @@
+EDG_shiite_Caliph_interaction_button_3_effect_opinion_modifier = {
+	opinion = -50
+	yearly_decay = 2
+	max = 50
+	min = -200
+}
+EDG_shiite_Caliph_interaction_button_4_effect_opinion_modifier = {
+	opinion = -75
+	yearly_decay = 2
+	max = 50
+	min = -200
+}
+EDG_shiite_Caliph_interaction_button_5_effect_opinion_modifier = {
+	opinion = -25
+	yearly_decay = 1
+	max = 50
+	min = -25
+}
+EDG_EDG_Alawite_Caliph_interaction_button_3_effect_opinion_modifier = {
+	opinion = -50
+	yearly_decay = 2
+	max = 50
+	min = -200
+}
+EDG_EDG_Alawite_Caliph_interaction_button_4_effect_opinion_modifier = {
+	opinion = -75
+	yearly_decay = 2
+	max = 50
+	min = -200
+}
+EDG_EDG_Alawite_Caliph_interaction_button_5_effect_opinion_modifier = {
+	opinion = -25
+	yearly_decay = 1
+	max = 50
+	min = -25
+}

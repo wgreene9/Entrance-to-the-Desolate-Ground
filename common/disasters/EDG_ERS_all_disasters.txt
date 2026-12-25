@@ -131,13 +131,12 @@ EDG_ERS_Iran_further_division_crisis = {#伊朗再分裂危机
 	}	
     on_monthly = {
 		events = {
-            100 = mission_EDGERSmission_disasters.112
-		    100 = mission_EDGERSmission_disasters.122
-		    100 = mission_EDGERSmission_disasters.132
-		    100 = mission_EDGERSmission_disasters.142
-		    100 = mission_EDGERSmission_disasters.152
-		    100 = mission_EDGERSmission_disasters.162
-		    100 = mission_EDGERSmission_disasters.172
+            mission_EDGERSmission_disasters.112
+		    mission_EDGERSmission_disasters.122
+		    mission_EDGERSmission_disasters.132
+		    mission_EDGERSmission_disasters.142
+		    mission_EDGERSmission_disasters.152
+		    mission_EDGERSmission_disasters.162
          }
 		random_events = {
 			1000 = 0

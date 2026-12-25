@@ -10,11 +10,11 @@ EDG_ERS_new_Asha_Wahishta_ability = {#新阿沙·瓦希什塔
             base_monthly_growth = 0.25
             reset_on_new_ruler = no
             scaled_modifier = {
-                has_government_power = {
+                trigger = { has_government_power = {
 					mechanic_type = EDG_ERS_new_Asha_Wahishta_ability
 					power_type = EDG_ERS_new_Asha_Wahishta_power
 					value = 0
-				}
+				} }
                 modifier = {
                     land_morale = 0.20 #善行（物理）
                     global_missionary_strength = 0.05 #善思（迫真）
@@ -27,11 +27,11 @@ EDG_ERS_new_Asha_Wahishta_ability = {#新阿沙·瓦希什塔
                 end_value = 100
             }
             reverse_scaled_modifier = {
-                has_government_power = {
+                trigger = { NOT = { has_government_power = {
 					mechanic_type = EDG_ERS_new_Asha_Wahishta_ability
 					power_type = EDG_ERS_new_Asha_Wahishta_power
 					value = 0
-				}
+				} } }
                 modifier = {
                     land_morale = -0.20 #善行（物理）
                     global_missionary_strength = -0.05 #善思（迫真）

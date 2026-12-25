@@ -29,7 +29,7 @@ EDG_OrientalPalace = {
 	#can we build it?
 	build_trigger = {
 		or = {
-			has_country_flag = EDG_OrientalPalace_enable_flag
+			owner = { has_country_flag = EDG_OrientalPalace_enable_flag }
 			and = {
 				owner = { full_idea_group = administrative_ideas }
 				EDG_monument_SPA_trigger = yes
@@ -53,7 +53,7 @@ EDG_OrientalPalace = {
 	#can our country use it?
 	can_use_modifiers_trigger = {
 		or = {
-			has_country_flag = EDG_OrientalPalace_enable_flag
+			owner = { has_country_flag = EDG_OrientalPalace_enable_flag }
 			and = {
 				owner = { full_idea_group = administrative_ideas }
 				EDG_monument_SPA_trigger = yes
@@ -69,7 +69,7 @@ EDG_OrientalPalace = {
 	#can our country upgrade it?
 	can_upgrade_trigger = {
 		or = {
-			has_country_flag = EDG_OrientalPalace_enable_flag
+			owner = { has_country_flag = EDG_OrientalPalace_enable_flag }
 			and = {
 				owner = { full_idea_group = administrative_ideas }
 				EDG_monument_SPA_trigger = yes

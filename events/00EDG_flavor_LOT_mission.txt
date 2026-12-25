@@ -634,7 +634,7 @@ country_event = {#选择巴伐利亚首府
     64 = {
       add_permanent_province_modifier = {
         name = EDG_flavor_LOT_mission_20_a_province_modifier
-        duration = duration = -1
+        duration = -1
       }
     }
     custom_tooltip = EDG_BRG_permanent_province_modifier_tt
@@ -649,7 +649,7 @@ country_event = {#选择巴伐利亚首府
     65 = {
       add_permanent_province_modifier = {
         name = EDG_flavor_LOT_mission_20_b_province_modifier
-        duration = duration = -1
+        duration = -1
       }
     }
     custom_tooltip = EDG_BRG_permanent_province_modifier_tt
@@ -664,7 +664,7 @@ country_event = {#选择巴伐利亚首府
     2955 = {
       add_permanent_province_modifier = {
         name = EDG_flavor_LOT_mission_20_c_province_modifier
-        duration = duration = -1
+         duration = -1
       }
     }
     custom_tooltip = EDG_BRG_permanent_province_modifier_tt
@@ -759,7 +759,7 @@ country_event = {#$YEAR$年征兵法案
     custom_tooltip = EDG_flavor_LOT_mission_22_c_tt
     hidden_effect = {
       every_owned_province = { 
-        limit = { add_base_manpower = 5 }
+        limit = { base_manpower = 5 }
         root = { add_manpower = 0.25 }
       }
     }
@@ -878,7 +878,6 @@ country_event = {#扩大莱茵兰投资？
     lower_rhineland_area = {
       remove_province_modifier = EDG_mission_LOT_3_6_province_modifier
       add_province_modifier = {
-      remove_province_modifier = EDG_mission_LOT_3_6_province_modifier
         name = EDG_mission_LOT_3_6_province_modifier_upgrade
         duration = 9125
       }

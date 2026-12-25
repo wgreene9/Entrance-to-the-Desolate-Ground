@@ -2958,11 +2958,15 @@ country_event = {#帝国议会	其他国家投票
 	picture = EDG_SPACE_EVENT_PICTURE
 	is_triggered_only = yes
 	trigger = {
-		is_part_of_hre = yes
-		NOT = { has_country_flag = has_EDG_flavorHRE_102_vote_finished_flag }
-		NOT = { has_country_flag = has_EDG_flavorHRE_102_voting_flag }
-		has_saved_global_event_target = EDG_flavorHRE_100_aim_target_yes
-		event_target:EDG_flavorHRE_100_aim_target_yes = { exists = yes }
+		if = {
+			limit = { has_saved_global_event_target = EDG_flavorHRE_100_aim_target_yes }
+			is_part_of_hre = yes
+			NOT = { has_country_flag = has_EDG_flavorHRE_102_vote_finished_flag }
+			NOT = { has_country_flag = has_EDG_flavorHRE_102_voting_flag }
+			has_saved_global_event_target = EDG_flavorHRE_100_aim_target_yes
+			event_target:EDG_flavorHRE_100_aim_target_yes = { exists = yes }
+		}
+		else = { always = no }
 	}
 	immediate = {
 		hidden_effect = {
@@ -2979,103 +2983,176 @@ country_event = {#帝国议会	其他国家投票
 			factor = 8
 			modifier = {
 				factor = 0
-				OR = {
-					is_rival = EDG_flavorHRE_100_aim_target_yes
-					is_enemy = EDG_flavorHRE_100_aim_target_yes
-					is_league_enemy = EDG_flavorHRE_100_aim_target_yes
+
+				if = {
+					limit = { has_saved_global_event_target = EDG_flavorHRE_100_aim_target_yes }
+					OR = {
+						is_rival = event_target:EDG_flavorHRE_100_aim_target_yes
+						is_enemy = event_target:EDG_flavorHRE_100_aim_target_yes
+						is_league_enemy = event_target:EDG_flavorHRE_100_aim_target_yes
+					}
 				}
+				else = { always = no }
 			}
 			modifier = {
 				factor = 1.2
-				has_opinion = {
-					who = EDG_flavorHRE_100_aim_target_yes
-					value = 10
+
+				if = {
+					limit = { has_saved_global_event_target = EDG_flavorHRE_100_aim_target_yes }
+					has_opinion = {
+						who = event_target:EDG_flavorHRE_100_aim_target_yes
+						value = 10
+					}
 				}
+				else = { always = no }
 			}
 			modifier = {
 				factor = 1.5
-				has_opinion = {
-					who = EDG_flavorHRE_100_aim_target_yes
-					value = 50
+
+				if = {
+					limit = { has_saved_global_event_target = EDG_flavorHRE_100_aim_target_yes }
+					has_opinion = {
+						who = event_target:EDG_flavorHRE_100_aim_target_yes
+						value = 50
+					}
 				}
+				else = { always = no }
 			}
 			modifier = {
 				factor = 1.5
-				has_opinion = {
-					who = EDG_flavorHRE_100_aim_target_yes
-					value = 100
+
+				if = {
+					limit = { has_saved_global_event_target = EDG_flavorHRE_100_aim_target_yes }
+					has_opinion = {
+						who = event_target:EDG_flavorHRE_100_aim_target_yes
+						value = 100
+					}
 				}
+				else = { always = no }
 			}
 			modifier = {
 				factor = 1.5
-				has_opinion = {
-					who = EDG_flavorHRE_100_aim_target_yes
-					value = 150
+
+				if = {
+					limit = { has_saved_global_event_target = EDG_flavorHRE_100_aim_target_yes }
+					has_opinion = {
+						who = event_target:EDG_flavorHRE_100_aim_target_yes
+						value = 150
+					}
 				}
+				else = { always = no }
 			}
 			modifier = {
 				factor = 3
-				has_opinion = {
-					who = EDG_flavorHRE_100_aim_target_yes
-					value = 180
+
+				if = {
+					limit = { has_saved_global_event_target = EDG_flavorHRE_100_aim_target_yes }
+					has_opinion = {
+						who = event_target:EDG_flavorHRE_100_aim_target_yes
+						value = 180
+					}
 				}
+				else = { always = no }
 			}
 			modifier = {
 				factor = 5
-				alliance_with = EDG_flavorHRE_100_aim_target_yes
+
+				if = {
+					limit = { has_saved_global_event_target = EDG_flavorHRE_100_aim_target_yes }
+					alliance_with = event_target:EDG_flavorHRE_100_aim_target_yes
+				}
+				else = { always = no }
 			}
 			modifier = {
 				factor = 5
-				is_league_friend = EDG_flavorHRE_100_aim_target_yes
+
+				if = {
+					limit = { has_saved_global_event_target = EDG_flavorHRE_100_aim_target_yes }
+					is_league_friend = event_target:EDG_flavorHRE_100_aim_target_yes
+				}
+				else = { always = no }
 			}
 			modifier = {
 				factor = 1.5
-				event_target:EDG_flavorHRE_100_aim_target_yes = {
-					diplomatic_reputation = 2
+
+				if = {
+					limit = { has_saved_global_event_target = EDG_flavorHRE_100_aim_target_yes }
+					event_target:EDG_flavorHRE_100_aim_target_yes = {
+						diplomatic_reputation = 2
+					}
 				}
+				else = { always = no }
 			}
 			modifier = {
 				factor = 1.5
-				event_target:EDG_flavorHRE_100_aim_target_yes = {
-					diplomatic_reputation = 4
+
+				if = {
+					limit = { has_saved_global_event_target = EDG_flavorHRE_100_aim_target_yes }
+					event_target:EDG_flavorHRE_100_aim_target_yes = {
+						diplomatic_reputation = 4
+					}
 				}
+				else = { always = no }
 			}
 			modifier = {
 				factor = 1.5
-				event_target:EDG_flavorHRE_100_aim_target_yes = {
-					diplomatic_reputation = 6
+
+				if = {
+					limit = { has_saved_global_event_target = EDG_flavorHRE_100_aim_target_yes }
+					event_target:EDG_flavorHRE_100_aim_target_yes = {
+						diplomatic_reputation = 6
+					}
 				}
+				else = { always = no }
 			}
 			modifier = {
 				factor = 1.5
-				event_target:EDG_flavorHRE_100_aim_target_yes = {
-					diplomatic_reputation = 8
+
+				if = {
+					limit = { has_saved_global_event_target = EDG_flavorHRE_100_aim_target_yes }
+					event_target:EDG_flavorHRE_100_aim_target_yes = {
+						diplomatic_reputation = 8
+					}
 				}
+				else = { always = no }
 			}
 			modifier = {
 				factor = 1.5
-				event_target:EDG_flavorHRE_100_aim_target_yes = {
-					diplomatic_reputation = 10
+
+				if = {
+					limit = { has_saved_global_event_target = EDG_flavorHRE_100_aim_target_yes }
+					event_target:EDG_flavorHRE_100_aim_target_yes = {
+						diplomatic_reputation = 10
+					}
 				}
+				else = { always = no }
 			}
 			modifier = {
 				factor = 2
-				event_target:EDG_flavorHRE_100_aim_target_yes = {
-					NOT = { army_size = 10 }
-				}
-				NOT = {
-					military_strength = {
-						who = event_target:EDG_flavorHRE_100_aim_target_yes
-						value = 1.0
+
+				if = {
+					limit = { has_saved_global_event_target = EDG_flavorHRE_100_aim_target_yes }
+					event_target:EDG_flavorHRE_100_aim_target_yes = {
+						NOT = { army_size = 10 }
+					}
+					NOT = {
+						military_strength = {
+							who = event_target:EDG_flavorHRE_100_aim_target_yes
+							value = 1.0
+						}
 					}
 				}
+				else = { always = no }
 			}
 		}
 		custom_tooltip = EDG_HRE_EDG_flavorHRE_102_option_endorse_effect_tt
-		event_target:EDG_flavorHRE_100_aim_target_yes = {
-			EDG_HRE_EDG_flavorHRE_102_option_endorse_effect = yes
-			tooltip = {
-				EDG_HRE_EDG_flavorHRE_modifier_give_effect = yes
+		if = {
+			limit = { has_saved_global_event_target = EDG_flavorHRE_100_aim_target_yes }
+			event_target:EDG_flavorHRE_100_aim_target_yes = {
+				EDG_HRE_EDG_flavorHRE_102_option_endorse_effect = yes
+				tooltip = {
+					EDG_HRE_EDG_flavorHRE_modifier_give_effect = yes
+				}
 			}
 		}
 		
@@ -3086,55 +3163,88 @@ country_event = {#帝国议会	其他国家投票
 			factor = 10
 			modifier = {
 				factor = 2
-				NOT = {
-					has_opinion = {
-						who = event_target:EDG_flavorHRE_100_aim_target_yes
-						value = -20
+
+				if = {
+					limit = { has_saved_global_event_target = EDG_flavorHRE_100_aim_target_yes }
+					NOT = {
+						has_opinion = {
+							who = event_target:EDG_flavorHRE_100_aim_target_yes
+							value = -20
+						}
 					}
 				}
+				else = { always = no }
 			}
 			modifier = {
 				factor = 5
-				NOT = {
-					has_opinion = {
-						who = event_target:EDG_flavorHRE_100_aim_target_yes
-						value = -50
+
+				if = {
+					limit = { has_saved_global_event_target = EDG_flavorHRE_100_aim_target_yes }
+					NOT = {
+						has_opinion = {
+							who = event_target:EDG_flavorHRE_100_aim_target_yes
+							value = -50
+						}
 					}
 				}
+				else = { always = no }
 			}
 			modifier = {
 				factor = 50
-				NOT = {
-					has_opinion = {
-						who = event_target:EDG_flavorHRE_100_aim_target_yes
-						value = -100
+
+				if = {
+					limit = { has_saved_global_event_target = EDG_flavorHRE_100_aim_target_yes }
+					NOT = {
+						has_opinion = {
+							who = event_target:EDG_flavorHRE_100_aim_target_yes
+							value = -100
+						}
 					}
 				}
+				else = { always = no }
 			}
 			modifier = {
 				factor = 0
-				is_subject_of = EDG_flavorHRE_100_aim_target_yes
+
+				if = {
+					limit = { has_saved_global_event_target = EDG_flavorHRE_100_aim_target_yes }
+					is_subject_of = event_target:EDG_flavorHRE_100_aim_target_yes
+				}
+				else = { always = no }
 			}
 			modifier = {
 				factor = 0.75
-				event_target:EDG_flavorHRE_100_aim_target_yes = {
-					prestige = 50
+
+				if = {
+					limit = { has_saved_global_event_target = EDG_flavorHRE_100_aim_target_yes }
+					event_target:EDG_flavorHRE_100_aim_target_yes = {
+						prestige = 50
+					}
 				}
+				else = { always = no }
 			}
 			modifier = {
 				factor = 1.25
-				event_target:EDG_flavorHRE_100_aim_target_yes = {
-					NOT = { army_size = 10 }
+
+				if = {
+					limit = { has_saved_global_event_target = EDG_flavorHRE_100_aim_target_yes }
+					event_target:EDG_flavorHRE_100_aim_target_yes = {
+						NOT = { army_size = 10 }
+					}
+					military_strength = {
+						who = event_target:EDG_flavorHRE_100_aim_target_yes
+						value = 5.0
+					}
 				}
-				military_strength = {
-					who = event_target:EDG_flavorHRE_100_aim_target_yes
-					value = 5.0
-				}
+				else = { always = no }
 			}
 		}
 		custom_tooltip = EDG_HRE_EDG_flavorHRE_102_option_protest_effect_tt
-		event_target:EDG_flavorHRE_100_aim_target_yes = {
-			EDG_HRE_EDG_flavorHRE_102_option_protest_effect = yes
+		if = {
+			limit = { has_saved_global_event_target = EDG_flavorHRE_100_aim_target_yes }
+			event_target:EDG_flavorHRE_100_aim_target_yes = {
+				EDG_HRE_EDG_flavorHRE_102_option_protest_effect = yes
+			}
 		}
 	}
 	after = {
@@ -3151,20 +3261,24 @@ country_event = {#帝国议会	受益国报告
 	picture = EDG_SPACE_EVENT_PICTURE
 	is_triggered_only = yes
 	trigger = {
-		is_part_of_hre = yes
-		event_target:EDG_flavorHRE_100_aim_target_yes = { exists = yes }
-		has_country_flag = EDG_flavorHRE_100_aim_target_yes_country_flag
-		NOT = { has_country_flag = has_EDG_flavorHRE_103_checking_flag }
-		NOT = { has_country_flag = has_EDG_flavorHRE_103_checked_flag }
-		all_country = {
-			OR = {
-				NOT = { is_part_of_hre = yes }
-				AND = {
-					is_part_of_hre = yes
-					has_country_flag = has_EDG_flavorHRE_102_vote_finished_flag
-				}
+		if = {
+			limit = { has_saved_global_event_target = EDG_flavorHRE_100_aim_target_yes }
+			is_part_of_hre = yes
+			event_target:EDG_flavorHRE_100_aim_target_yes = { exists = yes }
+			has_country_flag = EDG_flavorHRE_100_aim_target_yes_country_flag
+			NOT = { has_country_flag = has_EDG_flavorHRE_103_checking_flag }
+			NOT = { has_country_flag = has_EDG_flavorHRE_103_checked_flag }
+			all_country = {
+				OR = {
+					NOT = { is_part_of_hre = yes }
+					AND = {
+						is_part_of_hre = yes
+						has_country_flag = has_EDG_flavorHRE_102_vote_finished_flag
+					}
+				}
 			}
 		}
+		else = { always = no }
 	}
 	immediate = {
 		hidden_effect = {
@@ -3181,12 +3295,16 @@ country_event = {#帝国议会	受益国报告
 			factor = 10
 		}
 		trigger = {
-			event_target:EDG_flavorHRE_100_aim_target_yes = {
-				check_variable = {
-					which = EDG_flavorHRE_102_endorse
-					which = EDG_flavorHRE_102_protest
+			if = {
+				limit = { has_saved_global_event_target = EDG_flavorHRE_100_aim_target_yes }
+				event_target:EDG_flavorHRE_100_aim_target_yes = {
+					check_variable = {
+						which = EDG_flavorHRE_102_endorse
+						which = EDG_flavorHRE_102_protest
+					}
 				}
 			}
+			else = { always = no }
 		}
 		custom_tooltip = EDG_HRE_EDG_flavorHRE_vote_check_tt
 		EDG_HRE_EDG_flavorHRE_modifier_give_effect = yes
@@ -3197,21 +3315,25 @@ country_event = {#帝国议会	受益国报告
 			factor = 10
 		}
 		trigger = {
-			event_target:EDG_flavorHRE_100_aim_target_yes = {
-				NOT = {
-					check_variable = {
-						which = EDG_flavorHRE_102_endorse
-						which = EDG_flavorHRE_102_protest
-					}
+			if = {
+				limit = { has_saved_global_event_target = EDG_flavorHRE_100_aim_target_yes }
+				event_target:EDG_flavorHRE_100_aim_target_yes = {
+					NOT = {
+						check_variable = {
+							which = EDG_flavorHRE_102_endorse
+							which = EDG_flavorHRE_102_protest
+						}
+					}
 				}
 			}
+			else = { always = no }
 		}
 		custom_tooltip = EDG_HRE_EDG_flavorHRE_vote_check_tt
 		
 	}
 	after = {
 		hidden_effect = {
-			every_country - {
+			every_country = {
 				limit = { is_part_of_hre = yes }
 				country_event = { id = EDG_flavorHRE.104 }
 			}
@@ -3229,20 +3351,24 @@ country_event = {#帝国议会	诸侯国报告
 	picture = EDG_SPACE_EVENT_PICTURE
 	is_triggered_only = yes
 	trigger = {
-		is_part_of_hre = yes
-		event_target:EDG_flavorHRE_100_aim_target_yes = { exists = yes }
-		NOT = { has_country_flag = EDG_flavorHRE_100_aim_target_yes_country_flag }
-		NOT = { has_country_flag = has_EDG_flavorHRE_103_checking_flag }
-		NOT = { has_country_flag = has_EDG_flavorHRE_103_checked_flag }
-		all_country = {
-			OR = {
-				NOT = { is_part_of_hre = yes }
-				AND = {
-					is_part_of_hre = yes
-					has_country_flag = has_EDG_flavorHRE_102_vote_finished_flag
-				}
+		if = {
+			limit = { has_saved_global_event_target = EDG_flavorHRE_100_aim_target_yes }
+			is_part_of_hre = yes
+			event_target:EDG_flavorHRE_100_aim_target_yes = { exists = yes }
+			NOT = { has_country_flag = EDG_flavorHRE_100_aim_target_yes_country_flag }
+			NOT = { has_country_flag = has_EDG_flavorHRE_103_checking_flag }
+			NOT = { has_country_flag = has_EDG_flavorHRE_103_checked_flag }
+			all_country = {
+				OR = {
+					NOT = { is_part_of_hre = yes }
+					AND = {
+						is_part_of_hre = yes
+						has_country_flag = has_EDG_flavorHRE_102_vote_finished_flag
+					}
+				}
 			}
 		}
+		else = { always = no }
 	}
 	immediate = {
 		hidden_effect = {
@@ -3259,12 +3385,16 @@ country_event = {#帝国议会	诸侯国报告
 			factor = 10
 		}
 		trigger = {
-			event_target:EDG_flavorHRE_100_aim_target_yes = {
-				check_variable = {
-					which = EDG_flavorHRE_102_endorse
-					which = EDG_flavorHRE_102_protest
+			if = {
+				limit = { has_saved_global_event_target = EDG_flavorHRE_100_aim_target_yes }
+				event_target:EDG_flavorHRE_100_aim_target_yes = {
+					check_variable = {
+						which = EDG_flavorHRE_102_endorse
+						which = EDG_flavorHRE_102_protest
+					}
 				}
 			}
+			else = { always = no }
 		}
 		custom_tooltip = EDG_HRE_EDG_flavorHRE_vote_check_tt
 	}
@@ -3274,14 +3404,18 @@ country_event = {#帝国议会	诸侯国报告
 			factor = 10
 		}
 		trigger = {
-			event_target:EDG_flavorHRE_100_aim_target_yes = {
-				NOT = {
-					check_variable = {
-						which = EDG_flavorHRE_102_endorse
-						which = EDG_flavorHRE_102_protest
-					}
+			if = {
+				limit = { has_saved_global_event_target = EDG_flavorHRE_100_aim_target_yes }
+				event_target:EDG_flavorHRE_100_aim_target_yes = {
+					NOT = {
+						check_variable = {
+							which = EDG_flavorHRE_102_endorse
+							which = EDG_flavorHRE_102_protest
+						}
+					}
 				}
 			}
+			else = { always = no }
 		}
 		custom_tooltip = EDG_HRE_EDG_flavorHRE_vote_check_tt
 		

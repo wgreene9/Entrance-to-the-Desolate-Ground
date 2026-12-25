@@ -1,0 +1,7 @@
+EDG_KTP_annex_cb = {
+	valid_for_subject = no
+	is_triggered_only = yes
+	months = 24
+	ai_peace_desire = -2000
+	war_goal = EDG_KTP_annex_war_goal
+}

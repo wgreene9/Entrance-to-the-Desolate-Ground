@@ -4,8 +4,8 @@ custom_shield = {
 	trigger = {
 		
 	}
-	potential = { 
-		always = yes
+	potential = {
+		has_saved_global_event_target = EDG_HRE_Marshal_country_shield_target
 	}
 	effect = {
 	}	#Effect for clicking
@@ -19,8 +19,8 @@ custom_shield = {
 	trigger = {
 		
 	}
-	potential = { 
-		always = yes
+	potential = {
+		has_saved_global_event_target = EDG_HRE_Archbishop_country_shield_target
 	}
 	effect = {
 	}	#Effect for clicking

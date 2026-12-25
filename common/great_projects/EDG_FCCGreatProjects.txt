@@ -4552,10 +4552,7 @@ EDG_St_Cyprian_Cathedral = { #圣西普里安大教堂
 
 	build_trigger = {
 		owner = {
-			or = {
-				tag = CDC
-				was_tag = CDC
-			}
+			culture_group = french
 		}
 		religion = catholic
 		province_is_or_accepts_culture = yes
@@ -4566,10 +4563,7 @@ EDG_St_Cyprian_Cathedral = { #圣西普里安大教堂
 
 	can_upgrade_trigger = {
 		owner = {
-			or = {
-				tag = CDC
-				was_tag = CDC
-			}
+			culture_group = french
 		}
 		religion = catholic
 		province_is_or_accepts_culture = yes
@@ -4584,10 +4578,7 @@ EDG_St_Cyprian_Cathedral = { #圣西普里安大教堂
 
 	can_use_modifiers_trigger = {
 		owner = {
-			or = {
-				tag = CDC
-				was_tag = CDC
-			}
+			culture_group = french
 		}
 		religion = catholic
 		province_is_or_accepts_culture = yes

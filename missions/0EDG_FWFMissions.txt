@@ -999,7 +999,7 @@ EDG_FWF_mission_4 = {
 		position = 24
 		required_missions = { EDG_FWF_mission_5_23 } 
 		provinces_to_highlight = {  
-			region = eastern_europe_superregion
+			superregion = eastern_europe_superregion
 			NOT = {
 				owned_by = root
 			}

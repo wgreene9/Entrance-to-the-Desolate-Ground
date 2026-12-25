@@ -1,0 +1,125 @@
+# 使用灾难原生的开始、结束与月度事件；实际战争关系直接参与条件判断。
+EDG_KTP_the_tidefall_day_disaster = {
+	potential = {
+		tag = KTP
+		NOT = { has_global_flag = EDG_KTP_the_tidefall_day_disaster_ended_flag }
+	}
+	can_start = {
+		custom_trigger_tooltip = {
+			tooltip = EDG_KTP_the_tidefall_day_disaster_can_start_tt
+			has_country_flag = EDG_KTP_the_tidefall_day_disaster_can_start_flag
+		}
+	}
+	can_stop = { always = no }
+	can_end = { mission_completed = EDG_KTP_mission_3_4 }
+	modifier = {
+		land_forcelimit = 20
+		mercenary_cost = -0.25
+		land_morale = 0.10
+		global_monthly_devastation = 0.25
+		stability_cost_modifier = -0.25
+	}
+	progress = {
+		modifier = {
+			factor = 50
+			custom_trigger_tooltip = {
+				tooltip = EDG_KTP_the_tidefall_day_disaster_can_start_tt
+				has_country_flag = EDG_KTP_the_tidefall_day_disaster_can_start_flag
+			}
+		}
+	}
+	ended_by_country_breaking_to_rebels = no
+	on_start_effect = { custom_tooltip = EDG_KTP_the_tidefall_day_disaster_tt }
+	on_start = EDG_KTPEvents.4
+	on_end = EDG_KTPEvents.15
+}
+EDG_CDC_the_tidefall_day_disaster = {
+	potential = {
+		tag = CDC
+		NOT = { has_global_flag = EDG_KTP_the_tidefall_day_disaster_ended_flag }
+	}
+	can_start = {
+		custom_trigger_tooltip = {
+			tooltip = EDG_CDC_the_tidefall_day_disaster_can_start_tt
+			has_country_flag = EDG_CDC_the_tidefall_day_disaster_can_start_flag
+		}
+	}
+	can_stop = { always = no }
+	can_end = {
+		is_at_war = no
+		OR = {
+			KTP = { mission_completed = EDG_KTP_mission_3_4 }
+			KTP = { is_subject_of = CDC }
+			NOT = { exists = KTP }
+		}
+	}
+	modifier = {
+		global_monthly_devastation = 0.25
+		stability_cost_modifier = -0.25
+	}
+	progress = {
+		modifier = {
+			factor = 50
+			custom_trigger_tooltip = {
+				tooltip = EDG_CDC_the_tidefall_day_disaster_can_start_tt
+				has_country_flag = EDG_CDC_the_tidefall_day_disaster_can_start_flag
+			}
+		}
+	}
+	ended_by_country_breaking_to_rebels = no
+	on_start_effect = { custom_tooltip = EDG_CDC_the_tidefall_day_disaster_tt }
+	on_start = EDG_KTPEvents.6
+	on_end = EDG_KTPEvents.16
+	on_monthly = { events = { EDG_KTPEvents.13 } }
+}
+# 我们与恶的距离：疑心触顶后进入，开场自动完成功高震主。
+# 疑心触顶启动；胜利由罗马之行结算，败北由月度事件判定。
+EDG_KTP_the_distance_between_us_and_evil_disaster = {
+	potential = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+		NOT = { mission_completed = EDG_KTP_mission_3_15 }
+	}
+	can_start = {
+		is_subject_of_type_with_overlord = {
+			who = PAP
+			type = EDG_PAP_knight_order
+		}
+		has_government_mechanic = EDG_KTP_papal_suspicion_mechanic
+		has_government_power = {
+			mechanic_type = EDG_KTP_papal_suspicion_mechanic
+			power_type = EDG_KTP_papal_suspicion
+			value = 100
+		}
+	}
+	can_stop = { always = no }
+	can_end = { mission_completed = EDG_KTP_mission_3_15 }
+	progress = {
+		modifier = {
+			factor = 5
+			always = yes
+		}
+		modifier = {
+			factor = 5
+			has_government_mechanic = EDG_KTP_papal_suspicion_mechanic
+			has_government_power = {
+				mechanic_type = EDG_KTP_papal_suspicion_mechanic
+				power_type = EDG_KTP_papal_suspicion
+				value = 100
+			}
+		}
+	}
+	modifier = {
+		diplomatic_reputation = -2
+		papal_influence = -1000
+		tolerance_own = -2
+		land_forcelimit_modifier = 0.25
+	}
+	ended_by_country_breaking_to_rebels = no
+	on_start_effect = { custom_tooltip = EDG_KTP_the_distance_between_us_and_evil_disaster_tt }
+	on_start = EDG_KTPEvents.59
+	on_end = EDG_KTPEvents.78
+	on_monthly = { events = { EDG_KTPEvents.76 } }
+}

@@ -1,0 +1,43 @@
+﻿l_english:
+# îO9edk‡eöN÷‹¡RÅVTekÛLˆx0Rreplace‡eöN9Y…Q†‰ÖvTT‡eöNÿ&TRàeÕlTek0R8nb…Q
+# TNžR‹OÆ–-N’cRÿûN¡R0‹NöN	c÷Sê6q’c^ÿîOckô‹f'tßùR”^îOck0
+
+# ========================================================================
+# ^SýV‰|‹W
+# ========================================================================
+
+# ‘šëXâV
+ EDG_PAP_knight_order: "£EDG_PAP_knight_order£§O‘šëXâV§!"
+ EDG_PAP_knight_order_title: "£EDG_PAP_knight_order£§O‘šëXâV§!"
+ EDG_PAP_knight_order_title_plural: "£EDG_PAP_knight_order£§O‘šëXâV§!"
+ EDG_PAP_knight_order_long_desc: "£EDG_PAP_knight_order£§O‘šëXâV§!bÅbˆRkSYeO†˜WNÜVjOb„vLw10çub§Yg!ýV§!Ä‰RÿïSåNÛ!bIN¨Rã‰d–ÎN^SsQû|0`S(uN*N§YY²NsQû|§!ÿN4³u§YD–¸^z§!ÿNýw«ˆ§YY²NTv^§!ÿúWNx§YìrËz>PT§!:N§G-25§!0\n\n‘šëXâVïSåNùRìrËzýV¶RÊSvQÖN—RIN„v^SýVêINÓußv0TwûY0¾‹:N¿RLeb±RbÿwQSOLˆ¨RÍN‰˜án³8^agöNÿv^–—RINÂSb0\n\n‘šëXâV„vN^SîOckÿ\n  F–›QÄ‰!jNP–: §G+20§!\n  eˆXT¦^: §G+20.0%§!\n  eˆXT±‚9: §G-20.0%§!\n  ýV¶RºN›RîOck: §G+20.0%§!\n  F–›Qôu²b9îOck: §G-10.0%§!\n  ekuQjObýw›R: §G+20.0%§!\n  Lˆ?e¹RÏ‘îOck: §R-15.0%§!\n  8hÃVS±‚9: §R+15.0%§!\n  wýNb‰NRpe±‚9: §R+10.0%§!\n  gNOê»l¦^: §R+10.0%§!\n  ê»l†˜0WgNOê»l¦^: §R+10.0%§!"
+ EDG_PAP_knight_order_is_our: "$NAME|Y$=fbìN„v£EDG_PAP_knight_order£§O‘šëXâV§!0"
+ EDG_PAP_knight_order_subject_modifier: "£EDG_PAP_knight_order£§O‘šëXâV§!"
+ desc_EDG_PAP_knight_order_subject_modifier: ""
+
+# INYe:S
+ EDG_PAP_bishopric: "£EDG_PAP_bishopric£§GINYe:S§!"
+ EDG_PAP_bishopric_title: "£EDG_PAP_bishopric£§GINYe:S§!"
+ EDG_PAP_bishopric_title_plural: "£EDG_PAP_bishopric£§GINYe:S§!"
+ EDG_PAP_bishopric_long_desc: "£EDG_PAP_bishopric£§GINYe:S§!1–0W„v.OYeN—RYeéy^0`S(uN*N§YY²NsQû|§!ÿ4³u8^Ä‰§YD–¸^z§!˜„v§Y50%§!ÿ–—RINÂSbÿv^ïS«ˆ§YY²NTv^§!ÿúWNx§YìrËz>PT§!:N§G-20§!0\n\nINYe:S˜Y·ƒ—Vÿ\n  .OYeëX: §G+2§!\n  .OYe:V¦^: §G+2.0%§!\n  hQýVÛSqN¦^: §G-2.0§!"
+ EDG_PAP_bishopric_is_our: "$NAME|Y$=fbìN„v£EDG_PAP_bishopric£§GINYe:S§!0"
+ EDG_PAP_bishopric_subject_modifier: "£EDG_PAP_bishopric£§GINYe:S§!"
+ desc_EDG_PAP_bishopric_subject_modifier: ""
+
+# Lˆ?e…S
+ EDG_PAP_administrative_hall: "£EDG_PAP_administrative_hall£§TLˆ?e…S§!"
+ EDG_PAP_administrative_hall_title: "£EDG_PAP_administrative_hall£§TLˆ?e…S§!"
+ EDG_PAP_administrative_hall_title_plural: "£EDG_PAP_administrative_hall£§TLˆ?e…S§!"
+ EDG_PAP_administrative_hall_long_desc: "£EDG_PAP_administrative_hall£§TLˆ?e…S§!1–0W„v0?e0ú^¾‹NLˆ?eteT0`S(uN*N§YY²NsQû|§!ÿ4³u8^Ä‰§YD–¸^z§!˜„v§Y150%§!ÿ–—RINÂSbÿv^ïS«ˆ§YY²NTv^§!ÿúWNx§YìrËz>PT§!:N§G-10§!0\n\nLˆ?e…S˜Y·ƒ—Vÿ\n  ýV¶Rz6eîOck: §G+20.0%§!\n  ú^.±‚9: §G-10.0%§!\n  8hÃVS±‚9: §G-15.0%§!\n\n—RINY²NTv^Lˆ?e…S„vúWNx¹ppe±‚9M–NO§G15%§!ÿÏk§YÑSUS¦^§!úWNx±‚9:N§Y6.8§!¹p£dip£§YY²N¹ppe§!0"
+ EDG_PAP_administrative_hall_is_our: "$NAME|Y$=fbìN„v£EDG_PAP_administrative_hall£§TLˆ?e…S§!0"
+ EDG_PAP_administrative_hall_subject_modifier: "£EDG_PAP_administrative_hall£§TLˆ?e…S§!"
+ desc_EDG_PAP_administrative_hall_subject_modifier: ""
+
+# yó—†˜
+ EDG_PAP_evangelical_colony: "£EDG_PAP_evangelical_colony£§Myó—†˜§!"
+ EDG_PAP_evangelical_colony_title: "£EDG_PAP_evangelical_colony£§Myó—†˜§!"
+ EDG_PAP_evangelical_colony_title_plural: "£EDG_PAP_evangelical_colony£§Myó—†˜§!"
+ EDG_PAP_evangelical_colony_long_desc: "£EDG_PAP_evangelical_colony£§Myó—†˜§!1wmYÓb–kN.O­dáOðN0N`S(u§YY²NsQû|§!ÿçub§Y–kl†˜§!„vsQz08flûy0b‰NY²NÄ‰RÊS'Y‹W–kl†˜VY±RÿúWNx§YìrËz>PT§!:N§G-10§!0\n\nyó—†˜˜Y·ƒ—Vÿ\n  –kl–: §G+1§!\n  hQNSûylžX•: §G+20§!\n  .OYeëX: §G+1§!"
+ EDG_PAP_evangelical_colony_is_our: "$NAME|Y$=fbìN„v£EDG_PAP_evangelical_colony£§Myó—†˜§!0"
+ EDG_PAP_evangelical_colony_subject_modifier: "£EDG_PAP_evangelical_colony£§Myó—†˜§!"
+ desc_EDG_PAP_evangelical_colony_subject_modifier: ""

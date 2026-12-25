@@ -9806,9 +9806,9 @@ country_event = { #古吉拉特的富饶
             every_owned_province = {
                 limit = {
                     OR = {
-                        region = patan_area
-                        region = saurashtra_area
-                        region = ahmedabad_area
+                        area = patan_area
+                        area = saurashtra_area
+                        area = ahmedabad_area
                     }
                 }
                 add_province_modifier = {

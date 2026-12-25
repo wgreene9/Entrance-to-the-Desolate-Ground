@@ -1,0 +1,508 @@
+# 圣殿荣光与圣座疑心的原生政府能力条及交互。
+EDG_KTP_templar_glory_mechanic = {
+	powers = {
+		EDG_KTP_templar_glory = {
+			gui = EDG_KTP_templar_glory_gui
+			show_before_interactions = yes
+			min = 0
+			max = 100
+			default = 0
+			reset_on_new_ruler = no
+			base_monthly_growth = 0
+			development_scaled_monthly_growth = 0
+			is_good = yes
+			# 原生 scaled_modifier：加成与自然损失均按当前荣光等比例生效，满值每月损失一点。
+			scaled_modifier = {
+				modifier = {
+					discipline = 0.05
+					manpower_recovery_speed = 0.20
+					army_tradition = 0.5
+					monthly_EDG_KTP_templar_glory = -1
+				}
+				start_value = 0
+				end_value = 100
+			}
+			# 原版 divine_authority 的 range_modifier 写法；全范围内提供固定月增长。
+			range_modifier = {
+				trigger = {
+					OR = {
+						AND = {
+							government = theocracy
+							devotion = 75
+						}
+						AND = {
+							has_reform = EDG_KTP_overseas_empire_reform
+							legitimacy = 75
+						}
+					}
+				}
+				modifier = { monthly_EDG_KTP_templar_glory = 0.1 }
+				start_value = 0
+				end_value = 100
+			}
+			# 与罗马的联系及宗教秩序；关系中的多个条件只合计一次。
+			range_modifier = {
+				trigger = { papal_influence = 100 }
+				modifier = { monthly_EDG_KTP_templar_glory = 0.1 }
+				start_value = 0
+				end_value = 100
+			}
+			range_modifier = {
+				trigger = { is_papal_controller = yes }
+				modifier = { monthly_EDG_KTP_templar_glory = 0.1 }
+				start_value = 0
+				end_value = 100
+			}
+			range_modifier = {
+				trigger = {
+					exists = PAP
+					NOT = { tag = PAP }
+					OR = {
+						is_subject_of = PAP
+						alliance_with = PAP
+						PAP = { is_subject_of = ROOT }
+					}
+				}
+				modifier = { monthly_EDG_KTP_templar_glory = 0.1 }
+				start_value = 0
+				end_value = 100
+			}
+			range_modifier = {
+				trigger = { religious_unity = 0.75 }
+				modifier = { monthly_EDG_KTP_templar_glory = 0.1 }
+				start_value = 0
+				end_value = 100
+			}
+			# 誓约、信仰和教廷关系遭到破坏时的月度损失。
+			range_modifier = {
+				trigger = {
+					OR = {
+						AND = {
+							government = theocracy
+							NOT = { devotion = 25 }
+						}
+						AND = {
+							has_reform = EDG_KTP_overseas_empire_reform
+							NOT = { legitimacy = 25 }
+						}
+					}
+				}
+				modifier = { monthly_EDG_KTP_templar_glory = -0.1 }
+				start_value = 0
+				end_value = 100
+			}
+			range_modifier = {
+				trigger = { NOT = { religious_unity = 0.50 } }
+				modifier = { monthly_EDG_KTP_templar_glory = -0.1 }
+				start_value = 0
+				end_value = 100
+			}
+			range_modifier = {
+				trigger = { is_excommunicated = yes }
+				modifier = { monthly_EDG_KTP_templar_glory = -0.1 }
+				start_value = 0
+				end_value = 100
+			}
+			range_modifier = {
+				trigger = { war_with = PAP }
+				modifier = { monthly_EDG_KTP_templar_glory = -0.1 }
+				start_value = 0
+				end_value = 100
+			}
+			# 兵临城下：按当前荣光 / 100 线性提供加成。
+			scaled_modifier = {
+				trigger = { has_country_flag = EDG_KTP_mission_2_7_glory_reward_flag }
+				modifier = { siege_ability = 0.10 }
+				start_value = 0
+				end_value = 100
+			}
+			# 直指圣城：按当前荣光 / 100 线性提供加成。
+			scaled_modifier = {
+				trigger = { has_country_flag = EDG_KTP_mission_4_9_glory_reward_flag }
+				modifier = { land_attrition = -0.10 }
+				start_value = 0
+				end_value = 100
+			}
+			# 枕戈待旦：按当前荣光 / 100 线性提供加成。
+			scaled_modifier = {
+				trigger = { has_country_flag = EDG_KTP_mission_2_13_glory_reward_flag }
+				modifier = { global_manpower_modifier = 0.20 }
+				start_value = 0
+				end_value = 100
+			}
+			# 以剑作答：按当前荣光 / 100 线性提供加成。
+			scaled_modifier = {
+				trigger = { has_country_flag = EDG_KTP_mission_3_13_glory_reward_flag }
+				modifier = { land_morale = 0.10 }
+				start_value = 0
+				end_value = 100
+			}
+			# 巡守海岸：按当前荣光 / 100 线性提供加成。
+			scaled_modifier = {
+				trigger = { has_country_flag = EDG_KTP_mission_2_14_glory_reward_flag }
+				modifier = { naval_morale = 0.10 }
+				start_value = 0
+				end_value = 100
+			}
+			# 兵临圣座：按当前荣光 / 100 线性提供加成。
+			scaled_modifier = {
+				trigger = { has_country_flag = EDG_KTP_mission_4_14_glory_reward_flag }
+				modifier = { discipline = 0.05 }
+				start_value = 0
+				end_value = 100
+			}
+			# 诸岛之链：按当前荣光 / 100 线性提供加成。
+			scaled_modifier = {
+				trigger = { has_country_flag = EDG_KTP_mission_3_17_glory_reward_flag }
+				modifier = { galley_power = 0.20 }
+				start_value = 0
+				end_value = 100
+			}
+			# 山门洞开：按当前荣光 / 100 线性提供加成。
+			scaled_modifier = {
+				trigger = { has_country_flag = EDG_KTP_mission_5_17_glory_reward_flag }
+				modifier = { defensiveness = 0.20 }
+				start_value = 0
+				end_value = 100
+			}
+			# 胜利会师：按当前荣光 / 100 线性提供加成。
+			scaled_modifier = {
+				trigger = { has_country_flag = EDG_KTP_mission_1_18_glory_reward_flag }
+				modifier = { infantry_power = 0.20 }
+				start_value = 0
+				end_value = 100
+			}
+			# 雷蒂亚之舞：按当前荣光 / 100 线性提供加成。
+			scaled_modifier = {
+				trigger = { has_country_flag = EDG_KTP_mission_5_18_glory_reward_flag }
+				modifier = { reinforce_speed = 0.20 }
+				start_value = 0
+				end_value = 100
+			}
+		}
+	}
+	interactions = {
+		EDG_KTP_glory_to_military_interaction = {
+			gui = EDG_KTP_templar_interaction_gui
+			icon = GFX_EDG_KTP_glory_to_military_interaction
+			trigger = {
+				mission_completed = EDG_KTP_mission_3_10
+				mil_power = 100
+			}
+			effect = {
+				add_mil_power = -100
+				add_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 25
+				}
+				add_country_modifier = {
+					name = EDG_KTP_military_to_glory_modifier
+					duration = 1825
+				}
+			}
+			cooldown_years = 5
+			ai_chance = { factor = 0 }
+		}
+		EDG_KTP_papal_to_military_interaction = {
+			gui = EDG_KTP_templar_interaction_gui
+			icon = GFX_EDG_KTP_papal_to_military_interaction
+			trigger = {
+				mission_completed = EDG_KTP_mission_3_7
+				religion = catholic
+				papal_influence = 100
+				OR = {
+					is_subject_of = PAP
+					alliance_with = PAP
+					overlord_of = PAP
+				}
+			}
+			effect = {
+				add_papal_influence = -100
+				add_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 25
+				}
+				add_country_modifier = {
+					name = EDG_KTP_papal_to_glory_modifier
+					duration = 1825
+				}
+			}
+			cooldown_years = 5
+			ai_chance = { factor = 0 }
+		}
+		EDG_KTP_devotion_to_military_interaction = {
+			gui = EDG_KTP_templar_interaction_gui
+			icon = GFX_EDG_KTP_devotion_to_military_interaction
+			trigger = {
+				mission_completed = EDG_KTP_mission_2_7
+				OR = {
+					AND = {
+						government = theocracy
+						devotion = 50
+					}
+					AND = {
+						government = monarchy
+						legitimacy = 50
+					}
+				}
+			}
+			effect = {
+				if = {
+					limit = { government = theocracy }
+					add_devotion = -50
+				}
+				else_if = {
+					limit = { government = monarchy }
+					add_legitimacy = -50
+				}
+				add_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 25
+				}
+				add_country_modifier = {
+					name = EDG_KTP_devotion_to_glory_modifier
+					duration = 1825
+				}
+			}
+			cooldown_years = 5
+			ai_chance = { factor = 0 }
+		}
+	}
+}
+# 圣座守护人：圣座疑心。范围 0—100，数值越低越好，不随统治者更替重置。
+# 改革实施后即显示；独立或转投其他宗主后暂停结算，保留原值。
+EDG_KTP_papal_suspicion_mechanic = {
+	powers = {
+		EDG_KTP_papal_suspicion = {
+			gui = EDG_KTP_papal_suspicion_gui
+			show_before_interactions = yes
+			min = 0
+			max = 100
+			default = 0
+			reset_on_new_ruler = no
+			base_monthly_growth = 0
+			development_scaled_monthly_growth = 0
+			increases_with_global = no
+			is_good = no
+			scaled_modifier = {
+				trigger = { is_subject_of = PAP }
+				modifier = {
+					papal_influence = -2
+					diplomatic_reputation = -2
+					reform_progress_growth = -0.25
+					global_tax_modifier = -0.20
+				}
+				start_value = 0
+				end_value = 100
+			}
+			range_modifier = {
+				trigger = { is_subject_of = PAP }
+				modifier = { monthly_EDG_KTP_papal_suspicion = 0.50 }
+				start_value = 0
+				end_value = 100
+			}
+			range_modifier = {
+				trigger = {
+					is_subject_of = PAP
+					reverse_has_opinion = {
+						who = PAP
+						value = 200
+					}
+				}
+				modifier = { monthly_EDG_KTP_papal_suspicion = -0.05 }
+				start_value = 0
+				end_value = 100
+			}
+			range_modifier = {
+				trigger = {
+					is_subject_of = PAP
+					PAP = {
+						trust = {
+							who = ROOT
+							value = 80
+						}
+					}
+				}
+				modifier = { monthly_EDG_KTP_papal_suspicion = -0.05 }
+				start_value = 0
+				end_value = 100
+			}
+			range_modifier = {
+				trigger = {
+					is_subject_of = PAP
+					PAP = {
+						trust = {
+							who = ROOT
+							value = 90
+						}
+					}
+				}
+				modifier = { monthly_EDG_KTP_papal_suspicion = -0.05 }
+				start_value = 0
+				end_value = 100
+			}
+			range_modifier = {
+				trigger = {
+					is_subject_of = PAP
+					PAP = {
+						trust = {
+							who = ROOT
+							value = 100
+						}
+					}
+				}
+				modifier = { monthly_EDG_KTP_papal_suspicion = -0.05 }
+				start_value = 0
+				end_value = 100
+			}
+			range_modifier = {
+				trigger = {
+					is_subject_of = PAP
+					is_papal_controller = yes
+				}
+				modifier = { monthly_EDG_KTP_papal_suspicion = -0.05 }
+				start_value = 0
+				end_value = 100
+			}
+			range_modifier = {
+				trigger = {
+					is_subject_of = PAP
+					NOT = {
+						reverse_has_opinion = {
+							who = PAP
+							value = 0
+						}
+					}
+				}
+				modifier = { monthly_EDG_KTP_papal_suspicion = 0.10 }
+				start_value = 0
+				end_value = 100
+			}
+			range_modifier = {
+				trigger = {
+					is_subject_of = PAP
+					liberty_desire = 50
+				}
+				modifier = { monthly_EDG_KTP_papal_suspicion = 0.10 }
+				start_value = 0
+				end_value = 100
+			}
+			range_modifier = {
+				trigger = {
+					is_subject_of = PAP
+					government = theocracy
+					NOT = { devotion = 50 }
+				}
+				modifier = { monthly_EDG_KTP_papal_suspicion = 0.10 }
+				start_value = 0
+				end_value = 100
+			}
+			range_modifier = {
+				trigger = {
+					is_subject_of = PAP
+					is_excommunicated = yes
+				}
+				modifier = { monthly_EDG_KTP_papal_suspicion = 0.20 }
+				start_value = 0
+				end_value = 100
+			}
+			on_max_reached = { custom_tooltip = EDG_KTP_the_distance_between_us_and_evil_disaster_can_start_tt }
+		}
+	}
+	interactions = {
+		EDG_KTP_send_envoys_to_pledge_loyalty_interaction = {
+			gui = EDG_KTP_templar_interaction_gui
+			icon = GFX_EDG_KTP_send_envoys_to_pledge_loyalty_interaction
+			trigger = {
+				is_subject_of = PAP
+				religion = catholic
+				papal_influence = 50
+				has_government_power = {
+					mechanic_type = EDG_KTP_papal_suspicion_mechanic
+					power_type = EDG_KTP_papal_suspicion
+					value = 10
+				}
+			}
+			effect = {
+				add_papal_influence = -50
+				add_government_power = {
+					mechanic_type = EDG_KTP_papal_suspicion_mechanic
+					power_type = EDG_KTP_papal_suspicion
+					value = -10
+				}
+				add_country_modifier = {
+					name = EDG_KTP_send_envoys_to_pledge_loyalty_modifier
+					duration = 1825
+				}
+			}
+			cooldown_years = 5
+			ai_chance = { factor = 100 }
+		}
+		EDG_KTP_dedicate_glory_to_holy_see_interaction = {
+			gui = EDG_KTP_templar_interaction_gui
+			icon = GFX_EDG_KTP_dedicate_glory_to_holy_see_interaction
+			trigger = {
+				is_subject_of = PAP
+				has_government_mechanic = EDG_KTP_templar_glory_mechanic
+				has_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 25
+				}
+				has_government_power = {
+					mechanic_type = EDG_KTP_papal_suspicion_mechanic
+					power_type = EDG_KTP_papal_suspicion
+					value = 10
+				}
+			}
+			effect = {
+				add_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = -25
+				}
+				add_government_power = {
+					mechanic_type = EDG_KTP_papal_suspicion_mechanic
+					power_type = EDG_KTP_papal_suspicion
+					value = -10
+				}
+				add_country_modifier = {
+					name = EDG_KTP_dedicate_glory_to_holy_see_modifier
+					duration = 1825
+				}
+			}
+			cooldown_years = 5
+			ai_chance = { factor = 50 }
+		}
+		EDG_KTP_accept_visitation_interaction = {
+			gui = EDG_KTP_templar_interaction_gui
+			icon = GFX_EDG_KTP_accept_visitation_interaction
+			trigger = {
+				is_subject_of = PAP
+				dip_power = 100
+				has_government_power = {
+					mechanic_type = EDG_KTP_papal_suspicion_mechanic
+					power_type = EDG_KTP_papal_suspicion
+					value = 10
+				}
+			}
+			effect = {
+				add_dip_power = -100
+				add_government_power = {
+					mechanic_type = EDG_KTP_papal_suspicion_mechanic
+					power_type = EDG_KTP_papal_suspicion
+					value = -10
+				}
+				add_country_modifier = {
+					name = EDG_KTP_accept_visitation_modifier
+					duration = 1825
+				}
+			}
+			cooldown_years = 5
+			ai_chance = { factor = 50 }
+		}
+	}
+}

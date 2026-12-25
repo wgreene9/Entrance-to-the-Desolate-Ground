@@ -7,24 +7,16 @@ song = {
 		}
 		modifier = {
 			factor = 0
-			NOT = {
-				tag = TAG
-			}
+			NOT = { tag = TAG }
 		}
 	}
 }
-
 song = {
 	name = "farewelltosmyirna"
 	chance = {
 		modifier = {
 			factor = 0
-			NOT = {
-				OR = {
-					culture_group = byzantine
-					culture_group = EDG_Hellenic_group
-				}
-			}
+			NOT = { OR = { culture_group = byzantine } }
 		}
 		modifier = {
 			factor = 5
@@ -40,18 +32,12 @@ song = {
 		}
 	}
 }
-
 song = {
 	name = "smyirna2"
 	chance = {
 		modifier = {
 			factor = 0
-			NOT = {
-				OR = {
-					culture_group = byzantine
-					culture_group = EDG_Hellenic_group
-				}
-			}
+			NOT = { OR = { culture_group = byzantine } }
 		}
 		modifier = {
 			factor = 6
@@ -67,18 +53,12 @@ song = {
 		}
 	}
 }
-
 song = {
 	name = "smyirna3"
 	chance = {
 		modifier = {
 			factor = 0
-			NOT = {
-				OR = {
-					culture_group = byzantine
-					culture_group = EDG_Hellenic_group
-				}
-			}
+			NOT = { OR = { culture_group = byzantine } }
 		}
 		modifier = {
 			factor = 4
@@ -94,18 +74,12 @@ song = {
 		}
 	}
 }
-
 song = {
 	name = "smyirna4"
 	chance = {
 		modifier = {
 			factor = 0
-			NOT = {
-				OR = {
-					culture_group = byzantine
-					culture_group = EDG_Hellenic_group
-				}
-			}
+			NOT = { OR = { culture_group = byzantine } }
 		}
 		modifier = {
 			factor = 4
@@ -121,18 +95,12 @@ song = {
 		}
 	}
 }
-
 song = {
 	name = "smyirna5"
 	chance = {
 		modifier = {
 			factor = 0
-			NOT = {
-				OR = {
-					culture_group = byzantine
-					culture_group = EDG_Hellenic_group
-				}
-			}
+			NOT = { OR = { culture_group = byzantine } }
 		}
 		modifier = {
 			factor = 0
@@ -144,15 +112,12 @@ song = {
 		}
 	}
 }
-
 song = {
 	name = "EDGFYMmusic1"
 	chance = {
 		modifier = {
 			factor = 0
-			NOT = {
-				tag = FYM
-			}
+			NOT = { tag = FYM }
 		}
 		modifier = {
 			factor = 10
@@ -169,15 +134,12 @@ song = {
 		}
 	}
 }
-
 song = {
 	name = "EDGFYMmusic3"
 	chance = {
 		modifier = {
 			factor = 0
-			NOT = {
-				tag = FYM
-			}
+			NOT = { tag = FYM }
 		}
 		modifier = {
 			factor = 10
@@ -194,26 +156,17 @@ song = {
 		}
 	}
 }
-
 song = {
 	name = "EDGFYMmusic4"
 	chance = {
 		modifier = {
 			factor = 0
 			OR = {
-				not = {
-					tag = TUR
-				}
-				not = {
-					tag = FYM
-				}
-				not = {
-					tag = PER
-				}
+				NOT = { tag = TUR }
+				NOT = { tag = FYM }
+				NOT = { tag = PER }
 			}
-			not = {
-				has_any_disaster = yes
-			}
+			NOT = { has_any_disaster = yes }
 		}
 		modifier = {
 			factor = 0
@@ -231,7 +184,6 @@ song = {
 		}
 	}
 }
-
 song = {
 	name = "Belisarius"
 	chance = {
@@ -254,7 +206,6 @@ song = {
 		}
 	}
 }
-
 song = {
 	name = "Legio XIV Gemina"
 	chance = {
@@ -277,22 +228,17 @@ song = {
 		}
 	}
 }
-
 song = {
 	name = "Ceddin_Deden"
 	chance = {
 		modifier = {
 			factor = 0
-			not = {
-				primary_culture = turkish
-			}
+			NOT = { primary_culture = turkish }
 		}
 		modifier = {
 			factor = 2
 			is_at_war = yes
-			not = {
-				is_year = 1500
-			}
+			NOT = { is_year = 1500 }
 		}
 		modifier = {
 			factor = 2
@@ -303,7 +249,6 @@ song = {
 		}
 	}
 }
-
 song = {
 	name = "Powerwolf_1"
 	chance = {
@@ -317,7 +262,6 @@ song = {
 		}
 	}
 }
-
 song = {
 	name = "Powerwolf_2"
 	chance = {
@@ -331,7 +275,6 @@ song = {
 		}
 	}
 }
-
 song = {
 	name = "Gate_Of_Arabia"
 	chance = {
@@ -357,7 +300,6 @@ song = {
 		}
 	}
 }
-
 song = {
 	name = "Istanbul"
 	chance = {
@@ -383,7 +325,6 @@ song = {
 		}
 	}
 }
-
 song = {
 	name = "Palm_Tree_Oasis"
 	chance = {
@@ -409,7 +350,6 @@ song = {
 		}
 	}
 }
-
 song = {
 	name = "Queen_Zenobia"
 	chance = {
@@ -435,7 +375,6 @@ song = {
 		}
 	}
 }
-
 song = {
 	name = "Saladin"
 	chance = {
@@ -461,7 +400,6 @@ song = {
 		}
 	}
 }
-
 song = {
 	name = "The_Sultans_Throne"
 	chance = {

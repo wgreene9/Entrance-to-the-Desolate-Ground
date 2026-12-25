@@ -163,6 +163,6 @@ EDG_FYM_Caliph_war_2 = {#逊尼派运动
 	
 	
 	on_start = EDG_FYM_Caliph_war_2.1 #General Estates / Storming of the Bastille
-	on_end = EDG_FYM_Caliph_war_2.2 #Long live the Republic/Monarchy
+
 	
 }

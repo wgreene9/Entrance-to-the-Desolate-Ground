@@ -1,0 +1,29 @@
+# 专属属国加成；在各基础类型继承的修正之上额外生效。
+EDG_PAP_knight_order_subject_modifier = {
+	land_forcelimit = 20
+	reinforce_speed = 0.20
+	reinforce_cost_modifier = -0.20
+	global_manpower_modifier = 0.20
+	land_maintenance_modifier = -0.10
+	infantry_power = 0.20
+	governing_capacity_modifier = -0.15
+	core_creation = 0.15
+	province_warscore_cost = 0.10
+	min_autonomy = 10
+	min_autonomy_in_territories = 0.10
+}
+EDG_PAP_bishopric_subject_modifier = {
+	missionaries = 2
+	global_missionary_strength = 0.02
+	global_unrest = -2
+}
+EDG_PAP_administrative_hall_subject_modifier = {
+	global_tax_modifier = 0.20
+	build_cost = -0.10
+	core_creation = -0.15
+}
+EDG_PAP_evangelical_colony_subject_modifier = {
+	colonists = 1
+	global_colonial_growth = 20
+	missionaries = 1
+}

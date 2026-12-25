@@ -141,10 +141,10 @@ EDG_FYM_Shiite_war = {#阿里之子
 	
 	on_monthly = {
 		events = {
-			100 = EDG_FYM_Shiite_war.3
-			100 = EDG_FYM_Shiite_war.4
-			100 = EDG_FYM_Shiite_war.5
-			100 = EDG_FYM_Shiite_war.6
+			EDG_FYM_Shiite_war.3
+			EDG_FYM_Shiite_war.4
+			EDG_FYM_Shiite_war.5
+			EDG_FYM_Shiite_war.6
 		}
 		random_events = {
 			1000 = 0

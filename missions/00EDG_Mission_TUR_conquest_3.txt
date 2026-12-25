@@ -1300,7 +1300,6 @@ EDG_Mission_TUR_conquest_3_slot_5 = {
 				which = EDG_TUR_Kapikulu_land_value
 				value = 1
 			}
-			country_event = { id = EDG_flavor_TUR_mission.40 }
 			add_country_modifier = {
 				name = EDG_Mission_TUR_conquest_3_mission_5_8_modifier
 				duration = -1

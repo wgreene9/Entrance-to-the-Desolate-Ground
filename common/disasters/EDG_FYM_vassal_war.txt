@@ -143,9 +143,9 @@ EDG_FYM_vassal_war = {
 	
 	on_monthly = {
 		events = {
-			100 = EDG_FYM_vassal_war.5
-			100 = EDG_FYM_vassal_war.6
-			100 = EDG_FYM_vassal_war.7
+			EDG_FYM_vassal_war.5
+			EDG_FYM_vassal_war.6
+			EDG_FYM_vassal_war.7
 		}
 		random_events = { 
 			1000 = 0
@@ -154,7 +154,6 @@ EDG_FYM_vassal_war = {
 			50 = EDG_FYM_eyalet_rebellion_events.3
 			50 = EDG_FYM_eyalet_rebellion_events.4
 			50 = EDG_FYM_eyalet_rebellion_events.5
-			50 = EDG_FYM_eyalet_rebellion_events.6
 			50 = EDG_FYM_eyalet_rebellion_events.7
 			50 = EDG_FYM_eyalet_rebellion_events.8
 			50 = EDG_FYM_eyalet_rebellion_events.9

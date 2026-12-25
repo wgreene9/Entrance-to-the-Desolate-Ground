@@ -84,43 +84,54 @@ country_decisions = {
 		major = yes
 		color = { 215 215 50 }
 		potential = {
-			religion = catholic
-			NOT = { tag = PAP }
-			NOT = { tag = event_target:EDG_HRE_Archbishop_country_shield_target }
-			exists = EDG_HRE_Archbishop_country_shield_target
-			is_part_of_hre = yes
-			NOT = { capital_scope = { region = italy_region } }
+			if = {
+				limit = { has_saved_global_event_target = EDG_HRE_Archbishop_country_shield_target }
+				religion = catholic
+				NOT = { tag = PAP }
+				NOT = { tag = event_target:EDG_HRE_Archbishop_country_shield_target }
+				exists = event_target:EDG_HRE_Archbishop_country_shield_target
+				is_part_of_hre = yes
+				NOT = { capital_scope = { region = italy_region } }
+			}
+			else = { always = no }
 		}
 		allow = {
-			is_part_of_hre = yes
-			NOT = { capital_scope = { region = italy_region } }
-			religion = catholic
-			exists = EDG_HRE_Archbishop_country_shield_target
-			NOT = { tag = PAP }
-			NOT = { tag = event_target:EDG_HRE_Archbishop_country_shield_target }
-			NOT = { is_rival = event_target:EDG_HRE_Archbishop_country_shield_target }
-			NOT = { war_with = event_target:EDG_HRE_Archbishop_country_shield_target }
-			NOT = { is_enemy = event_target:EDG_HRE_Archbishop_country_shield_target }
-			treasury = 50
-			event_target:EDG_HRE_Archbishop_country_shield_target = {
-				has_opinion = {
-					who = ROOT 
-					value = 25
-				}
+			if = {
+				limit = { has_saved_global_event_target = EDG_HRE_Archbishop_country_shield_target }
+				is_part_of_hre = yes
+				NOT = { capital_scope = { region = italy_region } }
+				religion = catholic
+				exists = event_target:EDG_HRE_Archbishop_country_shield_target
+				NOT = { tag = PAP }
+				NOT = { tag = event_target:EDG_HRE_Archbishop_country_shield_target }
+				NOT = { is_rival = event_target:EDG_HRE_Archbishop_country_shield_target }
+				NOT = { war_with = event_target:EDG_HRE_Archbishop_country_shield_target }
+				NOT = { is_enemy = event_target:EDG_HRE_Archbishop_country_shield_target }
+				treasury = 50
+				event_target:EDG_HRE_Archbishop_country_shield_target = {
+					has_opinion = {
+						who = ROOT 
+						value = 25
+					}
+				}
+				NOT = { has_country_modifier = EDG_Catholic_decision_Bribing_MAI_in_10_years_modifier }
 			}
-			NOT = { has_country_modifier = EDG_Catholic_decision_Bribing_MAI_in_10_years_modifier }
+			else = { always = no }
 		}
 		effect = {
-			add_treasury = -50
-			country_event = { id = EDG_flavorCatholic.12 }
-			add_country_modifier = {
-				name = EDG_Catholic_decision_Bribing_MAI_in_10_years_modifier
-				duration = 3650
-				hidden = yes
+			if = {
+				limit = { has_saved_global_event_target = EDG_HRE_Archbishop_country_shield_target }
+				add_treasury = -50
+				country_event = { id = EDG_flavorCatholic.12 }
+				add_country_modifier = {
+					name = EDG_Catholic_decision_Bribing_MAI_in_10_years_modifier
+					duration = 3650
+					hidden = yes
+				}
+				
+				custom_tooltip = EDG_SPACE_TT
+				custom_tooltip = EDG_Catholic_decision_Bribing_MAI_tt
 			}
-
-			custom_tooltip = EDG_SPACE_TT
-			custom_tooltip = EDG_Catholic_decision_Bribing_MAI_tt
 		}
 		ai_will_do = {
 			factor = 1

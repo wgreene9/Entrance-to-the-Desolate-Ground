@@ -1,0 +1,5158 @@
+# KTP 事件：按 A—K 功能区块及新编号 1—138 连续排列。
+# 8 为兄弟阋墙的反馈；9 为岂曰无衣的反馈，均由骑士团接收。
+# 灾难入口见 common/disasters/EDG_KTPDisasters.txt。
+namespace = EDG_KTPEvents
+# A：潮汐之日灾难剧情（1—16）
+country_event = {
+	id = EDG_KTPEvents.1
+	title = EDG_KTPEvents.1.t
+	desc = EDG_KTPEvents.1.d
+	picture = WAR_OF_THE_ROSES_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = KTP
+		OR = {
+			KTP = { ai = no }
+			CDC = { ai = no }
+			FDM = { ai = no }
+		}
+	}
+	immediate = {
+		hidden_effect = {
+			if = {
+				limit = { ai = no }
+				set_country_flag = formed_EDG_Frankish_flag
+				FRK = { override_country_name = EDG_KTP_FRK }
+			}
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.1.1
+		country_event = {
+			id = EDG_KTPEvents.2
+			days = 30
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.2
+	title = EDG_KTPEvents.2.t
+	desc = EDG_KTPEvents.2.d
+	picture = DIPLOMACY_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = KTP
+		NOT = { has_global_flag = EDG_KTP_the_tidefall_day_disaster_ended_flag }
+	}
+	option = {
+		name = EDG_KTPEvents.2.1
+		country_event = {
+			id = EDG_KTPEvents.3
+			days = 30
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.3
+	title = EDG_KTPEvents.3.t
+	desc = EDG_KTPEvents.3.d
+	picture = DIPLOMACY_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = KTP
+		NOT = { has_global_flag = EDG_KTP_the_tidefall_day_disaster_ended_flag }
+	}
+	option = {
+		name = EDG_KTPEvents.3.1
+		hidden_effect = { set_country_flag = EDG_KTP_the_tidefall_day_disaster_can_start_flag }
+		custom_tooltip = EDG_KTPEvents.3.1.tt
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.4
+	title = EDG_KTPEvents.4.t
+	desc = EDG_KTPEvents.4.d
+	picture = ATHENS_eventPicture
+	is_triggered_only = yes
+	major = yes
+	fire_only_once = yes
+	trigger = {
+		tag = KTP
+		has_disaster = EDG_KTP_the_tidefall_day_disaster
+	}
+	option = {
+		name = EDG_KTPEvents.4.1
+		custom_tooltip = EDG_KTPEvents.4.1.tt
+		if = {
+			limit = { NOT = { exists = TRP } }
+			# 范围：的黎波里塔尼亚。
+			tripolitania_area = {
+				limit = { owned_by = KTP }
+				cede_province = TRP
+				add_core = TRP
+				change_religion = sunni
+			}
+			TRP = {
+				change_religion = sunni
+				change_government = monarchy
+				add_government_reform = iqta
+				define_ruler = {
+					change_adm = 1
+					change_dip = 1
+					change_mil = 3
+				}
+				if = {
+					limit = { # 省份：的黎波里。
+						owns = 354
+					}
+					# 省份：的黎波里。
+					set_capital = 354
+				}
+				capital_scope = {
+					build_to_forcelimit = {
+						infantry = 1.8
+						cavalry = 0.2
+					}
+				}
+			}
+		}
+		declare_war_with_cb = {
+			who = TRP
+			casus_belli = EDG_KTP_annex_cb
+		}
+		country_event = {
+			id = EDG_KTPEvents.5
+			days = 30
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.5
+	title = EDG_KTPEvents.5.t
+	desc = EDG_KTPEvents.5.d
+	picture = DIPLOMACY_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = KTP
+		has_disaster = EDG_KTP_the_tidefall_day_disaster
+		exists = CDC
+	}
+	option = {
+		name = EDG_KTPEvents.5.1
+		CDC = { hidden_effect = { set_country_flag = EDG_CDC_the_tidefall_day_disaster_can_start_flag } }
+		custom_tooltip = EDG_KTPEvents.5.1.tt
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.6
+	title = EDG_KTPEvents.6.t
+	desc = EDG_KTPEvents.6.d
+	picture = DIPLOMACY_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CDC
+		has_disaster = EDG_CDC_the_tidefall_day_disaster
+	}
+	option = {
+		name = EDG_KTPEvents.6.1
+		country_event = {
+			id = EDG_KTPEvents.7
+			days = 30
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.7
+	title = EDG_KTPEvents.7.t
+	desc = EDG_KTPEvents.7.d
+	picture = DIPLOMACY_eventPicture
+	is_triggered_only = yes
+	major = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CDC
+		has_disaster = EDG_CDC_the_tidefall_day_disaster
+		is_subject = no
+		exists = KTP
+	}
+	option = {
+		name = EDG_KTPEvents.7.1
+		trigger = { ai = no }
+		custom_tooltip = EDG_KTPEvents.7.1.tt
+		set_country_flag = EDG_KTP_the_tidefall_day_disaster_cdc_support_flag
+		join_all_offensive_wars_of = KTP
+		declare_war_with_cb = {
+			who = TRP
+			casus_belli = EDG_KTP_annex_cb
+		}
+		KTP = {
+			country_event = {
+				id = EDG_KTPEvents.9
+				days = 3
+			}
+		}
+		FDM = {
+			country_event = {
+				id = EDG_KTPEvents.10
+				days = 30
+			}
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.7.2
+		trigger = { ai = yes }
+		custom_tooltip = EDG_KTPEvents.7.2.tt
+		set_country_flag = EDG_KTP_the_tidefall_day_disaster_cdc_betrayal_flag
+		declare_war_with_cb = {
+			who = KTP
+			casus_belli = EDG_KTP_annex_cb
+		}
+		declare_war_with_cb = {
+			who = TRP
+			casus_belli = EDG_KTP_annex_cb
+		}
+		KTP = {
+			country_event = {
+				id = EDG_KTPEvents.8
+				days = 3
+			}
+		}
+		FDM = {
+			country_event = {
+				id = EDG_KTPEvents.10
+				days = 30
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.8
+	title = EDG_KTPEvents.8.t
+	desc = EDG_KTPEvents.8.d
+	picture = DIPLOMACY_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = KTP
+		NOT = { has_global_flag = EDG_KTP_the_tidefall_day_disaster_ended_flag }
+		CDC = { has_country_flag = EDG_KTP_the_tidefall_day_disaster_cdc_betrayal_flag }
+	}
+	option = {
+		name = EDG_KTPEvents.8.1
+		custom_tooltip = EDG_KTPEvents.8.1.tt
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.9
+	title = EDG_KTPEvents.9.t
+	desc = EDG_KTPEvents.9.d
+	picture = DIPLOMACY_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = KTP
+		NOT = { has_global_flag = EDG_KTP_the_tidefall_day_disaster_ended_flag }
+		CDC = { has_country_flag = EDG_KTP_the_tidefall_day_disaster_cdc_support_flag }
+	}
+	option = {
+		name = EDG_KTPEvents.9.1
+		custom_tooltip = EDG_KTPEvents.9.1.tt
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.10
+	title = EDG_KTPEvents.10.t
+	picture = DIPLOMACY_eventPicture
+	is_triggered_only = yes
+	major = yes
+	fire_only_once = yes
+	desc = EDG_KTPEvents.10.d
+	trigger = {
+		tag = FDM
+		is_subject = no
+		NOT = { has_global_flag = EDG_KTP_the_tidefall_day_disaster_ended_flag }
+	}
+	option = {
+		name = EDG_KTPEvents.10.1
+		trigger = {
+			CDC = { has_country_flag = EDG_KTP_the_tidefall_day_disaster_cdc_betrayal_flag }
+			OR = {
+				ai = no
+				KTP = { ai = no }
+			}
+		}
+		if = {
+			limit = { ai = no }
+			declare_war_with_cb = {
+				who = CDC
+				casus_belli = cb_core
+				war_goal_province = 341
+			}
+			declare_war_with_cb = {
+				who = KTP
+				casus_belli = cb_core
+				war_goal_province = 2453
+			}
+			declare_war_with_cb = {
+				who = TRP
+				casus_belli = cb_core
+				war_goal_province = 354
+			}
+		}
+		else = {
+			declare_war_with_cb = {
+				who = CDC
+				casus_belli = EDG_KTP_annex_cb
+			}
+			declare_war_with_cb = {
+				who = KTP
+				casus_belli = EDG_KTP_annex_cb
+			}
+			declare_war_with_cb = {
+				who = TRP
+				casus_belli = EDG_KTP_annex_cb
+			}
+		}
+		add_country_modifier = {
+			name = EDG_KTPEvents_10_modifier
+			duration = 1825
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.10.2
+		trigger = {
+			OR = {
+				ai = no
+				CDC = { ai = no }
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.11
+	title = EDG_KTPEvents.11.t
+	desc = EDG_KTPEvents.11.d
+	picture = SIEGE_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = KTP
+		has_disaster = EDG_KTP_the_tidefall_day_disaster
+		FROM = {
+			province_id = 4566
+			owned_by = CDC
+			controlled_by = KTP
+		}
+	}
+	option = { name = EDG_KTPEvents.11.1 }
+}
+country_event = {
+	id = EDG_KTPEvents.12
+	title = EDG_KTPEvents.12.t
+	desc = EDG_KTPEvents.12.d
+	picture = GOOD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = KTP
+		has_disaster = EDG_KTP_the_tidefall_day_disaster
+		FROM = {
+			province_id = 341
+			owned_by = CDC
+			controlled_by = KTP
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.12.1
+		CDC = { kill_ruler = yes }
+	}
+	option = {
+		name = EDG_KTPEvents.12.2
+		custom_tooltip = EDG_KTPEvents.12.2.tt
+		add_country_modifier = {
+			name = EDG_KTPEvents_12_modifier
+			duration = -1
+		}
+		hidden_effect = {
+			country_event = {
+				id = EDG_KTPEvents.127
+				days = 90
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.13
+	title = EDG_KTPEvents.13.t
+	desc = EDG_KTPEvents.13.d
+	picture = DIPLOMACY_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		tag = CDC
+		has_disaster = EDG_CDC_the_tidefall_day_disaster
+		ai = no
+		exists = KTP
+		KTP = { is_subject = no }
+		NOT = { exists = TRP }
+	}
+	option = {
+		name = EDG_KTPEvents.13.1
+		KTP = {
+			country_event = {
+				id = EDG_KTPEvents.14
+				days = 30
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.14
+	title = EDG_KTPEvents.14.t
+	desc = EDG_KTPEvents.14.d
+	picture = DIPLOMACY_eventPicture
+	is_triggered_only = yes
+	major = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.14.1
+		CDC = {
+			create_subject = {
+				subject_type = vassal
+				subject = KTP
+			}
+		}
+		end_disaster = EDG_KTP_the_tidefall_day_disaster
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.15
+	title = EDG_KTPEvents.15.t
+	picture = GOOD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	desc = EDG_KTPEvents.15.d
+	trigger = { tag = KTP }
+	immediate = { hidden_effect = { set_global_flag = EDG_KTP_the_tidefall_day_disaster_ended_flag } }
+	option = { name = EDG_KTPEvents.15.1 }
+}
+country_event = {
+	id = EDG_KTPEvents.16
+	title = EDG_KTPEvents.16.t
+	picture = DIPLOMACY_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	desc = EDG_KTPEvents.16.d
+	trigger = { tag = CDC }
+	immediate = { hidden_effect = { set_global_flag = EDG_KTP_the_tidefall_day_disaster_ended_flag } }
+	option = { name = EDG_KTPEvents.16.1 }
+}
+# B：早期重整与欧洲外交（17—29）
+country_event = { #阿非利加的局势
+	id = EDG_KTPEvents.17
+	title = EDG_KTPEvents.17.t
+	desc = EDG_KTPEvents.17.d
+	picture = CITY_VIEW_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.17.1
+		EDG_KTP_mission_2_1_event_reward_effect = yes
+		add_prestige_or_monarch_power = { amount = 25 }
+		add_country_modifier = {
+			name = EDG_KTPEvents_17_modifier
+			duration = 3650
+		}
+	}
+}
+country_event = { #穆斯林的怒火
+	id = EDG_KTPEvents.18
+	title = EDG_KTPEvents.18.t
+	desc = EDG_KTPEvents.18.d
+	picture = RELIGIOUS_WARS_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.18.1
+		add_army_tradition = 10
+		hidden_effect = { set_country_flag = EDG_KTP_conversion_piety_unlocked_flag }
+		custom_tooltip = EDG_KTP_mission_4_1_tt_3
+	}
+}
+country_event = { # 重申兄弟之盟；断盟后不触发。
+	id = EDG_KTPEvents.19
+	title = EDG_KTPEvents.19.t
+	desc = EDG_KTPEvents.19.d
+	picture = DIPLOMACY_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		exists = CDC
+		alliance_with = CDC
+		CDC = {
+			NOT = {
+				custom_trigger_tooltip = {
+					tooltip = EDG_KTP_the_tidefall_day_disaster_cdc_betrayal_tt
+					has_country_flag = EDG_KTP_the_tidefall_day_disaster_cdc_betrayal_flag
+				}
+			}
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.19.1
+		EDG_KTP_mission_1_2_event_reward_effect = yes
+		add_dip_power = 25
+	}
+}
+country_event = { #万全之策
+	id = EDG_KTPEvents.20
+	title = EDG_KTPEvents.20.t
+	desc = EDG_KTPEvents.20.d
+	picture = DIPLOMACY_SIGNING_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.20.1
+		add_papal_influence = 50
+		add_country_modifier = {
+			name = EDG_KTP_mission_3_2_modifier_2
+			duration = -1
+		}
+	}
+}
+country_event = { #我们...胜利了？
+	id = EDG_KTPEvents.21
+	title = EDG_KTPEvents.21.t
+	desc = EDG_KTPEvents.21.d
+	picture = BATTLE_VISTULA_LAGOON_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.21.1
+		add_stability = 1
+		add_prestige_or_monarch_power = { amount = 25 }
+		hidden_effect = { set_country_flag = EDG_KTP_battle_exhaustion_unlocked_flag }
+		custom_tooltip = EDG_KTPEvents.21.1.tt
+	}
+}
+country_event = { #热那亚的传统友谊
+	id = EDG_KTPEvents.22
+	title = EDG_KTPEvents.22.t
+	desc = EDG_KTPEvents.22.d
+	picture = SHIP_SAILING_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.22.1
+		add_historical_friend = GEN
+		GEN = { add_historical_friend = ROOT }
+		add_opinion = {
+			who = GEN
+			modifier = sent_gift
+		}
+		reverse_add_opinion = {
+			who = GEN
+			modifier = sent_gift
+		}
+	}
+}
+country_event = { #骑士团永不倒下！
+	id = EDG_KTPEvents.23
+	title = EDG_KTPEvents.23.t
+	desc = EDG_KTPEvents.23.d
+	picture = GOOD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.23.1
+		EDG_KTP_mission_4_3_event_reward_effect = yes
+		add_army_tradition = 10
+		add_manpower = 20
+	}
+}
+country_event = { # 账簿之外
+	id = EDG_KTPEvents.24
+	title = EDG_KTPEvents.24.t
+	desc = EDG_KTPEvents.24.d
+	picture = DIPLOMACY_eventPicture
+	is_triggered_only = yes
+	major = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.24.1
+		trigger = {
+			OR = {
+				AND = {
+					exists = GEN
+					OR = {
+						overlord_of = GEN
+						AND = {
+							alliance_with = GEN
+							reverse_has_opinion = {
+								who = GEN
+								value = 190
+							}
+							GEN = {
+								is_subject = no
+								trust = {
+									who = ROOT
+									value = 90
+								}
+							}
+							army_strength = {
+								who = GEN
+								value = 2
+							}
+						}
+					}
+				}
+				AND = {
+					NOT = { exists = GEN }
+					101 = { country_or_non_sovereign_subject_holds = ROOT }
+					liguria_area = {
+						type = all
+						country_or_non_sovereign_subject_holds = ROOT
+					}
+				}
+			}
+		}
+		if = {
+			limit = {
+				OR = {
+					AND = {
+						exists = GEN
+						OR = {
+							overlord_of = GEN
+							AND = {
+								alliance_with = GEN
+								reverse_has_opinion = {
+									who = GEN
+									value = 190
+								}
+								GEN = {
+									is_subject = no
+									trust = {
+										who = ROOT
+										value = 90
+									}
+								}
+								army_strength = {
+									who = GEN
+									value = 2
+								}
+							}
+						}
+					}
+					AND = {
+						NOT = { exists = GEN }
+						101 = { country_or_non_sovereign_subject_holds = ROOT }
+						liguria_area = {
+							type = all
+							country_or_non_sovereign_subject_holds = ROOT
+						}
+					}
+				}
+			}
+			# 沿用父 mod EDG_GEN_rebuild_bank 的释放、属国类型与政体初始化顺序。
+			if = {
+				limit = { NOT = { exists = GEN } }
+				# 省份：热那亚；保证已消失国家仍有可释放的核心。
+				101 = {
+					add_core = GEN
+					owner = { release = GEN }
+				}
+			}
+			create_subject = {
+				subject_type = EDG_GEN_chartered_bank
+				subject = GEN
+			}
+			GEN = {
+				change_government = republic
+				change_religion = ROOT
+				add_government_reform = EDG_GEN_chartered_bank_reform
+				add_government_reform = EDG_GEN_st_george_house
+				hidden_effect = {
+					if = {
+						limit = { has_disaster = EDG_GEN_second_ligurian_uprising }
+						end_disaster = EDG_GEN_second_ligurian_uprising
+					}
+					set_country_flag = EDG_GEN_second_ligurian_uprising_end_flag
+					clr_country_flag = EDG_GEN_second_ligurian_uprising_begin_flag
+					remove_country_modifier = EDG_GEN_time_of_chaos
+					# 开局任务
+					complete_mission = EDG_GEN_mission_1_2
+					complete_mission = EDG_GEN_mission_1_4
+					complete_mission = EDG_GEN_mission_1_8
+					complete_mission = EDG_GEN_mission_2_3
+					complete_mission = EDG_GEN_mission_2_5
+					complete_mission = EDG_GEN_mission_2_7
+					complete_mission = EDG_GEN_mission_3_1
+					complete_mission = EDG_GEN_mission_3_2
+					complete_mission = EDG_GEN_mission_3_4
+					complete_mission = EDG_GEN_mission_3_6
+					complete_mission = EDG_GEN_mission_3_9
+					complete_mission = EDG_GEN_mission_4_3
+					complete_mission = EDG_GEN_mission_4_5
+					complete_mission = EDG_GEN_mission_4_7
+					complete_mission = EDG_GEN_mission_5_2
+					complete_mission = EDG_GEN_mission_5_4
+					complete_mission = EDG_GEN_mission_5_8
+					# 起义后的共通任务
+					complete_mission = EDG_GEN_mission_c_3_1
+					complete_mission = EDG_GEN_mission_c_3_2
+					complete_mission = EDG_GEN_mission_c_3_3
+					complete_mission = EDG_GEN_mission_c_3_4
+					complete_mission = EDG_GEN_mission_c_3_5
+					complete_mission = EDG_GEN_mission_c_3_7
+					complete_mission = EDG_GEN_mission_c_3_8
+					complete_mission = EDG_GEN_mission_c_3_9
+					complete_mission = EDG_GEN_mission_c_3_10
+					# 起义后的 A 路线任务
+					complete_mission = EDG_GEN_mission_a_1_1
+					complete_mission = EDG_GEN_mission_a_1_2
+					complete_mission = EDG_GEN_mission_a_1_3
+					complete_mission = EDG_GEN_mission_a_1_5
+					complete_mission = EDG_GEN_mission_a_1_7
+					complete_mission = EDG_GEN_mission_a_1_9
+					complete_mission = EDG_GEN_mission_a_2_2
+					complete_mission = EDG_GEN_mission_a_2_4
+					complete_mission = EDG_GEN_mission_a_2_6
+					complete_mission = EDG_GEN_mission_a_2_8
+					complete_mission = EDG_GEN_mission_a_2_10
+					complete_mission = EDG_GEN_mission_a_4_3
+					complete_mission = EDG_GEN_mission_a_4_4
+					complete_mission = EDG_GEN_mission_a_4_7
+					complete_mission = EDG_GEN_mission_a_4_8
+					complete_mission = EDG_GEN_mission_a_4_9
+					complete_mission = EDG_GEN_mission_a_5_2
+					complete_mission = EDG_GEN_mission_a_5_5
+					complete_mission = EDG_GEN_mission_a_5_6
+					complete_mission = EDG_GEN_mission_a_5_7
+					complete_mission = EDG_GEN_mission_a_5_9
+					complete_mission = EDG_GEN_mission_a_5_10
+					# 起义后的 B 路线任务
+					complete_mission = EDG_GEN_mission_b_1_2
+					complete_mission = EDG_GEN_mission_b_1_5
+					complete_mission = EDG_GEN_mission_b_1_6
+					complete_mission = EDG_GEN_mission_b_1_7
+					complete_mission = EDG_GEN_mission_b_1_9
+					complete_mission = EDG_GEN_mission_b_1_10
+					complete_mission = EDG_GEN_mission_b_2_3
+					complete_mission = EDG_GEN_mission_b_2_4
+					complete_mission = EDG_GEN_mission_b_2_7
+					complete_mission = EDG_GEN_mission_b_2_8
+					complete_mission = EDG_GEN_mission_b_2_9
+					complete_mission = EDG_GEN_mission_b_4_2
+					complete_mission = EDG_GEN_mission_b_4_4
+					complete_mission = EDG_GEN_mission_b_4_6
+					complete_mission = EDG_GEN_mission_b_4_8
+					complete_mission = EDG_GEN_mission_b_4_10
+					complete_mission = EDG_GEN_mission_b_5_1
+					complete_mission = EDG_GEN_mission_b_5_2
+					complete_mission = EDG_GEN_mission_b_5_3
+					complete_mission = EDG_GEN_mission_b_5_5
+					complete_mission = EDG_GEN_mission_b_5_7
+					complete_mission = EDG_GEN_mission_b_5_9
+				}
+				country_event = {
+					id = EDG_GENCommonEvents.6
+					days = 1
+				}
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTPEvents.24.1.tt
+			hidden_effect = { set_country_flag = EDG_GEN_enable_use_bank }
+			custom_tooltip = EDG_KTP_renegotiate_bank_borders_decision_tt
+			hidden_effect = { set_country_flag = EDG_KTP_bank_borders_unlocked_flag }
+			custom_tooltip = EDG_SPACE_TT
+			add_country_modifier = {
+				name = EDG_KTPEvents_24_modifier
+				duration = 3650
+			}
+			add_dip_power = 50
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.24.2
+		add_prestige = 25
+	}
+}
+country_event = { #重建儿童十字军
+	id = EDG_KTPEvents.25
+	title = EDG_KTPEvents.25.t
+	desc = EDG_KTPEvents.25.d
+	picture = JERUSALEM_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.25.1
+		if = {
+			limit = { government = theocracy }
+			add_government_reform = EDG_KTP_poor_knights_of_christ_and_temple_of_solomon_reform
+			hidden_effect = {
+				add_government_power = {
+					mechanic_type = EDG_KTP_templar_glory_mechanic
+					power_type = EDG_KTP_templar_glory
+					value = 20
+				}
+			}
+		}
+	}
+}
+country_event = { # 阴晴圆缺
+	id = EDG_KTPEvents.26
+	title = EDG_KTPEvents.26.t
+	desc = EDG_KTPEvents.26.d
+	picture = SHIP_SAILING_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.26.1
+		EDG_KTP_mission_4_4_event_reward_effect = yes
+		sicily_area = {
+			limit = { country_or_non_sovereign_subject_holds = ROOT }
+			add_province_modifier = {
+				name = EDG_KTPEvents_26_modifier
+				duration = 7300
+			}
+		}
+		western_sicily_area = {
+			limit = { country_or_non_sovereign_subject_holds = ROOT }
+			add_province_modifier = {
+				name = EDG_KTPEvents_26_modifier
+				duration = 7300
+			}
+		}
+		add_navy_tradition = 10
+		add_dip_power = 50
+	}
+	option = {
+		name = EDG_KTPEvents.26.2
+		EDG_KTP_mission_4_4_event_reward_effect = yes
+		trigger = {
+			owns = 126
+			treasury = 500
+			# 马耳他；原生伟大工程条件区分零级与至少一级，避免已有二/三级时扣款。
+			126 = {
+				OR = {
+					has_great_project = {
+						type = malta_forts
+						tier = 0
+					}
+					has_great_project = {
+						type = malta_forts
+						tier = 1
+					}
+				}
+				NOT = {
+					has_great_project = {
+						type = malta_forts
+						tier = 2
+					}
+				}
+			}
+		}
+		sicily_area = {
+			limit = { country_or_non_sovereign_subject_holds = ROOT }
+			add_province_modifier = {
+				name = EDG_KTPEvents_26_modifier
+				duration = 7300
+			}
+		}
+		western_sicily_area = {
+			limit = { country_or_non_sovereign_subject_holds = ROOT }
+			add_province_modifier = {
+				name = EDG_KTPEvents_26_modifier
+				duration = 7300
+			}
+		}
+		add_navy_tradition = 10
+		add_dip_power = 50
+		add_treasury = -500
+		126 = { # 沿用原版 set_great_project_tier_2 的原生升级效果，仅提升至二级。
+			if = {
+				limit = {
+					has_great_project = {
+						type = malta_forts
+						tier = 1
+					}
+				}
+				add_great_project_tier = {
+					type = malta_forts
+					tier = 1
+				}
+			}
+			else = {
+				add_great_project_tier = {
+					type = malta_forts
+					tier = 2
+				}
+			}
+		}
+	}
+}
+country_event = { # 艾克斯的亡魂
+	id = EDG_KTPEvents.27
+	title = EDG_KTPEvents.27.t
+	desc = EDG_KTPEvents.27.d
+	picture = RELIGION_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.27.1
+		EDG_KTP_mission_1_5_event_reward_effect = yes
+		add_country_modifier = {
+			name = EDG_KTPEvents_27_modifier
+			duration = 5475
+		}
+		add_prestige = 15
+		add_adm_power = 50
+	}
+}
+country_event = { #彻夜长谈
+	id = EDG_KTPEvents.28
+	title = EDG_KTPEvents.28.t
+	desc = EDG_KTPEvents.28.d
+	picture = GOOD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+	major = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.28.1
+		if = {
+			limit = {
+				exists = PAP
+				PAP = { NOT = { is_subject_of = ROOT } }
+			}
+			# ROOT 是赴罗马的骑士团；新类型保留自主外交与战争，并接受圣座的宗主保护。
+			PAP = {
+				create_subject = {
+					subject_type = EDG_PAP_knight_order
+					subject = ROOT
+				}
+			}
+		}
+		custom_tooltip = EDG_SPACE_TT
+		if = {
+			limit = { government = theocracy }
+			add_government_reform = EDG_KTP_papal_protector_reform
+		}
+		if = {
+			limit = {
+				is_subject_of_type = EDG_PAP_knight_order
+				OR = {
+					government = theocracy
+					has_government_mechanic = EDG_KTP_papal_suspicion_mechanic
+				}
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_KTPEvents.28.1.tt
+			custom_tooltip = EDG_SPACE_TT
+		}
+		# 范围：马格里布。
+		maghreb_region = { add_permanent_claim = ROOT }
+		custom_tooltip = EDG_SPACE_TT
+		# 东征通路：昔兰尼加、尼罗河下游、西奈与巴勒斯坦。
+		cyrenaica_area = { add_permanent_claim = ROOT }
+		delta_area = { add_permanent_claim = ROOT }
+		bahari_area = { add_permanent_claim = ROOT }
+		vostani_area = { add_permanent_claim = ROOT }
+		# 省份：苏伊士、西奈。
+		2315 = { add_permanent_claim = ROOT }
+		365 = { add_permanent_claim = ROOT }
+		palestine_area = { add_permanent_claim = ROOT }
+	}
+}
+country_event = { # 那波利的群山
+	id = EDG_KTPEvents.29
+	title = EDG_KTPEvents.29.t
+	desc = EDG_KTPEvents.29.d
+	picture = CITY_VIEW_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.29.1
+		EDG_KTP_mission_5_5_event_reward_effect = yes
+		add_country_modifier = {
+			name = EDG_KTPEvents_29_modifier
+			duration = 7300
+		}
+		add_army_tradition = 10
+		add_mil_power = 50
+		hidden_effect = { set_country_flag = EDG_KTP_fort_network_unlocked_flag }
+		custom_tooltip = EDG_KTPEvents.29.1.tt
+		hidden_effect = {
+			every_owned_province = {
+				limit = {
+					OR = {
+						has_building = fort_15th
+						has_building = fort_16th
+						has_building = fort_17th
+						has_building = fort_18th
+					}
+				}
+				every_neighbor_province = {
+					limit = {
+						owned_by = ROOT
+						NOT = { has_province_modifier = EDG_KTP_mission_5_5_modifier }
+					}
+					add_permanent_province_modifier = {
+						name = EDG_KTP_mission_5_5_modifier
+						duration = -1
+					}
+				}
+			}
+		}
+	}
+}
+# C：马格里布西线与产业恢复（30—38）
+country_event = { # 西方的门闩
+	id = EDG_KTPEvents.30
+	title = EDG_KTPEvents.30.t
+	desc = EDG_KTPEvents.30.d
+	picture = CITY_VIEW_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.30.1
+		EDG_KTP_mission_2_6_event_reward_effect = yes
+		algiers_area = {
+			limit = { country_or_non_sovereign_subject_holds = ROOT }
+			add_province_modifier = {
+				name = EDG_KTPEvents_30_modifier_1
+				duration = 5475
+			}
+		}
+		barbary_coast_area = {
+			limit = { country_or_non_sovereign_subject_holds = ROOT }
+			add_province_modifier = {
+				name = EDG_KTPEvents_30_modifier_1
+				duration = 5475
+			}
+		}
+		add_adm_power = 50
+		add_country_modifier = {
+			name = EDG_KTPEvents_30_modifier_2
+			duration = -1
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.30.2
+		EDG_KTP_mission_2_6_event_reward_effect = yes
+		algiers_area = {
+			limit = { country_or_non_sovereign_subject_holds = ROOT }
+			add_province_modifier = {
+				name = EDG_KTPEvents_30_modifier_1
+				duration = 5475
+			}
+		}
+		barbary_coast_area = {
+			limit = { country_or_non_sovereign_subject_holds = ROOT }
+			add_province_modifier = {
+				name = EDG_KTPEvents_30_modifier_1
+				duration = 5475
+			}
+		}
+		add_adm_power = 50
+		add_country_modifier = {
+			name = EDG_KTPEvents_30_modifier_3
+			duration = -1
+		}
+	}
+}
+country_event = { # 码头上的晨钟
+	id = EDG_KTPEvents.31
+	title = EDG_KTPEvents.31.t
+	desc = EDG_KTPEvents.31.d
+	picture = SHIP_SAILING_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.31.1
+		add_country_modifier = {
+			name = EDG_KTPEvents_31_modifier
+			duration = 7300
+		}
+		add_dip_power = 50
+		set_country_flag = EDG_KTP_trade_buildings_unlocked_flag
+		custom_tooltip = EDG_KTPEvents.31.1.tt
+		tooltip = {
+			add_country_modifier = {
+				name = EDG_KTP_mission_1_7_modifier
+				duration = -1
+			}
+		}
+		hidden_effect = {
+			every_owned_province = {
+				limit = {
+					OR = {
+						has_building = marketplace
+						has_building = trade_depot
+						has_building = stock_exchange
+					}
+				}
+				if = {
+					limit = { NOT = { has_province_modifier = EDG_KTP_mission_1_7_modifier } }
+					add_permanent_province_modifier = {
+						name = EDG_KTP_mission_1_7_modifier
+						duration = -1
+					}
+				}
+			}
+		}
+	}
+}
+country_event = { # 非斯的钥匙
+	id = EDG_KTPEvents.32
+	title = EDG_KTPEvents.32.t
+	desc = EDG_KTPEvents.32.d
+	picture = CITY_VIEW_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.32.1
+		EDG_KTP_mission_2_7_event_reward_effect = yes
+		# 范围：马拉喀什地区。
+		marrekesh_area = {
+			limit = { country_or_non_sovereign_subject_holds = ROOT }
+			add_province_modifier = {
+				name = EDG_KTPEvents_32_modifier_1
+				duration = 7300
+			}
+		}
+		# 范围：摩洛哥北部。
+		northern_morocco_area = {
+			limit = { country_or_non_sovereign_subject_holds = ROOT }
+			add_province_modifier = {
+				name = EDG_KTPEvents_32_modifier_1
+				duration = 7300
+			}
+		}
+		custom_tooltip = EDG_SPACE_TT
+		custom_tooltip = EDG_KTPEvents.32.1.tt
+		hidden_effect = { set_country_flag = EDG_KTP_mission_2_7_glory_reward_flag }
+	}
+	option = {
+		name = EDG_KTPEvents.32.2
+		EDG_KTP_mission_2_7_event_reward_effect = yes
+		# 范围：马拉喀什地区。
+		marrekesh_area = {
+			limit = { country_or_non_sovereign_subject_holds = ROOT }
+			add_province_modifier = {
+				name = EDG_KTPEvents_32_modifier_2
+				duration = 7300
+			}
+		}
+		# 范围：摩洛哥北部。
+		northern_morocco_area = {
+			limit = { country_or_non_sovereign_subject_holds = ROOT }
+			add_province_modifier = {
+				name = EDG_KTPEvents_32_modifier_2
+				duration = 7300
+			}
+		}
+		custom_tooltip = EDG_SPACE_TT
+		custom_tooltip = EDG_KTPEvents.32.1.tt
+		hidden_effect = { set_country_flag = EDG_KTP_mission_2_7_glory_reward_flag }
+	}
+}
+country_event = { # 废墟里的炉火
+	id = EDG_KTPEvents.33
+	title = EDG_KTPEvents.33.t
+	desc = EDG_KTPEvents.33.d
+	picture = CITY_VIEW_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.33.1
+		every_owned_province = {
+			limit = { # 范围：马格里布区域。
+				region = maghreb_region
+				OR = {
+					has_building = workshop
+					has_building = counting_house
+				}
+				NOT = { devastation = 1 }
+			}
+			add_province_modifier = {
+				name = EDG_KTPEvents_33_modifier
+				duration = 5475
+			}
+		}
+		add_adm_power = 50
+		hidden_effect = { set_country_flag = EDG_KTP_goods_upgrade_unlocked_flag }
+		custom_tooltip = EDG_KTPEvents.33.1.tt
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.34
+	title = EDG_KTPEvents.34.t
+	desc = EDG_KTPEvents.34.d
+	picture = TRADEGOODS_eventPicture
+	trigger = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+		has_country_flag = EDG_KTP_goods_upgrade_unlocked_flag
+		any_owned_province = {
+			is_city = yes
+			base_production = 1
+			NOT = { has_province_modifier = EDG_KTPEvents_34_modifier_1 }
+		}
+	}
+	mean_time_to_happen = { months = 36 }
+	option = {
+		name = EDG_KTPEvents.34.1
+		custom_tooltip = EDG_KTPEvents.34.1.tt
+		hidden_effect = {
+			random_owned_province = {
+				limit = {
+					AND = {
+						is_city = yes
+						base_production = 1
+						NOT = { has_province_modifier = EDG_KTPEvents_34_modifier_1 }
+					}
+				}
+				export_to_variable = {
+					which = EDG_KTP_industry_production_variable
+					value = trigger_value:base_production
+				}
+				set_variable = {
+					which = EDG_KTP_industry_remaining_variable
+					which = EDG_KTP_industry_production_variable
+				}
+				add_permanent_province_modifier = {
+					name = EDG_KTPEvents_34_modifier_1
+					duration = -1
+				}
+				if = {
+					limit = {
+						check_variable = {
+							which = EDG_KTP_industry_remaining_variable
+							value = 2097152
+						}
+					}
+					add_permanent_province_modifier = {
+						name = EDG_KTPEvents_34_modifier_2
+						duration = -1
+						hidden = yes
+					}
+					subtract_variable = {
+						which = EDG_KTP_industry_remaining_variable
+						value = 2097152
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							which = EDG_KTP_industry_remaining_variable
+							value = 1048576
+						}
+					}
+					add_permanent_province_modifier = {
+						name = EDG_KTPEvents_34_modifier_3
+						duration = -1
+						hidden = yes
+					}
+					subtract_variable = {
+						which = EDG_KTP_industry_remaining_variable
+						value = 1048576
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							which = EDG_KTP_industry_remaining_variable
+							value = 524288
+						}
+					}
+					add_permanent_province_modifier = {
+						name = EDG_KTPEvents_34_modifier_4
+						duration = -1
+						hidden = yes
+					}
+					subtract_variable = {
+						which = EDG_KTP_industry_remaining_variable
+						value = 524288
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							which = EDG_KTP_industry_remaining_variable
+							value = 262144
+						}
+					}
+					add_permanent_province_modifier = {
+						name = EDG_KTPEvents_34_modifier_5
+						duration = -1
+						hidden = yes
+					}
+					subtract_variable = {
+						which = EDG_KTP_industry_remaining_variable
+						value = 262144
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							which = EDG_KTP_industry_remaining_variable
+							value = 131072
+						}
+					}
+					add_permanent_province_modifier = {
+						name = EDG_KTPEvents_34_modifier_6
+						duration = -1
+						hidden = yes
+					}
+					subtract_variable = {
+						which = EDG_KTP_industry_remaining_variable
+						value = 131072
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							which = EDG_KTP_industry_remaining_variable
+							value = 65536
+						}
+					}
+					add_permanent_province_modifier = {
+						name = EDG_KTPEvents_34_modifier_7
+						duration = -1
+						hidden = yes
+					}
+					subtract_variable = {
+						which = EDG_KTP_industry_remaining_variable
+						value = 65536
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							which = EDG_KTP_industry_remaining_variable
+							value = 32768
+						}
+					}
+					add_permanent_province_modifier = {
+						name = EDG_KTPEvents_34_modifier_8
+						duration = -1
+						hidden = yes
+					}
+					subtract_variable = {
+						which = EDG_KTP_industry_remaining_variable
+						value = 32768
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							which = EDG_KTP_industry_remaining_variable
+							value = 16384
+						}
+					}
+					add_permanent_province_modifier = {
+						name = EDG_KTPEvents_34_modifier_9
+						duration = -1
+						hidden = yes
+					}
+					subtract_variable = {
+						which = EDG_KTP_industry_remaining_variable
+						value = 16384
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							which = EDG_KTP_industry_remaining_variable
+							value = 8192
+						}
+					}
+					add_permanent_province_modifier = {
+						name = EDG_KTPEvents_34_modifier_10
+						duration = -1
+						hidden = yes
+					}
+					subtract_variable = {
+						which = EDG_KTP_industry_remaining_variable
+						value = 8192
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							which = EDG_KTP_industry_remaining_variable
+							value = 4096
+						}
+					}
+					add_permanent_province_modifier = {
+						name = EDG_KTPEvents_34_modifier_11
+						duration = -1
+						hidden = yes
+					}
+					subtract_variable = {
+						which = EDG_KTP_industry_remaining_variable
+						value = 4096
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							which = EDG_KTP_industry_remaining_variable
+							value = 2048
+						}
+					}
+					add_permanent_province_modifier = {
+						name = EDG_KTPEvents_34_modifier_12
+						duration = -1
+						hidden = yes
+					}
+					subtract_variable = {
+						which = EDG_KTP_industry_remaining_variable
+						value = 2048
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							which = EDG_KTP_industry_remaining_variable
+							value = 1024
+						}
+					}
+					add_permanent_province_modifier = {
+						name = EDG_KTPEvents_34_modifier_13
+						duration = -1
+						hidden = yes
+					}
+					subtract_variable = {
+						which = EDG_KTP_industry_remaining_variable
+						value = 1024
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							which = EDG_KTP_industry_remaining_variable
+							value = 512
+						}
+					}
+					add_permanent_province_modifier = {
+						name = EDG_KTPEvents_34_modifier_14
+						duration = -1
+						hidden = yes
+					}
+					subtract_variable = {
+						which = EDG_KTP_industry_remaining_variable
+						value = 512
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							which = EDG_KTP_industry_remaining_variable
+							value = 256
+						}
+					}
+					add_permanent_province_modifier = {
+						name = EDG_KTPEvents_34_modifier_15
+						duration = -1
+						hidden = yes
+					}
+					subtract_variable = {
+						which = EDG_KTP_industry_remaining_variable
+						value = 256
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							which = EDG_KTP_industry_remaining_variable
+							value = 128
+						}
+					}
+					add_permanent_province_modifier = {
+						name = EDG_KTPEvents_34_modifier_16
+						duration = -1
+						hidden = yes
+					}
+					subtract_variable = {
+						which = EDG_KTP_industry_remaining_variable
+						value = 128
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							which = EDG_KTP_industry_remaining_variable
+							value = 64
+						}
+					}
+					add_permanent_province_modifier = {
+						name = EDG_KTPEvents_34_modifier_17
+						duration = -1
+						hidden = yes
+					}
+					subtract_variable = {
+						which = EDG_KTP_industry_remaining_variable
+						value = 64
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							which = EDG_KTP_industry_remaining_variable
+							value = 32
+						}
+					}
+					add_permanent_province_modifier = {
+						name = EDG_KTPEvents_34_modifier_18
+						duration = -1
+						hidden = yes
+					}
+					subtract_variable = {
+						which = EDG_KTP_industry_remaining_variable
+						value = 32
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							which = EDG_KTP_industry_remaining_variable
+							value = 16
+						}
+					}
+					add_permanent_province_modifier = {
+						name = EDG_KTPEvents_34_modifier_19
+						duration = -1
+						hidden = yes
+					}
+					subtract_variable = {
+						which = EDG_KTP_industry_remaining_variable
+						value = 16
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							which = EDG_KTP_industry_remaining_variable
+							value = 8
+						}
+					}
+					add_permanent_province_modifier = {
+						name = EDG_KTPEvents_34_modifier_20
+						duration = -1
+						hidden = yes
+					}
+					subtract_variable = {
+						which = EDG_KTP_industry_remaining_variable
+						value = 8
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							which = EDG_KTP_industry_remaining_variable
+							value = 4
+						}
+					}
+					add_permanent_province_modifier = {
+						name = EDG_KTPEvents_34_modifier_21
+						duration = -1
+						hidden = yes
+					}
+					subtract_variable = {
+						which = EDG_KTP_industry_remaining_variable
+						value = 4
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							which = EDG_KTP_industry_remaining_variable
+							value = 2
+						}
+					}
+					add_permanent_province_modifier = {
+						name = EDG_KTPEvents_34_modifier_22
+						duration = -1
+						hidden = yes
+					}
+					subtract_variable = {
+						which = EDG_KTP_industry_remaining_variable
+						value = 2
+					}
+				}
+				if = {
+					limit = {
+						check_variable = {
+							which = EDG_KTP_industry_remaining_variable
+							value = 1
+						}
+					}
+					add_permanent_province_modifier = {
+						name = EDG_KTPEvents_34_modifier_23
+						duration = -1
+						hidden = yes
+					}
+					subtract_variable = {
+						which = EDG_KTP_industry_remaining_variable
+						value = 1
+					}
+				}
+				set_variable = {
+					which = EDG_KTP_industry_remaining_variable
+					value = 0
+				}
+			}
+		}
+	}
+}
+country_event = { # 两海之间
+	id = EDG_KTPEvents.35
+	title = EDG_KTPEvents.35.t
+	desc = EDG_KTPEvents.35.d
+	picture = SHIP_SAILING_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.35.1
+		EDG_KTP_mission_2_8_event_reward_effect = yes
+		custom_tooltip = EDG_KTPEvents.35.1.tt
+		hidden_effect = {
+			set_country_flag = EDG_KTP_tech_generals_unlocked_flag
+			set_variable = {
+				which = EDG_KTP_rewarded_mil_tech_variable
+				value = 3
+			}
+			export_to_variable = {
+				which = EDG_KTP_unrewarded_mil_tech_variable
+				value = mil_tech
+			}
+			subtract_variable = {
+				which = EDG_KTP_unrewarded_mil_tech_variable
+				which = EDG_KTP_rewarded_mil_tech_variable
+			}
+			while = {
+				limit = {
+					check_variable = {
+						which = EDG_KTP_unrewarded_mil_tech_variable
+						value = 1
+					}
+				}
+				define_general = {
+					fire = 4
+					shock = 6
+					manuever = 4
+					siege = 6
+				}
+				subtract_variable = {
+					which = EDG_KTP_unrewarded_mil_tech_variable
+					value = 1
+				}
+				change_variable = {
+					which = EDG_KTP_rewarded_mil_tech_variable
+					value = 1
+				}
+			}
+		}
+	}
+}
+country_event = { # 海的尽头
+	id = EDG_KTPEvents.36
+	title = EDG_KTPEvents.36.t
+	desc = EDG_KTPEvents.36.d
+	picture = SHIP_SAILING_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.36.1
+		EDG_KTP_mission_2_9_event_reward_effect = yes
+		add_country_modifier = {
+			name = EDG_KTPEvents_36_modifier
+			duration = 7300
+		}
+		add_navy_tradition = 10
+	}
+}
+country_event = { # 西方的盾牌
+	id = EDG_KTPEvents.37
+	title = EDG_KTPEvents.37.t
+	desc = EDG_KTPEvents.37.d
+	picture = GOOD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.37.1
+		EDG_KTP_mission_1_10_event_reward_effect = yes
+		add_country_modifier = {
+			name = EDG_KTPEvents_37_modifier
+			duration = -1
+		}
+		add_stability = 1
+		add_adm_power = 100
+		hidden_effect = { set_country_flag = EDG_KTP_gold_mining_rights_unlocked_flag }
+		custom_tooltip = EDG_KTPEvents.37.1.tt
+	}
+}
+country_event = { # 团院的操场
+	id = EDG_KTPEvents.38
+	title = EDG_KTPEvents.38.t
+	desc = EDG_KTPEvents.38.d
+	picture = DIPLOMACY_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.38.1
+		add_country_modifier = {
+			name = EDG_KTPEvents_38_modifier
+			duration = -1
+		}
+		add_adm_power = 50
+	}
+}
+# D：埃及东线与重返圣地（39—46）
+country_event = { # 卷轴上的道路
+	id = EDG_KTPEvents.39
+	title = EDG_KTPEvents.39.t
+	desc = EDG_KTPEvents.39.d
+	picture = CITY_VIEW_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.39.1
+		EDG_KTP_mission_4_6_event_reward_effect = yes
+		add_country_modifier = {
+			name = EDG_KTPEvents_39_modifier_3
+			duration = 5475
+		}
+		add_mil_power = 50
+		hidden_effect = { set_country_flag = EDG_KTP_crusading_army_unlocked_flag }
+		custom_tooltip = EDG_KTP_mission_4_6_tt_2
+	}
+}
+country_event = { # 再次抵达亚历山大
+	id = EDG_KTPEvents.40
+	title = EDG_KTPEvents.40.t
+	desc = EDG_KTPEvents.40.d
+	picture = SHIP_SAILING_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.40.1
+		EDG_KTP_mission_4_7_event_reward_effect = yes
+		# 省份：亚历山大。
+		add_dip_power = 75
+		hidden_effect = { set_country_flag = EDG_KTP_core_prestige_unlocked_flag }
+		custom_tooltip = EDG_KTP_mission_4_7_tt_3
+	}
+}
+country_event = { # 启航之前
+	id = EDG_KTPEvents.41
+	title = EDG_KTPEvents.41.t
+	desc = EDG_KTPEvents.41.d
+	picture = SHIP_SAILING_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.41.1
+		add_country_modifier = {
+			name = EDG_KTPEvents_41_modifier
+			duration = 5475
+		}
+		add_navy_tradition = 10
+		hidden_effect = { set_country_flag = EDG_KTP_dock_hulls_unlocked_flag }
+		custom_tooltip = EDG_KTPEvents.41.1.tt
+		tooltip = {
+			add_country_modifier = {
+				name = EDG_KTPEvents_41_modifier_2
+				duration = -1
+			}
+		}
+		hidden_effect = {
+			every_owned_province = {
+				limit = {
+					OR = {
+						has_building = dock
+						has_building = drydock
+					}
+				}
+				if = {
+					limit = { NOT = { has_province_modifier = EDG_KTPEvents_41_modifier_2 } }
+					add_permanent_province_modifier = {
+						name = EDG_KTPEvents_41_modifier_2
+						duration = -1
+					}
+				}
+			}
+		}
+	}
+}
+country_event = { # 开罗的旧账
+	id = EDG_KTPEvents.42
+	title = EDG_KTPEvents.42.t
+	desc = EDG_KTPEvents.42.d
+	picture = SIEGE_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.42.1
+		EDG_KTP_mission_4_8_event_reward_effect = yes
+		add_country_modifier = {
+			name = EDG_KTPEvents_42_modifier
+			duration = -1
+		}
+		add_army_tradition = 10
+		add_mil_power = 100
+	}
+}
+country_event = { # 粮仓的钥匙
+	id = EDG_KTPEvents.43
+	title = EDG_KTPEvents.43.t
+	desc = EDG_KTPEvents.43.d
+	picture = CITY_VIEW_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.43.1
+		# 范围：昔兰尼加。
+		cyrenaica_area = {
+			limit = {
+				country_or_non_sovereign_subject_holds = ROOT
+				has_port = yes
+			}
+			add_province_modifier = {
+				name = EDG_KTPEvents_43_modifier
+				duration = 7300
+			}
+		}
+		# 范围：尼罗河三角洲。
+		delta_area = {
+			limit = {
+				country_or_non_sovereign_subject_holds = ROOT
+				has_port = yes
+			}
+			add_province_modifier = {
+				name = EDG_KTPEvents_43_modifier
+				duration = 7300
+			}
+		}
+		add_adm_power = 50
+		hidden_effect = { set_country_flag = EDG_KTP_shipyard_cannons_unlocked_flag }
+		custom_tooltip = EDG_KTPEvents.43.1.tt
+		tooltip = {
+			add_country_modifier = {
+				name = EDG_KTP_mission_5_8_modifier
+				duration = -1
+			}
+		}
+		hidden_effect = {
+			if = {
+				limit = { has_country_flag = EDG_KTP_shipyard_cannons_unlocked_flag }
+				every_owned_province = {
+					limit = {
+						OR = {
+							has_building = shipyard
+							has_building = grand_shipyard
+						}
+					}
+					if = {
+						limit = { NOT = { has_province_modifier = EDG_KTP_mission_5_8_modifier } }
+						add_permanent_province_modifier = {
+							name = EDG_KTP_mission_5_8_modifier
+							duration = -1
+						}
+					}
+				}
+			}
+		}
+	}
+}
+country_event = { # 最后一段沙海
+	id = EDG_KTPEvents.44
+	title = EDG_KTPEvents.44.t
+	desc = EDG_KTPEvents.44.d
+	picture = CITY_VIEW_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.44.1
+		EDG_KTP_mission_4_9_event_reward_effect = yes
+		add_country_modifier = {
+			name = EDG_KTPEvents_44_modifier
+			duration = 7300
+		}
+		custom_tooltip = EDG_SPACE_TT
+		custom_tooltip = EDG_KTPEvents.44.1.tt
+		hidden_effect = { set_country_flag = EDG_KTP_mission_4_9_glory_reward_flag }
+	}
+}
+country_event = { # 我们终于来到这里
+	id = EDG_KTPEvents.45
+	title = EDG_KTPEvents.45.t
+	desc = EDG_KTPEvents.45.d
+	picture = JERUSALEM_eventPicture
+	is_triggered_only = yes
+	major = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.45.1
+		EDG_KTP_mission_4_10_event_reward_effect = yes
+		add_country_modifier = {
+			name = EDG_KTPEvents_45_modifier
+			duration = -1
+		}
+		add_prestige = 25
+		add_devotion = 20
+		add_adm_power = 100
+	}
+}
+country_event = { # 第一批朝圣者
+	id = EDG_KTPEvents.46
+	title = EDG_KTPEvents.46.t
+	desc = EDG_KTPEvents.46.d
+	picture = JERUSALEM_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.46.1
+		EDG_KTP_mission_5_10_event_reward_effect = yes
+		# 省份：耶路撒冷。
+		379 = {
+			add_province_modifier = {
+				name = EDG_KTPEvents_46_modifier
+				duration = -1
+			}
+		}
+		add_papal_influence = 50
+		add_prestige = 10
+	}
+}
+# E：修会治理与军制改革（47—57）
+country_event = { # 阿非利加的十字旗
+	id = EDG_KTPEvents.47
+	title = EDG_KTPEvents.47.t
+	desc = EDG_KTPEvents.47.d
+	picture = RELIGION_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.47.1
+		if = {
+			limit = { government = theocracy }
+			add_government_reform = EDG_KTP_sword_of_gospel_reform
+			add_devotion = 10
+		}
+	}
+}
+country_event = { # 重订圣殿军律
+	id = EDG_KTPEvents.48
+	title = EDG_KTPEvents.48.t
+	desc = EDG_KTPEvents.48.d
+	picture = MILITARY_CAMP_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.48.1
+		ai_chance = { factor = 50 }
+		add_army_tradition = 10
+		custom_tooltip = EDG_KTP_military_reform_next_tt
+	}
+	option = {
+		name = EDG_KTPEvents.48.2
+		ai_chance = { factor = 50 }
+		add_army_professionalism = 0.005
+		custom_tooltip = EDG_KTP_military_reform_next_tt
+	}
+	after = {
+		country_event = {
+			id = EDG_KTPEvents.49
+			days = 90
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.49
+	title = EDG_KTPEvents.49.t
+	desc = EDG_KTPEvents.49.d
+	picture = MILITARY_CAMP_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.49.1
+		ai_chance = { factor = 50 }
+		add_country_modifier = {
+			name = EDG_KTPEvents_49_modifier_1
+			duration = -1
+		}
+		custom_tooltip = EDG_KTP_military_reform_next_tt
+	}
+	option = {
+		name = EDG_KTPEvents.49.2
+		ai_chance = { factor = 50 }
+		add_country_modifier = {
+			name = EDG_KTPEvents_49_modifier_2
+			duration = -1
+		}
+		custom_tooltip = EDG_KTP_military_reform_next_tt
+	}
+	after = {
+		country_event = {
+			id = EDG_KTPEvents.50
+			days = 90
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.50
+	title = EDG_KTPEvents.50.t
+	desc = EDG_KTPEvents.50.d
+	picture = MILITARY_CAMP_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.50.1
+		ai_chance = { factor = 50 }
+		add_country_modifier = {
+			name = EDG_KTPEvents_50_modifier_1
+			duration = -1
+		}
+		custom_tooltip = EDG_KTP_military_reform_next_tt
+	}
+	option = {
+		name = EDG_KTPEvents.50.2
+		ai_chance = { factor = 50 }
+		add_country_modifier = {
+			name = EDG_KTPEvents_50_modifier_2
+			duration = -1
+		}
+		custom_tooltip = EDG_KTP_military_reform_next_tt
+	}
+	after = {
+		country_event = {
+			id = EDG_KTPEvents.51
+			days = 90
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.51
+	title = EDG_KTPEvents.51.t
+	desc = EDG_KTPEvents.51.d
+	picture = MILITARY_CAMP_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.51.1
+		ai_chance = { factor = 50 }
+		add_country_modifier = {
+			name = EDG_KTPEvents_51_modifier_1
+			duration = -1
+		}
+		custom_tooltip = EDG_KTP_military_reform_next_tt
+	}
+	option = {
+		name = EDG_KTPEvents.51.2
+		ai_chance = { factor = 50 }
+		add_country_modifier = {
+			name = EDG_KTPEvents_51_modifier_2
+			duration = -1
+		}
+		custom_tooltip = EDG_KTP_military_reform_next_tt
+	}
+	after = {
+		country_event = {
+			id = EDG_KTPEvents.52
+			days = 90
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.52
+	title = EDG_KTPEvents.52.t
+	desc = EDG_KTPEvents.52.d
+	picture = MILITARY_CAMP_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.52.1
+		ai_chance = { factor = 50 }
+		add_country_modifier = {
+			name = EDG_KTPEvents_52_modifier_1
+			duration = -1
+		}
+		custom_tooltip = EDG_KTP_military_reform_next_tt
+	}
+	option = {
+		name = EDG_KTPEvents.52.2
+		ai_chance = { factor = 50 }
+		add_country_modifier = {
+			name = EDG_KTPEvents_52_modifier_2
+			duration = -1
+		}
+		custom_tooltip = EDG_KTP_military_reform_next_tt
+	}
+	after = {
+		country_event = {
+			id = EDG_KTPEvents.53
+			days = 90
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.53
+	title = EDG_KTPEvents.53.t
+	desc = EDG_KTPEvents.53.d
+	picture = MILITARY_CAMP_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.53.1
+		ai_chance = { factor = 50 }
+		add_country_modifier = {
+			name = EDG_KTPEvents_53_modifier_1
+			duration = -1
+		}
+		custom_tooltip = EDG_KTP_military_reform_next_tt
+	}
+	option = {
+		name = EDG_KTPEvents.53.2
+		ai_chance = { factor = 50 }
+		add_country_modifier = {
+			name = EDG_KTPEvents_53_modifier_2
+			duration = -1
+		}
+		custom_tooltip = EDG_KTP_military_reform_next_tt
+	}
+	after = {
+		country_event = {
+			id = EDG_KTPEvents.54
+			days = 90
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.54
+	title = EDG_KTPEvents.54.t
+	desc = EDG_KTPEvents.54.d
+	picture = MILITARY_CAMP_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.54.1
+		ai_chance = { factor = 50 }
+		add_country_modifier = {
+			name = EDG_KTPEvents_54_modifier_1
+			duration = -1
+		}
+		custom_tooltip = EDG_KTP_military_reform_next_tt
+	}
+	option = {
+		name = EDG_KTPEvents.54.2
+		ai_chance = { factor = 50 }
+		add_country_modifier = {
+			name = EDG_KTPEvents_54_modifier_2
+			duration = -1
+		}
+		custom_tooltip = EDG_KTP_military_reform_next_tt
+	}
+	after = {
+		country_event = {
+			id = EDG_KTPEvents.55
+			days = 90
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.55
+	title = EDG_KTPEvents.55.t
+	desc = EDG_KTPEvents.55.d
+	picture = MILITARY_CAMP_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.55.1
+		ai_chance = { factor = 50 }
+		add_country_modifier = {
+			name = EDG_KTPEvents_55_modifier_1
+			duration = -1
+		}
+		custom_tooltip = EDG_KTP_military_reform_next_tt
+	}
+	option = {
+		name = EDG_KTPEvents.55.2
+		ai_chance = { factor = 50 }
+		add_country_modifier = {
+			name = EDG_KTPEvents_55_modifier_2
+			duration = -1
+		}
+		custom_tooltip = EDG_KTP_military_reform_next_tt
+	}
+	after = {
+		country_event = {
+			id = EDG_KTPEvents.56
+			days = 90
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.56
+	title = EDG_KTPEvents.56.t
+	desc = EDG_KTPEvents.56.d
+	picture = MILITARY_CAMP_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.56.1
+		ai_chance = { factor = 50 }
+		add_country_modifier = {
+			name = EDG_KTPEvents_56_modifier_1
+			duration = -1
+		}
+		custom_tooltip = EDG_KTP_military_reform_next_tt
+	}
+	option = {
+		name = EDG_KTPEvents.56.2
+		ai_chance = { factor = 50 }
+		add_country_modifier = {
+			name = EDG_KTPEvents_56_modifier_2
+			duration = -1
+		}
+		custom_tooltip = EDG_KTP_military_reform_next_tt
+	}
+	after = {
+		country_event = {
+			id = EDG_KTPEvents.57
+			days = 90
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.57
+	title = EDG_KTPEvents.57.t
+	desc = EDG_KTPEvents.57.d
+	picture = MILITARY_CAMP_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.57.1
+		add_country_modifier = {
+			name = EDG_KTPEvents_57_modifier
+			duration = -1
+		}
+		add_army_professionalism = 0.005
+		custom_tooltip = EDG_KTPEvents.57.1.tt
+	}
+}
+# F：圣座疑心与独立危机（58—78）
+country_event = {
+	id = EDG_KTPEvents.58
+	title = EDG_KTPEvents.58.t
+	desc = EDG_KTPEvents.58.d
+	picture = DIPLOMACY_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.58.1
+		add_government_power = {
+			mechanic_type = EDG_KTP_papal_suspicion_mechanic
+			power_type = EDG_KTP_papal_suspicion
+			value = 100
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.59
+	title = EDG_KTPEvents.59.t
+	desc = EDG_KTPEvents.59.d
+	picture = DIPLOMACY_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	immediate = {
+		hidden_effect = {
+			set_variable = {
+				which = EDG_KTP_evil_interventions_pending_variable
+				value = 1
+			}
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.59.1
+		if = {
+			limit = { NOT = { mission_completed = EDG_KTP_mission_3_11 } }
+			complete_mission = EDG_KTP_mission_3_11
+		}
+		add_stability = -1
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.60
+	title = EDG_KTPEvents.60.t
+	desc = EDG_KTPEvents.60.d
+	picture = GOOD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.60.1
+		add_corruption = -2
+		change_estate_land_share = {
+			estate = estate_church
+			share = -10
+		}
+		add_estate_loyalty = {
+			estate = estate_church
+			loyalty = -40
+		}
+		add_estate_influence_modifier = {
+			estate = estate_church
+			influence = -25
+			duration = 7300
+			desc = EDG_KTP_mission_1_12_title
+		}
+		add_country_modifier = {
+			name = EDG_KTPEvents_60_modifier
+			duration = 5475
+		}
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.61
+	title = EDG_KTPEvents.61.t
+	desc = EDG_KTPEvents.61.d
+	picture = DIPLOMACY_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.61.1
+		add_dip_power = 50
+		add_country_modifier = {
+			name = EDG_KTPEvents_61_modifier
+			duration = 3650
+		}
+		custom_tooltip = EDG_KTPEvents.61.1.tt
+		hidden_effect = {
+			PAP = {
+				country_event = {
+					id = EDG_KTPEvents.62
+					days = 1
+				}
+			}
+		}
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.62
+	title = EDG_KTPEvents.62.t
+	desc = EDG_KTPEvents.62.d
+	picture = DIPLOMACY_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { tag = PAP }
+	option = {
+		name = EDG_KTPEvents.62.1
+		KTP = {
+			country_event = {
+				id = EDG_KTPEvents.63
+				days = 1
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.63
+	title = EDG_KTPEvents.63.t
+	desc = EDG_KTPEvents.63.d
+	picture = DIPLOMACY_eventPicture
+	is_triggered_only = yes
+	major = yes
+	fire_only_once = yes
+	trigger = {
+		has_disaster = EDG_KTP_the_distance_between_us_and_evil_disaster
+		is_subject_of = PAP
+	}
+	option = {
+		name = EDG_KTPEvents.63.1
+		ai_chance = { factor = 0 }
+		custom_tooltip = EDG_KTPEvents.76.1.tt
+		custom_tooltip = EDG_KTPEvents.63.1.tt
+		hidden_effect = {
+			every_owned_province = {
+				add_core = CDC
+				cede_province = CDC
+				remove_core = ROOT
+			}
+			CDC = {
+				if = {
+					limit = { war_with = PAP }
+					white_peace = PAP
+				}
+				if = {
+					limit = {
+						is_subject = yes
+						NOT = { is_subject_of = PAP }
+					}
+					grant_independence = yes
+				}
+				if = {
+					limit = { NOT = { government = theocracy } }
+					change_government = theocracy
+				}
+				change_religion = catholic
+				change_primary_culture = cosmopolitan_french
+				define_ruler = {
+					culture = cosmopolitan_french
+					religion = catholic
+				}
+			}
+			PAP = {
+				create_subject = {
+					subject_type = EDG_PAP_evangelical_colony
+					subject = CDC
+				}
+			}
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.63.2
+		ai_chance = { factor = 100 }
+		custom_tooltip = EDG_KTPEvents.63.2.tt
+		declare_war_with_cb = {
+			who = PAP
+			casus_belli = EDG_BAV_independence_cb
+		}
+		country_event = {
+			id = EDG_KTPEvents.64
+			days = 90
+		}
+		country_event = {
+			id = EDG_KTPEvents.65
+			days = 180
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.64
+	title = EDG_KTPEvents.64.t
+	desc = EDG_KTPEvents.64.d
+	picture = RELIGION_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		has_disaster = EDG_KTP_the_distance_between_us_and_evil_disaster
+		war_with = PAP
+	}
+	option = {
+		name = EDG_KTPEvents.64.1
+		add_years_of_income = -0.25
+		add_war_exhaustion = -1
+	}
+	option = {
+		name = EDG_KTPEvents.64.2
+		add_country_modifier = {
+			name = EDG_KTPEvents_64_modifier_1
+			duration = -1
+		}
+		custom_tooltip = EDG_KTPEvents.64.2.tt
+	}
+	option = {
+		name = EDG_KTPEvents.64.3
+		add_years_of_income = 0.25
+		add_corruption = 1
+		random_owned_province = {
+			limit = { controlled_by = ROOT }
+			add_devastation = 10
+			add_province_modifier = {
+				name = EDG_KTPEvents_64_modifier_2
+				duration = 1825
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.65
+	title = EDG_KTPEvents.65.t
+	desc = EDG_KTPEvents.65.d
+	picture = DIPLOMACY_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		has_disaster = EDG_KTP_the_distance_between_us_and_evil_disaster
+		war_with = PAP
+	}
+	option = {
+		name = EDG_KTPEvents.65.1
+		hidden_effect = {
+			every_country = {
+				limit = {
+					NOT = { tag = PAP }
+					NOT = { tag = KTP }
+					is_in_war = {
+						attacker_leader = KTP
+						defender_leader = PAP
+						defenders = THIS
+					}
+				}
+				if = {
+					limit = { is_emperor = yes }
+					KTP = { set_country_flag = EDG_KTP_evil_emperor_joined_flag }
+				}
+				if = {
+					limit = { EDG_FRA_trigger = yes }
+					KTP = { set_country_flag = EDG_KTP_evil_france_joined_flag }
+				}
+				if = {
+					limit = { KTP = { is_rival = PREV } }
+					KTP = { set_country_flag = EDG_KTP_evil_rival_joined_flag }
+				}
+			}
+			every_country = {
+				limit = {
+					is_subject = no
+					NOT = { tag = PAP }
+					NOT = { tag = KTP }
+					NOT = { war_with = PAP }
+					NOT = { war_with = KTP }
+					religion = catholic
+					OR = {
+						KTP = { is_rival = PREV }
+						EDG_FRA_trigger = yes
+						is_emperor = yes
+					}
+				}
+				KTP = {
+					change_variable = {
+						which = EDG_KTP_evil_interventions_pending_variable
+						value = 1
+					}
+				}
+				if = {
+					limit = { is_emperor = yes }
+					country_event = { id = EDG_KTPEvents.66 }
+				}
+				else_if = {
+					limit = { EDG_FRA_trigger = yes }
+					country_event = { id = EDG_KTPEvents.67 }
+				}
+				else = { country_event = { id = EDG_KTPEvents.68 } }
+			}
+			subtract_variable = {
+				which = EDG_KTP_evil_interventions_pending_variable
+				value = 1
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.66
+	title = EDG_KTPEvents.66.t
+	desc = EDG_KTPEvents.66.d
+	picture = DIPLOMACY_eventPicture
+	is_triggered_only = yes
+	major = yes
+	trigger = {
+		KTP = {
+			has_disaster = EDG_KTP_the_distance_between_us_and_evil_disaster
+			war_with = PAP
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.66.1
+		trigger = {
+			OR = {
+				AND = {
+					is_subject = no
+					NOT = { tag = PAP }
+					NOT = { tag = KTP }
+					NOT = { war_with = PAP }
+					NOT = { war_with = KTP }
+				}
+				is_in_war = {
+					attacker_leader = KTP
+					defender_leader = PAP
+					defenders = THIS
+				}
+			}
+		}
+		ai_chance = {
+			factor = 100
+			modifier = {
+				factor = 0.80
+				NOT = {
+					has_opinion = {
+						who = KTP
+						value = -99
+					}
+				}
+			}
+			modifier = {
+				factor = 0.60
+				has_opinion = {
+					who = KTP
+					value = -99
+				}
+				NOT = {
+					has_opinion = {
+						who = KTP
+						value = 0
+					}
+				}
+			}
+			modifier = {
+				factor = 0.40
+				has_opinion = {
+					who = KTP
+					value = 0
+				}
+				NOT = {
+					has_opinion = {
+						who = KTP
+						value = 100
+					}
+				}
+			}
+			modifier = {
+				factor = 0.20
+				has_opinion = {
+					who = KTP
+					value = 100
+				}
+				NOT = {
+					has_opinion = {
+						who = KTP
+						value = 150
+					}
+				}
+			}
+			modifier = {
+				factor = 0.05
+				has_opinion = {
+					who = KTP
+					value = 150
+				}
+			}
+			modifier = {
+				factor = 0.10
+				alliance_with = KTP
+			}
+			modifier = {
+				factor = 2
+				alliance_with = PAP
+			}
+			modifier = {
+				factor = 0
+				capital_scope = {
+					OR = {
+						region = british_isles_region
+						NOT = { continent = europe }
+					}
+				}
+			}
+			modifier = {
+				factor = 0.5
+				any_rival_country = {
+					is_in_war = {
+						attacker_leader = KTP
+						defender_leader = PAP
+						defenders = THIS
+					}
+				}
+			}
+		}
+		if = {
+			limit = { alliance_with = KTP }
+			break_alliance = KTP
+		}
+		join_all_defensive_wars_of = PAP
+		if = {
+			limit = {
+				is_in_war = {
+					attacker_leader = KTP
+					defender_leader = PAP
+					defenders = THIS
+				}
+			}
+			hidden_effect = {
+				KTP = { set_country_flag = EDG_KTP_evil_emperor_joined_flag }
+				if = {
+					limit = { EDG_FRA_trigger = yes }
+					KTP = { set_country_flag = EDG_KTP_evil_france_joined_flag }
+				}
+				if = {
+					limit = { KTP = { is_rival = ROOT } }
+					KTP = { set_country_flag = EDG_KTP_evil_rival_joined_flag }
+				}
+			}
+			KTP = {
+				country_event = {
+					id = EDG_KTPEvents.69
+					days = 1
+				}
+			}
+		}
+		else = {
+			hidden_effect = {
+				if = {
+					limit = { KTP = { is_rival = ROOT } }
+					KTP = { set_country_flag = EDG_KTP_evil_rival_refused_flag }
+				}
+			}
+			KTP = {
+				country_event = {
+					id = EDG_KTPEvents.70
+					days = 1
+				}
+			}
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.66.2
+		ai_chance = {
+			factor = 100
+			modifier = {
+				factor = 0.20
+				NOT = {
+					has_opinion = {
+						who = KTP
+						value = -99
+					}
+				}
+			}
+			modifier = {
+				factor = 0.40
+				has_opinion = {
+					who = KTP
+					value = -99
+				}
+				NOT = {
+					has_opinion = {
+						who = KTP
+						value = 0
+					}
+				}
+			}
+			modifier = {
+				factor = 0.60
+				has_opinion = {
+					who = KTP
+					value = 0
+				}
+				NOT = {
+					has_opinion = {
+						who = KTP
+						value = 100
+					}
+				}
+			}
+			modifier = {
+				factor = 0.80
+				has_opinion = {
+					who = KTP
+					value = 100
+				}
+				NOT = {
+					has_opinion = {
+						who = KTP
+						value = 150
+					}
+				}
+			}
+			modifier = {
+				factor = 0.95
+				has_opinion = {
+					who = KTP
+					value = 150
+				}
+			}
+		}
+		hidden_effect = {
+			if = {
+				limit = { KTP = { is_rival = ROOT } }
+				KTP = { set_country_flag = EDG_KTP_evil_rival_refused_flag }
+			}
+		}
+		KTP = {
+			country_event = {
+				id = EDG_KTPEvents.70
+				days = 1
+			}
+		}
+	}
+	after = {
+		KTP = {
+			subtract_variable = {
+				which = EDG_KTP_evil_interventions_pending_variable
+				value = 1
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.67
+	title = EDG_KTPEvents.67.t
+	desc = EDG_KTPEvents.67.d
+	picture = DIPLOMACY_eventPicture
+	is_triggered_only = yes
+	major = yes
+	trigger = {
+		KTP = {
+			has_disaster = EDG_KTP_the_distance_between_us_and_evil_disaster
+			war_with = PAP
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.67.1
+		trigger = {
+			OR = {
+				AND = {
+					is_subject = no
+					NOT = { tag = PAP }
+					NOT = { tag = KTP }
+					NOT = { war_with = PAP }
+					NOT = { war_with = KTP }
+				}
+				is_in_war = {
+					attacker_leader = KTP
+					defender_leader = PAP
+					defenders = THIS
+				}
+			}
+		}
+		ai_chance = {
+			factor = 100
+			modifier = {
+				factor = 0.80
+				NOT = {
+					has_opinion = {
+						who = KTP
+						value = -99
+					}
+				}
+			}
+			modifier = {
+				factor = 0.60
+				has_opinion = {
+					who = KTP
+					value = -99
+				}
+				NOT = {
+					has_opinion = {
+						who = KTP
+						value = 0
+					}
+				}
+			}
+			modifier = {
+				factor = 0.40
+				has_opinion = {
+					who = KTP
+					value = 0
+				}
+				NOT = {
+					has_opinion = {
+						who = KTP
+						value = 100
+					}
+				}
+			}
+			modifier = {
+				factor = 0.20
+				has_opinion = {
+					who = KTP
+					value = 100
+				}
+				NOT = {
+					has_opinion = {
+						who = KTP
+						value = 150
+					}
+				}
+			}
+			modifier = {
+				factor = 0.05
+				has_opinion = {
+					who = KTP
+					value = 150
+				}
+			}
+			modifier = {
+				factor = 0.10
+				alliance_with = KTP
+			}
+			modifier = {
+				factor = 2
+				alliance_with = PAP
+			}
+			modifier = {
+				factor = 0
+				capital_scope = {
+					OR = {
+						region = british_isles_region
+						NOT = { continent = europe }
+					}
+				}
+			}
+			modifier = {
+				factor = 0.5
+				any_rival_country = {
+					is_in_war = {
+						attacker_leader = KTP
+						defender_leader = PAP
+						defenders = THIS
+					}
+				}
+			}
+		}
+		if = {
+			limit = { alliance_with = KTP }
+			break_alliance = KTP
+		}
+		join_all_defensive_wars_of = PAP
+		if = {
+			limit = {
+				is_in_war = {
+					attacker_leader = KTP
+					defender_leader = PAP
+					defenders = THIS
+				}
+			}
+			hidden_effect = {
+				KTP = { set_country_flag = EDG_KTP_evil_france_joined_flag }
+				if = {
+					limit = { is_emperor = yes }
+					KTP = { set_country_flag = EDG_KTP_evil_emperor_joined_flag }
+				}
+				if = {
+					limit = { KTP = { is_rival = ROOT } }
+					KTP = { set_country_flag = EDG_KTP_evil_rival_joined_flag }
+				}
+			}
+			KTP = {
+				country_event = {
+					id = EDG_KTPEvents.69
+					days = 1
+				}
+			}
+		}
+		else = {
+			hidden_effect = {
+				if = {
+					limit = { KTP = { is_rival = ROOT } }
+					KTP = { set_country_flag = EDG_KTP_evil_rival_refused_flag }
+				}
+			}
+			KTP = {
+				country_event = {
+					id = EDG_KTPEvents.70
+					days = 1
+				}
+			}
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.67.2
+		ai_chance = {
+			factor = 100
+			modifier = {
+				factor = 0.20
+				NOT = {
+					has_opinion = {
+						who = KTP
+						value = -99
+					}
+				}
+			}
+			modifier = {
+				factor = 0.40
+				has_opinion = {
+					who = KTP
+					value = -99
+				}
+				NOT = {
+					has_opinion = {
+						who = KTP
+						value = 0
+					}
+				}
+			}
+			modifier = {
+				factor = 0.60
+				has_opinion = {
+					who = KTP
+					value = 0
+				}
+				NOT = {
+					has_opinion = {
+						who = KTP
+						value = 100
+					}
+				}
+			}
+			modifier = {
+				factor = 0.80
+				has_opinion = {
+					who = KTP
+					value = 100
+				}
+				NOT = {
+					has_opinion = {
+						who = KTP
+						value = 150
+					}
+				}
+			}
+			modifier = {
+				factor = 0.95
+				has_opinion = {
+					who = KTP
+					value = 150
+				}
+			}
+		}
+		hidden_effect = {
+			if = {
+				limit = { KTP = { is_rival = ROOT } }
+				KTP = { set_country_flag = EDG_KTP_evil_rival_refused_flag }
+			}
+		}
+		KTP = {
+			country_event = {
+				id = EDG_KTPEvents.70
+				days = 1
+			}
+		}
+	}
+	after = {
+		KTP = {
+			subtract_variable = {
+				which = EDG_KTP_evil_interventions_pending_variable
+				value = 1
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.68
+	title = EDG_KTPEvents.68.t
+	desc = EDG_KTPEvents.68.d
+	picture = DIPLOMACY_eventPicture
+	is_triggered_only = yes
+	major = yes
+	trigger = {
+		KTP = {
+			has_disaster = EDG_KTP_the_distance_between_us_and_evil_disaster
+			war_with = PAP
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.68.1
+		trigger = {
+			OR = {
+				AND = {
+					is_subject = no
+					NOT = { tag = PAP }
+					NOT = { tag = KTP }
+					NOT = { war_with = PAP }
+					NOT = { war_with = KTP }
+				}
+				is_in_war = {
+					attacker_leader = KTP
+					defender_leader = PAP
+					defenders = THIS
+				}
+			}
+		}
+		ai_chance = {
+			factor = 100
+			modifier = {
+				factor = 0.80
+				NOT = {
+					has_opinion = {
+						who = KTP
+						value = -99
+					}
+				}
+			}
+			modifier = {
+				factor = 0.60
+				has_opinion = {
+					who = KTP
+					value = -99
+				}
+				NOT = {
+					has_opinion = {
+						who = KTP
+						value = 0
+					}
+				}
+			}
+			modifier = {
+				factor = 0.40
+				has_opinion = {
+					who = KTP
+					value = 0
+				}
+				NOT = {
+					has_opinion = {
+						who = KTP
+						value = 100
+					}
+				}
+			}
+			modifier = {
+				factor = 0.20
+				has_opinion = {
+					who = KTP
+					value = 100
+				}
+				NOT = {
+					has_opinion = {
+						who = KTP
+						value = 150
+					}
+				}
+			}
+			modifier = {
+				factor = 0.05
+				has_opinion = {
+					who = KTP
+					value = 150
+				}
+			}
+			modifier = {
+				factor = 0.10
+				alliance_with = KTP
+			}
+			modifier = {
+				factor = 2
+				alliance_with = PAP
+			}
+			modifier = {
+				factor = 0
+				capital_scope = {
+					OR = {
+						region = british_isles_region
+						NOT = { continent = europe }
+					}
+				}
+			}
+			modifier = {
+				factor = 0.5
+				any_rival_country = {
+					is_in_war = {
+						attacker_leader = KTP
+						defender_leader = PAP
+						defenders = THIS
+					}
+				}
+			}
+		}
+		if = {
+			limit = { alliance_with = KTP }
+			break_alliance = KTP
+		}
+		join_all_defensive_wars_of = PAP
+		if = {
+			limit = {
+				is_in_war = {
+					attacker_leader = KTP
+					defender_leader = PAP
+					defenders = THIS
+				}
+			}
+			hidden_effect = {
+				KTP = { set_country_flag = EDG_KTP_evil_rival_joined_flag }
+				if = {
+					limit = { is_emperor = yes }
+					KTP = { set_country_flag = EDG_KTP_evil_emperor_joined_flag }
+				}
+				if = {
+					limit = { EDG_FRA_trigger = yes }
+					KTP = { set_country_flag = EDG_KTP_evil_france_joined_flag }
+				}
+			}
+			KTP = {
+				country_event = {
+					id = EDG_KTPEvents.69
+					days = 1
+				}
+			}
+		}
+		else = {
+			hidden_effect = { KTP = { set_country_flag = EDG_KTP_evil_rival_refused_flag } }
+			KTP = {
+				country_event = {
+					id = EDG_KTPEvents.70
+					days = 1
+				}
+			}
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.68.2
+		ai_chance = {
+			factor = 100
+			modifier = {
+				factor = 0.20
+				NOT = {
+					has_opinion = {
+						who = KTP
+						value = -99
+					}
+				}
+			}
+			modifier = {
+				factor = 0.40
+				has_opinion = {
+					who = KTP
+					value = -99
+				}
+				NOT = {
+					has_opinion = {
+						who = KTP
+						value = 0
+					}
+				}
+			}
+			modifier = {
+				factor = 0.60
+				has_opinion = {
+					who = KTP
+					value = 0
+				}
+				NOT = {
+					has_opinion = {
+						who = KTP
+						value = 100
+					}
+				}
+			}
+			modifier = {
+				factor = 0.80
+				has_opinion = {
+					who = KTP
+					value = 100
+				}
+				NOT = {
+					has_opinion = {
+						who = KTP
+						value = 150
+					}
+				}
+			}
+			modifier = {
+				factor = 0.95
+				has_opinion = {
+					who = KTP
+					value = 150
+				}
+			}
+		}
+		hidden_effect = { KTP = { set_country_flag = EDG_KTP_evil_rival_refused_flag } }
+		KTP = {
+			country_event = {
+				id = EDG_KTPEvents.70
+				days = 1
+			}
+		}
+	}
+	after = {
+		KTP = {
+			subtract_variable = {
+				which = EDG_KTP_evil_interventions_pending_variable
+				value = 1
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.69
+	title = EDG_KTPEvents.69.t
+	desc = EDG_KTPEvents.69.d
+	picture = DIPLOMACY_eventPicture
+	is_triggered_only = yes
+	trigger = {
+		has_disaster = EDG_KTP_the_distance_between_us_and_evil_disaster
+		war_with = PAP
+	}
+	option = { name = EDG_KTPEvents.69.1 }
+}
+country_event = {
+	id = EDG_KTPEvents.70
+	title = EDG_KTPEvents.70.t
+	desc = EDG_KTPEvents.70.d
+	picture = DIPLOMACY_eventPicture
+	is_triggered_only = yes
+	trigger = {
+		has_disaster = EDG_KTP_the_distance_between_us_and_evil_disaster
+		war_with = PAP
+	}
+	option = { name = EDG_KTPEvents.70.1 }
+}
+country_event = {
+	id = EDG_KTPEvents.71
+	title = EDG_KTPEvents.71.t
+	desc = EDG_KTPEvents.71.d
+	picture = MILITARY_CAMP_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.71.1
+		add_army_professionalism = 0.005
+		add_country_modifier = {
+			name = EDG_KTPEvents_71_modifier
+			duration = 1825
+		}
+		custom_tooltip = EDG_SPACE_TT
+		custom_tooltip = EDG_KTPEvents.71.1.tt
+		hidden_effect = { set_country_flag = EDG_KTP_mission_2_13_glory_reward_flag }
+		add_country_modifier = {
+			name = EDG_KTPEvents_71_modifier_1
+			duration = -1
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.72
+	title = EDG_KTPEvents.72.t
+	desc = EDG_KTPEvents.72.d
+	picture = BATTLE_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.72.1
+		add_manpower = 20
+		add_country_modifier = {
+			name = EDG_KTPEvents_72_modifier
+			duration = 3650
+		}
+		custom_tooltip = EDG_KTPEvents.72.1.tt
+		hidden_effect = { set_country_flag = EDG_KTP_mission_3_13_glory_reward_flag }
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.73
+	title = EDG_KTPEvents.73.t
+	desc = EDG_KTPEvents.73.d
+	picture = GOOD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.73.1
+		change_government_reform_progress = 100
+		add_country_modifier = {
+			name = EDG_KTPEvents_73_modifier
+			duration = -1
+		}
+		custom_tooltip = EDG_KTPEvents.73.1.tt
+		hidden_effect = {
+			random_owned_province = {
+				limit = {
+					is_capital = no
+					controlled_by = ROOT
+					religion = catholic
+				}
+				spawn_rebels = {
+					type = catholic_rebels
+					size = 3
+				}
+			}
+		}
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.74
+	title = EDG_KTPEvents.74.t
+	desc = EDG_KTPEvents.74.d
+	picture = DIPLOMACY_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.74.1
+		add_country_modifier = {
+			name = EDG_KTPEvents_74_modifier
+			duration = 5475
+		}
+		custom_tooltip = EDG_SPACE_TT
+		custom_tooltip = EDG_KTPEvents.74.1.tt
+		hidden_effect = { set_country_flag = EDG_KTP_mission_2_14_glory_reward_flag }
+		add_country_modifier = {
+			name = EDG_KTPEvents_74_modifier_1
+			duration = -1
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.75
+	title = EDG_KTPEvents.75.t
+	desc = EDG_KTPEvents.75.d
+	picture = RELIGION_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.75.1
+		add_dip_power = 50
+		if = {
+			limit = { government = theocracy }
+			add_devotion = 20
+		}
+		custom_tooltip = EDG_KTPEvents.75.1.tt
+		hidden_effect = { set_country_flag = EDG_KTP_mission_4_14_glory_reward_flag }
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.76
+	title = EDG_KTPEvents.76.t
+	desc = EDG_KTPEvents.76.d
+	picture = SIEGE_eventPicture
+	is_triggered_only = yes
+	major = yes
+	fire_only_once = yes
+	trigger = {
+		has_disaster = EDG_KTP_the_distance_between_us_and_evil_disaster
+		war_with = PAP
+		PAP = {
+			war_score_against = {
+				who = ROOT
+				value = 80
+			}
+		}
+		capital_scope = { NOT = { controlled_by = ROOT } }
+	}
+	option = {
+		name = EDG_KTPEvents.76.1
+		custom_tooltip = EDG_KTPEvents.76.1.tt
+		hidden_effect = {
+			every_owned_province = {
+				add_core = CDC
+				cede_province = CDC
+				remove_core = ROOT
+			}
+			CDC = {
+				if = {
+					limit = { war_with = PAP }
+					white_peace = PAP
+				}
+				if = {
+					limit = {
+						is_subject = yes
+						NOT = { is_subject_of = PAP }
+					}
+					grant_independence = yes
+				}
+				if = {
+					limit = { NOT = { government = theocracy } }
+					change_government = theocracy
+				}
+				change_religion = catholic
+				change_primary_culture = cosmopolitan_french
+				define_ruler = {
+					culture = cosmopolitan_french
+					religion = catholic
+				}
+			}
+			PAP = {
+				create_subject = {
+					subject_type = EDG_PAP_evangelical_colony
+					subject = CDC
+				}
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.77
+	title = EDG_KTPEvents.77.t
+	desc = EDG_KTPEvents.77.d
+	picture = GOOD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+	major = yes
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.77.1
+		white_peace = PAP
+		hidden_effect = {
+			if = {
+				limit = { is_subject_of = PAP }
+				PAP = { free_vassal = ROOT }
+			}
+		}
+		create_subject = {
+			subject = PAP
+			subject_type = EDG_KTP_papacy
+		}
+		PAP = { add_liberty_desire = -25 }
+		set_country_flag = EDG_papal_subjugation_free_flag
+		remove_government_reform = EDG_KTP_papal_protector_reform
+		custom_tooltip = EDG_SPACE_TT
+		add_stability = 1
+		add_country_modifier = {
+			name = EDG_KTPEvents_77_modifier
+			duration = -1
+		}
+		iberia_region = {
+			limit = { NOT = { is_permanent_claim = ROOT } }
+			add_permanent_claim = ROOT
+		}
+		italy_region = {
+			limit = { NOT = { is_permanent_claim = ROOT } }
+			add_permanent_claim = ROOT
+		}
+		france_region = {
+			limit = { NOT = { is_permanent_claim = ROOT } }
+			add_permanent_claim = ROOT
+		}
+		low_countries_region = {
+			limit = { NOT = { is_permanent_claim = ROOT } }
+			add_permanent_claim = ROOT
+		}
+		north_german_region = {
+			limit = { NOT = { is_permanent_claim = ROOT } }
+			add_permanent_claim = ROOT
+		}
+		south_german_region = {
+			limit = { NOT = { is_permanent_claim = ROOT } }
+			add_permanent_claim = ROOT
+		}
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.78
+	title = EDG_KTPEvents.78.t
+	desc = EDG_KTPEvents.78.d
+	picture = GOOD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.78.1
+		add_prestige = 10
+	}
+}
+# G：重建与两岸整合（79—82）
+country_event = {
+	id = EDG_KTPEvents.79
+	title = EDG_KTPEvents.79.t
+	desc = EDG_KTPEvents.79.d
+	picture = GOOD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.79.1
+		add_country_modifier = {
+			name = EDG_KTP_reconstruction_devastation_modifier
+			duration = -1
+		}
+		add_country_modifier = {
+			name = EDG_KTPEvents_79_modifier
+			duration = 5475
+		}
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.80
+	title = EDG_KTPEvents.80.t
+	desc = EDG_KTPEvents.80.d
+	picture = GOOD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.80.1
+		add_country_modifier = {
+			name = EDG_KTP_reconstruction_prosperity_modifier
+			duration = 7300
+		}
+		custom_tooltip = EDG_KTP_all_states_prosperity_tt
+		hidden_effect = {
+			every_owned_province = { clr_province_flag = EDG_KTP_prosperity_visited_flag }
+			every_owned_province = {
+				limit = {
+					is_state = yes
+					NOT = { has_province_flag = EDG_KTP_prosperity_visited_flag }
+				}
+				add_prosperity = 25
+				every_province_in_state = {
+					limit = { owned_by = ROOT }
+					set_province_flag = EDG_KTP_prosperity_visited_flag
+				}
+			}
+			every_owned_province = { clr_province_flag = EDG_KTP_prosperity_visited_flag }
+		}
+		add_country_modifier = {
+			name = EDG_KTPEvents_80_modifier_1
+			duration = -1
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.81
+	title = EDG_KTPEvents.81.t
+	desc = EDG_KTPEvents.81.d
+	picture = DIPLOMACY_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.81.1
+		add_years_of_income = 0.5
+		add_country_modifier = {
+			name = EDG_KTPEvents_81_modifier
+			duration = 7300
+		}
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.82
+	title = EDG_KTPEvents.82.t
+	desc = EDG_KTPEvents.82.d
+	picture = DIPLOMACY_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.82.1
+		341 = {
+			if = {
+				limit = { country_or_non_sovereign_subject_holds = ROOT }
+				add_permanent_province_modifier = {
+					name = EDG_KTPEvents_82_modifier_1
+					duration = -1
+				}
+			}
+		}
+		354 = {
+			if = {
+				limit = { country_or_non_sovereign_subject_holds = ROOT }
+				add_permanent_province_modifier = {
+					name = EDG_KTPEvents_82_modifier_1
+					duration = -1
+				}
+			}
+		}
+		101 = {
+			add_trade_modifier = {
+				who = ROOT
+				duration = -1
+				power = 50
+				key = EDG_KTP_north_south_trade
+			}
+		}
+		add_country_modifier = {
+			name = EDG_KTPEvents_82_modifier_2
+			duration = 7300
+		}
+		add_country_modifier = {
+			name = EDG_KTPEvents_82_modifier_3
+			duration = -1
+		}
+	}
+}
+# H：欧洲扩张与故土回归（83—91）
+country_event = {
+	id = EDG_KTPEvents.83
+	title = EDG_KTPEvents.83.t
+	desc = EDG_KTPEvents.83.d
+	picture = GOOD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.83.1
+		every_province = {
+			limit = {
+				OR = {
+					area = lower_andalucia_area
+					area = upper_andalucia_area
+				}
+				country_or_non_sovereign_subject_holds = ROOT
+				controlled_by = owner
+				OR = {
+					owned_by = ROOT
+					owner = { NOT = { liberty_desire = 50 } }
+				}
+			}
+			add_province_modifier = {
+				name = EDG_KTPEvents_83_modifier
+				duration = 7300
+			}
+		}
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.84
+	title = EDG_KTPEvents.84.t
+	desc = EDG_KTPEvents.84.d
+	picture = GOOD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.84.1
+		118 = {
+			add_permanent_province_modifier = {
+				name = EDG_KTPEvents_84_modifier
+				duration = -1
+			}
+		}
+		PAP = {
+			add_country_modifier = {
+				name = EDG_KTP_roman_curia_modifier
+				duration = -1
+			}
+		}
+		add_country_modifier = {
+			name = EDG_KTP_roman_patronage_modifier
+			duration = -1
+		}
+		add_country_modifier = {
+			name = EDG_KTPEvents_84_modifier_1
+			duration = -1
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.85
+	title = EDG_KTPEvents.85.t
+	desc = EDG_KTPEvents.85.d
+	picture = GOOD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.85.1
+		add_country_modifier = {
+			name = EDG_KTPEvents_85_modifier
+			duration = -1
+		}
+		add_government_power = {
+			mechanic_type = EDG_KTP_templar_glory_mechanic
+			power_type = EDG_KTP_templar_glory
+			value = 20
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.86
+	title = EDG_KTPEvents.86.t
+	desc = EDG_KTPEvents.86.d
+	picture = DIPLOMACY_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.86.1
+		add_country_modifier = {
+			name = EDG_KTPEvents_86_modifier
+			duration = -1
+		}
+		custom_tooltip = EDG_SPACE_TT
+		custom_tooltip = EDG_KTPEvents.86.1.tt
+		hidden_effect = { set_country_flag = EDG_KTP_mission_3_17_glory_reward_flag }
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.87
+	title = EDG_KTPEvents.87.t
+	desc = EDG_KTPEvents.87.d
+	picture = MILITARY_CAMP_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.87.1
+		every_province = {
+			limit = {
+				OR = {
+					area = tirol_area
+					province_id = 205
+					province_id = 1871
+					province_id = 1873
+					province_id = 4719
+					province_id = 4722
+				}
+				country_or_non_sovereign_subject_holds = ROOT
+				controlled_by = owner
+				OR = {
+					owned_by = ROOT
+					owner = { NOT = { liberty_desire = 50 } }
+				}
+			}
+			add_permanent_province_modifier = {
+				name = EDG_KTPEvents_87_modifier
+				duration = -1
+			}
+		}
+		custom_tooltip = EDG_SPACE_TT
+		custom_tooltip = EDG_KTPEvents.87.1.tt
+		hidden_effect = { set_country_flag = EDG_KTP_mission_5_17_glory_reward_flag }
+		add_country_modifier = {
+			name = EDG_KTP_alpine_mercenaries_modifier
+			duration = -1
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.88
+	title = EDG_KTPEvents.88.t
+	desc = EDG_KTPEvents.88.d
+	picture = MILITARY_CAMP_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.88.1
+		add_country_modifier = {
+			name = EDG_KTPEvents_88_modifier
+			duration = 7300
+		}
+		custom_tooltip = EDG_SPACE_TT
+		custom_tooltip = EDG_KTPEvents.88.1.tt
+		hidden_effect = { set_country_flag = EDG_KTP_mission_1_18_glory_reward_flag }
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.89
+	title = EDG_KTPEvents.89.t
+	desc = EDG_KTPEvents.89.d
+	picture = GOOD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.89.1
+		emilia_romagna_area = {
+			limit = { country_or_non_sovereign_subject_holds = ROOT }
+			add_province_modifier = {
+				name = EDG_KTPEvents_89_modifier
+				duration = 7300
+			}
+		}
+		lombardy_area = {
+			limit = { country_or_non_sovereign_subject_holds = ROOT }
+			add_province_modifier = {
+				name = EDG_KTPEvents_89_modifier
+				duration = 7300
+			}
+		}
+		venetia_area = {
+			limit = { country_or_non_sovereign_subject_holds = ROOT }
+			add_province_modifier = {
+				name = EDG_KTPEvents_89_modifier
+				duration = 7300
+			}
+		}
+		piedmont_area = {
+			limit = { country_or_non_sovereign_subject_holds = ROOT }
+			add_province_modifier = {
+				name = EDG_KTPEvents_89_modifier
+				duration = 7300
+			}
+		}
+		liguria_area = {
+			limit = { country_or_non_sovereign_subject_holds = ROOT }
+			add_province_modifier = {
+				name = EDG_KTPEvents_89_modifier
+				duration = 7300
+			}
+		}
+		po_valley_area = {
+			limit = { country_or_non_sovereign_subject_holds = ROOT }
+			add_province_modifier = {
+				name = EDG_KTPEvents_89_modifier
+				duration = 7300
+			}
+		}
+		tuscany_area = {
+			limit = { country_or_non_sovereign_subject_holds = ROOT }
+			add_province_modifier = {
+				name = EDG_KTPEvents_89_modifier
+				duration = 7300
+			}
+		}
+		add_country_modifier = {
+			name = EDG_KTP_lombard_scholarship_modifier
+			duration = 7300
+		}
+		if = {
+			limit = { NOT = { has_institution = renaissance } }
+			capital_scope = {
+				add_institution_embracement = {
+					which = renaissance
+					value = 100
+				}
+			}
+		}
+		add_country_modifier = {
+			name = EDG_KTPEvents_89_modifier_1
+			duration = -1
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.90
+	title = EDG_KTPEvents.90.t
+	desc = EDG_KTPEvents.90.d
+	picture = MILITARY_CAMP_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.90.1
+		add_country_modifier = {
+			name = EDG_KTPEvents_90_modifier
+			duration = -1
+		}
+		custom_tooltip = EDG_SPACE_TT
+		custom_tooltip = EDG_KTPEvents.90.1.tt
+		hidden_effect = { set_country_flag = EDG_KTP_mission_5_18_glory_reward_flag }
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.91
+	title = EDG_KTPEvents.91.t
+	desc = EDG_KTPEvents.91.d
+	picture = GOOD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+	major = yes
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.91.1
+		183 = {
+			if = {
+				limit = {
+					country_or_non_sovereign_subject_holds = ROOT
+					controlled_by = owner
+					OR = {
+						owned_by = ROOT
+						owner = { NOT = { liberty_desire = 50 } }
+					}
+				}
+				add_base_tax = 2
+				add_base_production = 2
+				add_base_manpower = 2
+			}
+		}
+		add_country_modifier = {
+			name = EDG_KTPEvents_91_modifier
+			duration = -1
+		}
+	}
+}
+# I：世俗化与海外帝国（92—96）
+country_event = {
+	id = EDG_KTPEvents.92
+	title = EDG_KTPEvents.92.t
+	desc = EDG_KTPEvents.92.d
+	picture = DIPLOMACY_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.92.1
+		ai_chance = { factor = 50 }
+		change_government_reform_progress = 100
+		add_country_modifier = {
+			name = EDG_KTPEvents_92_modifier_1
+			duration = -1
+		}
+		add_country_modifier = {
+			name = EDG_KTP_central_accounts_modifier
+			duration = -1
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.92.2
+		ai_chance = { factor = 50 }
+		change_government_reform_progress = 100
+		add_country_modifier = {
+			name = EDG_KTPEvents_92_modifier_1
+			duration = -1
+		}
+		add_country_modifier = {
+			name = EDG_KTP_provincial_delegates_modifier
+			duration = -1
+		}
+	}
+	after = {
+		country_event = {
+			id = EDG_KTPEvents.93
+			days = 30
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.93
+	title = EDG_KTPEvents.93.t
+	desc = EDG_KTPEvents.93.d
+	picture = DIPLOMACY_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.93.1
+		ai_chance = { factor = 50 }
+		change_government_reform_progress = 50
+		add_country_modifier = {
+			name = EDG_KTP_civil_officials_modifier
+			duration = 7300
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.93.2
+		ai_chance = { factor = 50 }
+		add_army_professionalism = 0.005
+		add_country_modifier = {
+			name = EDG_KTP_professional_command_modifier
+			duration = 7300
+		}
+	}
+	after = {
+		country_event = {
+			id = EDG_KTPEvents.94
+			days = 30
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.94
+	title = EDG_KTPEvents.94.t
+	desc = EDG_KTPEvents.94.d
+	picture = DIPLOMACY_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.94.1
+		ai_chance = { factor = 50 }
+		add_country_modifier = {
+			name = EDG_KTP_unified_courts_modifier
+			duration = -1
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.94.2
+		ai_chance = { factor = 50 }
+		add_country_modifier = {
+			name = EDG_KTP_local_statutes_modifier
+			duration = -1
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.95
+	title = EDG_KTPEvents.95.t
+	desc = EDG_KTPEvents.95.d
+	picture = GOOD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+	major = yes
+	fire_only_once = yes
+	trigger = {
+		OR = {
+			tag = KTP
+			was_tag = KTP
+		}
+	}
+	option = {
+		name = EDG_KTPEvents.95.1
+		custom_tooltip = EDG_KTPEvents.95.1.tt
+		custom_tooltip = EDG_SPACE_TT
+		change_tag = FRK
+		add_adm_power = 100
+		add_dip_power = 100
+		add_mil_power = 100
+		add_country_modifier = {
+			name = EDG_KTPEvents_95_modifier
+			duration = -1
+		}
+		change_government = monarchy
+		add_government_reform = EDG_KTP_overseas_empire_reform
+		add_country_modifier = {
+			name = centralization_modifier
+			duration = 7300
+		}
+		if = {
+			limit = { has_custom_ideas = no }
+			country_event = { id = ideagroups.1 }
+		}
+		country_event = {
+			id = EDG_KTPEvents.96
+			days = 30
+		}
+		hidden_effect = { override_country_name = EDG_KTP_FRK }
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.96
+	title = EDG_KTPEvents.96.t
+	desc = EDG_KTPEvents.96.d
+	picture = DIPLOMACY_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.96.1
+		trigger = { owns = 183 }
+		set_capital = 183
+	}
+	option = {
+		name = EDG_KTPEvents.96.2
+		trigger = { owns = 4390 }
+		set_capital = 4390
+	}
+	option = {
+		name = EDG_KTPEvents.96.3
+		trigger = { owns = 1878 }
+		set_capital = 1878
+	}
+	option = {
+		name = EDG_KTPEvents.96.4
+		trigger = { owns = 341 }
+		set_capital = 341
+	}
+	option = {
+		name = EDG_KTPEvents.96.5
+		trigger = { owns = 379 }
+		set_capital = 379
+	}
+	option = { name = EDG_KTPEvents.96.6 }
+}
+# J：属国经济任务与宗主国通知（97—126）
+country_event = {
+	id = EDG_KTPEvents.97
+	title = EDG_KTPEvents.97.t
+	desc = EDG_KTPEvents.97.d
+	picture = TRADEGOODS_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.97.1
+		add_adm_power = 75
+		add_country_modifier = {
+			name = EDG_KTPEvents_97_modifier
+			duration = 7300
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.98
+	title = EDG_KTPEvents.98.t
+	desc = EDG_KTPEvents.98.d
+	picture = TRADEGOODS_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.98.1
+		add_treasury = 100
+		add_adm_power = 50
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.99
+	title = EDG_KTPEvents.99.t
+	desc = EDG_KTPEvents.99.d
+	picture = TRADEGOODS_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.99.1
+		add_adm_power = 50
+		custom_tooltip = EDG_KTPEvents.99.1.tt
+		hidden_effect = {
+			for = {
+				amount = 4
+				effect = "
+					random_owned_province = {
+						limit = {
+							AND = {
+								is_city = yes
+								OR = {
+									has_building = workshop
+									has_building = counting_house
+								}
+								NOT = { devastation = 10 }
+							}
+							NOT = { has_province_modifier = EDG_KTPEvents_99_modifier }
+						}
+						add_province_modifier = {
+							name = EDG_KTPEvents_99_modifier
+							duration = 7300
+						}
+					}
+				"
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.100
+	title = EDG_KTPEvents.100.t
+	desc = EDG_KTPEvents.100.d
+	picture = TRADEGOODS_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.100.1
+		add_treasury = 100
+		add_country_modifier = {
+			name = EDG_KTPEvents_100_modifier
+			duration = 7300
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.101
+	title = EDG_KTPEvents.101.t
+	desc = EDG_KTPEvents.101.d
+	picture = TRADEGOODS_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.101.1
+		custom_tooltip = EDG_KTPEvents.101.1.tt
+		hidden_effect = {
+			for = {
+				amount = 6
+				effect = "
+					random_owned_province = {
+						limit = {
+							AND = {
+								is_city = yes
+								is_state = yes
+								is_core = ROOT
+								development = 10
+								NOT = { local_autonomy = 25 }
+							}
+							NOT = { has_province_modifier = EDG_KTPEvents_101_modifier }
+						}
+						add_permanent_province_modifier = {
+							name = EDG_KTPEvents_101_modifier
+							duration = -1
+						}
+					}
+				"
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.102
+	title = EDG_KTPEvents.102.t
+	desc = EDG_KTPEvents.102.d
+	picture = TRADEGOODS_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.102.1
+		add_adm_power = 100
+		add_country_modifier = {
+			name = EDG_KTPEvents_102_modifier
+			duration = 7300
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.103
+	title = EDG_KTPEvents.103.t
+	desc = EDG_KTPEvents.103.d
+	picture = TRADEGOODS_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.103.1
+		add_adm_power = 75
+		add_country_modifier = {
+			name = EDG_KTPEvents_103_modifier
+			duration = 7300
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.104
+	title = EDG_KTPEvents.104.t
+	desc = EDG_KTPEvents.104.d
+	picture = TRADEGOODS_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.104.1
+		add_adm_power = 50
+		add_country_modifier = {
+			name = EDG_KTPEvents_104_modifier
+			duration = 7300
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.105
+	title = EDG_KTPEvents.105.t
+	desc = EDG_KTPEvents.105.d
+	picture = TRADEGOODS_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.105.1
+		add_treasury = 200
+		add_country_modifier = {
+			name = EDG_KTPEvents_105_modifier
+			duration = 7300
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.106
+	title = EDG_KTPEvents.106.t
+	desc = EDG_KTPEvents.106.d
+	picture = TRADEGOODS_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.106.1
+		add_treasury = 100
+		add_dip_power = 50
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.107
+	title = EDG_KTPEvents.107.t
+	desc = EDG_KTPEvents.107.d
+	picture = TRADEGOODS_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.107.1
+		add_dip_power = 75
+		custom_tooltip = EDG_KTPEvents.107.1.tt
+		hidden_effect = {
+			for = {
+				amount = 3
+				effect = "
+					random_owned_province = {
+						limit = {
+							AND = {
+								is_city = yes
+								OR = {
+									has_building = workshop
+									has_building = counting_house
+								}
+								OR = {
+									has_building = marketplace
+									has_building = trade_depot
+									has_building = stock_exchange
+								}
+							}
+							NOT = { has_province_modifier = EDG_KTPEvents_107_modifier }
+						}
+						add_province_modifier = {
+							name = EDG_KTPEvents_107_modifier
+							duration = 7300
+						}
+					}
+				"
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.108
+	title = EDG_KTPEvents.108.t
+	desc = EDG_KTPEvents.108.d
+	picture = TRADEGOODS_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.108.1
+		add_dip_power = 75
+		add_mercantilism = 1
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.109
+	title = EDG_KTPEvents.109.t
+	desc = EDG_KTPEvents.109.d
+	picture = TRADEGOODS_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.109.1
+		add_country_modifier = {
+			name = EDG_KTPEvents_109_modifier
+			duration = 7300
+		}
+		custom_tooltip = EDG_KTPEvents.109.1.tt
+		hidden_effect = {
+			every_owned_province = { clr_province_flag = EDG_KTP_econ_g_selection_flag }
+			for = {
+				amount = 3
+				effect = "
+					random_owned_province = {
+						limit = {
+							AND = {
+								is_city = yes
+								OR = {
+									trade_goods = grain
+									trade_goods = fish
+									trade_goods = livestock
+								}
+								base_production = 8
+								OR = {
+									has_building = workshop
+									has_building = counting_house
+								}
+							}
+							NOT = { has_province_flag = EDG_KTP_econ_g_selection_flag }
+						}
+						set_province_flag = EDG_KTP_econ_g_selection_flag
+						add_base_production = 1
+					}
+				"
+			}
+			every_owned_province = { clr_province_flag = EDG_KTP_econ_g_selection_flag }
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.110
+	title = EDG_KTPEvents.110.t
+	desc = EDG_KTPEvents.110.d
+	picture = TRADEGOODS_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.110.1
+		add_treasury = 150
+		add_country_modifier = {
+			name = EDG_KTPEvents_110_modifier
+			duration = 7300
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.111
+	title = EDG_KTPEvents.111.t
+	desc = EDG_KTPEvents.111.d
+	picture = TRADEGOODS_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.111.1
+		add_treasury = 150
+		add_country_modifier = {
+			name = EDG_KTPEvents_111_modifier
+			duration = 7300
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.112
+	title = EDG_KTPEvents.112.t
+	desc = EDG_KTPEvents.112.d
+	picture = TRADEGOODS_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.112.1
+		add_treasury = 150
+		add_country_modifier = {
+			name = EDG_KTPEvents_112_modifier
+			duration = 7300
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.113
+	title = EDG_KTPEvents.113.t
+	desc = EDG_KTPEvents.113.d
+	picture = TRADEGOODS_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.113.1
+		add_country_modifier = {
+			name = EDG_KTPEvents_113_modifier
+			duration = 7300
+		}
+		custom_tooltip = EDG_KTPEvents.113.1.tt
+		hidden_effect = {
+			every_owned_province = { clr_province_flag = EDG_KTP_econ_i_selection_flag }
+			for = {
+				amount = 3
+				effect = "
+					random_owned_province = {
+						limit = {
+							AND = {
+								is_city = yes
+								OR = {
+									has_building = wharf
+									has_building = weapons
+									has_building = textile
+									has_building = plantations
+									has_building = tradecompany
+									has_building = farm_estate
+									has_building = mills
+									has_building = furnace
+								}
+							}
+							NOT = { has_province_flag = EDG_KTP_econ_i_selection_flag }
+						}
+						set_province_flag = EDG_KTP_econ_i_selection_flag
+						add_base_production = 1
+					}
+				"
+			}
+			every_owned_province = { clr_province_flag = EDG_KTP_econ_i_selection_flag }
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.114
+	title = EDG_KTPEvents.114.t
+	desc = EDG_KTPEvents.114.d
+	picture = TRADEGOODS_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.114.1
+		add_treasury = 100
+		add_country_modifier = {
+			name = EDG_KTPEvents_114_modifier
+			duration = 7300
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.115
+	title = EDG_KTPEvents.115.t
+	desc = EDG_KTPEvents.115.d
+	picture = TRADEGOODS_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.115.1
+		add_country_modifier = {
+			name = EDG_KTPEvents_115_modifier
+			duration = 7300
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.116
+	title = EDG_KTPEvents.116.t
+	desc = EDG_KTPEvents.116.d
+	picture = TRADEGOODS_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.116.1
+		add_dip_power = 75
+		add_country_modifier = {
+			name = EDG_KTPEvents_116_modifier
+			duration = 7300
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.117
+	title = EDG_KTPEvents.117.t
+	desc = EDG_KTPEvents.117.d
+	picture = TRADEGOODS_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.117.1
+		add_country_modifier = {
+			name = EDG_KTPEvents_117_modifier
+			duration = 7300
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.118
+	title = EDG_KTPEvents.118.t
+	desc = EDG_KTPEvents.118.d
+	picture = TRADEGOODS_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.118.1
+		add_country_modifier = {
+			name = EDG_KTPEvents_118_modifier
+			duration = 7300
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.119
+	title = EDG_KTPEvents.119.t
+	desc = EDG_KTPEvents.119.d
+	picture = TRADEGOODS_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.119.1
+		add_adm_power = 100
+		custom_tooltip = EDG_KTPEvents.119.1.tt
+		hidden_effect = {
+			for = {
+				amount = 8
+				effect = "
+					random_owned_province = {
+						limit = {
+							AND = {
+								is_city = yes
+								OR = {
+									has_building = courthouse
+									has_building = town_hall
+								}
+							}
+							NOT = { has_province_modifier = EDG_KTPEvents_119_modifier }
+						}
+						add_permanent_province_modifier = {
+							name = EDG_KTPEvents_119_modifier
+							duration = -1
+						}
+					}
+				"
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.120
+	title = EDG_KTPEvents.120.t
+	desc = EDG_KTPEvents.120.d
+	picture = TRADEGOODS_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.120.1
+		add_adm_power = 100
+		add_country_modifier = {
+			name = EDG_KTPEvents_120_modifier
+			duration = -1
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.121
+	title = EDG_KTPEvents.121.t
+	desc = EDG_KTPEvents.121.d
+	picture = TRADEGOODS_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.121.1
+		add_adm_power = 100
+		add_country_modifier = {
+			name = EDG_KTPEvents_121_modifier
+			duration = -1
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.122
+	title = EDG_KTPEvents.122.t
+	desc = EDG_KTPEvents.122.d
+	picture = TRADEGOODS_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.122.1
+		add_treasury = 200
+		add_country_modifier = {
+			name = EDG_KTPEvents_122_modifier
+			duration = -1
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.123
+	title = EDG_KTPEvents.123.t
+	desc = EDG_KTPEvents.123.d
+	picture = TRADEGOODS_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.123.1
+		add_dip_power = 100
+		add_country_modifier = {
+			name = EDG_KTPEvents_123_modifier
+			duration = -1
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.124
+	title = EDG_KTPEvents.124.t
+	desc = EDG_KTPEvents.124.d
+	picture = TRADEGOODS_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.124.1
+		add_dip_power = 100
+		add_country_modifier = {
+			name = EDG_KTPEvents_124_modifier
+			duration = -1
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.125
+	title = EDG_KTPEvents.125.t
+	desc = EDG_KTPEvents.125.d
+	picture = TRADEGOODS_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.125.1
+		add_country_modifier = {
+			name = EDG_KTPEvents_125_modifier
+			duration = -1
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.126
+	title = EDG_KTPEvents.126.t
+	desc = EDG_KTPEvents.126.d
+	picture = TRADEGOODS_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	option = {
+		name = EDG_KTPEvents.126.1
+		add_country_modifier = {
+			name = EDG_KTPEvents_126_modifier
+			duration = -1
+		}
+	}
+}
+# K：突尼西亚旧王剧情（127—138）
+country_event = {
+	id = EDG_KTPEvents.127
+	title = EDG_KTPEvents.127.t
+	desc = EDG_KTPEvents.127.d
+	picture = BATTLE_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { has_country_modifier = EDG_KTPEvents_12_modifier }
+	option = {
+		name = EDG_KTPEvents.127.1
+		hidden_effect = {
+			country_event = {
+				id = EDG_KTPEvents.128
+				days = 90
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.128
+	title = EDG_KTPEvents.128.t
+	desc = EDG_KTPEvents.128.d
+	picture = GOOD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { has_country_modifier = EDG_KTPEvents_12_modifier }
+	option = {
+		name = EDG_KTPEvents.128.1
+		hidden_effect = {
+			country_event = {
+				id = EDG_KTPEvents.129
+				days = 90
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.129
+	title = EDG_KTPEvents.129.t
+	desc = EDG_KTPEvents.129.d
+	picture = BATTLE_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { has_country_modifier = EDG_KTPEvents_12_modifier }
+	option = {
+		name = EDG_KTPEvents.129.1
+		hidden_effect = {
+			country_event = {
+				id = EDG_KTPEvents.130
+				days = 90
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.130
+	title = EDG_KTPEvents.130.t
+	desc = EDG_KTPEvents.130.d
+	picture = GOOD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { has_country_modifier = EDG_KTPEvents_12_modifier }
+	option = {
+		name = EDG_KTPEvents.130.1
+		hidden_effect = {
+			country_event = {
+				id = EDG_KTPEvents.131
+				days = 90
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.131
+	title = EDG_KTPEvents.131.t
+	desc = EDG_KTPEvents.131.d
+	picture = GOOD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { has_country_modifier = EDG_KTPEvents_12_modifier }
+	option = {
+		name = EDG_KTPEvents.131.1
+		hidden_effect = {
+			country_event = {
+				id = EDG_KTPEvents.132
+				days = 90
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.132
+	title = EDG_KTPEvents.132.t
+	desc = EDG_KTPEvents.132.d
+	picture = GOOD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { has_country_modifier = EDG_KTPEvents_12_modifier }
+	option = {
+		name = EDG_KTPEvents.132.1
+		hidden_effect = {
+			country_event = {
+				id = EDG_KTPEvents.133
+				days = 90
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.133
+	title = EDG_KTPEvents.133.t
+	desc = EDG_KTPEvents.133.d
+	picture = GOOD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { has_country_modifier = EDG_KTPEvents_12_modifier }
+	option = {
+		name = EDG_KTPEvents.133.1
+		hidden_effect = {
+			country_event = {
+				id = EDG_KTPEvents.134
+				days = 90
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.134
+	title = EDG_KTPEvents.134.t
+	desc = EDG_KTPEvents.134.d
+	picture = GOOD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { has_country_modifier = EDG_KTPEvents_12_modifier }
+	option = {
+		name = EDG_KTPEvents.134.1
+		hidden_effect = {
+			country_event = {
+				id = EDG_KTPEvents.135
+				days = 90
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.135
+	title = EDG_KTPEvents.135.t
+	desc = EDG_KTPEvents.135.d
+	picture = GOOD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { has_country_modifier = EDG_KTPEvents_12_modifier }
+	option = {
+		name = EDG_KTPEvents.135.1
+		hidden_effect = {
+			country_event = {
+				id = EDG_KTPEvents.136
+				days = 90
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.136
+	title = EDG_KTPEvents.136.t
+	desc = EDG_KTPEvents.136.d
+	picture = GOOD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { has_country_modifier = EDG_KTPEvents_12_modifier }
+	option = {
+		name = EDG_KTPEvents.136.1
+		hidden_effect = {
+			country_event = {
+				id = EDG_KTPEvents.137
+				days = 90
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.137
+	title = EDG_KTPEvents.137.t
+	desc = EDG_KTPEvents.137.d
+	picture = GOOD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { has_country_modifier = EDG_KTPEvents_12_modifier }
+	option = {
+		name = EDG_KTPEvents.137.1
+		hidden_effect = {
+			country_event = {
+				id = EDG_KTPEvents.138
+				days = 90
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_KTPEvents.138
+	title = EDG_KTPEvents.138.t
+	desc = EDG_KTPEvents.138.d
+	picture = GOOD_WITH_MONARCH_eventPicture
+	is_triggered_only = yes
+	fire_only_once = yes
+	trigger = { has_country_modifier = EDG_KTPEvents_12_modifier }
+	immediate = { hidden_effect = { set_country_flag = EDG_KTP_stephen_truth_discovered_flag } }
+	option = {
+		name = EDG_KTPEvents.138.1
+		custom_tooltip = EDG_KTPEvents.138.1.tt
+		remove_country_modifier = EDG_KTPEvents_12_modifier
+	}
+}

@@ -2222,57 +2222,68 @@ country_decisions = {
 	#Also modders should have the chance to just uncomment it all so they can experience the great 30 Years War like Crusade.
 	join_the_grand_crusade = {
 		potential = {
-			has_global_flag = grand_crusades_enabled
-			is_at_war = no
-			is_free_or_tributary_trigger = yes
-			religion = catholic
-			NOT = { full_idea_group = humanist_ideas }
-			NOT = { tag = event_target:grand_crusader_war_monger }
-			knows_country = event_target:grand_crusader_war_monger
-			event_target:grand_crusader_war_monger = {
-				is_at_war = yes
-				is_in_war = {
-					casus_belli = cb_grand_crusade
+			if = {
+				limit = { has_saved_global_event_target = grand_crusader_war_monger has_saved_global_event_target = grand_crusade_target }
+				has_global_flag = grand_crusades_enabled
+				is_at_war = no
+				is_free_or_tributary_trigger = yes
+				religion = catholic
+				NOT = { full_idea_group = humanist_ideas }
+				NOT = { tag = event_target:grand_crusader_war_monger }
+				knows_country = event_target:grand_crusader_war_monger
+				event_target:grand_crusader_war_monger = {
+					is_at_war = yes
+					is_in_war = {
+						casus_belli = cb_grand_crusade
+					}
 				}
 			}
+			else = { always = no }
 		}
 		major = yes
 		allow = {
-			event_target:grand_crusader_war_monger = {
-				any_war_enemy_country = {
-					is_in_war = {
-						defender_leader = THIS
-						casus_belli = cb_grand_crusade
+			if = {
+				limit = { has_saved_global_event_target = grand_crusader_war_monger has_saved_global_event_target = grand_crusade_target }
+				event_target:grand_crusader_war_monger = {
+					any_war_enemy_country = {
+						is_in_war = {
+							defender_leader = THIS
+							casus_belli = cb_grand_crusade
+						}
+						NOT = { truce_with = ROOT }
+						NOT = { alliance_with = ROOT }
 					}
-					NOT = { truce_with = ROOT }
-					NOT = { alliance_with = ROOT }
 				}
-			}
-			OR = {
-				is_rival = event_target:grand_crusade_target
-				is_enemy = event_target:grand_crusade_target
-				NOT = {
+				OR = {
+					is_rival = event_target:grand_crusade_target
+					is_enemy = event_target:grand_crusade_target
+					NOT = {
+						has_opinion = {
+							who = event_target:grand_crusade_target
+							value = -50
+						} 
+					}
 					has_opinion = {
-						who = event_target:grand_crusade_target
-						value = -50
-					} 
+						who = event_target:grand_crusader_war_monger
+						value = 50
+					}
+					reverse_has_opinion = {
+						who = event_target:grand_crusader_war_monger
+						value = 50
+					}
 				}
-				has_opinion = {
-					who = event_target:grand_crusader_war_monger
-					value = 50
-				}
-				reverse_has_opinion = {
-					who = event_target:grand_crusader_war_monger
-					value = 50
-				}
+				is_at_war = no
+				NOT = { full_idea_group = humanist_ideas }
 			}
-			is_at_war = no
-			NOT = { full_idea_group = humanist_ideas }
+			else = { always = no }
 		}
 		effect = {
-			custom_tooltip = join_the_grand_crusade_tt
-			hidden_effect = {
-				join_all_offensive_wars_of = event_target:grand_crusader_war_monger
+			if = {
+				limit = { has_saved_global_event_target = grand_crusader_war_monger has_saved_global_event_target = grand_crusade_target }
+				custom_tooltip = join_the_grand_crusade_tt
+				hidden_effect = {
+					join_all_offensive_wars_of = event_target:grand_crusader_war_monger
+				}
 			}
 		}
 		ai_will_do = {
@@ -2280,21 +2291,31 @@ country_decisions = {
 			#We like the target
 			modifier = {
 				factor = 0.01
-				ai_attitude = {
-					who = event_target:grand_crusade_target
-					attitude = attitude_friendly
+
+				if = {
+					limit = { has_saved_global_event_target = grand_crusade_target }
+					ai_attitude = {
+						who = event_target:grand_crusade_target
+						attitude = attitude_friendly
+					}
 				}
+				else = { always = no }
 			}
 			#We literally cannot reach the target
 			modifier = {
 				factor = 0.01
-				NOT = {
-					event_target:grand_crusade_target = {
-						capital_scope = {
-							range = ROOT
+
+				if = {
+					limit = { has_saved_global_event_target = grand_crusade_target }
+					NOT = {
+						event_target:grand_crusade_target = {
+							capital_scope = {
+								range = ROOT
+							}
 						}
 					}
 				}
+				else = { always = no }
 			}
 			#We are too poor for that
 			modifier = {
@@ -2340,86 +2361,112 @@ country_decisions = {
 			#The Crusade is losing!
 			modifier = {
 				factor = 2
-				event_target:grand_crusade_target = {
-					is_in_war = {
-						casus_belli = cb_grand_crusade
-						war_score = 25
+
+				if = {
+					limit = { has_saved_global_event_target = grand_crusade_target }
+					event_target:grand_crusade_target = {
+						is_in_war = {
+							casus_belli = cb_grand_crusade
+							war_score = 25
+						}
 					}
 				}
+				else = { always = no }
 			}
 			#The Crusade is losing!
 			modifier = {
 				factor = 2
-				event_target:grand_crusade_target = {
-					is_in_war = {
-						casus_belli = cb_grand_crusade
-						war_score = 50
+
+				if = {
+					limit = { has_saved_global_event_target = grand_crusade_target }
+					event_target:grand_crusade_target = {
+						is_in_war = {
+							casus_belli = cb_grand_crusade
+							war_score = 50
+						}
 					}
 				}
+				else = { always = no }
 			}
 			#The Crusade is losing!
 			modifier = {
 				factor = 2
-				event_target:grand_crusade_target = {
-					is_in_war = {
-						casus_belli = cb_grand_crusade
-						war_score = 75
+
+				if = {
+					limit = { has_saved_global_event_target = grand_crusade_target }
+					event_target:grand_crusade_target = {
+						is_in_war = {
+							casus_belli = cb_grand_crusade
+							war_score = 75
+						}
 					}
 				}
+				else = { always = no }
 			}
 		}
 	}
 	defend_the_grand_crusade_target = {
 		potential = {
-			has_global_flag = grand_crusades_enabled
-			is_at_war = no
-			NOT = { religion_group = christian }
-			is_free_or_tributary_trigger = yes
-			NOT = { tag = event_target:grand_crusader_war_monger }
-			event_target:grand_crusader_war_monger = {
-				is_at_war = yes
-				is_in_war = {
-					casus_belli = cb_grand_crusade
-				}
-				any_war_enemy_country = {
+			if = {
+				limit = { has_saved_global_event_target = grand_crusader_war_monger has_saved_global_event_target = grand_crusade_target }
+				has_global_flag = grand_crusades_enabled
+				is_at_war = no
+				NOT = { religion_group = christian }
+				is_free_or_tributary_trigger = yes
+				NOT = { tag = event_target:grand_crusader_war_monger }
+				event_target:grand_crusader_war_monger = {
+					is_at_war = yes
 					is_in_war = {
-						defender_leader = THIS
 						casus_belli = cb_grand_crusade
 					}
-					religion_group = ROOT
-					ROOT = {
-						knows_country = PREV
+					any_war_enemy_country = {
+						is_in_war = {
+							defender_leader = THIS
+							casus_belli = cb_grand_crusade
+						}
+						religion_group = ROOT
+						ROOT = {
+							knows_country = PREV
+						}
 					}
 				}
 			}
+			else = { always = no }
 		}
 		major = yes
 		allow = {
-			event_target:grand_crusader_war_monger = {
-				any_war_enemy_country = {
-					is_in_war = {
-						defender_leader = THIS
-						casus_belli = cb_grand_crusade
+			if = {
+				limit = { has_saved_global_event_target = grand_crusader_war_monger has_saved_global_event_target = grand_crusade_target }
+				event_target:grand_crusader_war_monger = {
+					any_war_enemy_country = {
+						is_in_war = {
+							defender_leader = THIS
+							casus_belli = cb_grand_crusade
+						}
 					}
+					NOT = { truce_with = ROOT }
+					NOT = { alliance_with = ROOT }
 				}
-				NOT = { truce_with = ROOT }
-				NOT = { alliance_with = ROOT }
+				is_at_war = no
+				NOT = { full_idea_group = humanist_ideas }
 			}
-			is_at_war = no
-			NOT = { full_idea_group = humanist_ideas }
+			else = { always = no }
 		}
 		effect = {
-			custom_tooltip = defend_the_grand_crusade_target_tt
-			hidden_effect = {
-				event_target:grand_crusader_war_monger = {
-					random_war_enemy_country = {
-						limit = {
-							is_in_war = {
-								defender_leader = THIS
-								casus_belli = cb_grand_crusade
+			if = {
+				limit = { has_saved_global_event_target = grand_crusader_war_monger has_saved_global_event_target = grand_crusade_target }
+				custom_tooltip = defend_the_grand_crusade_target_tt
+				hidden_effect = {
+					event_target:grand_crusader_war_monger = {
+						random_war_enemy_country = {
+							limit = {
+								is_in_war = {
+									defender_leader = THIS
+									casus_belli = cb_grand_crusade
+								}
 							}
+							ROOT = { join_all_defensive_wars_of = PREV }
 						}
-						ROOT = { join_all_defensive_wars_of = PREV }
 					}
 				}
 			}
@@ -2429,21 +2476,31 @@ country_decisions = {
 			#We like the attacker...
 			modifier = {
 				factor = 0.01
-				ai_attitude = {
-					who = event_target:grand_crusader_war_monger
-					attitude = attitude_friendly
+
+				if = {
+					limit = { has_saved_global_event_target = grand_crusader_war_monger has_saved_global_event_target = grand_crusade_target }
+					ai_attitude = {
+						who = event_target:grand_crusader_war_monger
+						attitude = attitude_friendly
+					}
 				}
+				else = { always = no }
 			}
 			#We literally cannot reach the target
 			modifier = {
 				factor = 0
-				NOT = {
-					event_target:grand_crusade_target = {
-						capital_scope = {
-							range = ROOT
+
+				if = {
+					limit = { has_saved_global_event_target = grand_crusade_target }
+					NOT = {
+						event_target:grand_crusade_target = {
+							capital_scope = {
+								range = ROOT
+							}
 						}
 					}
 				}
+				else = { always = no }
 			}
 			#We are too poor for that
 			modifier = {
@@ -2484,32 +2541,47 @@ country_decisions = {
 			#The Crusade is winning!
 			modifier = {
 				factor = 2
-				event_target:grand_crusader_war_monger = {
-					is_in_war = {
-						casus_belli = cb_grand_crusade
-						war_score = 25
+
+				if = {
+					limit = { has_saved_global_event_target = grand_crusader_war_monger has_saved_global_event_target = grand_crusade_target }
+					event_target:grand_crusader_war_monger = {
+						is_in_war = {
+							casus_belli = cb_grand_crusade
+							war_score = 25
+						}
 					}
 				}
+				else = { always = no }
 			}
 			#The Crusade is winning!
 			modifier = {
 				factor = 2
-				event_target:grand_crusader_war_monger = {
-					is_in_war = {
-						casus_belli = cb_grand_crusade
-						war_score = 50
+
+				if = {
+					limit = { has_saved_global_event_target = grand_crusader_war_monger has_saved_global_event_target = grand_crusade_target }
+					event_target:grand_crusader_war_monger = {
+						is_in_war = {
+							casus_belli = cb_grand_crusade
+							war_score = 50
+						}
 					}
 				}
+				else = { always = no }
 			}
 			#The Crusade is winning!
 			modifier = {
 				factor = 2
-				event_target:grand_crusader_war_monger = {
-					is_in_war = {
-						casus_belli = cb_grand_crusade
-						war_score = 75
+
+				if = {
+					limit = { has_saved_global_event_target = grand_crusader_war_monger has_saved_global_event_target = grand_crusade_target }
+					event_target:grand_crusader_war_monger = {
+						is_in_war = {
+							casus_belli = cb_grand_crusade
+							war_score = 75
+						}
 					}
 				}
+				else = { always = no }
 			}
 		}
 	}

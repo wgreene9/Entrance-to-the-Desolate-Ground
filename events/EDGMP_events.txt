@@ -1,20 +1,16 @@
 namespace = EDGMP_events
-
 country_event = {
 	id = EDGMP_events.1
 	title = EDGMP_events.1.t
 	desc = EDGMP_events.1.d
+	picture = COURT_eventPicture
 	is_triggered_only = yes
-	option = {
-		name = EDGMP_events.1.0
-	}
+	option = { name = EDGMP_events.1.0 }
 	option = {
 		name = EDGMP_events.1.00
 		set_country_flag = EDGMP_auto_state_edict_clear_flag
 		every_owned_province = {
-			limit = {
-				is_state = yes
-			}
+			limit = { is_state = yes }
 			set_state_edict = EDGMP_default_edict
 		}
 	}
@@ -30,9 +26,7 @@ country_event = {
 			}
 		}
 		every_owned_province = {
-			limit = {
-				is_state = yes
-			}
+			limit = { is_state = yes }
 			set_state_edict = feudal_taxes_state_edict
 		}
 		highlight = yes
@@ -44,9 +38,7 @@ country_event = {
 			current_age = age_of_reformation
 		}
 		every_owned_province = {
-			limit = {
-				is_state = yes
-			}
+			limit = { is_state = yes }
 			set_state_edict = religious_tolerance_state_edict
 		}
 		highlight = yes
@@ -58,9 +50,7 @@ country_event = {
 			current_age = age_of_absolutism
 		}
 		every_owned_province = {
-			limit = {
-				is_state = yes
-			}
+			limit = { is_state = yes }
 			set_state_edict = state_integration_state_edict
 		}
 		highlight = yes
@@ -72,9 +62,7 @@ country_event = {
 			current_age = age_of_revolutions
 		}
 		every_owned_province = {
-			limit = {
-				is_state = yes
-			}
+			limit = { is_state = yes }
 			set_state_edict = urbanization_state_edict
 		}
 		highlight = yes
@@ -86,22 +74,16 @@ country_event = {
 			has_country_flag = enable_industrialisation_flag
 		}
 		every_owned_province = {
-			limit = {
-				is_state = yes
-			}
+			limit = { is_state = yes }
 			set_state_edict = chinese_industrialization
 		}
 		highlight = yes
 	}
 	option = {
 		name = EDGMP_events.1.sp_06
-		trigger = {
-			has_country_flag = hab_prosperity_edict
-		}
+		trigger = { has_country_flag = hab_prosperity_edict }
 		every_owned_province = {
-			limit = {
-				is_state = yes
-			}
+			limit = { is_state = yes }
 			set_state_edict = edict_of_governance
 		}
 		highlight = yes
@@ -116,9 +98,7 @@ country_event = {
 			}
 		}
 		every_owned_province = {
-			limit = {
-				is_state = yes
-			}
+			limit = { is_state = yes }
 			set_state_edict = edict_of_absolutism
 		}
 		highlight = yes
@@ -132,9 +112,7 @@ country_event = {
 			}
 		}
 		every_owned_province = {
-			limit = {
-				is_state = yes
-			}
+			limit = { is_state = yes }
 			set_state_edict = french_infrastructure_network
 		}
 		highlight = yes
@@ -148,9 +126,7 @@ country_event = {
 			}
 		}
 		every_owned_province = {
-			limit = {
-				is_state = yes
-			}
+			limit = { is_state = yes }
 			set_state_edict = protect_trade_empowered
 		}
 		highlight = yes
@@ -165,9 +141,7 @@ country_event = {
 			}
 		}
 		every_owned_province = {
-			limit = {
-				is_state = yes
-			}
+			limit = { is_state = yes }
 			set_state_edict = edict_feudal_de_jure_law
 		}
 		highlight = yes
@@ -182,9 +156,7 @@ country_event = {
 			}
 		}
 		every_owned_province = {
-			limit = {
-				is_state = yes
-			}
+			limit = { is_state = yes }
 			set_state_edict = edict_religion_enforced
 		}
 		highlight = yes
@@ -198,9 +170,7 @@ country_event = {
 			}
 		}
 		every_owned_province = {
-			limit = {
-				is_state = yes
-			}
+			limit = { is_state = yes }
 			set_state_edict = EDG_BAV_german_infrastructure_edict
 		}
 		highlight = yes
@@ -218,9 +188,7 @@ country_event = {
 			}
 		}
 		every_owned_province = {
-			limit = {
-				is_state = yes
-			}
+			limit = { is_state = yes }
 			set_state_edict = edict_BYZ_universal_education
 		}
 		highlight = yes
@@ -234,9 +202,7 @@ country_event = {
 			}
 		}
 		every_owned_province = {
-			limit = {
-				is_state = yes
-			}
+			limit = { is_state = yes }
 			set_state_edict = edict_DMR_culture
 		}
 		highlight = yes
@@ -250,9 +216,7 @@ country_event = {
 			}
 		}
 		every_owned_province = {
-			limit = {
-				is_state = yes
-			}
+			limit = { is_state = yes }
 			set_state_edict = edict_FOI_guerrilla_warfare
 		}
 		highlight = yes
@@ -266,9 +230,7 @@ country_event = {
 			}
 		}
 		every_owned_province = {
-			limit = {
-				is_state = yes
-			}
+			limit = { is_state = yes }
 			set_state_edict = edict_HOL_MAX_PRODUCTION
 		}
 		highlight = yes
@@ -282,9 +244,7 @@ country_event = {
 			}
 		}
 		every_owned_province = {
-			limit = {
-				is_state = yes
-			}
+			limit = { is_state = yes }
 			set_state_edict = EDG_state_edicts_Apprentice_Act
 		}
 		highlight = yes
@@ -298,9 +258,7 @@ country_event = {
 			}
 		}
 		every_owned_province = {
-			limit = {
-				is_state = yes
-			}
+			limit = { is_state = yes }
 			set_state_edict = EDG_state_edicts_1
 		}
 		highlight = yes
@@ -314,9 +272,7 @@ country_event = {
 			}
 		}
 		every_owned_province = {
-			limit = {
-				is_state = yes
-			}
+			limit = { is_state = yes }
 			set_state_edict = EDG_state_edicts_2
 		}
 		highlight = yes
@@ -330,9 +286,7 @@ country_event = {
 			}
 		}
 		every_owned_province = {
-			limit = {
-				is_state = yes
-			}
+			limit = { is_state = yes }
 			set_state_edict = EDG_state_edicts_3
 		}
 		highlight = yes
@@ -346,9 +300,7 @@ country_event = {
 			}
 		}
 		every_owned_province = {
-			limit = {
-				is_state = yes
-			}
+			limit = { is_state = yes }
 			set_state_edict = EDG_state_edicts_4
 		}
 		highlight = yes
@@ -362,9 +314,7 @@ country_event = {
 			}
 		}
 		every_owned_province = {
-			limit = {
-				is_state = yes
-			}
+			limit = { is_state = yes }
 			set_state_edict = EDG_state_edicts_5
 		}
 		highlight = yes
@@ -378,9 +328,7 @@ country_event = {
 			}
 		}
 		every_owned_province = {
-			limit = {
-				is_state = yes
-			}
+			limit = { is_state = yes }
 			set_state_edict = EDG_state_edicts_6
 		}
 		highlight = yes
@@ -394,9 +342,7 @@ country_event = {
 			}
 		}
 		every_owned_province = {
-			limit = {
-				is_state = yes
-			}
+			limit = { is_state = yes }
 			set_state_edict = EDG_state_edicts_7
 		}
 		highlight = yes
@@ -410,9 +356,7 @@ country_event = {
 			}
 		}
 		every_owned_province = {
-			limit = {
-				is_state = yes
-			}
+			limit = { is_state = yes }
 			set_state_edict = edict_EDG_FWF_edict_1
 		}
 		highlight = yes
@@ -426,9 +370,7 @@ country_event = {
 			}
 		}
 		every_owned_province = {
-			limit = {
-				is_state = yes
-			}
+			limit = { is_state = yes }
 			set_state_edict = edict_EDG_FWF_edict_2
 		}
 		highlight = yes
@@ -442,9 +384,7 @@ country_event = {
 			}
 		}
 		every_owned_province = {
-			limit = {
-				is_state = yes
-			}
+			limit = { is_state = yes }
 			set_state_edict = edict_EDG_FWF_edict_3
 		}
 		highlight = yes
@@ -458,9 +398,7 @@ country_event = {
 			}
 		}
 		every_owned_province = {
-			limit = {
-				is_state = yes
-			}
+			limit = { is_state = yes }
 			set_state_edict = edict_EDG_FWF_edict_4
 		}
 		highlight = yes
@@ -474,9 +412,7 @@ country_event = {
 			}
 		}
 		every_owned_province = {
-			limit = {
-				is_state = yes
-			}
+			limit = { is_state = yes }
 			set_state_edict = edict_EDG_FWF_edict_5
 		}
 		highlight = yes
@@ -490,9 +426,7 @@ country_event = {
 			}
 		}
 		every_owned_province = {
-			limit = {
-				is_state = yes
-			}
+			limit = { is_state = yes }
 			set_state_edict = edict_EDG_FWF_edict_6
 		}
 		highlight = yes
@@ -506,9 +440,7 @@ country_event = {
 			}
 		}
 		every_owned_province = {
-			limit = {
-				is_state = yes
-			}
+			limit = { is_state = yes }
 			set_state_edict = edict_EDG_FWF_edict_7
 		}
 		highlight = yes
@@ -517,87 +449,67 @@ country_event = {
 	option = {
 		name = EDGMP_events.1.01
 		every_owned_province = {
-			limit = {
-				is_state = yes
-			}
+			limit = { is_state = yes }
 			set_state_edict = edict_advancement_effort
 		}
 	}
 	option = {
 		name = EDGMP_events.1.02
 		every_owned_province = {
-			limit = {
-				is_state = yes
-			}
+			limit = { is_state = yes }
 			set_state_edict = edict_centralization_effort
 		}
 	}
 	option = {
 		name = EDGMP_events.1.03
 		every_owned_province = {
-			limit = {
-				is_state = yes
-			}
+			limit = { is_state = yes }
 			set_state_edict = edict_defensive_edict
 		}
 	}
 	option = {
 		name = EDGMP_events.1.04
 		every_owned_province = {
-			limit = {
-				is_state = yes
-			}
+			limit = { is_state = yes }
 			set_state_edict = edict_encourage_development
 		}
 	}
 	option = {
 		name = EDGMP_events.1.05
 		every_owned_province = {
-			limit = {
-				is_state = yes
-			}
+			limit = { is_state = yes }
 			set_state_edict = edict_promote_military_recruitment
 		}
 	}
 	option = {
 		name = EDGMP_events.1.06
 		every_owned_province = {
-			limit = {
-				is_state = yes
-			}
+			limit = { is_state = yes }
 			set_state_edict = edict_protect_trade
 		}
 	}
 	option = {
 		name = EDGMP_events.1.07
 		every_owned_province = {
-			limit = {
-				is_state = yes
-			}
+			limit = { is_state = yes }
 			set_state_edict = edict_religious_unity
 		}
 	}
 }
-
 country_event = {
 	id = EDGMP_events.2
 	title = EDGMP_events.2.t
 	desc = EDGMP_events.2.d
+	picture = CITY_DEVELOPMENT_eventPicture
 	is_triggered_only = yes
-	option = {
-		name = EDGMP_events.2.00
-	}
+	option = { name = EDGMP_events.2.00 }
 	option = {
 		name = EDGMP_events.2.01
 		every_owned_province = {
 			remove_building = temple
 			remove_building = cathedral
 		}
-		trigger = {
-			any_owned_province = {
-				has_tax_building_trigger = yes
-			}
-		}
+		trigger = { any_owned_province = { has_tax_building_trigger = yes } }
 	}
 	option = {
 		name = EDGMP_events.2.02
@@ -605,11 +517,7 @@ country_event = {
 			remove_building = workshop
 			remove_building = counting_house
 		}
-		trigger = {
-			any_owned_province = {
-				has_production_building_trigger = yes
-			}
-		}
+		trigger = { any_owned_province = { has_production_building_trigger = yes } }
 	}
 	option = {
 		name = EDGMP_events.2.03
@@ -617,11 +525,7 @@ country_event = {
 			remove_building = barracks
 			remove_building = training_fields
 		}
-		trigger = {
-			any_owned_province = {
-				has_manpower_building_trigger = yes
-			}
-		}
+		trigger = { any_owned_province = { has_manpower_building_trigger = yes } }
 	}
 	option = {
 		name = EDGMP_events.2.04
@@ -629,11 +533,7 @@ country_event = {
 			remove_building = regimental_camp
 			remove_building = conscription_center
 		}
-		trigger = {
-			any_owned_province = {
-				has_forcelimit_building_trigger = yes
-			}
-		}
+		trigger = { any_owned_province = { has_forcelimit_building_trigger = yes } }
 	}
 	option = {
 		name = EDGMP_events.2.05
@@ -641,11 +541,7 @@ country_event = {
 			remove_building = dock
 			remove_building = drydock
 		}
-		trigger = {
-			any_owned_province = {
-				has_dock_building_trigger = yes
-			}
-		}
+		trigger = { any_owned_province = { has_dock_building_trigger = yes } }
 	}
 	option = {
 		name = EDGMP_events.2.06
@@ -653,11 +549,7 @@ country_event = {
 			remove_building = shipyard
 			remove_building = grand_shipyard
 		}
-		trigger = {
-			any_owned_province = {
-				has_shipyard_building_trigger = yes
-			}
-		}
+		trigger = { any_owned_province = { has_shipyard_building_trigger = yes } }
 	}
 	option = {
 		name = EDGMP_events.2.07
@@ -666,11 +558,7 @@ country_event = {
 			remove_building = trade_depot
 			remove_building = stock_exchange
 		}
-		trigger = {
-			any_owned_province = {
-				has_trade_building_trigger = yes
-			}
-		}
+		trigger = { any_owned_province = { has_trade_building_trigger = yes } }
 	}
 	option = {
 		name = EDGMP_events.2.08
@@ -678,22 +566,12 @@ country_event = {
 			remove_building = courthouse
 			remove_building = town_hall
 		}
-		trigger = {
-			any_owned_province = {
-				has_courthouse_building_trigger = yes
-			}
-		}
+		trigger = { any_owned_province = { has_courthouse_building_trigger = yes } }
 	}
 	option = {
 		name = EDGMP_events.2.09
-		every_owned_province = {
-			remove_building = university
-		}
-		trigger = {
-			any_owned_province = {
-				has_building = university
-			}
-		}
+		every_owned_province = { remove_building = university }
+		trigger = { any_owned_province = { has_building = university } }
 	}
 	option = {
 		name = EDGMP_events.2.10
@@ -703,11 +581,7 @@ country_event = {
 			remove_building = fort_17th
 			remove_building = fort_18th
 		}
-		trigger = {
-			any_owned_province = {
-				has_fort_building_trigger = yes
-			}
-		}
+		trigger = { any_owned_province = { has_fort_building_trigger = yes } }
 	}
 	option = {
 		name = EDGMP_events.2.11
@@ -715,11 +589,7 @@ country_event = {
 			remove_building = coastal_defence
 			remove_building = naval_battery
 		}
-		trigger = {
-			any_owned_province = {
-				has_coast_defense_building_trigger = yes
-			}
-		}
+		trigger = { any_owned_province = { has_coast_defense_building_trigger = yes } }
 	}
 	option = {
 		name = EDGMP_events.2.12
@@ -749,113 +619,73 @@ country_event = {
 	option = {
 		name = EDGMP_events.2.13
 		every_owned_province = {
-			limit = {
-				has_building = ramparts
-			}
+			limit = { has_building = ramparts }
 			remove_building = ramparts
 		}
-		trigger = {
-			any_owned_province = {
-				has_building = ramparts
-			}
-		}
+		trigger = { any_owned_province = { has_building = ramparts } }
 	}
 	option = {
 		name = EDGMP_events.2.14
 		every_owned_province = {
-			limit = {
-				has_building = impressment_offices
-			}
+			limit = { has_building = impressment_offices }
 			remove_building = impressment_offices
 		}
-		trigger = {
-			any_owned_province = {
-				has_building = impressment_offices
-			}
-		}
+		trigger = { any_owned_province = { has_building = impressment_offices } }
 	}
 	option = {
 		name = EDGMP_events.2.15
 		every_owned_province = {
-			limit = {
-				has_building = state_house
-			}
+			limit = { has_building = state_house }
 			remove_building = state_house
 		}
-		trigger = {
-			any_owned_province = {
-				has_building = state_house
-			}
-		}
+		trigger = { any_owned_province = { has_building = state_house } }
 	}
 	option = {
 		name = EDGMP_events.2.16
 		every_owned_province = {
-			limit = {
-				has_building = soldier_households
-			}
+			limit = { has_building = soldier_households }
 			remove_building = soldier_households
 		}
-		trigger = {
-			any_owned_province = {
-				has_building = soldier_households
-			}
-		}
+		trigger = { any_owned_province = { has_building = soldier_households } }
 	}
 	option = {
 		name = EDGMP_events.2.17
 		every_owned_province = {
-			limit = {
-				has_building = furnace
-			}
+			limit = { has_building = furnace }
 			remove_building = furnace
 		}
-		trigger = {
-			any_owned_province = {
-				has_building = furnace
-			}
-		}
+		trigger = { any_owned_province = { has_building = furnace } }
 	}
 }
-
 country_event = {
 	id = EDGMP_events.3
 	title = EDGMP_events.3.t
 	desc = EDGMP_events.3.d
+	picture = ADVISOR_eventPicture
 	is_triggered_only = yes
-	option = {
-		name = EDGMP_events.3.00
-	}
+	option = { name = EDGMP_events.3.00 }
 	option = {
 		name = EDGMP_events.3.01
-		country_event = {
-			id = EDGMP_events.4
-		}
+		country_event = { id = EDGMP_events.4 }
 	}
 	option = {
 		name = EDGMP_events.3.02
-		country_event = {
-			id = EDGMP_events.5
-		}
+		country_event = { id = EDGMP_events.5 }
 	}
 	option = {
 		name = EDGMP_events.3.03
-		country_event = {
-			id = EDGMP_events.6
-		}
+		country_event = { id = EDGMP_events.6 }
 	}
 }
-
 country_event = {
 	id = EDGMP_events.4
 	title = EDGMP_events.4.t
 	desc = EDGMP_events.4.d
+	picture = ADVISOR_eventPicture
 	is_triggered_only = yes
 	option = {
 		name = EDGMP_events.4.00
-		country_event = {
-			id = EDGMP_events.3
-		}
+		country_event = { id = EDGMP_events.3 }
 	}
 	option = {
 		name = EDGMP_events.4.01
@@ -962,18 +792,40 @@ country_event = {
 			skill = 1
 		}
 	}
+	option = {
+		name = EDGMP_events.4.16
+		highlight = yes
+		trigger = {
+			OR = {
+				has_government_attribute = EDG_Grand_Vizier_ability
+				has_country_flag = EDG_Grand_Vizier_enable_flag
+				has_government_attribute = EDG_ERS_Modernized_Administration
+			}
+		}
+		define_advisor = {
+			type = EDG_Grand_Vizier
+			skill = 1
+		}
+	}
+	option = {
+		name = EDGMP_events.4.17
+		highlight = yes
+		trigger = { has_government_attribute = EDG_Secretary_General_ability }
+		define_advisor = {
+			type = EDG_Secretary_General
+			skill = 1
+		}
+	}
 }
-
 country_event = {
 	id = EDGMP_events.5
 	title = EDGMP_events.5.t
 	desc = EDGMP_events.5.d
+	picture = ADVISOR_eventPicture
 	is_triggered_only = yes
 	option = {
 		name = EDGMP_events.5.00
-		country_event = {
-			id = EDGMP_events.3
-		}
+		country_event = { id = EDGMP_events.3 }
 	}
 	option = {
 		name = EDGMP_events.5.01
@@ -984,6 +836,10 @@ country_event = {
 	}
 	option = {
 		name = EDGMP_events.5.02
+		trigger = {
+			num_of_colonists = 1
+			is_colonial_nation = no
+		}
 		define_advisor = {
 			type = colonial_governor
 			skill = 1
@@ -998,6 +854,7 @@ country_event = {
 	}
 	option = {
 		name = EDGMP_events.5.04
+		trigger = { num_of_colonists = 1 }
 		define_advisor = {
 			type = navigator
 			skill = 1
@@ -1040,6 +897,7 @@ country_event = {
 	}
 	option = {
 		name = EDGMP_events.5.10
+		trigger = { religion = catholic }
 		define_advisor = {
 			type = cardinal
 			skill = 1
@@ -1060,24 +918,40 @@ country_event = {
 		}
 	}
 	option = {
-		name = statesman
+		name = EDGMP_events.5.13
 		define_advisor = {
 			type = statesman
 			skill = 1
 		}
 	}
+	option = {
+		name = EDGMP_events.5.14
+		trigger = {
+			num_of_ports = 1
+			primitives = no
+		}
+		define_advisor = {
+			type = naval_reformer
+			skill = 1
+		}
+	}
+	option = {
+		name = EDGMP_events.5.15
+		define_advisor = {
+			type = trader
+			skill = 1
+		}
+	}
 }
-
 country_event = {
 	id = EDGMP_events.6
 	title = EDGMP_events.6.t
 	desc = EDGMP_events.6.d
+	picture = ADVISOR_eventPicture
 	is_triggered_only = yes
 	option = {
 		name = EDGMP_events.6.00
-		country_event = {
-			id = EDGMP_events.3
-		}
+		country_event = { id = EDGMP_events.3 }
 	}
 	option = {
 		name = EDGMP_events.6.01
@@ -1184,18 +1058,37 @@ country_event = {
 			skill = 1
 		}
 	}
+	option = {
+		name = EDGMP_events.6.16
+		highlight = yes
+		trigger = { has_country_flag = EDG_Praetorian_Prefect_enable_flag }
+		define_advisor = {
+			type = EDG_Praetorian_Prefect
+			skill = 1
+		}
+	}
+	option = {
+		name = EDGMP_events.6.17
+		highlight = yes
+		trigger = {
+			OR = {
+				has_government_attribute = EDG_ghulam_chief_ability
+				has_estate_privilege = estate_EDG_TIM_ghulam_officials
+			}
+		}
+		define_advisor = {
+			type = EDG_ghulam_chief
+			skill = 1
+		}
+	}
 }
-
 country_event = {
 	id = EDGMP_events.9
 	title = EDGMP_events.9.t
 	desc = EDGMP_events.9.d
+	picture = CITY_DEVELOPMENT_eventPicture
 	is_triggered_only = yes
-
-	option = {
-		name = EDGMP_events.9.00
-	}
-
+	option = { name = EDGMP_events.9.00 }
 	# 税收建筑：教堂 / 大教堂
 	option = {
 		name = EDGMP_events.9.01
@@ -1215,17 +1108,17 @@ country_event = {
 			}
 		}
 		else_if = {
-				limit = { adm_tech = 4 }
-				every_owned_province = {
-					limit = {
-						owner = { treasury = 100 }
-						NOT = { has_construction = any }
-						NOT = { has_building = temple }
-						NOT = { has_building = cathedral }
-						num_free_building_slots = 1
-					}
-					add_building_construction = { building = temple }
+			limit = { adm_tech = 4 }
+			every_owned_province = {
+				limit = {
+					owner = { treasury = 100 }
+					NOT = { has_construction = any }
+					NOT = { has_building = temple }
+					NOT = { has_building = cathedral }
+					num_free_building_slots = 1
 				}
+				add_building_construction = { building = temple }
+			}
 		}
 		trigger = {
 			OR = {
@@ -1252,7 +1145,6 @@ country_event = {
 			}
 		}
 	}
-
 	# 生产建筑：工坊 / 会计室
 	option = {
 		name = EDGMP_events.9.02
@@ -1273,18 +1165,18 @@ country_event = {
 			}
 		}
 		else_if = {
-				limit = { adm_tech = 6 }
-				every_owned_province = {
-					limit = {
-						owner = { treasury = 100 }
-						NOT = { has_construction = any }
-						NOT = { has_building = workshop }
-						NOT = { has_building = counting_house }
-						NOT = { trade_goods = gold }
-						num_free_building_slots = 1
-					}
-					add_building_construction = { building = workshop }
+			limit = { adm_tech = 6 }
+			every_owned_province = {
+				limit = {
+					owner = { treasury = 100 }
+					NOT = { has_construction = any }
+					NOT = { has_building = workshop }
+					NOT = { has_building = counting_house }
+					NOT = { trade_goods = gold }
+					num_free_building_slots = 1
 				}
+				add_building_construction = { building = workshop }
+			}
 		}
 		trigger = {
 			OR = {
@@ -1313,7 +1205,6 @@ country_event = {
 			}
 		}
 	}
-
 	# 人力建筑：兵营 / 训练营
 	option = {
 		name = EDGMP_events.9.03
@@ -1333,17 +1224,17 @@ country_event = {
 			}
 		}
 		else_if = {
-				limit = { mil_tech = 6 }
-				every_owned_province = {
-					limit = {
-						owner = { treasury = 100 }
-						NOT = { has_construction = any }
-						NOT = { has_building = barracks }
-						NOT = { has_building = training_fields }
-						num_free_building_slots = 1
-					}
-					add_building_construction = { building = barracks }
+			limit = { mil_tech = 6 }
+			every_owned_province = {
+				limit = {
+					owner = { treasury = 100 }
+					NOT = { has_construction = any }
+					NOT = { has_building = barracks }
+					NOT = { has_building = training_fields }
+					num_free_building_slots = 1
 				}
+				add_building_construction = { building = barracks }
+			}
 		}
 		trigger = {
 			OR = {
@@ -1370,7 +1261,6 @@ country_event = {
 			}
 		}
 	}
-
 	# 陆军建筑：军营 / 征召中心
 	option = {
 		name = EDGMP_events.9.04
@@ -1390,17 +1280,17 @@ country_event = {
 			}
 		}
 		else_if = {
-				limit = { mil_tech = 8 }
-				every_owned_province = {
-					limit = {
-						owner = { treasury = 200 }
-						NOT = { has_construction = any }
-						NOT = { has_building = regimental_camp }
-						NOT = { has_building = conscription_center }
-						num_free_building_slots = 1
-					}
-					add_building_construction = { building = regimental_camp }
+			limit = { mil_tech = 8 }
+			every_owned_province = {
+				limit = {
+					owner = { treasury = 200 }
+					NOT = { has_construction = any }
+					NOT = { has_building = regimental_camp }
+					NOT = { has_building = conscription_center }
+					num_free_building_slots = 1
 				}
+				add_building_construction = { building = regimental_camp }
+			}
 		}
 		trigger = {
 			OR = {
@@ -1427,7 +1317,6 @@ country_event = {
 			}
 		}
 	}
-
 	# 水手建筑：码头 / 干船坞
 	option = {
 		name = EDGMP_events.9.05
@@ -1448,18 +1337,18 @@ country_event = {
 			}
 		}
 		else_if = {
-				limit = { dip_tech = 6 }
-				every_owned_province = {
-					limit = {
-						owner = { treasury = 100 }
-						has_port = yes
-						NOT = { has_construction = any }
-						NOT = { has_building = dock }
-						NOT = { has_building = drydock }
-						num_free_building_slots = 1
-					}
-					add_building_construction = { building = dock }
+			limit = { dip_tech = 6 }
+			every_owned_province = {
+				limit = {
+					owner = { treasury = 100 }
+					has_port = yes
+					NOT = { has_construction = any }
+					NOT = { has_building = dock }
+					NOT = { has_building = drydock }
+					num_free_building_slots = 1
 				}
+				add_building_construction = { building = dock }
+			}
 		}
 		trigger = {
 			OR = {
@@ -1488,7 +1377,6 @@ country_event = {
 			}
 		}
 	}
-
 	# 海军建筑：造船厂 / 大船厂
 	option = {
 		name = EDGMP_events.9.06
@@ -1509,18 +1397,18 @@ country_event = {
 			}
 		}
 		else_if = {
-				limit = { dip_tech = 7 }
-				every_owned_province = {
-					limit = {
-						owner = { treasury = 100 }
-						has_port = yes
-						NOT = { has_construction = any }
-						NOT = { has_building = shipyard }
-						NOT = { has_building = grand_shipyard }
-						num_free_building_slots = 1
-					}
-					add_building_construction = { building = shipyard }
+			limit = { dip_tech = 7 }
+			every_owned_province = {
+				limit = {
+					owner = { treasury = 100 }
+					has_port = yes
+					NOT = { has_construction = any }
+					NOT = { has_building = shipyard }
+					NOT = { has_building = grand_shipyard }
+					num_free_building_slots = 1
 				}
+				add_building_construction = { building = shipyard }
+			}
 		}
 		trigger = {
 			OR = {
@@ -1549,7 +1437,6 @@ country_event = {
 			}
 		}
 	}
-
 	# 贸易建筑：集市 / 贸易仓库 / 证券交易所
 	option = {
 		name = EDGMP_events.9.07
@@ -1570,34 +1457,34 @@ country_event = {
 			}
 		}
 		else_if = {
-				limit = { dip_tech = 16 }
-				every_owned_province = {
-					limit = {
-						owner = { treasury = 300 }
+			limit = { dip_tech = 16 }
+			every_owned_province = {
+				limit = {
+					owner = { treasury = 300 }
 					NOT = { has_construction = any }
 					NOT = { has_building = trade_depot }
 					NOT = { has_building = stock_exchange }
 					OR = {
 						has_building = marketplace
 						num_free_building_slots = 1
-						}
 					}
-					add_building_construction = { building = trade_depot }
 				}
+				add_building_construction = { building = trade_depot }
+			}
 		}
 		else_if = {
-					limit = { dip_tech = 4 }
-					every_owned_province = {
-						limit = {
-							owner = { treasury = 100 }
-							NOT = { has_construction = any }
-							NOT = { has_building = marketplace }
-							NOT = { has_building = trade_depot }
-							NOT = { has_building = stock_exchange }
-							num_free_building_slots = 1
-						}
-						add_building_construction = { building = marketplace }
-					}
+			limit = { dip_tech = 4 }
+			every_owned_province = {
+				limit = {
+					owner = { treasury = 100 }
+					NOT = { has_construction = any }
+					NOT = { has_building = marketplace }
+					NOT = { has_building = trade_depot }
+					NOT = { has_building = stock_exchange }
+					num_free_building_slots = 1
+				}
+				add_building_construction = { building = marketplace }
+			}
 		}
 		trigger = {
 			OR = {
@@ -1638,7 +1525,6 @@ country_event = {
 			}
 		}
 	}
-
 	# 行政建筑：法院 / 市政厅
 	option = {
 		name = EDGMP_events.9.08
@@ -1649,26 +1535,21 @@ country_event = {
 					owner = { treasury = 200 }
 					NOT = { has_construction = any }
 					NOT = { has_building = town_hall }
-					OR = {
-						has_building = courthouse
-						num_free_building_slots = 1
-					}
 				}
 				add_building_construction = { building = town_hall }
 			}
 		}
 		else_if = {
-				limit = { adm_tech = 8 }
-				every_owned_province = {
-					limit = {
-						owner = { treasury = 100 }
-						NOT = { has_construction = any }
-						NOT = { has_building = courthouse }
-						NOT = { has_building = town_hall }
-						num_free_building_slots = 1
-					}
-					add_building_construction = { building = courthouse }
+			limit = { adm_tech = 8 }
+			every_owned_province = {
+				limit = {
+					owner = { treasury = 100 }
+					NOT = { has_construction = any }
+					NOT = { has_building = courthouse }
+					NOT = { has_building = town_hall }
 				}
+				add_building_construction = { building = courthouse }
+			}
 		}
 		trigger = {
 			OR = {
@@ -1677,10 +1558,6 @@ country_event = {
 					any_owned_province = {
 						NOT = { has_construction = any }
 						NOT = { has_building = town_hall }
-						OR = {
-							has_building = courthouse
-							num_free_building_slots = 1
-						}
 					}
 				}
 				AND = {
@@ -1689,13 +1566,11 @@ country_event = {
 						NOT = { has_construction = any }
 						NOT = { has_building = courthouse }
 						NOT = { has_building = town_hall }
-						num_free_building_slots = 1
 					}
 				}
 			}
 		}
 	}
-
 	# 大学
 	option = {
 		name = EDGMP_events.9.09
@@ -1706,7 +1581,6 @@ country_event = {
 					owner = { treasury = 300 }
 					NOT = { has_construction = any }
 					NOT = { has_building = university }
-					num_free_building_slots = 1
 				}
 				add_building_construction = { building = university }
 			}
@@ -1716,11 +1590,9 @@ country_event = {
 			any_owned_province = {
 				NOT = { has_construction = any }
 				NOT = { has_building = university }
-				num_free_building_slots = 1
 			}
 		}
 	}
-
 	# 要塞：城堡 / 棱堡 / 星堡 / 要塞
 	option = {
 		name = EDGMP_events.9.10
@@ -1742,21 +1614,21 @@ country_event = {
 			}
 		}
 		else_if = {
-				limit = { mil_tech = 19 }
-				every_owned_province = {
-					limit = {
-						owner = { treasury = 600 }
-						NOT = { has_construction = any }
-						NOT = { has_building = fort_17th }
-						NOT = { has_building = fort_18th }
-						OR = {
-							has_building = fort_15th
-							has_building = fort_16th
-							num_free_building_slots = 1
-						}
+			limit = { mil_tech = 19 }
+			every_owned_province = {
+				limit = {
+					owner = { treasury = 600 }
+					NOT = { has_construction = any }
+					NOT = { has_building = fort_17th }
+					NOT = { has_building = fort_18th }
+					OR = {
+						has_building = fort_15th
+						has_building = fort_16th
+						num_free_building_slots = 1
 					}
-					add_building_construction = { building = fort_17th }
 				}
+				add_building_construction = { building = fort_17th }
+			}
 		}
 		else_if = {
 			limit = { mil_tech = 14 }
@@ -1830,20 +1702,17 @@ country_event = {
 						}
 					}
 				}
-				AND = {
-					any_owned_province = {
-						NOT = { has_construction = any }
-						NOT = { has_building = fort_15th }
-						NOT = { has_building = fort_16th }
-						NOT = { has_building = fort_17th }
-						NOT = { has_building = fort_18th }
-						num_free_building_slots = 1
-					}
+				any_owned_province = {
+					NOT = { has_construction = any }
+					NOT = { has_building = fort_15th }
+					NOT = { has_building = fort_16th }
+					NOT = { has_building = fort_17th }
+					NOT = { has_building = fort_18th }
+					num_free_building_slots = 1
 				}
 			}
 		}
 	}
-
 	# 沿海建筑：海岸防线 / 海军炮兵连
 	option = {
 		name = EDGMP_events.9.11
@@ -1904,7 +1773,6 @@ country_event = {
 			}
 		}
 	}
-
 	# 工场建筑：按商品类型建造唯一匹配的工场
 	option = {
 		name = EDGMP_events.9.12
@@ -2075,7 +1943,6 @@ country_event = {
 			}
 		}
 	}
-
 	# 壁垒
 	option = {
 		name = EDGMP_events.9.13
@@ -2097,7 +1964,6 @@ country_event = {
 			}
 		}
 	}
-
 	# 强制征兵办公室
 	option = {
 		name = EDGMP_events.9.14
@@ -2121,7 +1987,6 @@ country_event = {
 			}
 		}
 	}
-
 	# 州议会：同一区域只能有一个
 	option = {
 		name = EDGMP_events.9.15
@@ -2130,7 +1995,6 @@ country_event = {
 				owner = { treasury = 500 }
 				NOT = { has_construction = any }
 				has_no_manufactory_trigger = yes
-				num_free_building_slots = 1
 				NOT = {
 					area_for_scope_province = {
 						owner = { tag = ROOT }
@@ -2148,7 +2012,6 @@ country_event = {
 			any_owned_province = {
 				NOT = { has_construction = any }
 				has_no_manufactory_trigger = yes
-				num_free_building_slots = 1
 				NOT = {
 					area_for_scope_province = {
 						owner = { tag = ROOT }
@@ -2161,7 +2024,6 @@ country_event = {
 			}
 		}
 	}
-
 	# 士兵之家
 	option = {
 		name = EDGMP_events.9.16
@@ -2183,7 +2045,6 @@ country_event = {
 			}
 		}
 	}
-
 	# 熔炉：Rule Britannia、煤炭省份、行政科技 21
 	option = {
 		name = EDGMP_events.9.17
@@ -2205,6 +2066,212 @@ country_event = {
 				NOT = { has_construction = any }
 				has_no_manufactory_trigger = yes
 				num_free_building_slots = 1
+			}
+		}
+	}
+}
+country_event = {
+	id = EDGMP_events.7
+	title = EDGMP_events.7.t
+	desc = EDGMP_events.7.d
+	picture = REVOLUTION_eventPicture
+	is_triggered_only = yes
+	option = { name = EDGMP_events.7.00 }
+	option = {
+		name = EDGMP_events.7.01
+		hidden_effect = {
+			every_owned_province = {
+				limit = {
+					is_state = yes
+					unrest = 0.1
+					NOT = { has_province_modifier = autonomy_increased }
+					NOT = { has_province_modifier = autonomy_decreased }
+				}
+				add_local_autonomy = 25
+				add_province_modifier = {
+					name = autonomy_increased
+					duration = 10950
+				}
+			}
+		}
+	}
+	option = {
+		name = EDGMP_events.7.02
+		hidden_effect = {
+			every_owned_province = {
+				limit = {
+					is_state = yes
+					unrest = 10.1
+					NOT = { has_province_modifier = autonomy_increased }
+					NOT = { has_province_modifier = autonomy_decreased }
+				}
+				add_local_autonomy = 25
+				add_province_modifier = {
+					name = autonomy_increased
+					duration = 10950
+				}
+			}
+		}
+	}
+	option = {
+		name = EDGMP_events.7.03
+		hidden_effect = {
+			every_owned_province = {
+				limit = {
+					is_state = yes
+					unrest = 20.1
+					NOT = { has_province_modifier = autonomy_increased }
+					NOT = { has_province_modifier = autonomy_decreased }
+				}
+				add_local_autonomy = 25
+				add_province_modifier = {
+					name = autonomy_increased
+					duration = 10950
+				}
+			}
+		}
+	}
+	option = {
+		name = EDGMP_events.7.04
+		hidden_effect = {
+			every_owned_province = {
+				limit = {
+					is_state = yes
+					NOT = { has_province_modifier = autonomy_increased }
+					NOT = { has_province_modifier = autonomy_decreased }
+				}
+				add_local_autonomy = 25
+				add_province_modifier = {
+					name = autonomy_increased
+					duration = 10950
+				}
+			}
+		}
+	}
+}
+country_event = {
+	id = EDGMP_events.8
+	title = EDGMP_events.8.t
+	desc = EDGMP_events.8.d
+	picture = REVOLUTION_eventPicture
+	is_triggered_only = yes
+	option = { name = EDGMP_events.8.00 }
+	option = {
+		name = EDGMP_events.8.01
+		hidden_effect = {
+			every_owned_province = {
+				limit = {
+					is_state = yes
+					local_autonomy = 0.1
+					NOT = { has_province_modifier = autonomy_increased }
+					NOT = { has_province_modifier = autonomy_decreased }
+				}
+				add_local_autonomy = -25
+				add_province_modifier = {
+					name = autonomy_decreased
+					duration = 10950
+				}
+			}
+		}
+	}
+	option = {
+		name = EDGMP_events.8.02
+		hidden_effect = {
+			every_owned_province = {
+				limit = {
+					is_state = yes
+					local_autonomy = 0.1
+					NOT = { unrest = 0 }
+					NOT = { has_province_modifier = autonomy_increased }
+					NOT = { has_province_modifier = autonomy_decreased }
+				}
+				add_local_autonomy = -25
+				add_province_modifier = {
+					name = autonomy_decreased
+					duration = 10950
+				}
+			}
+		}
+	}
+	option = {
+		name = EDGMP_events.8.03
+		hidden_effect = {
+			every_owned_province = {
+				limit = {
+					is_state = yes
+					local_autonomy = 0.1
+					NOT = { unrest = -10 }
+					NOT = { has_province_modifier = autonomy_increased }
+					NOT = { has_province_modifier = autonomy_decreased }
+				}
+				add_local_autonomy = -25
+				add_province_modifier = {
+					name = autonomy_decreased
+					duration = 10950
+				}
+			}
+		}
+	}
+	option = {
+		name = EDGMP_events.8.04
+		hidden_effect = {
+			every_owned_province = {
+				limit = {
+					is_state = yes
+					NOT = { has_province_modifier = autonomy_increased }
+					NOT = { has_province_modifier = autonomy_decreased }
+				}
+				add_local_autonomy = -25
+				add_province_modifier = {
+					name = autonomy_decreased
+					duration = 10950
+				}
+			}
+		}
+	}
+}
+country_event = {
+	id = EDGMP_events.10
+	title = EDGMP_events.10.t
+	desc = EDGMP_events.10.d
+	picture = OVEREXTENSION_eventPicture
+	is_triggered_only = yes
+	option = { name = EDGMP_events.10.00 }
+	option = {
+		name = EDGMP_events.10.01
+		hidden_effect = {
+			every_owned_province = {
+				limit = {
+					is_state = no
+					NOT = { is_core = ROOT }
+					NOT = { has_construction = any }
+				}
+				add_core_construction = { speed = 1 cost = 1 }
+			}
+		}
+	}
+	option = {
+		name = EDGMP_events.10.02
+		hidden_effect = {
+			every_owned_province = {
+				limit = {
+					is_state = yes
+					NOT = { is_core = ROOT }
+					NOT = { has_construction = any }
+				}
+				add_core_construction = { speed = 1 cost = 1 }
+			}
+		}
+	}
+	option = {
+		name = EDGMP_events.10.03
+		hidden_effect = {
+			every_owned_province = {
+				limit = {
+					NOT = { is_core = ROOT }
+					NOT = { has_construction = any }
+				}
+				add_core_construction = { speed = 1 cost = 1 }
 			}
 		}
 	}

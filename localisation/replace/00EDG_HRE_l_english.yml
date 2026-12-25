@@ -1099,12 +1099,12 @@ EDG_HRE_decision_require_city_give_cash_modifier_in_10_years:0 "10t^…QTê
 
 #^ýV'YCQ^
 EDG_HRE_Marshal_country_shield:0 "§Y^ýV'YCQ^§!"
-EDG_HRE_Marshal_country_shield_tooltip:0 "[EDG_HRE_Marshal_country_shield_target.GetNameEDG_HRE_Marshal_country_shield_tooltip]"
+EDG_HRE_Marshal_country_shield_tooltip:0 "[Root.GetNameEDG_HRE_Marshal_country_shield_tooltip]"
 GetNameEDG_HRE_Marshal_country_shield_tooltip_yes:0 "§Y[EDG_HRE_Marshal_country_shield_target.GetName]§!=f§Y^ýV'YCQ^§!"
 GetNameEDG_HRE_Marshal_country_shield_tooltip_no:0 "§Y^ýV'YCQ^§!ckYŽNzz:"
 
 EDG_HRE_Archbishop_country_shield:0 "§YhQåe3wüf–™-^'YINYe§!"
-EDG_HRE_Archbishop_country_shield_tooltip:0 "[EDG_HRE_Archbishop_country_shield_target.GetNameEDG_HRE_Archbishop_country_shield_tooltip]"
+EDG_HRE_Archbishop_country_shield_tooltip:0 "[Root.GetNameEDG_HRE_Archbishop_country_shield_tooltip]"
 GetNameEDG_HRE_Archbishop_country_shield_tooltip_yes:0 "§Y[EDG_HRE_Archbishop_country_shield_target.GetName]§!=f§YhQåe3wüf–™-^'YINYe§!"
 GetNameEDG_HRE_Archbishop_country_shield_tooltip_yes_controll:0 "§Y[EDG_HRE_Archbishop_country_shield_target.GetName]§!µc6RNw§YhQåe3wüf–™-^'YINYe§!"
 GetNameEDG_HRE_Archbishop_country_shield_tooltip_no:0 "§YhQåe3wüf–™-^'YINYe§!ckYŽNzz:"

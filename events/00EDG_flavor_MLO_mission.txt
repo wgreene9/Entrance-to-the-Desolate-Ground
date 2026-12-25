@@ -422,3 +422,31 @@ country_event = {#掠夺艺术品
     }
   }
 }
+country_event = {#伦巴第继承的危机
+  id = EDG_flavorMLO_mission.8
+  title = "EDG_flavorMLO_mission.8.t"
+  desc = "EDG_flavorMLO_mission.8.d"
+  picture = IMPORTANT_STATUE_eventPicture
+  fire_only_once = yes
+  trigger = {
+    ai = no
+    marriage_with = MLO
+    MLO = { 
+      NOT = {
+        has_country_flag = had_ambrosian_republic
+      } 
+    }
+  }
+  mean_time_to_happen = {
+  }
+  immediate = {
+  }
+  
+  option = {#我已知晓。
+    name = "EDG_flavorMLO_mission.8.a"
+    ai_chance = {
+      factor = 10
+    }
+    custom_tooltip = EDG_flavorMLO_mission_8_a_tt
+  }
+}

@@ -299,14 +299,12 @@ EDG_BUL_Rebuilding_Imperial_Diocese = {#重建帝国教省
 	trigger = {
 		OR = {
 			calc_true_if = {
-				all_province = {
-					OR = {
-						province_id = 379
-						province_id = 358
-						province_id = 118
-						province_id = 151
-						province_id = 2313
-					}
+				OR = {
+					country_or_non_sovereign_subject_holds = 379
+					country_or_non_sovereign_subject_holds = 358
+					country_or_non_sovereign_subject_holds = 118
+					country_or_non_sovereign_subject_holds = 151
+					country_or_non_sovereign_subject_holds = 2313
 				}
 				amount = 4
 			}

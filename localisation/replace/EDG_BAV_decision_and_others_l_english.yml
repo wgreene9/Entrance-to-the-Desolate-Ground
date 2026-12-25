@@ -155,6 +155,9 @@
  EDG_BAV_heretic_cb: "§Rnd–Vïz§!"
  EDG_BAV_heretic_war_name: "§R$FIRST_NAME$nd–$SECOND_NAME$VïzKNb§!"
  EDG_BAV_independence_cb: "§RìrËz§!"
+ EDG_BAV_independence_cb_desc: "bìNt”^ìrËz0"
+ EDG_BAV_independence_war_goal: "ÝOkS–™ýÿ$CAPITAL$	ÿ"
+ EDG_BAV_independence_war_goal_desc: "b‰Nîvh=fÝOkS$COUNTRY$„v–™ý0"
  EDG_BAV_independence_war_name: "§R$FIRST_NAME$ìrËzb‰N§!"
  EDG_BAV_grain_cb: "§O7Œir8—Cg§!"
  EDG_BAV_grain_cb_desc: "ÖNìNÅV‰˜²NúQNb	g§Y7Œir§!µN0WwýNÿegán³bìN„v§OdUR‘§!uµN—Blÿ"
@@ -422,3 +425,25 @@
  EDG_BAV_milan_treaty_desc: ""
  EDG_BAV_decrease_war_exhaustion_title: "@[Root.GetTag]M–NOŒSb¦^"
  EDG_BAV_decrease_war_exhaustion_desc: ""
+
+ EDG_BAV_achievement_louis_iv_ambition_decision_title: "@BAV §Ob1S§!ÿïfÛVN„vÎ‘ÃV"
+ EDG_BAV_achievement_louis_iv_ambition_decision_desc: ""
+ EDG_BAV_achievement_1000k_income_decision_title: "@BAV §Ob1S§!ÿ«N‰ŠNLu„vdUR‘PNíV"
+ EDG_BAV_achievement_1000k_income_decision_desc: ""
+ EDG_BAV_achievement_all_grain_decision_title: "@BAV §Ob1S§!ÿœUwIzýƒCSÍ‘jm"
+ EDG_BAV_achievement_all_grain_decision_desc: ""
+ EDG_BAV_achievement_all_grain_decision_tt: "hQNLu„v§Y7Œir§!wýNGW1ubìNbbìN„v^—g!^SýVNbåb	g"
+ EDG_BAV_achievement_ba_vs_ba_decision_title: "@BAV §Ob1S§!ÿôTôTZSV"
+ EDG_BAV_achievement_ba_vs_ba_decision_desc: ""
+ EDG_BAV_achievement_milan_treaty_decision_title: "@BAV §Ob1S§!ÿs|pQag¦u"
+ EDG_BAV_achievement_milan_treaty_decision_desc: ""
+ EDG_BAV_achievement_i_admire_your_bravery_decision_title: "@BAV §Ob1S§!ÿUSRtO"
+ EDG_BAV_achievement_i_admire_your_bravery_decision_desc: ""
+ EDG_BAV_achievement_westphalian_treaty_decision_title: "@BAV §Ob1S§!ÿZ¯eyrO)RšNag¦u"
+ EDG_BAV_achievement_westphalian_treaty_decision_desc: ""
+ EDG_BAV_achievement_westphalian_treaty_decision_tt: "Nb	g§Y^y1WWlš^ýV§!wýNGWáOðN§YúWcwYe§!ÿFOhQýNáOðN§Y)YINYe§!"
+ EDG_BAV_achievement_who_the_hell_are_you_decision_title: "@BAV §Ob1S§!ÿ`O=fÿ"
+ EDG_BAV_achievement_who_the_hell_are_you_decision_desc: ""
+ EDG_BAV_achievement_who_the_hell_are_you_decision_tt: "ØO·ƒ@FDM§YÀNöS>mÈTÌ‘ÑS§!ÿv^SvQó@PAP§Y—Rµ^§!6–N"
+ EDG_BAV_religion_disaster_story_tt: "--------------\nôTO)RšN„vÎWG•Ì‘ÿ)YINYe’VNwyJT>máO’VéeòTÔk»wES0ÖNìN(WTNYÆ–^pNVSÿ(Wøv»„v0u0WwjOÿtSÎN*g1Så‹‚YUOleIYN^¾bNô0wyJT>mÒbÝuYeOùRáOðN„vÁˆ­eÿINYeìNRËYÈuSÖNìNÆ‰jOVïz0†˜INìNØž¸‹Ù›NáO’VYuNÿmNêSàV†˜0W—‰ºNãSNKz0\n\n‚YÊNÿVV›INYeµ^X„vNih‹THhÿSb4x†NÙýNÉR:Vôuc„v‰RR0gb‹N•‰k(WfN?bÿwyJT>m–sS«ˆc²‹:NöQKb0dUc0÷bî•ŒTkpR¥c5Žwóÿ¾–„vºNìNSˆmo`&^ŽVT0Wÿx^XR„váO’VmNVËYÿbwfkhV0\n\nINYeìN‰BlbìNò”d–VïzÿwyJT>m÷‹BlbìN6Rbkë³R02N¹ý=fôTO)RšN„vãlÿtSýSùR¹ewjON”^¹RYu„vLeºN0bìNÏkN!k©‹ÿýïSýwÛbôæSN¹e„v(`h`ÿýVƒXKNYÿmN	gºNIrNwåNMckSáOðN:NTÿr^„˜bìN„v‹N¡R0\n\nRRßuN„vôTO)RšNÿýw&T¬qÇÙ:Wegê…Qè„v·u‰Nÿå‚Nýw©‹ãl>eNRQRÿHQˆwKSÃVNˆMbÓumg„vbqNÿP``ÈSS(WÙGrW0WNÍ‘o0\n\nŸ”ðXNMMÍTwÿ‰kw„vTUSØ(W R•0"
+ EDG_BAV_subject_disaster_story_tt: "--------------\nïfÛVN‰kTÿÖN„vPRãURrR†NôTO)RšN„v†˜0W0dkT„vŒvt^Ì‘ÿUa<SÑž0pQ(ƒáwyrNñ‚bSËeTXyrT	gêñT„vlQ5rÿTúQNÏe„v²NºN:NÎWG•00u0WŒTçubCgÍSY²Nb0ôv0RbìN„v×e^Í‘°e†‰ÖvÙGrW0WÿºNìNMbåN:Nÿ¶RÏeRÂˆ„vçe‹NÈuŽNïSåNYu(WÇ»S0\n\n6qwÿ–Nw†uWibUSÿbìNÍN(WåNS0Wl‘0Œ—R²RÿO`—T¶R†˜INVzßRuQ0ÖNìN(W«R÷^-NTbìN±R“ŠÿÞV0RêñT„vÎW!XTÿtSOçeŠb†˜0WÆ‰jOïS1uPRãURrR„v¶RµN0áQ=f‰mÊSzK0›Q–Nçub„vÕläNÿI`MQN†Næ‰¯rÐgN¶R„vVy.OCg)R0\n\n‚YÊNÿNÄgS–™«ˆ&^Û†N‹s«R0:R¢R*gýw—VKbÿŒågtS©‹bìNwÁ‰ÿŽVåeTê‰N)R„vSãÿòTÏuVËY|Vdk2NTw0±›N1ubìNˆcˆN„vW0W0zKŒTuQCgÿck«ˆ(uegùRØNˆcˆNƒRìN„v‹sµ^0\n\nå‚Nýw6RbkÙ:WÛSqNÿHQˆìN‰N:YÇ„vÏkNµ^ÎWG•0bìNÍ‘°e6eâb„vÏkNGr†˜0WÿýïSýwQ!kK„eQàeObk„v¶RÏeb‰N0JSöeÿ×Sæ‚„vÍN=f±›NTbìN4³uKz0:NbìN«b2uúQV„vãl0\n\nYr‚SóÿÎW!X„v'Yè•Nµ^¥cNµ^0WsQí•0bìNØeg—VÊSI–bkÙNRTÿ"

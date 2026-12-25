@@ -1031,7 +1031,7 @@ TAB_mission_4 = {
 		position = 4
 		required_missions = { TAB_mission_3_1 } 
 		provinces_to_highlight = { 
-			area = khorasan_region
+			region = khorasan_region
 			NOT = { country_or_non_sovereign_subject_holds = ROOT }
 		 } 
 
