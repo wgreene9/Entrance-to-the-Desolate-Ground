@@ -1,7 +1,38 @@
 EDG_FRN_build_building = {
 	from = {
-		add_manpower = -$manpower$
+		if = {
+			limit = {
+				NOT = {
+					has_government_mechanic = EDG_BOH_develpment_storage_tax_mechanic
+				}
+			}
+			add_manpower = -$manpower$
+		}
+		else = {
+			[[adm]
+				add_government_power = {
+					mechanic_type = EDG_BOH_develpment_storage_tax_mechanic
+					power_type = EDG_BOH_develpment_storage_tax
+					value = -$adm$
+				}
+			]
+			[[dip]
+				add_government_power = {
+					mechanic_type = EDG_BOH_develpment_storage_production_mechanic
+					power_type = EDG_BOH_develpment_storage_production
+					value = -$dip$
+				}
+			]
+			[[mil]
+				add_government_power = {
+					mechanic_type = EDG_BOH_develpment_storage_manpower_mechanic
+					power_type = EDG_BOH_develpment_storage_manpower
+					value = -$mil$
+				}
+			]
+		}
 	}
+	
 	custom_tooltip = EDG_SPACE_TT
 	if = {
 		limit = { 
@@ -22,7 +53,7 @@ EDG_FRN_build_building = {
 	if = {
 		limit = { 
 			from = {
-					has_government_power = {
+				has_government_power = {
 					mechanic_type = EDG_FRN_construction_attainments_mechanic
 					power_type = EDG_FRN_construction_attainments
 					value = 75
@@ -553,7 +584,7 @@ EDG_FRN_add_great_project_tier_use = {
 	EDG_FRN_add_great_project_tier = { province = 80 great_project = EDG_Eltz_Castle }
 	EDG_FRN_add_great_project_tier = { province = 4713 great_project = EDG_Lichtenstein_Castle }
 	EDG_FRN_add_great_project_tier = { province = 186 great_project = EDG_Fontainebleau }
-	EDG_FRN_add_great_project_tier = { province = 4385 great_project = EDG_Mont_Saint_Michel }
+	EDG_FRN_add_great_project_tier = { province = 183 great_project = notre_dame_cathedral }
 }
 
 EDG_FRN_get_reward_from_agendas = {

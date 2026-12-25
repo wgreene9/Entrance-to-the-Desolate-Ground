@@ -1,0 +1,7 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_EDG_version_panel"
+        texturefile = "gfx/interface/EDG_version_panel.dds"
+        noOfFrames = 1
+    }
+}

@@ -7,13 +7,13 @@ EDG_BOH_develpment_storage_manpower_mechanic = {
 	powers = {
 		EDG_BOH_develpment_storage_manpower = {
 			min = 0
-			max = 1000
+			max = 5000
 			gui = EDG_BOH_develpment_storage_manpower_mech
 			base_monthly_growth = 0
 
 			scaled_modifier = {
 				start_value = 0
-				end_value = 1000
+				end_value = 5000
 				trigger = {
 					has_reform = EDG_BOH_prague_clause
 				}
@@ -26,7 +26,7 @@ EDG_BOH_develpment_storage_manpower_mechanic = {
 			}
 			scaled_modifier = {
 				start_value = 0
-				end_value = 1000
+				end_value = 5000
 				trigger = {
 					OR = {
 						has_reform = EDG_BOH_commune_of_tabor
@@ -39,6 +39,203 @@ EDG_BOH_develpment_storage_manpower_mechanic = {
 					discipline = 0.25
 					production_efficiency = -0.25
 					governing_cost = 0.25
+				}
+			}
+			scaled_modifier = {
+				start_value = 0
+				end_value = 5000
+				trigger = {
+					is_at_war = yes
+					NOT = { has_government_attribute = EDG_BOH_zizka_military_ordinance_attributes }
+					NOT = { has_disaster = EDG_BOH_sixth_crusade }
+				}
+				modifier = { 
+					monthly_EDG_BOH_develpment_storage_manpower = -10
+				}
+			}
+			scaled_modifier = {
+				start_value = 0
+				end_value = 5000
+				trigger = {
+					is_at_war = yes
+					has_government_attribute = EDG_BOH_zizka_military_ordinance_attributes
+					NOT = { has_disaster = EDG_BOH_sixth_crusade }
+				}
+				modifier = { 
+					monthly_EDG_BOH_develpment_storage_manpower = -5
+				}
+			}
+			scaled_modifier = {
+				start_value = 0
+				end_value = 5000
+				trigger = {
+					has_country_flag = EDG_BOH_mission_hussites_5_8_flag
+				}
+				modifier = { 
+					shock_damage_received = -0.5
+				}
+			}
+			scaled_modifier = {
+				start_value = 0
+				end_value = 5000
+				trigger = {
+					has_country_flag = EDG_BOH_mission_hussites_1_7_flag
+				}
+				modifier = { 
+					fire_damage = 0.5
+				}
+			}
+			scaled_modifier = {
+				start_value = 0
+				end_value = 5000
+				trigger = {
+					has_country_flag = EDG_BOH_mission_hussites_2_9_flag
+				}
+				modifier = { 
+					backrow_artillery_damage = 1
+				}
+			}
+			scaled_modifier = {
+				start_value = 0
+				end_value = 5000
+				trigger = {
+					has_country_flag = EDG_BOH_mission_hussites_3_16_flag
+					has_reform = EDG_BOH_prague_clause
+				}
+				modifier = {
+					governing_capacity_modifier = 0.25
+					development_cost = -0.25
+				}
+			}
+			scaled_modifier = {
+				start_value = 0
+				end_value = 5000
+				trigger = {
+					has_country_flag = EDG_BOH_mission_hussites_3_16_flag
+					OR = {
+						has_reform = EDG_BOH_commune_of_tabor
+						has_reform = EDG_BOH_picart_commune
+					}
+				}
+				modifier = {
+					production_efficiency = 0.25
+					governing_cost = -0.25
+				}
+			}
+			scaled_modifier = {
+				start_value = 0
+				end_value = 5000
+				trigger = {
+					has_country_flag = EDG_BOH_mission_hussites_3_16_flag
+					is_at_war = yes
+				}
+				modifier = {
+					monthly_EDG_BOH_develpment_storage_manpower = 5
+				}
+			}
+			scaled_modifier = {
+				start_value = 0
+				end_value = 5000
+				trigger = {
+					mission_completed = EDG_BOH_mission_commune_3_23
+					has_reform = EDG_BOH_commune_of_tabor
+					is_at_war = yes
+				}
+				modifier = {
+					monthly_EDG_BOH_develpment_storage_manpower = 5
+				}
+			}
+		}
+	}
+	interactions = {
+		EDG_BOH_develpment_storage_interactions_1 = {
+			icon = GFX_EDG_BOH_develpment_storage_interactions_1
+			cooldown_years = 1
+			cooldown_token = 1
+			trigger = {
+				if = {
+					limit ={
+						NOT = {
+							has_country_flag = EDG_BOH_mission_hussites_4_12_flag
+						}
+					}
+					mission_completed = EDG_BOH_mission_hussites_4_12
+				}
+				else = {
+					hidden_trigger = {
+						has_country_flag = EDG_BOH_mission_hussites_4_12_flag
+					}	
+				}
+			}
+			effect = {
+				add_treasury = -100
+				add_years_of_income = -1
+				custom_tooltip = EDG_SPACE_TT
+				add_government_power = {
+					mechanic_type = EDG_BOH_develpment_storage_manpower_mechanic
+					power_type = EDG_BOH_develpment_storage_manpower
+					value = 25
+				}
+			}
+		}
+		EDG_BOH_develpment_storage_interactions_2 = {
+			icon = GFX_EDG_BOH_develpment_storage_interactions_2
+			cooldown_years = 1
+			cooldown_token = 1
+			trigger = {
+				if = {
+					limit ={
+						NOT = {
+							has_country_flag = EDG_BOH_mission_hussites_3_12_flag
+						}
+					}
+					mission_completed = EDG_BOH_mission_hussites_3_12
+				}
+				else = {
+					hidden_trigger = {
+						has_country_flag = EDG_BOH_mission_hussites_3_12_flag
+					}	
+				}
+			}
+			effect = {
+				add_treasury = -100
+				add_years_of_income = -1
+				custom_tooltip = EDG_SPACE_TT
+				add_government_power = {
+					mechanic_type = EDG_BOH_develpment_storage_production_mechanic
+					power_type = EDG_BOH_develpment_storage_production
+					value = 25
+				}
+			}
+		}
+		EDG_BOH_develpment_storage_interactions_3 = {
+			icon = GFX_EDG_BOH_develpment_storage_interactions_3
+			cooldown_years = 1
+			cooldown_token = 1
+			trigger = {
+				if = {
+					limit ={
+						NOT = {
+							has_country_flag = EDG_BOH_mission_hussites_2_12_flag
+						}
+					}
+					mission_completed = EDG_BOH_mission_hussites_2_12
+				}
+				else = {
+					hidden_trigger = {
+						has_country_flag = EDG_BOH_mission_hussites_2_12_flag
+					}	
+				}
+			}
+			effect = {
+				add_treasury = -100
+				add_years_of_income = -1
+				custom_tooltip = EDG_SPACE_TT
+				
+				add_government_power = {
+					mechanic_type = EDG_BOH_develpment_storage_tax_mechanic
+					power_type = EDG_BOH_develpment_storage_tax
+					value = 25
 				}
 			}
 		}

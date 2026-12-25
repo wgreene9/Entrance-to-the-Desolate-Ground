@@ -1082,6 +1082,7 @@ EDG_H06_mission_3 = {
 							}
 						}
 					}
+					set_country_flag = EDG_H06_mission_3_26_flag
 				}
 				add_country_modifier = {
 					name = EDG_H06_infinite_empire_2

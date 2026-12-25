@@ -1,0 +1,9 @@
+spriteTypes = {
+    spriteType = { name = "GFX_EDG_tip_gap" texturefile = "gfx/interface/EDG_recommended_nations/tooltip_gap.dds" noOfFrames = 1 legacy_lazy_load = no }
+    spriteType = { name = "GFX_text_EDG_tip_gap" texturefile = "gfx/interface/EDG_recommended_nations/tooltip_gap.dds" noOfFrames = 1 legacy_lazy_load = no }
+    spriteType = { name = "GFX_EDG_recommended_nations_button" texturefile = "gfx/interface/EDG_recommended_nations/lobby.dds" noOfFrames = 1 legacy_lazy_load = no effectFile = "gfx/FX/buttonstate.lua" }
+    spriteType = { name = "GFX_EDG_recommended_nations_close" texturefile = "gfx/interface/closebutton.dds" noOfFrames = 1 legacy_lazy_load = no effectFile = "gfx/FX/buttonstate.lua" }
+}
+bitmapfonts = {
+    textcolors = { q = { 253 252 254 } }
+}

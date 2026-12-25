@@ -14,15 +14,87 @@ EDG_BOH_replenishing_rural_population = { #充实乡村人口
 	local_manpower_modifier = 0.1
 	local_development_cost = -0.1
 }
-
-
+EDG_BOH_our_polish_brothers = { #我们的波兰兄弟
+	local_unrest = -2
+	local_core_creation = -0.25
+	local_years_of_nationalism = -20
+	local_missionary_strength = 0.03
+}
+EDG_BOH_united_poland = { #统一波兰
+	cavalry_power = 0.2
+	cavalry_cost = -0.2
+	land_morale = 0.1
+}
+EDG_BOH_policy_of_assimilation = {
+	local_culture_conversion_time = -0.5
+	local_culture_conversion_cost = -0.5
+	local_unrest = 4
+}
+EDG_BOH_downfall_of_the_northern_crusaders = { #北方十字军的陌路
+	land_morale = 0.05
+	shock_damage = 0.1
+	regiment_recruit_speed = 0.2
+}
+EDG_BOH_disorganized_army = { #混乱的军队
+	shock_damage_received = 0.25
+	fire_damage_received = 0.25
+	recover_army_morale_speed = -0.1
+}
+EDG_BOH_military_organizational_conflicts = { #军事组织的内部矛盾
+	army_tradition_decay = 0.05
+	general_cost = 1
+}
+EDG_BOH_reorganize_the_military = { #重组军队
+	land_morale = -0.5
+	recover_army_morale_speed = 0.5
+}
+EDG_BOH_develop_industries = { #产业集中
+	trade_goods_size = 2
+}
+EDG_BOH_forging_of_cannons = { #铸炮工艺
+	artillery_cost = -0.1
+}
+EDG_BOH_use_of_muskets = { #早期火枪应用
+	infantry_power = 0.1
+	infantry_fire = 0.1
+	infantry_cost = 0.1
+}
+EDG_BOH_cooperative_combat = { #协同战术
+	military_tactics = 0.1
+	movement_speed = 0.05
+}
 EDG_BOH_use_block_play = { #采用车垒战术
-	cavalry_cost = 0.25
+	cavalry_cost = -0.25
 	shock_damage = -0.25
 	cavalry_fire = 1
 	cav_to_inf_ratio = 0.25
 }
-
+EDG_BOH_ensure_supply = { #确保军事补给
+	may_build_supply_depot = yes
+	global_regiment_cost = 0.1
+}
+EDG_BOH_temporary_fortification = { #临时防御工事
+	
+}
+EDG_BOH_baseball_defense = { #车垒防御
+	max_attrition = 10
+	local_hostile_attrition = 3
+	local_defender_dice_roll_bonus = 3
+	trade_goods_size_modifier = -1
+	local_hostile_movement_speed = -0.75
+	local_friendly_movement_speed = -0.75
+}
+EDG_BOH_baseball_defense_up = { #车垒防御
+	max_attrition = 10
+	local_hostile_attrition = 35
+	local_defender_dice_roll_bonus = 10
+	trade_goods_size_modifier = -1
+	local_hostile_movement_speed = -0.9
+	local_friendly_movement_speed = -0.9
+}
+EDG_BOH_comfort_people = { #安抚民众
+	local_unrest = -100
+}
 
 
 EDG_BOH_tarot_modifier_index_0 = {
@@ -90,4 +162,947 @@ EDG_BOH_tarot_modifier_index_20 = {
 }
 EDG_BOH_tarot_modifier_index_21 = {
 
+}
+EDG_BOH_national_narrative = { #民族叙事
+	culture_conversion_cost = -0.25
+	global_manpower_modifier = 0.1
+	prestige = 1
+	global_unrest = -2
+}
+EDG_BOH_education_boom = { #教育普及
+	technology_cost = -0.1
+	idea_cost = -0.1
+	innovativeness_gain = 1
+	advisor_cost = -0.2
+	embracement_cost = -0.1
+}
+EDG_BOH_religious_function = { #宗教职能
+	global_missionary_strength = 0.02
+	tolerance_own = 2
+	tolerance_heretic = 2
+	missionaries = 1
+	yearly_corruption = -0.1
+}
+EDG_BOH_flax_weaving = { #亚麻织造
+	production_efficiency = 0.15
+	trade_efficiency = 0.1
+	global_trade_goods_size_modifier = 0.1
+	global_manpower_modifier = 0.05
+}
+EDG_BOH_silesian_industry = { #西里西亚工业区
+	production_efficiency = 0.15
+	global_tax_modifier = 0.1
+	development_cost = -0.1
+	global_manpower_modifier = 0.1
+}
+EDG_BOH_czech_industry = { #捷克工业区
+	production_efficiency = 0.2
+	global_tax_modifier = 0.1
+	development_cost = -0.15
+	global_institution_spread = 0.1
+}
+EDG_BOH_slovak_industry = { #斯洛伐克工业区
+	production_efficiency = 0.15
+	global_manpower_modifier = 0.1
+	global_regiment_cost = -0.1
+	development_cost = -0.1
+}
+EDG_BOH_golden_city = { #黄金之城
+	production_efficiency = 0.2
+	global_tax_modifier = 0.15
+	prestige = 1
+	global_unrest = -2
+}
+EDG_BOH_silesian_industry_prov = { #西里西亚工业区（税收倾向）
+	local_tax_modifier = 0.5
+	local_development_cost = -0.2
+	local_development_cost_modifier = -0.05
+	local_unrest = -2
+}
+EDG_BOH_czech_industry_prov = { #捷克工业区（生产倾向）
+	local_production_efficiency = 0.5
+	trade_goods_size = 1
+	local_development_cost = -0.2
+	local_development_cost_modifier = -0.05
+}
+EDG_BOH_slovak_industry_prov = { #斯洛伐克工业区（人力倾向）
+	local_manpower_modifier = 0.5
+	local_manpower = 2
+	local_development_cost = -0.2
+	local_unrest = -1
+}
+
+
+EDG_BOH_tarot_state_grail = { # 圣杯派占优
+	global_tax_modifier = 0.1
+	global_manpower_modifier = -0.1
+	global_unrest = -1
+}
+
+EDG_BOH_tarot_state_tabor = { # 塔波尔派占优
+	global_manpower_modifier = 0.15
+	global_tax_modifier = -0.1
+	global_unrest = 1
+}
+
+EDG_BOH_tarot_state_stalemate = { # 势均力敌
+	global_unrest = 2
+	stability_cost_modifier = 0.15
+}
+
+EDG_BOH_tarot_r_grail_order = { # 圣杯派的秩序
+	global_unrest = -1
+	global_tax_modifier = 0.05
+}
+
+EDG_BOH_tarot_r_tabor_fervor = { # 塔波尔派的热忱
+	global_manpower_modifier = 0.1
+	land_morale = 0.05
+}
+
+EDG_BOH_tarot_r_unrest_up = { # 民间骚动
+	global_unrest = 2
+}
+
+EDG_BOH_tarot_r_unrest_down = { # 人心稍安
+	global_unrest = -2
+}
+
+EDG_BOH_tarot_r_tax_up = { # 国库进账
+	global_tax_modifier = 0.1
+}
+
+EDG_BOH_tarot_r_production_up = { # 工坊景气
+	production_efficiency = 0.1
+}
+
+EDG_BOH_tarot_r_manpower_up = { # 征募热潮
+	global_manpower_modifier = 0.15
+}
+
+EDG_BOH_tarot_r_trade_up = { # 商路畅通
+	trade_efficiency = 0.1
+}
+
+EDG_BOH_tarot_r_study_up = { # 学风兴焉
+	adm_tech_cost_modifier = -0.05
+}
+
+EDG_BOH_tarot_r_morale_up = { # 同仇敌忾
+	land_morale = 0.05
+}
+
+EDG_BOH_tarot_m_lipany_purge = { # 利帕尼的清算
+	discipline = 0.025
+	global_manpower_modifier = -0.20
+	global_unrest = 2.0
+}
+
+EDG_BOH_tarot_m_lipany_aid = { # 暗中接济
+	land_morale = 0.05
+	global_tax_modifier = -0.15
+	global_unrest = 2.5
+}
+
+EDG_BOH_tarot_m_tabor_leader = { # 塔波尔的领袖
+	global_manpower_modifier = 0.20
+	land_morale = 0.05
+	global_tax_modifier = -0.10
+}
+
+EDG_BOH_tarot_m_grail_pact = { # 银杯同盟
+	global_tax_modifier = 0.15
+	merc_maintenance_modifier = -0.15
+	global_manpower_modifier = -0.10
+}
+
+EDG_BOH_tarot_m_revelation = { # 真相昭示
+	prestige = 1
+	global_unrest = -1
+}
+
+EDG_BOH_tarot_m_mediation = { # 外邦调停
+	stability_cost_modifier = -0.2
+	prestige = -0.5
+}
+
+EDG_BOH_tarot_m_martyr = { # 布道者之墓
+	land_morale = 0.10
+	manpower_recovery_speed = 0.15
+	global_unrest = 1.0
+}
+
+EDG_BOH_tarot_m_common_chest = { # 公产箱
+	global_manpower_modifier = 0.20
+	global_unrest = -1.5
+	global_tax_modifier = -0.15
+}
+
+EDG_BOH_tarot_m_synod = { # 和会余波
+	stability_cost_modifier = -0.25
+}
+
+EDG_BOH_tarot_m_patronage = { # 刚刚表明过立场
+}
+
+EDG_BOH_bohemian_settlers = { # 波希米亚移民
+	local_unrest = 2
+	local_production_efficiency = 0.15
+}
+
+EDG_BOH_tarot_p_iconoclasm = { # 圣像破坏余波
+	local_unrest = 3
+	local_missionary_strength = 0.02
+	local_tax_modifier = -0.20
+}
+
+EDG_BOH_tarot_m_border_unrest = { # 边地不宁
+	global_unrest = 2.0
+	global_autonomy = 0.05
+	global_tax_modifier = -0.10
+}
+
+EDG_BOH_tarot_m_buy_cooldown = { # 军需采购中
+}
+
+
+
+
+
+
+
+EDG_BOH_tarot_gilded_chalice = {
+    global_tax_modifier = 0.10
+    church_power_modifier = 0.15
+    global_unrest = 1.5
+}
+EDG_BOH_tarot_clay_chalice = {
+    land_morale = 0.05
+    global_manpower_modifier = 0.10
+    global_tax_modifier = -0.05
+}
+EDG_BOH_tarot_strict_pulpit = {
+    stability_cost_modifier = -0.10
+    global_autonomy = -0.05
+    global_unrest = 1.5
+}
+EDG_BOH_tarot_open_preaching = {
+    manpower_recovery_speed = 0.15
+    global_missionary_strength = 0.01
+    stability_cost_modifier = 0.10
+}
+EDG_BOH_danube_preachers = { #多瑙河布道者
+	local_unrest = -2
+	local_missionary_strength = 0.02
+	local_autonomy = -0.05
+}
+EDG_BOH_bavarian_submission = { #巴伐利亚臣服
+	core_creation = -0.1
+	ae_impact = -0.1
+	diplomatic_upkeep = 1
+}
+EDG_BOH_carpathian_bastion = { #喀尔巴阡堡垒
+	defensiveness = 0.15
+	fort_maintenance_modifier = -0.2
+	manpower_recovery_speed = 0.15
+}
+EDG_BOH_pannonian_granary = { #潘诺尼亚粮仓
+	local_production_efficiency = 0.2
+	trade_goods_size_modifier = 0.15
+	local_manpower_modifier = 0.15
+}
+EDG_BOH_danube_hegemon = { #多瑙河霸主
+	province_warscore_cost = -0.1
+	land_morale = 0.1
+	global_supply_limit_modifier = 0.25
+}
+EDG_BOH_storm_approaching = { #山雨欲来
+	global_unrest = -1
+	stability_cost_modifier = -0.15
+	defensiveness = 0.1
+}
+EDG_BOH_tabor_undercurrent = { #塔波尔暗流
+	land_morale = 0.05
+	manpower_recovery_speed = 0.15
+	church_power_modifier = 0.15
+}
+EDG_BOH_cautious_prep = { #暗中筹备
+	advisor_cost = -0.1
+	global_tax_modifier = 0.1
+	interest = -0.5
+}
+EDG_BOH_reformation_synod = { #归正大会：圣杯正统
+	tolerance_own = 1
+	stability_cost_modifier = -0.15
+	global_autonomy = -0.05
+}
+EDG_BOH_synod_militant = { #归正大会：公社福音
+	land_morale = 0.1
+	global_manpower_modifier = 0.15
+	war_exhaustion = -0.03
+}
+EDG_BOH_synod_free_thought = { #归正大会：自由思辨
+	technology_cost = -0.05
+	idea_cost = -0.05
+	global_missionary_strength = 0.015
+}
+EDG_BOH_tabor_orthodoxy = { #塔波尔正统
+	land_morale = 0.1
+	shock_damage = 0.1
+	global_missionary_strength = 0.02
+}
+EDG_BOH_reformed_four_articles = { #重塑四准则
+	core_creation = -0.15
+	development_cost = -0.1
+	stability_cost_modifier = -0.15
+}
+EDG_BOH_grail_burgher_accord = { #市民行会协定
+	production_efficiency = 0.1
+}
+EDG_BOH_grail_noble_accord = { #贵族帝国协定
+	diplomatic_upkeep = 1
+}
+EDG_BOH_picart_synthesis = { #毕卡特新秩序
+	technology_cost = -0.05
+	global_trade_goods_size_modifier = 0.15
+	tolerance_heretic = 2
+}
+EDG_BOH_guild_reform_mod = { #行会改革
+	production_efficiency = 0.1
+	burghers_loyalty_modifier = 0.1
+}
+EDG_BOH_mining_code_prov = { #矿区成文法
+	trade_goods_size = 0.5
+	local_production_efficiency = 0.15
+	local_autonomy = -0.05
+}
+EDG_BOH_mining_code_mod = { #波西米亚矿法
+	gold_depletion_chance_modifier = -0.5
+	global_trade_goods_size_modifier = 0.05
+}
+EDG_BOH_admin_adaptation_base = { #官僚体系革新
+	governing_capacity_modifier = 0.15
+	state_maintenance_modifier = -0.2
+	num_accepted_cultures = 1
+}
+EDG_BOH_admin_fallback = { #行省行政整顿
+	governing_capacity_modifier = 0.1
+	advisor_cost = -0.1
+}
+EDG_BOH_worker_peasant_unity = { #工农一体
+	EDG_peasants_loyalty_modifier = 0.1
+	global_trade_goods_size_modifier = 0.1
+	global_manpower_modifier = 0.15
+	development_cost = -0.05
+}
+EDG_BOH_heaven_on_earth = { #地上天国
+	all_power_cost = -0.05
+	global_unrest = -2
+	tolerance_own = 2
+	land_morale = 0.05
+	reform_progress_growth = 0.15
+}
+EDG_BOH_heaven_grail_echo = { #圣杯秩序回响
+	diplomatic_reputation = 1
+}
+EDG_BOH_heaven_picart_echo = { #自由公社回响
+	trade_efficiency = 0.15
+}
+EDG_BOH_tarot_chalice_compromise = { #教区自决圣器
+	global_unrest = -1
+	tolerance_own = 1
+}
+EDG_BOH_tarot_licensed_preachers = { #持照捷克语布道
+	global_unrest = -1.5
+	advisor_cost = -0.10
+}
+EDG_BOH_tarot_grain_requisition = { #强征乡野囤粮
+	land_maintenance_modifier = -0.10
+	global_supply_limit_modifier = 0.15
+	global_unrest = 1.5
+}
+EDG_BOH_tarot_rural_supply_net = { #乡野暗网补给
+	land_attrition = -0.15
+	reinforce_speed = 0.15
+	global_tax_modifier = -0.05
+}
+EDG_BOH_tarot_fair_grain_purchase = { #折银平籴军粮
+	global_unrest = -1.5
+	production_efficiency = 0.05
+}
+EDG_BOH_tarot_monastery_armories = { #边境修院军械库
+	defensiveness = 0.15
+	garrison_size = 0.20
+	artillery_cost = -0.10
+}
+EDG_BOH_tarot_distributed_arms = { #散械于乡野
+	infantry_cost = -0.10
+	global_regiment_recruit_speed = -0.15
+	global_unrest = 1.0
+}
+EDG_BOH_tarot_crown_arsenal = { #王冠直辖军需署
+	discipline = 0.025
+	fire_damage = 0.05
+}
+EDG_BOH_tarot_forced_mining = { #矿区戒严赶产
+	global_trade_goods_size_modifier = 0.10
+	inflation_reduction = 0.05
+	global_unrest = 2.0
+}
+EDG_BOH_tarot_miners_charter = { #库特纳霍拉矿工约章
+	production_efficiency = 0.15
+	manpower_recovery_speed = 0.10
+	global_tax_modifier = -0.05
+}
+EDG_BOH_tarot_miners_relief = { #井下抚恤与修缮
+	global_unrest = -1.5
+	production_efficiency = 0.10
+}
+EDG_BOH_tarot_noble_envoys = { #边境密使往来
+	diplomatic_reputation = 1
+	improve_relation_modifier = 0.20
+	church_power_modifier = -0.15
+}
+EDG_BOH_tarot_anti_rome_fervor = { #揭发通敌义愤
+	land_morale = 0.05
+	global_missionary_strength = 0.015
+	global_unrest = 1.5
+}
+EDG_BOH_tarot_noble_hush_money = { #握柄索金
+	spy_offence = 0.20
+	global_tax_modifier = 0.05
+}
+EDG_BOH_tarot_latin_orthodoxy = { #严守拉丁经统
+	stability_cost_modifier = -0.15
+	global_tax_modifier = 0.10
+	global_unrest = 1.0
+}
+EDG_BOH_tarot_czech_scripture_circles = { #捷克语读经风潮
+	adm_tech_cost_modifier = -0.05
+	idea_cost = -0.05
+	global_missionary_strength = 0.015
+}
+EDG_BOH_tarot_regulated_study_circles = { #官审读经学社
+	global_unrest = -1.5
+	embracement_cost = -0.15
+	advisor_cost = -0.10
+}
+EDG_BOH_tarot_parish_authority = { #重申教区司铎权柄
+	tolerance_own = 1
+	global_autonomy = -0.05
+	global_unrest = 1.5
+}
+EDG_BOH_tarot_fellowship_communion = { #粗陶共领圣餐
+	global_unrest = -1.5
+	manpower_recovery_speed = 0.15
+	global_tax_modifier = -0.05
+}
+EDG_BOH_tarot_shared_sabbath = { #分时行礼安民
+	global_unrest = -1.5
+	stability_cost_modifier = -0.10
+}
+EDG_BOH_tarot_sacred_glassware = { #圣堂水晶器皿
+	prestige = 0.5
+	global_trade_goods_size_modifier = 0.10
+	church_power_modifier = 0.10
+}
+EDG_BOH_tarot_civic_glassware = { #民用玻璃广销
+	production_efficiency = 0.15
+	build_cost = -0.10
+	global_unrest = -1.0
+}
+EDG_BOH_tarot_booming_kilns = { #易北河畔炉火不息
+	trade_efficiency = 0.10
+	global_trade_goods_size_modifier = 0.05
+}
+EDG_BOH_tarot_uni_old_order = { #拉丁旧制
+	advisor_cost = -0.10
+	global_institution_spread = -0.15
+	global_unrest = 1.5
+}
+EDG_BOH_tarot_uni_czech_takeover = { #捷克掌校
+	global_missionary_strength = 0.015
+	idea_cost = -0.05
+	adm_tech_cost_modifier = 0.05
+	diplomatic_reputation = -1
+}
+EDG_BOH_tarot_uni_dual_chairs = { #增设讲席
+	global_unrest = -1.5
+	innovativeness_gain = 0.25
+	advisor_cost = 0.15
+}
+EDG_BOH_tarot_debased_groschen = { #掺铅劣币
+	global_tax_modifier = 0.10
+	trade_efficiency = -0.15
+	global_unrest = 1.5
+}
+EDG_BOH_tarot_sound_coinage = { #足色银币
+	trade_efficiency = 0.10
+	interest = -0.5
+	land_maintenance_modifier = 0.10
+}
+EDG_BOH_tarot_wartime_script = { #战时新币
+	global_unrest = -1.0
+	merc_maintenance_modifier = 0.15
+	production_efficiency = -0.05
+}
+EDG_BOH_tarot_censored_hymnal = { #删定圣歌
+	stability_cost_modifier = -0.10
+	land_morale = -0.05
+	global_unrest = 1.0
+}
+EDG_BOH_tarot_militant_hymns = { #战歌四起
+	land_morale = 0.05
+	manpower_recovery_speed = 0.10
+	global_unrest = 2.0
+	stability_cost_modifier = 0.15
+}
+EDG_BOH_tarot_dual_hymnals = { #圣歌并刊
+	global_unrest = -1.5
+	church_power_modifier = -0.15
+}
+EDG_BOH_tarot_guild_monopoly = { #酿酒独占
+	global_tax_modifier = 0.10
+	global_manpower_modifier = -0.10
+	global_unrest = 2.0
+}
+EDG_BOH_tarot_rural_brewing = { #乡野私酿
+	production_efficiency = 0.10
+	global_unrest = -1.0
+	global_tax_modifier = -0.10
+	trade_efficiency = -0.10
+}
+EDG_BOH_tarot_wartime_ale_tax = { #战时酒税
+	global_tax_modifier = 0.10
+	global_unrest = 2.0
+	stability_cost_modifier = 0.10
+}
+EDG_BOH_tarot_peasant_allotments = { #教田归农
+	global_manpower_modifier = 0.10
+	global_tax_modifier = -0.10
+	global_autonomy = 0.05
+}
+EDG_BOH_tarot_noble_seizure = { #贵族兼田
+	global_tax_modifier = 0.10
+	cavalry_cost = -0.10
+	global_unrest = 2.0
+	global_manpower_modifier = -0.10
+}
+EDG_BOH_tarot_crown_custody = { #王领代管
+	global_tax_modifier = 0.05
+	global_unrest = 1.0
+	state_maintenance_modifier = 0.20
+}
+EDG_BOH_tarot_moravian_privileges = { #摩拉维亚特权
+	global_tax_modifier = 0.10
+	manpower_recovery_speed = 0.10
+	global_autonomy = 0.05
+}
+EDG_BOH_tarot_moravian_neutrality = { #摩拉维亚观望
+	global_unrest = -1.0
+	global_tax_modifier = -0.10
+	global_autonomy = 0.05
+}
+EDG_BOH_tarot_moravian_resentment = { #摩拉维亚怨愤
+	global_unrest = 2.0
+	global_tax_modifier = -0.10
+}
+EDG_BOH_tarot_dual_tolls = { #两卡并立
+	trade_efficiency = -0.15
+	global_unrest = 2.0
+}
+EDG_BOH_tarot_grail_roads = { #王都商道
+	trade_efficiency = 0.10
+	global_unrest = 1.0
+}
+EDG_BOH_tarot_free_passages = { #破卡通行
+	production_efficiency = 0.10
+	global_tax_modifier = -0.10
+}
+EDG_BOH_tarot_m_lipany_bystander = { #作壁上观
+	global_unrest = 2.5
+	stability_cost_modifier = 0.15
+	manpower_recovery_speed = -0.10
+}
+EDG_BOH_tarot_m_tabor_denounced = { #斥为僭主
+	global_unrest = 2.5
+	land_morale = -0.05
+	manpower_recovery_speed = -0.15
+}
+EDG_BOH_tarot_m_grail_defied = { #誓破银杯
+	global_unrest = 2.5
+	global_tax_modifier = -0.15
+	trade_efficiency = -0.15
+}
+EDG_BOH_tarot_p_artisan_boom = { #工坊兴旺
+	local_production_efficiency = 0.25
+	local_unrest = -2
+}
+EDG_BOH_tarot_p_artisan_flight = { #工匠外流
+	local_production_efficiency = -0.35
+	local_tax_modifier = -0.25
+}
+EDG_BOH_guerrilla_quagmire_prov = { #焦土游击泥潭
+	max_attrition = 15
+	local_hostile_attrition = 6
+	supply_limit_modifier = -0.5
+	local_hostile_movement_speed = -0.25
+}
+EDG_BOH_guerrilla_recapture_cd = { #游击光复冷却
+}
+EDG_BOH_guerrilla_night_raid_prov = { #游击夜袭余波
+	local_hostile_attrition = 5
+	max_attrition = 20
+}
+EDG_BOH_crusade_dec_manpower_cd = { #乡勇征召冷却
+}
+EDG_BOH_crusade_dec_tax_conv_cd = { #税储征调冷却
+}
+EDG_BOH_crusade_dec_prod_conv_cd = { #军械转产冷却
+}
+EDG_BOH_crusade_dec_relief_cd = { #民心抚恤冷却
+}
+EDG_BOH_crusade_prague_vanguard = { #王都急备
+	local_defensiveness = 0.80
+	local_garrison_size = 0.40
+	local_hostile_attrition = 3
+}
+EDG_BOH_crusade_scorched_roads = { #断桥绝道
+	local_hostile_movement_speed = -0.60
+	local_hostile_attrition = 4
+	supply_limit_modifier = -0.35
+}
+EDG_BOH_crusade_enemy_forage = { #野无所掠
+	land_attrition = 0.25
+	reinforce_speed = -0.25
+}
+EDG_BOH_crusade_local_scouts = { #乡野耳目
+	local_defensiveness = 0.30
+	local_hostile_movement_speed = -0.25
+}
+EDG_BOH_crusade_mountain_ambush = { #围营伏击
+	local_hostile_attrition = 8
+	max_attrition = 25
+	local_garrison_damage = 0.60
+	local_defensiveness = 0.70
+}
+EDG_BOH_crusade_miner_garrison = { #矿工固垒
+	local_garrison_size = 0.65
+	local_garrison_damage = 0.50
+	local_defensiveness = 0.60
+}
+EDG_BOH_crusade_flash_uprising = { #市镇复夺
+	local_defensiveness = 0.80
+	local_hostile_movement_speed = -0.45
+}
+EDG_BOH_crusade_zizka_spirit = { #车垒遗魂
+	defensiveness = 0.85
+	garrison_size = 0.45
+	hostile_attrition = 5
+}
+EDG_BOH_crusade_wagon_barricades = { #路障迟敌
+	local_hostile_movement_speed = -0.50
+}
+EDG_BOH_crusade_hidden_granaries = { #地窖存粮
+	interest = -1.5
+	global_tax_modifier = 0.25
+	war_exhaustion = -0.10
+}
+EDG_BOH_crusade_enemy_pamphlets = { #异端传单
+	merc_maintenance_modifier = 0.35
+	global_unrest = 4
+	land_morale = -0.10
+}
+EDG_BOH_crusade_civic_relief = { #公社共济
+	local_garrison_size = 0.45
+	local_defensiveness = 0.45
+}
+EDG_BOH_crusade_war_debt = { #军费枯竭
+	land_maintenance_modifier = 0.35
+	interest = 1.5
+	siege_ability = -0.25
+}
+EDG_BOH_crusade_coalition_discord = { #联军离心
+	siege_ability = -0.20
+	reinforce_speed = -0.30
+	global_unrest = 3
+}
+EDG_BOH_crusade_mutiny_wave = { #联军哗变
+	siege_ability = -0.35
+	land_morale = -0.15
+	global_unrest = 5
+	war_exhaustion = 0.15
+}
+EDG_BOH_crusade_unyielding_prague = { #孤城同心
+	local_defensiveness = 0.75
+	local_hostile_movement_speed = -0.40
+}
+
+# ================= 塔波尔/毕卡特公社专属机制树修正 =================
+EDG_BOH_commune_oe_capacity_1 = { #公社疆域承载 I
+	overextension_impact_modifier = -0.34
+}
+EDG_BOH_commune_oe_capacity_2 = { #公社疆域承载 II
+	overextension_impact_modifier = -0.55
+}
+EDG_BOH_commune_oe_capacity_3 = { #公社疆域承载 III
+	overextension_impact_modifier = -0.70
+	administrative_efficiency = 0.05
+}
+EDG_BOH_commune_oe_capacity_4 = { #公社疆域承载 IV
+	overextension_impact_modifier = -0.76
+	administrative_efficiency = 0.10
+}
+EDG_BOH_commune_oe_capacity_5 = { #公社疆域承载 V
+	overextension_impact_modifier = -0.80
+	administrative_efficiency = 0.15
+}
+EDG_BOH_commune_academies_1 = { #公社书记员体系
+	global_institution_spread = 0.25
+	idea_cost = -0.05
+}
+EDG_BOH_commune_academies_2 = { #跨省编户册籍
+	global_institution_spread = 0.25
+	idea_cost = -0.05
+	state_governing_cost = -0.15
+	manpower_recovery_speed = 0.10
+}
+EDG_BOH_commune_academies_3 = { #公社总务厅
+	global_institution_spread = 0.25
+	idea_cost = -0.05
+	state_governing_cost = -0.15
+	manpower_recovery_speed = 0.10
+	yearly_corruption = -0.15
+	stability_cost_modifier = -0.15
+}
+EDG_BOH_commune_requisition_1 = { #战地征发体系
+	loot_amount = 0.25
+	supply_limit_modifier = 0.20
+}
+EDG_BOH_commune_requisition_2 = { #以战养战
+	loot_amount = 0.50
+	supply_limit_modifier = 0.25
+	ae_impact = -0.10
+	war_exhaustion = -0.03
+}
+EDG_BOH_commune_culture_1 = { #开放公社门槛
+	num_accepted_cultures = 2
+	promote_culture_cost = -0.25
+}
+EDG_BOH_commune_culture_2 = { #万民兄弟会
+	num_accepted_cultures = 4
+	promote_culture_cost = -0.50
+	years_of_nationalism = -5
+	same_culture_advisor_cost = -0.20
+}
+EDG_BOH_commune_culture_3 = { #多语自治公社
+	num_accepted_cultures = 6
+	promote_culture_cost = -0.50
+	years_of_nationalism = -5
+	same_culture_advisor_cost = -0.20
+	global_unrest = -2
+	governing_capacity_modifier = 0.15
+}
+EDG_BOH_millennial_kingdom_tabor = { #千年王国
+	land_morale = 0.05
+	years_of_nationalism = -5
+}
+EDG_BOH_free_commune_union_picart = { #自由公社联盟
+	global_trade_goods_size_modifier = 0.15
+	min_autonomy = -15
+	all_estate_loyalty_equilibrium = 0.10
+}
+EDG_BOH_commune_integration_1 = { #公社整合
+	local_unrest = -2
+	local_missionary_strength = 0.02
+}
+EDG_BOH_commune_integration_2 = { #公社整合
+	local_unrest = -4
+	local_missionary_strength = 0.04
+}
+EDG_BOH_commune_integration_3 = { #公社整合
+	local_unrest = -6
+	local_missionary_strength = 0.06
+}
+EDG_BOH_commune_reformation_1 = { #圣杯普世布道
+	missionaries = 1
+	missionary_maintenance_cost = -0.25
+}
+EDG_BOH_commune_reformation_2 = { #教产公有
+	missionaries = 1
+	missionary_maintenance_cost = -0.25
+	global_missionary_strength = 0.02
+	tolerance_own = 1
+}
+EDG_BOH_commune_reformation_3 = { #铁律归心
+	missionaries = 1
+	missionary_maintenance_cost = -0.2
+	global_missionary_strength = 0.03
+	tolerance_own = 1
+	warscore_cost_vs_other_religion = -0.10
+}
+EDG_BOH_commune_cadastre_1 = { #公产清丈
+	production_efficiency = 0.10
+	build_cost = -0.10
+}
+EDG_BOH_commune_cadastre_2 = { #众社通财
+	production_efficiency = 0.20
+	build_cost = -0.10
+	global_trade_goods_size_modifier = 0.10
+	global_autonomy = -0.05
+}
+
+# ================= 塔波尔/毕卡特公社顶部圣杯扩张线修正 =================
+EDG_BOH_tapol_m_mobilization = { #越山动员
+	land_maintenance_modifier = -0.15
+	movement_speed = 0.10
+}
+EDG_BOH_tapol_m_zwickau = { #茨维考星火
+	land_morale = 0.10
+	siege_ability = 0.10
+}
+EDG_BOH_tapol_m_elbe = { #易北商帆
+	trade_efficiency = 0.15
+	global_ship_cost = -0.20
+}
+EDG_BOH_tapol_m_weser = { #平原铁轮
+	land_attrition = -0.20
+	manpower_recovery_speed = 0.15
+}
+EDG_BOH_tapol_m_lothair = { #莱茵余烬
+	ae_impact = -0.15
+	improve_relation_modifier = 0.20
+}
+EDG_BOH_tapol_m_flanders = { #低地工场
+	global_trade_goods_size_modifier = 0.10
+	global_tax_modifier = 0.15
+}
+EDG_BOH_tapol_m_eagle_broken = { #倾覆帝国
+	discipline = 0.05
+	province_warscore_cost = -0.15
+}
+EDG_BOH_tapol_m_danube = { #多瑙兵锋
+	infantry_power = 0.10
+	recover_army_morale_speed = 0.15
+}
+EDG_BOH_tapol_m_swabia = { #施瓦本铁锤
+	siege_ability = 0.15
+	artillery_power = 0.10
+}
+EDG_BOH_tapol_m_alps = { #越岭车队
+	land_attrition = -0.25
+	reinforce_speed = 0.20
+}
+EDG_BOH_tapol_m_lombardy = { #北意工场
+	build_cost = -0.10
+	global_trade_goods_size_modifier = 0.10
+}
+EDG_BOH_tapol_m_venetia = { #亚得里亚帆影
+	naval_forcelimit_modifier = 0.25
+	galley_power = 0.20
+}
+EDG_BOH_tapol_m_babylon_fallen = { #巴比伦落幕
+	global_missionary_strength = 0.03
+	warscore_cost_vs_other_religion = -0.15
+	missionaries = 1
+}
+EDG_BOH_tapol_m_danzig = { #海滨沙道
+	movement_speed = 0.10
+	reinforce_speed = 0.15
+}
+EDG_BOH_tapol_m_amber = { #琥珀商路
+	trade_efficiency = 0.15
+	global_tax_modifier = 0.15
+}
+EDG_BOH_tapol_m_riga = { #里加船坞
+	naval_forcelimit_modifier = 0.25
+	global_trade_goods_size_modifier = 0.10
+}
+EDG_BOH_tapol_m_vilna = { #松林急行
+	movement_speed = 0.15
+	land_morale = 0.10
+}
+EDG_BOH_tapol_m_ilmen = { #冰湖冬营
+	land_attrition = -0.25
+	siege_ability = 0.15
+}
+EDG_BOH_tapol_m_white_sea = { #极北冻港
+	land_attrition = -0.20
+	global_trade_goods_size_modifier = 0.15
+	trade_efficiency = 0.15
+}
+EDG_BOH_tapol_m_vistula = { #维斯瓦盐道
+	production_efficiency = 0.15
+	trade_efficiency = 0.10
+}
+EDG_BOH_tapol_m_black_soil = { #黑土丰稔
+	global_manpower_modifier = 0.15
+	manpower_recovery_speed = 0.15
+}
+EDG_BOH_tapol_m_dnieper = { #金门锋镝
+	fire_damage = 0.10
+	movement_speed = 0.10
+}
+EDG_BOH_tapol_m_birch_flax = { #白桦麻纺
+	global_trade_goods_size_modifier = 0.10
+	build_cost = -0.10
+}
+EDG_BOH_tapol_m_volga_frost = { #霜原车垒
+	shock_damage_received = -0.10
+	reinforce_speed = 0.20
+}
+EDG_BOH_tapol_m_ural_snow = { #雪岭铁脉
+	discipline = 0.05
+	global_trade_goods_size_modifier = 0.15
+	province_warscore_cost = -0.15
+}
+EDG_BOH_tapol_m_ostmark = { #东境铁道
+	siege_ability = 0.15
+	land_maintenance_modifier = -0.10
+}
+EDG_BOH_tapol_m_ragusa = { #拉古萨商船
+	trade_efficiency = 0.15
+	ship_durability = 0.10
+}
+EDG_BOH_tapol_m_drina = { #巴尔干银脉
+	global_tax_modifier = 0.15
+	land_attrition = -0.20
+}
+EDG_BOH_tapol_m_ohrid = { #斯拉夫古礼
+	global_missionary_strength = 0.02
+	tolerance_own = 2
+}
+EDG_BOH_tapol_m_attica = { #阿提卡学风
+	idea_cost = -0.10
+	land_morale = 0.10
+}
+EDG_BOH_tapol_m_aegean = { #爱琴航标
+	galley_power = 0.25
+	naval_forcelimit_modifier = 0.25
+	trade_efficiency = 0.15
+}
+EDG_BOH_tapol_m_buda = { #多瑙河弯
+	land_morale = 0.10
+	movement_speed = 0.10
+}
+EDG_BOH_tapol_m_puszta = { #普斯塔马群
+	cavalry_power = 0.15
+	reinforce_speed = 0.15
+}
+EDG_BOH_tapol_m_siebenburgen = { #七城壁垒
+	defensiveness = 0.20
+	production_efficiency = 0.15
+}
+EDG_BOH_tapol_m_iron_gates = { #下多瑙粮舟
+	global_manpower_modifier = 0.15
+	land_attrition = -0.20
+}
+EDG_BOH_tapol_m_balkan_passes = { #越隘火炮
+	artillery_power = 0.10
+	siege_ability = 0.15
+}
+EDG_BOH_tapol_m_golden_horn = { #海峡晨星
+	discipline = 0.05
+	global_missionary_strength = 0.03
+	province_warscore_cost = -0.15
 }

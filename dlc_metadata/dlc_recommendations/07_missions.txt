@@ -5,9 +5,7 @@ EDG_test_mission = {
 		tooltip_reason = ""
 		weight = 100
 		trigger = { #This = 选中国家，可以采用复杂表达式，不过貌似只能判断首都地区
-			OR = {
-				tag = KTP  
-			}
+			tag = BOH
 		}
 	}
 }
@@ -20,6 +18,7 @@ EDG_new_mission = {
 		trigger = {
 			OR = {
 				tag = FDM  
+				tag = KTP
 			}
 		}
 	}

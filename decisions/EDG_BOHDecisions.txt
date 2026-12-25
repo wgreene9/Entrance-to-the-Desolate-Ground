@@ -1,57 +1,701 @@
 country_decisions = {
-	EDG_BOH_survey_of_keli = {
+	# 切换塔罗牌窗口的显示状态
+	EDG_BOH_toggle_tarot_window = {
 		potential = {
-			has_country_flag = EDG_BOH_start_survey_flag
-			has_disaster = EDG_BOH_inversion_of_tarot
+			has_country_flag = EDG_BOH_unlock_tarot_window_flag
+			has_country_flag = EDG_BOH_enable_tarot_window_flag
+			EDG_BOH_tarot_disaster_active_trigger = yes
 		}
-		major = yes
 		allow = {
-			if = {
-				limit = { 
-					NOT = {
-						has_country_flag = EDG_BOH_has_clue_flag
-					}
-				}
-				custom_trigger_tooltip = {
-					tooltip = EDG_BOH_survey_of_keli.trigger.tt
-					has_country_flag = EDG_BOH_has_clue_flag
-				}
-			}
-			else = {
-				custom_trigger_tooltip = {
-					tooltip = EDG_BOH_survey_of_keli.trigger_clue.tt
-					has_country_flag = EDG_BOH_has_clue_flag
-				}
-			}
-			treasury = 250
-			
+			always = yes
 		}
 		effect = {
-			add_treasury = -250
-			custom_tooltip = EDG_SPACE_TT
 			if = {
-				limit = { 
-					check_variable = {
-						which = EDG_BOH_clue_var
-						value = 21
-					}
+				limit = {
+					has_country_flag = EDG_BOH_disable_tarot_window_flag
 				}
+				custom_tooltip = EDG_BOH_toggle_tarot_window.open.tt
+				clr_country_flag = EDG_BOH_disable_tarot_window_flag
+			}
+			else = {
+				custom_tooltip = EDG_BOH_toggle_tarot_window.close.tt
+				set_country_flag = EDG_BOH_disable_tarot_window_flag
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	# 开启决战主线：灾难开始满 30 个月后可执行，何时开战由玩家决定；开战后主线自动推进，只可执行一次
+	EDG_BOH_tarot_go_to_war = {
+		potential = {
+			EDG_BOH_tarot_disaster_active_trigger = yes
+			NOT = {
+				has_country_flag = EDG_BOH_tarot_resolved_flag
+			}
+			NOT = {
+				has_country_flag = EDG_BOH_tarot_war_started_flag
+			}
+		}
+		allow = {
+			custom_trigger_tooltip = {
+				tooltip = EDG_BOH_tarot_ready_for_war.tt
+				EDG_BOH_tarot_ready_for_war_trigger = yes
+			}
+		}
+		effect = {
+			custom_tooltip = EDG_BOH_tarot_go_to_war.tt
+			custom_tooltip = EDG_SPACE_TT
+			hidden_effect = {
+				set_country_flag = EDG_BOH_tarot_war_started_flag
 				country_event = {
-					id = EDG_BOHDisasterEvents.102
-					days = 3
+					id = EDG_BOHDisasterEvents.500
 				}
 			}
-			else_if = {
-				limit = { 
-					check_variable = {
-						which = EDG_BOH_clue_var
-						value = 20
-					}
-				}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	# 高堡炮战（.520）：决战后由塔波尔派获得进攻权时解锁，固定消耗三项资源，7 天后触发 EDG_BOHDisasterEvents.520
+	EDG_BOH_tarot_storm_vysehrad = {
+		potential = {
+			EDG_BOH_tarot_disaster_active_trigger = yes
+			has_country_flag = EDG_BOH_tarot_attacker_tabor_flag
+			NOT = {
+				has_country_flag = EDG_BOH_tarot_resolved_flag
+			}
+			has_country_flag = EDG_BOH_tarot_520_started_flag
+		}
+		allow = {
+			EDG_BOH_tarot_resource_trigger = {
+				morale = 55
+				supply = 60
+				manpower = 50
+			}
+		}
+		effect = {
+			custom_tooltip = EDG_BOH_tarot_storm_vysehrad.tt
+			custom_tooltip = EDG_SPACE_TT
+			EDG_BOH_tarot_resource_effect = {
+				morale = -55
+				supply = -60
+				manpower = -50
+			}
+			custom_tooltip = EDG_SPACE_TT
+			country_event = {
+				id = EDG_BOHDisasterEvents.520
+				days = 7
 			}
 			hidden_effect = {
-				clr_country_flag = EDG_BOH_has_clue_flag
+				clr_country_flag = EDG_BOH_tarot_520_started_flag
 			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	# 布拉格围城战（.521）：攻占高堡（.520）后解锁，固定消耗三项资源，7 天后触发 EDG_BOHDisasterEvents.521
+	EDG_BOH_tarot_besiege_prague = {
+		potential = {
+			EDG_BOH_tarot_disaster_active_trigger = yes
+			has_country_flag = EDG_BOH_tarot_attacker_tabor_flag
+			NOT = {
+				has_country_flag = EDG_BOH_tarot_resolved_flag
+			}
+			has_country_flag = EDG_BOH_tarot_vysehrad_taken_flag
+		}
+		allow = {
+			EDG_BOH_tarot_resource_trigger = {
+				morale = 70
+				supply = 75
+				manpower = 70
+			}
+		}
+		effect = {
+			custom_tooltip = EDG_BOH_tarot_besiege_prague.tt
+			custom_tooltip = EDG_SPACE_TT
+			EDG_BOH_tarot_resource_effect = {
+				morale = -70
+				supply = -75
+				manpower = -70
+			}
+			custom_tooltip = EDG_SPACE_TT
+			country_event = {
+				id = EDG_BOHDisasterEvents.521
+				days = 7
+			}
+			hidden_effect = {
+				clr_country_flag = EDG_BOH_tarot_vysehrad_taken_flag
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	# 卢日尼采河谷破垒战（.522）：决战后由圣杯派获得进攻权时解锁，固定消耗三项资源，7 天后触发 EDG_BOHDisasterEvents.522
+	EDG_BOH_tarot_break_luznice = {
+		potential = {
+			EDG_BOH_tarot_disaster_active_trigger = yes
+			has_country_flag = EDG_BOH_tarot_attacker_grail_flag
+			NOT = {
+				has_country_flag = EDG_BOH_tarot_resolved_flag
+			}
+			has_country_flag = EDG_BOH_tarot_522_started_flag
+		}
+		allow = {
+			EDG_BOH_tarot_resource_trigger = {
+				morale = 55
+				supply = 60
+				manpower = 50
+			}
+		}
+		effect = {
+			custom_tooltip = EDG_BOH_tarot_break_luznice.tt
+			custom_tooltip = EDG_SPACE_TT
+			EDG_BOH_tarot_resource_effect = {
+				morale = -55
+				supply = -60
+				manpower = -50
+			}
+			custom_tooltip = EDG_SPACE_TT
+			country_event = {
+				id = EDG_BOHDisasterEvents.522
+				days = 7
+			}
+			hidden_effect = {
+				clr_country_flag = EDG_BOH_tarot_522_started_flag
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	# 塔波尔山攻防战（.523）：突破卢日尼采河谷（.522）后解锁，固定消耗三项资源，7 天后触发 EDG_BOHDisasterEvents.523
+	EDG_BOH_tarot_storm_tabor = {
+		potential = {
+			EDG_BOH_tarot_disaster_active_trigger = yes
+			has_country_flag = EDG_BOH_tarot_attacker_grail_flag
+			NOT = {
+				has_country_flag = EDG_BOH_tarot_resolved_flag
+			}
+			has_country_flag = EDG_BOH_tarot_luznice_breached_flag
+		}
+		allow = {
+			EDG_BOH_tarot_resource_trigger = {
+				morale = 70
+				supply = 75
+				manpower = 70
+			}
+		}
+		effect = {
+			custom_tooltip = EDG_BOH_tarot_storm_tabor.tt
+			custom_tooltip = EDG_SPACE_TT
+			EDG_BOH_tarot_resource_effect = {
+				morale = -70
+				supply = -75
+				manpower = -70
+			}
+			custom_tooltip = EDG_SPACE_TT
+			country_event = {
+				id = EDG_BOHDisasterEvents.523
+				days = 7
+			}
+			hidden_effect = {
+				clr_country_flag = EDG_BOH_tarot_luznice_breached_flag
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	# 调配值：每场战役投入的上限，每次增减 10；超过存量的部分不会投入
+	EDG_BOH_tarot_alloc_morale_up = {
+		potential = {
+			EDG_BOH_tarot_disaster_active_trigger = yes
+			OR = {
+				has_country_flag = EDG_BOH_tarot_support_grail_flag
+				has_country_flag = EDG_BOH_tarot_support_tabor_flag
+			}
+		}
+		allow = {
+			custom_trigger_tooltip = {
+				tooltip = EDG_BOH_tarot_alloc_morale_up.tt
+				NOT = {
+					check_variable = {
+						which = EDG_BOH_tarot_alloc_morale_var
+						value = 250
+					}
+				}
+			}
+		}
+		effect = {
+			custom_tooltip = EDG_BOH_tarot_view_resource.tt
+			change_variable = {
+				which = EDG_BOH_tarot_alloc_morale_var
+				value = 10
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	# 调配值：每场战役投入的上限，每次增减 10；超过存量的部分不会投入
+	EDG_BOH_tarot_alloc_morale_down = {
+		potential = {
+			EDG_BOH_tarot_disaster_active_trigger = yes
+			OR = {
+				has_country_flag = EDG_BOH_tarot_support_grail_flag
+				has_country_flag = EDG_BOH_tarot_support_tabor_flag
+			}
+		}
+		allow = {
+			custom_trigger_tooltip = {
+				tooltip = EDG_BOH_tarot_alloc_morale_down.tt
+				check_variable = {
+					which = EDG_BOH_tarot_alloc_morale_var
+					value = 10
+				}
+			}
+		}
+		effect = {
+			custom_tooltip = EDG_BOH_tarot_view_resource.tt
+			change_variable = {
+				which = EDG_BOH_tarot_alloc_morale_var
+				value = -10
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	# 调配值：每场战役投入的上限，每次增减 10；超过存量的部分不会投入
+	EDG_BOH_tarot_alloc_supply_up = {
+		potential = {
+			EDG_BOH_tarot_disaster_active_trigger = yes
+			OR = {
+				has_country_flag = EDG_BOH_tarot_support_grail_flag
+				has_country_flag = EDG_BOH_tarot_support_tabor_flag
+			}
+		}
+		allow = {
+			custom_trigger_tooltip = {
+				tooltip = EDG_BOH_tarot_alloc_supply_up.tt
+				NOT = {
+					check_variable = {
+						which = EDG_BOH_tarot_alloc_supply_var
+						value = 250
+					}
+				}
+			}
+		}
+		effect = {
+			custom_tooltip = EDG_BOH_tarot_view_resource.tt
+			change_variable = {
+				which = EDG_BOH_tarot_alloc_supply_var
+				value = 10
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	# 调配值：每场战役投入的上限，每次增减 10；超过存量的部分不会投入
+	EDG_BOH_tarot_alloc_supply_down = {
+		potential = {
+			EDG_BOH_tarot_disaster_active_trigger = yes
+			OR = {
+				has_country_flag = EDG_BOH_tarot_support_grail_flag
+				has_country_flag = EDG_BOH_tarot_support_tabor_flag
+			}
+		}
+		allow = {
+			custom_trigger_tooltip = {
+				tooltip = EDG_BOH_tarot_alloc_supply_down.tt
+				check_variable = {
+					which = EDG_BOH_tarot_alloc_supply_var
+					value = 10
+				}
+			}
+		}
+		effect = {
+			custom_tooltip = EDG_BOH_tarot_view_resource.tt
+			change_variable = {
+				which = EDG_BOH_tarot_alloc_supply_var
+				value = -10
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	# 调配值：每场战役投入的上限，每次增减 10；超过存量的部分不会投入
+	EDG_BOH_tarot_alloc_manpower_up = {
+		potential = {
+			EDG_BOH_tarot_disaster_active_trigger = yes
+			OR = {
+				has_country_flag = EDG_BOH_tarot_support_grail_flag
+				has_country_flag = EDG_BOH_tarot_support_tabor_flag
+			}
+		}
+		allow = {
+			custom_trigger_tooltip = {
+				tooltip = EDG_BOH_tarot_alloc_manpower_up.tt
+				NOT = {
+					check_variable = {
+						which = EDG_BOH_tarot_alloc_manpower_var
+						value = 250
+					}
+				}
+			}
+		}
+		effect = {
+			custom_tooltip = EDG_BOH_tarot_view_resource.tt
+			change_variable = {
+				which = EDG_BOH_tarot_alloc_manpower_var
+				value = 10
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	# 调配值：每场战役投入的上限，每次增减 10；超过存量的部分不会投入
+	EDG_BOH_tarot_alloc_manpower_down = {
+		potential = {
+			EDG_BOH_tarot_disaster_active_trigger = yes
+			OR = {
+				has_country_flag = EDG_BOH_tarot_support_grail_flag
+				has_country_flag = EDG_BOH_tarot_support_tabor_flag
+			}
+		}
+		allow = {
+			custom_trigger_tooltip = {
+				tooltip = EDG_BOH_tarot_alloc_manpower_down.tt
+				check_variable = {
+					which = EDG_BOH_tarot_alloc_manpower_var
+					value = 10
+				}
+			}
+		}
+		effect = {
+			custom_tooltip = EDG_BOH_tarot_view_resource.tt
+			change_variable = {
+				which = EDG_BOH_tarot_alloc_manpower_var
+				value = -10
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	# 花费金币补充物资与人力，180 天内只能采购一次
+	EDG_BOH_tarot_buy_supply = {
+		potential = {
+			EDG_BOH_tarot_disaster_active_trigger = yes
+			OR = {
+				has_country_flag = EDG_BOH_tarot_support_grail_flag
+				has_country_flag = EDG_BOH_tarot_support_tabor_flag
+			}
+		}
+		allow = {
+			NOT = {
+				has_country_modifier = EDG_BOH_tarot_m_buy_cooldown
+			}
+			treasury = 100
+		}
+		effect = {
+			add_treasury = -100
+			EDG_BOH_tarot_resource_effect = {
+				supply = 25
+				manpower = 15
+			}
+			custom_tooltip = EDG_SPACE_TT
+			hidden_effect = {
+				add_disaster_modifier = {
+					name = EDG_BOH_tarot_m_buy_cooldown
+					duration = 180
+					disaster = EDG_BOH_inversion_of_tarot
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	# 查看两派影响力与决战资源：没有实际效果，只在提示里显示数值
+	EDG_BOH_tarot_view_influence = {
+		potential = {
+			EDG_BOH_tarot_disaster_active_trigger = yes
+		}
+		allow = {
+			always = yes
+		}
+		effect = {
+			custom_tooltip = EDG_BOH_tarot_view_influence.tt
+			custom_tooltip = EDG_BOH_tarot_view_resource.tt
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	# 主动决策：花费金币推动一派、压制另一派，一年内只能用一次
+	EDG_BOH_tarot_back_tabor = {
+		potential = {
+			EDG_BOH_tarot_disaster_active_trigger = yes
+		}
+		allow = {
+			NOT = {
+				has_country_modifier = EDG_BOH_tarot_m_patronage
+			}
+			treasury = 150
+		}
+		effect = {
+			add_treasury = -150
+			custom_tooltip = EDG_SPACE_TT
+			EDG_BOH_tarot_influence_effect = {
+				grail = -4
+				tabor = 8
+			}
+			custom_tooltip = EDG_SPACE_TT
+			hidden_effect = {
+				add_disaster_modifier = {
+					name = EDG_BOH_tarot_m_patronage
+					duration = 365
+					disaster = EDG_BOH_inversion_of_tarot
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	EDG_BOH_tarot_calm_grail = {
+		potential = {
+			EDG_BOH_tarot_disaster_active_trigger = yes
+		}
+		allow = {
+			NOT = {
+				has_country_modifier = EDG_BOH_tarot_m_patronage
+			}
+			treasury = 150
+		}
+		effect = {
+			add_treasury = -150
+			custom_tooltip = EDG_SPACE_TT
+			EDG_BOH_tarot_influence_effect = {
+				grail = 8
+				tabor = -4
+			}
+			custom_tooltip = EDG_SPACE_TT
+			hidden_effect = {
+				add_disaster_modifier = {
+					name = EDG_BOH_tarot_m_patronage
+					duration = 365
+					disaster = EDG_BOH_inversion_of_tarot
+				}
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	# ================= 第六次胡斯十字军战时调度决议 =================
+	EDG_BOH_crusade_view_status = {
+		potential = {
+			has_disaster = EDG_BOH_sixth_crusade
+		}
+		allow = {
+			always = yes
+		}
+		effect = {
+			custom_tooltip = EDG_BOH_crusade_view_status.tt
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	EDG_BOH_crusade_storage_to_manpower = {
+		potential = {
+			has_disaster = EDG_BOH_sixth_crusade
+			has_country_flag = EDG_BOH_unlock_crusade_dec_manpower_flag
+		}
+		allow = {
+			NOT = {
+				has_country_modifier = EDG_BOH_crusade_dec_manpower_cd
+			}
+			has_government_power = {
+				mechanic_type = EDG_BOH_develpment_storage_manpower_mechanic
+				power_type = EDG_BOH_develpment_storage_manpower
+				value = 15
+			}
+		}
+		effect = {
+			add_government_power = {
+				mechanic_type = EDG_BOH_develpment_storage_manpower_mechanic
+				power_type = EDG_BOH_develpment_storage_manpower
+				value = -15
+			}
+			add_manpower = 4
+			add_yearly_manpower = 0.25
+			custom_tooltip = EDG_SPACE_TT
+			add_disaster_modifier = {
+				name = EDG_BOH_crusade_dec_manpower_cd
+				duration = 90
+				disaster = EDG_BOH_sixth_crusade
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	EDG_BOH_crusade_tax_to_mil_storage = {
+		potential = {
+			has_disaster = EDG_BOH_sixth_crusade
+			has_country_flag = EDG_BOH_unlock_crusade_dec_tax_conv_flag
+		}
+		allow = {
+			NOT = {
+				has_country_modifier = EDG_BOH_crusade_dec_tax_conv_cd
+			}
+			has_government_power = {
+				mechanic_type = EDG_BOH_develpment_storage_tax_mechanic
+				power_type = EDG_BOH_develpment_storage_tax
+				value = 20
+			}
+		}
+		effect = {
+			add_government_power = {
+				mechanic_type = EDG_BOH_develpment_storage_tax_mechanic
+				power_type = EDG_BOH_develpment_storage_tax
+				value = -20
+			}
+			add_government_power = {
+				mechanic_type = EDG_BOH_develpment_storage_manpower_mechanic
+				power_type = EDG_BOH_develpment_storage_manpower
+				value = 15
+			}
+			custom_tooltip = EDG_SPACE_TT
+			add_disaster_modifier = {
+				name = EDG_BOH_crusade_dec_tax_conv_cd
+				duration = 90
+				disaster = EDG_BOH_sixth_crusade
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	EDG_BOH_crusade_prod_to_mil_storage = {
+		potential = {
+			has_disaster = EDG_BOH_sixth_crusade
+			has_country_flag = EDG_BOH_unlock_crusade_dec_prod_conv_flag
+		}
+		allow = {
+			NOT = {
+				has_country_modifier = EDG_BOH_crusade_dec_prod_conv_cd
+			}
+			has_government_power = {
+				mechanic_type = EDG_BOH_develpment_storage_production_mechanic
+				power_type = EDG_BOH_develpment_storage_production
+				value = 20
+			}
+		}
+		effect = {
+			add_government_power = {
+				mechanic_type = EDG_BOH_develpment_storage_production_mechanic
+				power_type = EDG_BOH_develpment_storage_production
+				value = -20
+			}
+			add_government_power = {
+				mechanic_type = EDG_BOH_develpment_storage_manpower_mechanic
+				power_type = EDG_BOH_develpment_storage_manpower
+				value = 15
+			}
+			custom_tooltip = EDG_SPACE_TT
+			add_disaster_modifier = {
+				name = EDG_BOH_crusade_dec_prod_conv_cd
+				duration = 90
+				disaster = EDG_BOH_sixth_crusade
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+	EDG_BOH_crusade_emergency_relief = {
+		potential = {
+			has_disaster = EDG_BOH_sixth_crusade
+			has_country_flag = EDG_BOH_unlock_crusade_dec_relief_flag
+		}
+		allow = {
+			NOT = {
+				has_country_modifier = EDG_BOH_crusade_dec_relief_cd
+			}
+			has_government_power = {
+				mechanic_type = EDG_BOH_develpment_storage_tax_mechanic
+				power_type = EDG_BOH_develpment_storage_tax
+				value = 15
+			}
+			has_government_power = {
+				mechanic_type = EDG_BOH_develpment_storage_production_mechanic
+				power_type = EDG_BOH_develpment_storage_production
+				value = 15
+			}
+		}
+		effect = {
+			add_government_power = {
+				mechanic_type = EDG_BOH_develpment_storage_tax_mechanic
+				power_type = EDG_BOH_develpment_storage_tax
+				value = -15
+			}
+			add_government_power = {
+				mechanic_type = EDG_BOH_develpment_storage_production_mechanic
+				power_type = EDG_BOH_develpment_storage_production
+				value = -15
+			}
+			add_treasury = 100
+			add_years_of_income = 0.5
+			add_war_exhaustion = -3
+			add_adm_power = 20
+			add_dip_power = 20
+			add_mil_power = 20
+			custom_tooltip = EDG_SPACE_TT
+			add_disaster_modifier = {
+				name = EDG_BOH_crusade_dec_relief_cd
+				duration = 180
+				disaster = EDG_BOH_sixth_crusade
+			}
+		}
+		ai_will_do = {
+			factor = 0
+		}
+	}
+
+	# ================= 塔波尔/毕卡特公社：一键公社造核 =================
+	EDG_BOH_commune_mass_core_decision = {
+		potential = {
+			OR = {
+				has_reform = EDG_BOH_commune_of_tabor
+				has_reform = EDG_BOH_picart_commune
+			}
+			mission_completed = EDG_BOH_mission_commune_3_17
+		}
+		allow = {
+			any_owned_province = {
+				EDG_BOH_can_commune_core_province = yes
+			}
+			custom_trigger_tooltip = {
+				tooltip = EDG_BOH_commune_mass_core_decision.allow.tt
+				EDG_BOH_commune_can_afford_any_core_trigger = yes
+			}
+		}
+		effect = {
+			EDG_BOH_commune_mass_core_effect = yes
+		}
+		ai_will_do = {
+			factor = 1
 		}
 	}
 }

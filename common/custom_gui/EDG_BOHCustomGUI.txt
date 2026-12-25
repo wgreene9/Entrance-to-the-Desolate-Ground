@@ -1,15 +1,141 @@
+custom_button = {
+	name = EDG_BOH_build_baseball
+	tooltip = EDG_BOH_build_baseball.tt
+	potential = { 
+		from = {
+			has_country_flag = EDG_enable_build_baseball_flag
+		}
+		NOT = {
+			has_province_modifier = EDG_BOH_baseball_defense
+		}
+		NOT = {
+			has_province_modifier = EDG_BOH_baseball_defense_up
+		}
+	}
+	trigger = { 
+		has_supply_depot = from
+		controlled_by = from
+		from = {
+			mil_power = 50
+		}
+		num_of_units_in_province = {
+			amount = 5
+			type = cavalry
+			who = from
+		}
+		num_of_units_in_province = {
+			amount = 5
+			type = artillery
+			who = from
+		}
+	}
+	effect = {
+		custom_tooltip = EDG_BOH_build_baseball.effect.tt
+		if = {
+			limit = { 
+				from = {
+					NOT = {
+						has_country_flag = EDG_BOH_mission_hussites_3_10_flag
+					}
+				}
+			}
+			add_province_modifier = {
+				name = EDG_BOH_baseball_defense
+				duration = 365
+			}
+		}
+		else = {
+			add_province_modifier = {
+				name = EDG_BOH_baseball_defense_up
+				duration = 365
+			}
+		}
+		custom_tooltip = EDG_SPACE_TT
+		from = {
+			mil_power_cost = 50
+		}
+		custom_tooltip = EDG_SPACE_TT
+		kill_units = {
+			who = from
+			type = cavalry
+			amount = 5
+		}
+		kill_units = {
+			who = from
+			type = artillery
+			amount = 5
+		}
+		hidden_effect = {
+			from = {
+				change_variable = {
+					which = EDG_BOH_build_baseball_var
+					value = 1
+				}
+			}
+		}
+	}
+}
+custom_button = {
+	name = EDG_BOH_remove_baseball
+	tooltip = EDG_BOH_remove_baseball.tt
+	potential = { 
+		OR = {
+			has_province_modifier = EDG_BOH_baseball_defense
+			has_province_modifier = EDG_BOH_baseball_defense_up
+		}
+	}
+	trigger = { 
+		controlled_by = from
+	}
+	effect = {
+		custom_tooltip = EDG_BOH_remove_baseball.effect.tt
+		if = {
+			limit = {
+				has_province_modifier = EDG_BOH_baseball_defense
+			}
+			remove_province_modifier = EDG_BOH_baseball_defense
+		}
+		if = {
+			limit = {
+				has_province_modifier = EDG_BOH_baseball_defense_up
+			}
+			remove_province_modifier = EDG_BOH_baseball_defense_up
+		}
+		custom_tooltip = EDG_SPACE_TT
+		hidden_effect = {
+			cavalry = from
+			cavalry = from
+			cavalry = from
+			cavalry = from
+			cavalry = from
+			artillery = from
+			artillery = from
+			artillery = from
+			artillery = from
+			artillery = from
+		}
+	}
+}
 custom_window = {
 	name = EDG_BOH_province_window
 	potential = { 
+		owned_by = from
 		from = {
 			OR = {
 				has_reform = EDG_BOH_commune_of_tabor
 				has_reform = EDG_BOH_picart_commune
+				has_reform = EDG_BOH_prague_clause
 			}
 		}
-		owned_by = from
-		is_core = from
-		religion = from
+		OR = {
+			from = {
+				has_country_flag = EDG_BOH_get_core_from_gm_flag
+			}
+			owned_by = from
+		}
+		NOT = {
+			has_province_modifier = EDG_BOH_comfort_people
+		}
 	}
 }
 custom_button = {
@@ -19,40 +145,69 @@ custom_button = {
 	trigger = { }
 	effect = { 
 		custom_tooltip = EDG_BOH_province_control_button.effect.tt
-		hidden_effect = {
-			from = {
-				if = {
-					limit = { 
-						has_country_flag = EDG_BOH_province_sub_flag
-					}
-					clr_country_flag = EDG_BOH_province_sub_flag
+		from = {
+			if = {
+				limit = { 
+					has_country_flag = EDG_BOH_province_sub_flag
 				}
-				else = {
-					set_country_flag = EDG_BOH_province_sub_flag
-				}
+				custom_tooltip = EDG_BOH_province_control_button.sub.tt
+				clr_country_flag = EDG_BOH_province_sub_flag
 			}
+			else = {
+				custom_tooltip = EDG_BOH_province_control_button.add.tt
+				set_country_flag = EDG_BOH_province_sub_flag
+			}
+		}
+	}
+}
+custom_button = {
+	name = EDG_BOH_province_add_batch_button
+	tooltip = EDG_BOH_province_add_batch_button.tt
+	potential = {
+		from = {
+			NOT = {
+				has_country_flag = EDG_BOH_province_sub_flag
+			}
+		}
+	}
+	trigger = { }
+	effect = {
+		EDG_BOH_cycle_dev_mode_effect = {
+			mode = add
+		}
+	}
+}
+custom_button = {
+	name = EDG_BOH_province_sub_batch_button
+	tooltip = EDG_BOH_province_sub_batch_button.tt
+	potential = {
+		from = {
+			has_country_flag = EDG_BOH_province_sub_flag
+		}
+	}
+	trigger = { }
+	effect = {
+		EDG_BOH_cycle_dev_mode_effect = {
+			mode = sub
 		}
 	}
 }
 custom_button = {
 	name = EDG_BOH_button_remove_tax
 	tooltip = EDG_BOH_button_remove_tax.tt
-	potential = { 
-		from = {
-			has_country_flag = EDG_BOH_province_sub_flag
-		}
+	potential = {
+		EDG_BOH_button_remove_dev_potential_trigger = yes
 	}
 	trigger = {
-		base_tax = 2
+		EDG_BOH_button_remove_dev_trigger = {
+			dev = tax
+			power = adm
+		}
 	}
-	effect = { 
-		add_base_tax = -1
-		from = {
-			add_government_power = {
-				mechanic_type = EDG_BOH_develpment_storage_tax_mechanic
-				power_type = EDG_BOH_develpment_storage_tax
-				value = 1
-			}
+	effect = {
+		EDG_BOH_button_remove_dev_effect = {
+			dev = tax
+			power = adm
 		}
 	}
 }
@@ -66,48 +221,35 @@ custom_button = {
 			}
 		}
 	}
-	trigger = { 
-		NOT = {
-			development = 25
-		}
-		from = {
-			has_government_power = {
-				mechanic_type = EDG_BOH_develpment_storage_tax_mechanic
-				power_type = EDG_BOH_develpment_storage_tax
-				value = 1
-			}
+	trigger = {
+		EDG_BOH_button_add_dev_trigger = {
+			dev = tax
+			power = adm
 		}
 	}
-	effect = { 
-		add_base_tax = 1
-		from = {
-			add_government_power = {
-				mechanic_type = EDG_BOH_develpment_storage_tax_mechanic
-				power_type = EDG_BOH_develpment_storage_tax
-				value = -1
-			}
+	effect = {
+		EDG_BOH_button_add_dev_effect = {
+			dev = tax
+			power = adm
 		}
 	}
 }
 custom_button = {
 	name = EDG_BOH_button_remove_production
 	tooltip = EDG_BOH_button_remove_production.tt
-	potential = { 
-		from = {
-			has_country_flag = EDG_BOH_province_sub_flag
-		}
+	potential = {
+		EDG_BOH_button_remove_dev_potential_trigger = yes
 	}
 	trigger = {
-		base_production = 2
+		EDG_BOH_button_remove_dev_trigger = {
+			dev = production
+			power = dip
+		}
 	}
-	effect = { 
-		add_base_production = -1
-		from = {
-			add_government_power = {
-				mechanic_type = EDG_BOH_develpment_storage_production_mechanic
-				power_type = EDG_BOH_develpment_storage_prodcution
-				value = 1
-			}
+	effect = {
+		EDG_BOH_button_remove_dev_effect = {
+			dev = production
+			power = dip
 		}
 	}
 }
@@ -121,48 +263,35 @@ custom_button = {
 			}
 		}
 	}
-	trigger = { 
-		NOT = {
-			development = 25
-		}
-		from = {
-			has_government_power = {
-				mechanic_type = EDG_BOH_develpment_storage_production_mechanic
-				power_type = EDG_BOH_develpment_storage_prodcution
-				value = 1
-			}
+	trigger = {
+		EDG_BOH_button_add_dev_trigger = {
+			dev = production
+			power = dip
 		}
 	}
-	effect = { 
-		add_base_production = 1
-		from = {
-			add_government_power = {
-				mechanic_type = EDG_BOH_develpment_storage_production_mechanic
-				power_type = EDG_BOH_develpment_storage_prodcution
-				value = -1
-			}
+	effect = {
+		EDG_BOH_button_add_dev_effect = {
+			dev = production
+			power = dip
 		}
 	}
 }
 custom_button = {
 	name = EDG_BOH_button_remove_manpower
 	tooltip = EDG_BOH_button_remove_manpower.tt
-	potential = { 
-		from = {
-			has_country_flag = EDG_BOH_province_sub_flag
-		}
+	potential = {
+		EDG_BOH_button_remove_dev_potential_trigger = yes
 	}
 	trigger = {
-		base_manpower = 2
+		EDG_BOH_button_remove_dev_trigger = {
+			dev = manpower
+			power = mil
+		}
 	}
-	effect = { 
-		add_base_manpower = -1
-		from = {
-			add_government_power = {
-				mechanic_type = EDG_BOH_develpment_storage_manpower_mechanic
-				power_type = EDG_BOH_develpment_storage_manpower
-				value = 1
-			}
+	effect = {
+		EDG_BOH_button_remove_dev_effect = {
+			dev = manpower
+			power = mil
 		}
 	}
 }
@@ -176,26 +305,16 @@ custom_button = {
 			}
 		}
 	}
-	trigger = { 
-		NOT = {
-			development = 25
-		}
-		from = {
-			has_government_power = {
-				mechanic_type = EDG_BOH_develpment_storage_manpower_mechanic
-				power_type = EDG_BOH_develpment_storage_manpower
-				value = 1
-			}
+	trigger = {
+		EDG_BOH_button_add_dev_trigger = {
+			dev = manpower
+			power = mil
 		}
 	}
-	effect = { 
-		add_base_manpower = 1
-		from = {
-			add_government_power = {
-				mechanic_type = EDG_BOH_develpment_storage_manpower_mechanic
-				power_type = EDG_BOH_develpment_storage_manpower
-				value = -1
-			}
+	effect = {
+		EDG_BOH_button_add_dev_effect = {
+			dev = manpower
+			power = mil
 		}
 	}
 }
@@ -217,6 +336,8 @@ custom_window = {
 			has_country_flag = EDG_BOH_disable_tarot_window_flag
 		}
 		has_country_flag = EDG_BOH_enable_tarot_window_flag
+		has_country_flag = EDG_BOH_unlock_tarot_window_flag
+		EDG_BOH_tarot_disaster_active_trigger = yes
 	}
 }
 custom_window = {
@@ -245,10 +366,13 @@ custom_button = {
 	trigger = { 
 		if = {
 			limit = { 
-				has_country_flag = EDG_BOH_tarot_index_0_locked_perpetual_flag
+				OR = {
+					has_country_flag = EDG_BOH_tarot_index_14_locked_perpetual_flag
+					has_country_flag = EDG_BOH_tarot_card_0_locked_perpetual_flag
+				}
 			}
 			custom_trigger_tooltip = {
-				tooltip = EDG_BOH_tarot_index_locked_perpetual
+				tooltip = EDG_BOH_tarot_card_locked_perpetual
 				always = no
 			}
 		}
@@ -284,48 +408,22 @@ custom_button = {
 				always = no
 			}
 		}
-		
 	}
-	effect = { 
-		custom_tooltip = EDG_BOHDisasterEvents.2.desc
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_card_0.tooltip
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_link_card.tt
-		hidden_effect = {
-			EDG_BOH_card_link_effect = { id = 0 }
+	effect = {
+		EDG_BOH_tarot_card_click_effect = {
+			id = 0
+			next = 1
+			index = 14
+			event = 2
 		}
 	}
 }
 custom_button = {
 	name = EDG_BOH_tarot_card_link_0
 	tooltip = EDG_BOH_tarot_card_0.tt
-	potential = { 
-		has_country_flag = EDG_BOH_tarot_card_link_0_flag
-		check_variable = {
-			which = EDG_BOH_tarot_card_page_var
-			value = 1
-		}
-		NOT = {
-			check_variable = {
-				which = EDG_BOH_tarot_card_page_var
-				value = 2
-			}
-		}
-	}
-	trigger = { 
-		EDG_BOH_tarot_card_link_trigger = {
-			id = 0
-		}
-	}
-	effect = { 
-		custom_tooltip = EDG_BOH_tarot_card_unlink.tt
-		hidden_effect = {
-			EDG_BOH_card_unlocked_effect = {
-				id = 0
-			}
-		}
-	}
+	potential = { always = no }
+	trigger = { }
+	effect = { }
 }
 custom_text_box = {
 	name = EDG_BOH_tarot_card_0.tt
@@ -346,9 +444,6 @@ custom_button = {
 	name = EDG_BOH_tarot_card_1
 	tooltip = EDG_BOH_tarot_card_1.tt
 	potential = { 
-		NOT = {
-			has_country_flag = EDG_BOH_tarot_card_link_1_flag
-		}
 		check_variable = {
 			which = EDG_BOH_tarot_card_page_var
 			value = 1
@@ -361,6 +456,18 @@ custom_button = {
 		}
 	}
 	trigger = { 
+		if = {
+			limit = { 
+				OR = {
+					has_country_flag = EDG_BOH_tarot_index_6_locked_perpetual_flag
+					has_country_flag = EDG_BOH_tarot_card_1_locked_perpetual_flag
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = EDG_BOH_tarot_card_locked_perpetual
+				always = no
+			}
+		}
 		if = {
 			limit = { 
 				has_country_flag = EDG_BOH_select_tarot_index_flag
@@ -394,42 +501,21 @@ custom_button = {
 			}
 		}
 	}
-	effect = { 
-		custom_tooltip = EDG_BOHDisasterEvents.3.desc
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_card_1.tooltip
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_link_card.tt
-		hidden_effect = {
-			EDG_BOH_card_link_effect = { id = 1 }
+	effect = {
+		EDG_BOH_tarot_card_click_effect = {
+			id = 1
+			next = 2
+			index = 6
+			event = 3
 		}
 	}
 }
 custom_button = {
 	name = EDG_BOH_tarot_card_link_1
 	tooltip = EDG_BOH_tarot_card_1.tt
-	potential = { 
-		has_country_flag = EDG_BOH_tarot_card_link_1_flag
-		check_variable = {
-			which = EDG_BOH_tarot_card_page_var
-			value = 1
-		}
-		NOT = {
-			check_variable = {
-				which = EDG_BOH_tarot_card_page_var
-				value = 2
-			}
-		}
-	}
+	potential = { always = no }
 	trigger = { }
-	effect = { 
-		custom_tooltip = EDG_BOH_tarot_card_unlink.tt
-		hidden_effect = {
-			EDG_BOH_card_unlocked_effect = {
-				id = 1
-			}
-		}
-	}
+	effect = { }
 }
 custom_text_box = {
 	name = EDG_BOH_tarot_card_1.tt
@@ -450,9 +536,6 @@ custom_button = {
 	name = EDG_BOH_tarot_card_2
 	tooltip = EDG_BOH_tarot_card_2.tt
 	potential = { 
-		NOT = {
-			has_country_flag = EDG_BOH_tarot_card_link_2_flag
-		}
 		check_variable = {
 			which = EDG_BOH_tarot_card_page_var
 			value = 1
@@ -465,6 +548,18 @@ custom_button = {
 		}
 	}
 	trigger = { 
+		if = {
+			limit = { 
+				OR = {
+					has_country_flag = EDG_BOH_tarot_index_4_locked_perpetual_flag
+					has_country_flag = EDG_BOH_tarot_card_2_locked_perpetual_flag
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = EDG_BOH_tarot_card_locked_perpetual
+				always = no
+			}
+		}
 		if = {
 			limit = { 
 				has_country_flag = EDG_BOH_select_tarot_index_flag
@@ -498,42 +593,21 @@ custom_button = {
 			}
 		}
 	}
-	effect = { 
-		custom_tooltip = EDG_BOHDisasterEvents.4.desc
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_card_2.tooltip
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_link_card.tt
-		hidden_effect = {
-			EDG_BOH_card_link_effect = { id = 2 }
+	effect = {
+		EDG_BOH_tarot_card_click_effect = {
+			id = 2
+			next = 3
+			index = 4
+			event = 4
 		}
 	}
 }
 custom_button = {
 	name = EDG_BOH_tarot_card_link_2
 	tooltip = EDG_BOH_tarot_card_2.tt
-	potential = { 
-		has_country_flag = EDG_BOH_tarot_card_link_2_flag
-		check_variable = {
-			which = EDG_BOH_tarot_card_page_var
-			value = 1
-		}
-		NOT = {
-			check_variable = {
-				which = EDG_BOH_tarot_card_page_var
-				value = 2
-			}
-		}
-	}
+	potential = { always = no }
 	trigger = { }
-	effect = { 
-		custom_tooltip = EDG_BOH_tarot_card_unlink.tt
-		hidden_effect = {
-			EDG_BOH_card_unlocked_effect = {
-				id = 2
-			}
-		}
-	}
+	effect = { }
 }
 custom_text_box = {
 	name = EDG_BOH_tarot_card_2.tt
@@ -554,9 +628,6 @@ custom_button = {
 	name = EDG_BOH_tarot_card_3
 	tooltip = EDG_BOH_tarot_card_3.tt
 	potential = { 
-		NOT = {
-			has_country_flag = EDG_BOH_tarot_card_link_3_flag
-		}
 		check_variable = {
 			which = EDG_BOH_tarot_card_page_var
 			value = 1
@@ -569,6 +640,18 @@ custom_button = {
 		}
 	}
 	trigger = { 
+		if = {
+			limit = { 
+				OR = {
+					has_country_flag = EDG_BOH_tarot_index_13_locked_perpetual_flag
+					has_country_flag = EDG_BOH_tarot_card_3_locked_perpetual_flag
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = EDG_BOH_tarot_card_locked_perpetual
+				always = no
+			}
+		}
 		if = {
 			limit = { 
 				has_country_flag = EDG_BOH_select_tarot_index_flag
@@ -602,42 +685,21 @@ custom_button = {
 			}
 		}
 	}
-	effect = { 
-		custom_tooltip = EDG_BOHDisasterEvents.5.desc
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_card_3.tooltip
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_link_card.tt
-		hidden_effect = {
-			EDG_BOH_card_link_effect = { id = 3 }
+	effect = {
+		EDG_BOH_tarot_card_click_effect = {
+			id = 3
+			next = 4
+			index = 13
+			event = 5
 		}
 	}
 }
 custom_button = {
 	name = EDG_BOH_tarot_card_link_3
 	tooltip = EDG_BOH_tarot_card_3.tt
-	potential = { 
-		has_country_flag = EDG_BOH_tarot_card_link_3_flag
-		check_variable = {
-			which = EDG_BOH_tarot_card_page_var
-			value = 1
-		}
-		NOT = {
-			check_variable = {
-				which = EDG_BOH_tarot_card_page_var
-				value = 2
-			}
-		}
-	}
+	potential = { always = no }
 	trigger = { }
-	effect = { 
-		custom_tooltip = EDG_BOH_tarot_card_unlink.tt
-		hidden_effect = {
-			EDG_BOH_card_unlocked_effect = {
-				id = 3
-			}
-		}
-	}
+	effect = { }
 }
 custom_text_box = {
 	name = EDG_BOH_tarot_card_3.tt
@@ -658,9 +720,6 @@ custom_button = {
 	name = EDG_BOH_tarot_card_4
 	tooltip = EDG_BOH_tarot_card_4.tt
 	potential = { 
-		NOT = {
-			has_country_flag = EDG_BOH_tarot_card_link_4_flag
-		}
 		check_variable = {
 			which = EDG_BOH_tarot_card_page_var
 			value = 1
@@ -673,6 +732,18 @@ custom_button = {
 		}
 	}
 	trigger = { 
+		if = {
+			limit = { 
+				OR = {
+					has_country_flag = EDG_BOH_tarot_index_7_locked_perpetual_flag
+					has_country_flag = EDG_BOH_tarot_card_4_locked_perpetual_flag
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = EDG_BOH_tarot_card_locked_perpetual
+				always = no
+			}
+		}
 		if = {
 			limit = { 
 				has_country_flag = EDG_BOH_select_tarot_index_flag
@@ -706,42 +777,21 @@ custom_button = {
 			}
 		}
 	}
-	effect = { 
-		custom_tooltip = EDG_BOHDisasterEvents.6.desc
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_card_4.tooltip
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_link_card.tt
-		hidden_effect = {
-			EDG_BOH_card_link_effect = { id = 4 }
+	effect = {
+		EDG_BOH_tarot_card_click_effect = {
+			id = 4
+			next = 5
+			index = 7
+			event = 6
 		}
 	}
 }
 custom_button = {
 	name = EDG_BOH_tarot_card_link_4
 	tooltip = EDG_BOH_tarot_card_4.tt
-	potential = { 
-		has_country_flag = EDG_BOH_tarot_card_link_4_flag
-		check_variable = {
-			which = EDG_BOH_tarot_card_page_var
-			value = 1
-		}
-		NOT = {
-			check_variable = {
-				which = EDG_BOH_tarot_card_page_var
-				value = 2
-			}
-		}
-	}
+	potential = { always = no }
 	trigger = { }
-	effect = { 
-		custom_tooltip = EDG_BOH_tarot_card_unlink.tt
-		hidden_effect = {
-			EDG_BOH_card_unlocked_effect = {
-				id = 4
-			}
-		}
-	}
+	effect = { }
 }
 custom_text_box = {
 	name = EDG_BOH_tarot_card_4.tt
@@ -762,9 +812,6 @@ custom_button = {
 	name = EDG_BOH_tarot_card_5
 	tooltip = EDG_BOH_tarot_card_5.tt
 	potential = { 
-		NOT = {
-			has_country_flag = EDG_BOH_tarot_card_link_5_flag
-		}
 		check_variable = {
 			which = EDG_BOH_tarot_card_page_var
 			value = 1
@@ -777,6 +824,18 @@ custom_button = {
 		}
 	}
 	trigger = { 
+		if = {
+			limit = { 
+				OR = {
+					has_country_flag = EDG_BOH_tarot_index_5_locked_perpetual_flag
+					has_country_flag = EDG_BOH_tarot_card_5_locked_perpetual_flag
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = EDG_BOH_tarot_card_locked_perpetual
+				always = no
+			}
+		}
 		if = {
 			limit = { 
 				has_country_flag = EDG_BOH_select_tarot_index_flag
@@ -810,42 +869,21 @@ custom_button = {
 			}
 		}
 	}
-	effect = { 
-		custom_tooltip = EDG_BOHDisasterEvents.7.desc
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_card_5.tooltip
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_link_card.tt
-		hidden_effect = {
-			EDG_BOH_card_link_effect = { id = 5 }
+	effect = {
+		EDG_BOH_tarot_card_click_effect = {
+			id = 5
+			next = 6
+			index = 5
+			event = 7
 		}
 	}
 }
 custom_button = {
 	name = EDG_BOH_tarot_card_link_5
 	tooltip = EDG_BOH_tarot_card_5.tt
-	potential = { 
-		has_country_flag = EDG_BOH_tarot_card_link_5_flag
-		check_variable = {
-			which = EDG_BOH_tarot_card_page_var
-			value = 1
-		}
-		NOT = {
-			check_variable = {
-				which = EDG_BOH_tarot_card_page_var
-				value = 2
-			}
-		}
-	}
+	potential = { always = no }
 	trigger = { }
-	effect = { 
-		custom_tooltip = EDG_BOH_tarot_card_unlink.tt
-		hidden_effect = {
-			EDG_BOH_card_unlocked_effect = {
-				id = 5
-			}
-		}
-	}
+	effect = { }
 }
 custom_text_box = {
 	name = EDG_BOH_tarot_card_5.tt
@@ -866,9 +904,6 @@ custom_button = {
 	name = EDG_BOH_tarot_card_6
 	tooltip = EDG_BOH_tarot_card_6.tt
 	potential = { 
-		NOT = {
-			has_country_flag = EDG_BOH_tarot_card_link_6_flag
-		}
 		check_variable = {
 			which = EDG_BOH_tarot_card_page_var
 			value = 2
@@ -881,6 +916,18 @@ custom_button = {
 		}
 	}
 	trigger = { 
+		if = {
+			limit = { 
+				OR = {
+					has_country_flag = EDG_BOH_tarot_index_1_locked_perpetual_flag
+					has_country_flag = EDG_BOH_tarot_card_6_locked_perpetual_flag
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = EDG_BOH_tarot_card_locked_perpetual
+				always = no
+			}
+		}
 		if = {
 			limit = { 
 				has_country_flag = EDG_BOH_select_tarot_index_flag
@@ -914,14 +961,12 @@ custom_button = {
 			}
 		}
 	}
-	effect = { 
-		custom_tooltip = EDG_BOHDisasterEvents.8.desc
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_card_6.tooltip
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_link_card.tt
-		hidden_effect = {
-			EDG_BOH_card_link_effect = { id = 6 }
+	effect = {
+		EDG_BOH_tarot_card_click_effect = {
+			id = 6
+			next = 7
+			index = 1
+			event = 8
 		}
 	}
 }
@@ -929,28 +974,9 @@ custom_button = {
 custom_button = {
 	name = EDG_BOH_tarot_card_link_6
 	tooltip = EDG_BOH_tarot_card_6.tt
-	potential = { 
-		has_country_flag = EDG_BOH_tarot_card_link_6_flag
-		check_variable = {
-			which = EDG_BOH_tarot_card_page_var
-			value = 2
-		}
-		NOT = {
-			check_variable = {
-				which = EDG_BOH_tarot_card_page_var
-				value = 3
-			}
-		}
-	}
+	potential = { always = no }
 	trigger = { }
-	effect = { 
-		custom_tooltip = EDG_BOH_tarot_card_unlink.tt
-		hidden_effect = {
-			EDG_BOH_card_unlocked_effect = {
-				id = 6
-			}
-		}
-	}
+	effect = { }
 }
 custom_text_box = {
 	name = EDG_BOH_tarot_card_6.tt
@@ -971,9 +997,6 @@ custom_button = {
 	name = EDG_BOH_tarot_card_7
 	tooltip = EDG_BOH_tarot_card_7.tt
 	potential = { 
-		NOT = {
-			has_country_flag = EDG_BOH_tarot_card_link_7_flag
-		}
 		check_variable = {
 			which = EDG_BOH_tarot_card_page_var
 			value = 2
@@ -986,6 +1009,18 @@ custom_button = {
 		}
 	}
 	trigger = { 
+		if = {
+			limit = { 
+				OR = {
+					has_country_flag = EDG_BOH_tarot_index_3_locked_perpetual_flag
+					has_country_flag = EDG_BOH_tarot_card_7_locked_perpetual_flag
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = EDG_BOH_tarot_card_locked_perpetual
+				always = no
+			}
+		}
 		if = {
 			limit = { 
 				has_country_flag = EDG_BOH_select_tarot_index_flag
@@ -1019,42 +1054,21 @@ custom_button = {
 			}
 		}
 	}
-	effect = { 
-		custom_tooltip = EDG_BOHDisasterEvents.9.desc
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_card_7.tooltip
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_link_card.tt
-		hidden_effect = {
-			EDG_BOH_card_link_effect = { id = 7 }
+	effect = {
+		EDG_BOH_tarot_card_click_effect = {
+			id = 7
+			next = 8
+			index = 3
+			event = 9
 		}
 	}
 }
 custom_button = {
 	name = EDG_BOH_tarot_card_link_7
 	tooltip = EDG_BOH_tarot_card_7.tt
-	potential = { 
-		has_country_flag = EDG_BOH_tarot_card_link_7_flag
-		check_variable = {
-			which = EDG_BOH_tarot_card_page_var
-			value = 2
-		}
-		NOT = {
-			check_variable = {
-				which = EDG_BOH_tarot_card_page_var
-				value = 3
-			}
-		}
-	}
+	potential = { always = no }
 	trigger = { }
-	effect = { 
-		custom_tooltip = EDG_BOH_tarot_card_unlink.tt
-		hidden_effect = {
-			EDG_BOH_card_unlocked_effect = {
-				id = 7
-			}
-		}
-	}
+	effect = { }
 }
 custom_text_box = {
 	name = EDG_BOH_tarot_card_7.tt
@@ -1075,9 +1089,6 @@ custom_button = {
 	name = EDG_BOH_tarot_card_8
 	tooltip = EDG_BOH_tarot_card_8.tt
 	potential = { 
-		NOT = {
-			has_country_flag = EDG_BOH_tarot_card_link_8_flag
-		}
 		check_variable = {
 			which = EDG_BOH_tarot_card_page_var
 			value = 2
@@ -1090,6 +1101,18 @@ custom_button = {
 		}
 	}
 	trigger = { 
+		if = {
+			limit = { 
+				OR = {
+					has_country_flag = EDG_BOH_tarot_index_8_locked_perpetual_flag
+					has_country_flag = EDG_BOH_tarot_card_8_locked_perpetual_flag
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = EDG_BOH_tarot_card_locked_perpetual
+				always = no
+			}
+		}
 		if = {
 			limit = { 
 				has_country_flag = EDG_BOH_select_tarot_index_flag
@@ -1123,42 +1146,21 @@ custom_button = {
 			}
 		}
 	}
-	effect = { 
-		custom_tooltip = EDG_BOHDisasterEvents.10.desc
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_card_8.tooltip
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_link_card.tt
-		hidden_effect = {
-			EDG_BOH_card_link_effect = { id = 8 }
+	effect = {
+		EDG_BOH_tarot_card_click_effect = {
+			id = 8
+			next = 9
+			index = 8
+			event = 10
 		}
 	}
 }
 custom_button = {
 	name = EDG_BOH_tarot_card_link_8
 	tooltip = EDG_BOH_tarot_card_8.tt
-	potential = { 
-		has_country_flag = EDG_BOH_tarot_card_link_8_flag
-		check_variable = {
-			which = EDG_BOH_tarot_card_page_var
-			value = 2
-		}
-		NOT = {
-			check_variable = {
-				which = EDG_BOH_tarot_card_page_var
-				value = 3
-			}
-		}
-	}
+	potential = { always = no }
 	trigger = { }
-	effect = { 
-		custom_tooltip = EDG_BOH_tarot_card_unlink.tt
-		hidden_effect = {
-			EDG_BOH_card_unlocked_effect = {
-				id = 8
-			}
-		}
-	}
+	effect = { }
 }
 custom_text_box = {
 	name = EDG_BOH_tarot_card_8.tt
@@ -1179,9 +1181,6 @@ custom_button = {
 	name = EDG_BOH_tarot_card_9
 	tooltip = EDG_BOH_tarot_card_9.tt
 	potential = { 
-		NOT = {
-			has_country_flag = EDG_BOH_tarot_card_link_9_flag
-		}
 		check_variable = {
 			which = EDG_BOH_tarot_card_page_var
 			value = 2
@@ -1194,6 +1193,18 @@ custom_button = {
 		}
 	}
 	trigger = { 
+		if = {
+			limit = { 
+				OR = {
+					has_country_flag = EDG_BOH_tarot_index_12_locked_perpetual_flag
+					has_country_flag = EDG_BOH_tarot_card_9_locked_perpetual_flag
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = EDG_BOH_tarot_card_locked_perpetual
+				always = no
+			}
+		}
 		if = {
 			limit = { 
 				has_country_flag = EDG_BOH_select_tarot_index_flag
@@ -1227,42 +1238,21 @@ custom_button = {
 			}
 		}
 	}
-	effect = { 
-		custom_tooltip = EDG_BOHDisasterEvents.11.desc
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_card_9.tooltip
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_link_card.tt
-		hidden_effect = {
-			EDG_BOH_card_link_effect = { id = 9 }
+	effect = {
+		EDG_BOH_tarot_card_click_effect = {
+			id = 9
+			next = 10
+			index = 12
+			event = 11
 		}
 	}
 }
 custom_button = {
 	name = EDG_BOH_tarot_card_link_9
 	tooltip = EDG_BOH_tarot_card_9.tt
-	potential = { 
-		has_country_flag = EDG_BOH_tarot_card_link_9_flag
-		check_variable = {
-			which = EDG_BOH_tarot_card_page_var
-			value = 2
-		}
-		NOT = {
-			check_variable = {
-				which = EDG_BOH_tarot_card_page_var
-				value = 3
-			}
-		}
-	}
+	potential = { always = no }
 	trigger = { }
-	effect = { 
-		custom_tooltip = EDG_BOH_tarot_card_unlink.tt
-		hidden_effect = {
-			EDG_BOH_card_unlocked_effect = {
-				id = 9
-			}
-		}
-	}
+	effect = { }
 }
 custom_text_box = {
 	name = EDG_BOH_tarot_card_9.tt
@@ -1283,9 +1273,6 @@ custom_button = {
 	name = EDG_BOH_tarot_card_10
 	tooltip = EDG_BOH_tarot_card_10.tt
 	potential = { 
-		NOT = {
-			has_country_flag = EDG_BOH_tarot_card_link_10_flag
-		}
 		check_variable = {
 			which = EDG_BOH_tarot_card_page_var
 			value = 2
@@ -1298,6 +1285,18 @@ custom_button = {
 		}
 	}
 	trigger = { 
+		if = {
+			limit = { 
+				OR = {
+					has_country_flag = EDG_BOH_tarot_index_10_locked_perpetual_flag
+					has_country_flag = EDG_BOH_tarot_card_10_locked_perpetual_flag
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = EDG_BOH_tarot_card_locked_perpetual
+				always = no
+			}
+		}
 		if = {
 			limit = { 
 				has_country_flag = EDG_BOH_select_tarot_index_flag
@@ -1331,42 +1330,21 @@ custom_button = {
 			}
 		}
 	}
-	effect = { 
-		custom_tooltip = EDG_BOHDisasterEvents.12.desc
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_card_10.tooltip
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_link_card.tt
-		hidden_effect = {
-			EDG_BOH_card_link_effect = { id = 10 }
+	effect = {
+		EDG_BOH_tarot_card_click_effect = {
+			id = 10
+			next = 11
+			index = 10
+			event = 12
 		}
 	}
 }
 custom_button = {
 	name = EDG_BOH_tarot_card_link_10
 	tooltip = EDG_BOH_tarot_card_10.tt
-	potential = { 
-		has_country_flag = EDG_BOH_tarot_card_link_10_flag
-		check_variable = {
-			which = EDG_BOH_tarot_card_page_var
-			value = 2
-		}
-		NOT = {
-			check_variable = {
-				which = EDG_BOH_tarot_card_page_var
-				value = 3
-			}
-		}
-	}
+	potential = { always = no }
 	trigger = { }
-	effect = { 
-		custom_tooltip = EDG_BOH_tarot_card_unlink.tt
-		hidden_effect = {
-			EDG_BOH_card_unlocked_effect = {
-				id = 10
-			}
-		}
-	}
+	effect = { }
 }
 custom_text_box = {
 	name = EDG_BOH_tarot_card_10.tt
@@ -1387,9 +1365,6 @@ custom_button = {
 	name = EDG_BOH_tarot_card_11
 	tooltip = EDG_BOH_tarot_card_11.tt
 	potential = { 
-		NOT = {
-			has_country_flag = EDG_BOH_tarot_card_link_11_flag
-		}
 		check_variable = {
 			which = EDG_BOH_tarot_card_page_var
 			value = 2
@@ -1402,6 +1377,18 @@ custom_button = {
 		}
 	}
 	trigger = { 
+		if = {
+			limit = { 
+				OR = {
+					has_country_flag = EDG_BOH_tarot_index_16_locked_perpetual_flag
+					has_country_flag = EDG_BOH_tarot_card_11_locked_perpetual_flag
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = EDG_BOH_tarot_card_locked_perpetual
+				always = no
+			}
+		}
 		if = {
 			limit = { 
 				has_country_flag = EDG_BOH_select_tarot_index_flag
@@ -1435,42 +1422,21 @@ custom_button = {
 			}
 		}
 	}
-	effect = { 
-		custom_tooltip = EDG_BOHDisasterEvents.13.desc
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_card_11.tooltip
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_link_card.tt
-		hidden_effect = {
-			EDG_BOH_card_link_effect = { id = 11 }
+	effect = {
+		EDG_BOH_tarot_card_click_effect = {
+			id = 11
+			next = 12
+			index = 16
+			event = 13
 		}
 	}
 }
 custom_button = {
 	name = EDG_BOH_tarot_card_link_11
 	tooltip = EDG_BOH_tarot_card_11.tt
-	potential = { 
-		has_country_flag = EDG_BOH_tarot_card_link_11_flag
-		check_variable = {
-			which = EDG_BOH_tarot_card_page_var
-			value = 2
-		}
-		NOT = {
-			check_variable = {
-				which = EDG_BOH_tarot_card_page_var
-				value = 3
-			}
-		}
-	}
+	potential = { always = no }
 	trigger = { }
-	effect = { 
-		custom_tooltip = EDG_BOH_tarot_card_unlink.tt
-		hidden_effect = {
-			EDG_BOH_card_unlocked_effect = {
-				id = 11
-			}
-		}
-	}
+	effect = { }
 }
 custom_text_box = {
 	name = EDG_BOH_tarot_card_11.tt
@@ -1491,9 +1457,6 @@ custom_button = {
 	name = EDG_BOH_tarot_card_12
 	tooltip = EDG_BOH_tarot_card_12.tt
 	potential = { 
-		NOT = {
-			has_country_flag = EDG_BOH_tarot_card_link_12_flag
-		}
 		check_variable = {
 			which = EDG_BOH_tarot_card_page_var
 			value = 3
@@ -1506,6 +1469,18 @@ custom_button = {
 		}
 	}
 	trigger = { 
+		if = {
+			limit = { 
+				OR = {
+					has_country_flag = EDG_BOH_tarot_index_2_locked_perpetual_flag
+					has_country_flag = EDG_BOH_tarot_card_12_locked_perpetual_flag
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = EDG_BOH_tarot_card_locked_perpetual
+				always = no
+			}
+		}
 		if = {
 			limit = { 
 				has_country_flag = EDG_BOH_select_tarot_index_flag
@@ -1539,42 +1514,21 @@ custom_button = {
 			}
 		}
 	}
-	effect = { 
-		custom_tooltip = EDG_BOHDisasterEvents.14.desc
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_card_12.tooltip
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_link_card.tt
-		hidden_effect = {
-			EDG_BOH_card_link_effect = { id = 12 }
+	effect = {
+		EDG_BOH_tarot_card_click_effect = {
+			id = 12
+			next = 13
+			index = 2
+			event = 14
 		}
 	}
 }
 custom_button = {
 	name = EDG_BOH_tarot_card_link_12
 	tooltip = EDG_BOH_tarot_card_12.tt
-	potential = { 
-		has_country_flag = EDG_BOH_tarot_card_link_12_flag
-		check_variable = {
-			which = EDG_BOH_tarot_card_page_var
-			value = 3
-		}
-		NOT = {
-			check_variable = {
-				which = EDG_BOH_tarot_card_page_var
-				value = 4
-			}
-		}
-	}
+	potential = { always = no }
 	trigger = { }
-	effect = { 
-		custom_tooltip = EDG_BOH_tarot_card_unlink.tt
-		hidden_effect = {
-			EDG_BOH_card_unlocked_effect = {
-				id = 12
-			}
-		}
-	}
+	effect = { }
 }
 custom_text_box = {
 	name = EDG_BOH_tarot_card_12.tt
@@ -1595,9 +1549,6 @@ custom_button = {
 	name = EDG_BOH_tarot_card_13
 	tooltip = EDG_BOH_tarot_card_13.tt
 	potential = { 
-		NOT = {
-			has_country_flag = EDG_BOH_tarot_card_link_13_flag
-		}
 		check_variable = {
 			which = EDG_BOH_tarot_card_page_var
 			value = 3
@@ -1610,6 +1561,18 @@ custom_button = {
 		}
 	}
 	trigger = { 
+		if = {
+			limit = { 
+				OR = {
+					has_country_flag = EDG_BOH_tarot_index_17_locked_perpetual_flag
+					has_country_flag = EDG_BOH_tarot_card_13_locked_perpetual_flag
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = EDG_BOH_tarot_card_locked_perpetual
+				always = no
+			}
+		}
 		if = {
 			limit = { 
 				has_country_flag = EDG_BOH_select_tarot_index_flag
@@ -1643,42 +1606,21 @@ custom_button = {
 			}
 		}
 	}
-	effect = { 
-		custom_tooltip = EDG_BOHDisasterEvents.15.desc
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_card_13.tooltip
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_link_card.tt
-		hidden_effect = {
-			EDG_BOH_card_link_effect = { id = 13 }
+	effect = {
+		EDG_BOH_tarot_card_click_effect = {
+			id = 13
+			next = 14
+			index = 17
+			event = 15
 		}
 	}
 }
 custom_button = {
 	name = EDG_BOH_tarot_card_link_13
 	tooltip = EDG_BOH_tarot_card_13.tt
-	potential = { 
-		has_country_flag = EDG_BOH_tarot_card_link_13_flag
-		check_variable = {
-			which = EDG_BOH_tarot_card_page_var
-			value = 3
-		}
-		NOT = {
-			check_variable = {
-				which = EDG_BOH_tarot_card_page_var
-				value = 4
-			}
-		}
-	}
+	potential = { always = no }
 	trigger = { }
-	effect = { 
-		custom_tooltip = EDG_BOH_tarot_card_unlink.tt
-		hidden_effect = {
-			EDG_BOH_card_unlocked_effect = {
-				id = 13
-			}
-		}
-	}
+	effect = { }
 }
 custom_text_box = {
 	name = EDG_BOH_tarot_card_13.tt
@@ -1699,9 +1641,6 @@ custom_button = {
 	name = EDG_BOH_tarot_card_14
 	tooltip = EDG_BOH_tarot_card_14.tt
 	potential = { 
-		NOT = {
-			has_country_flag = EDG_BOH_tarot_card_link_14_flag
-		}
 		check_variable = {
 			which = EDG_BOH_tarot_card_page_var
 			value = 3
@@ -1714,6 +1653,18 @@ custom_button = {
 		}
 	}
 	trigger = { 
+		if = {
+			limit = { 
+				OR = {
+					has_country_flag = EDG_BOH_tarot_index_18_locked_perpetual_flag
+					has_country_flag = EDG_BOH_tarot_card_14_locked_perpetual_flag
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = EDG_BOH_tarot_card_locked_perpetual
+				always = no
+			}
+		}
 		if = {
 			limit = { 
 				has_country_flag = EDG_BOH_select_tarot_index_flag
@@ -1747,42 +1698,21 @@ custom_button = {
 			}
 		}
 	}
-	effect = { 
-		custom_tooltip = EDG_BOHDisasterEvents.16.desc
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_card_14.tooltip
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_link_card.tt
-		hidden_effect = {
-			EDG_BOH_card_link_effect = { id = 14 }
+	effect = {
+		EDG_BOH_tarot_card_click_effect = {
+			id = 14
+			next = 15
+			index = 18
+			event = 16
 		}
 	}
 }
 custom_button = {
 	name = EDG_BOH_tarot_card_link_14
 	tooltip = EDG_BOH_tarot_card_14.tt
-	potential = { 
-		has_country_flag = EDG_BOH_tarot_card_link_14_flag
-		check_variable = {
-			which = EDG_BOH_tarot_card_page_var
-			value = 3
-		}
-		NOT = {
-			check_variable = {
-				which = EDG_BOH_tarot_card_page_var
-				value = 4
-			}
-		}
-	}
+	potential = { always = no }
 	trigger = { }
-	effect = { 
-		custom_tooltip = EDG_BOH_tarot_card_unlink.tt
-		hidden_effect = {
-			EDG_BOH_card_unlocked_effect = {
-				id = 14
-			}
-		}
-	}
+	effect = { }
 }
 custom_text_box = {
 	name = EDG_BOH_tarot_card_14.tt
@@ -1803,9 +1733,6 @@ custom_button = {
 	name = EDG_BOH_tarot_card_15
 	tooltip = EDG_BOH_tarot_card_15.tt
 	potential = { 
-		NOT = {
-			has_country_flag = EDG_BOH_tarot_card_link_15_flag
-		}
 		check_variable = {
 			which = EDG_BOH_tarot_card_page_var
 			value = 3
@@ -1818,6 +1745,18 @@ custom_button = {
 		}
 	}
 	trigger = { 
+		if = {
+			limit = { 
+				OR = {
+					has_country_flag = EDG_BOH_tarot_index_21_locked_perpetual_flag
+					has_country_flag = EDG_BOH_tarot_card_15_locked_perpetual_flag
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = EDG_BOH_tarot_card_locked_perpetual
+				always = no
+			}
+		}
 		if = {
 			limit = { 
 				has_country_flag = EDG_BOH_select_tarot_index_flag
@@ -1851,42 +1790,21 @@ custom_button = {
 			}
 		}
 	}
-	effect = { 
-		custom_tooltip = EDG_BOHDisasterEvents.17.desc
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_card_15.tooltip
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_link_card.tt
-		hidden_effect = {
-			EDG_BOH_card_link_effect = { id = 15 }
+	effect = {
+		EDG_BOH_tarot_card_click_effect = {
+			id = 15
+			next = 16
+			index = 21
+			event = 17
 		}
 	}
 }
 custom_button = {
 	name = EDG_BOH_tarot_card_link_15
 	tooltip = EDG_BOH_tarot_card_15.tt
-	potential = { 
-		has_country_flag = EDG_BOH_tarot_card_link_15_flag
-		check_variable = {
-			which = EDG_BOH_tarot_card_page_var
-			value = 3
-		}
-		NOT = {
-			check_variable = {
-				which = EDG_BOH_tarot_card_page_var
-				value = 4
-			}
-		}
-	}
+	potential = { always = no }
 	trigger = { }
-	effect = { 
-		custom_tooltip = EDG_BOH_tarot_card_unlink.tt
-		hidden_effect = {
-			EDG_BOH_card_unlocked_effect = {
-				id = 15
-			}
-		}
-	}
+	effect = { }
 }
 custom_text_box = {
 	name = EDG_BOH_tarot_card_15.tt
@@ -1907,9 +1825,6 @@ custom_button = {
 	name = EDG_BOH_tarot_card_16
 	tooltip = EDG_BOH_tarot_card_16.tt
 	potential = { 
-		NOT = {
-			has_country_flag = EDG_BOH_tarot_card_link_16_flag
-		}
 		check_variable = {
 			which = EDG_BOH_tarot_card_page_var
 			value = 3
@@ -1922,6 +1837,18 @@ custom_button = {
 		}
 	}
 	trigger = { 
+		if = {
+			limit = { 
+				OR = {
+					has_country_flag = EDG_BOH_tarot_index_9_locked_perpetual_flag
+					has_country_flag = EDG_BOH_tarot_card_16_locked_perpetual_flag
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = EDG_BOH_tarot_card_locked_perpetual
+				always = no
+			}
+		}
 		if = {
 			limit = { 
 				has_country_flag = EDG_BOH_select_tarot_index_flag
@@ -1955,42 +1882,21 @@ custom_button = {
 			}
 		}
 	}
-	effect = { 
-		custom_tooltip = EDG_BOHDisasterEvents.18.desc
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_card_16.tooltip
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_link_card.tt
-		hidden_effect = {
-			EDG_BOH_card_link_effect = { id = 16 }
+	effect = {
+		EDG_BOH_tarot_card_click_effect = {
+			id = 16
+			next = 17
+			index = 9
+			event = 18
 		}
 	}
 }
 custom_button = {
 	name = EDG_BOH_tarot_card_link_16
 	tooltip = EDG_BOH_tarot_card_16.tt
-	potential = { 
-		has_country_flag = EDG_BOH_tarot_card_link_16_flag
-		check_variable = {
-			which = EDG_BOH_tarot_card_page_var
-			value = 3
-		}
-		NOT = {
-			check_variable = {
-				which = EDG_BOH_tarot_card_page_var
-				value = 4
-			}
-		}
-	}
+	potential = { always = no }
 	trigger = { }
-	effect = { 
-		custom_tooltip = EDG_BOH_tarot_card_unlink.tt
-		hidden_effect = {
-			EDG_BOH_card_unlocked_effect = {
-				id = 16
-			}
-		}
-	}
+	effect = { }
 }
 custom_text_box = {
 	name = EDG_BOH_tarot_card_16.tt
@@ -2011,9 +1917,6 @@ custom_button = {
 	name = EDG_BOH_tarot_card_17
 	tooltip = EDG_BOH_tarot_card_17.tt
 	potential = { 
-		NOT = {
-			has_country_flag = EDG_BOH_tarot_card_link_17_flag
-		}
 		check_variable = {
 			which = EDG_BOH_tarot_card_page_var
 			value = 3
@@ -2026,6 +1929,18 @@ custom_button = {
 		}
 	}
 	trigger = { 
+		if = {
+			limit = { 
+				OR = {
+					has_country_flag = EDG_BOH_tarot_index_0_locked_perpetual_flag
+					has_country_flag = EDG_BOH_tarot_card_17_locked_perpetual_flag
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = EDG_BOH_tarot_card_locked_perpetual
+				always = no
+			}
+		}
 		if = {
 			limit = { 
 				has_country_flag = EDG_BOH_select_tarot_index_flag
@@ -2059,42 +1974,21 @@ custom_button = {
 			}
 		}
 	}
-	effect = { 
-		custom_tooltip = EDG_BOHDisasterEvents.19.desc
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_card_17.tooltip
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_link_card.tt
-		hidden_effect = {
-			EDG_BOH_card_link_effect = { id = 17 }
+	effect = {
+		EDG_BOH_tarot_card_click_effect = {
+			id = 17
+			next = 18
+			index = 0
+			event = 19
 		}
 	}
 }
 custom_button = {
 	name = EDG_BOH_tarot_card_link_17
 	tooltip = EDG_BOH_tarot_card_17.tt
-	potential = { 
-		has_country_flag = EDG_BOH_tarot_card_link_17_flag
-		check_variable = {
-			which = EDG_BOH_tarot_card_page_var
-			value = 3
-		}
-		NOT = {
-			check_variable = {
-				which = EDG_BOH_tarot_card_page_var
-				value = 4
-			}
-		}
-	}
+	potential = { always = no }
 	trigger = { }
-	effect = { 
-		custom_tooltip = EDG_BOH_tarot_card_unlink.tt
-		hidden_effect = {
-			EDG_BOH_card_unlocked_effect = {
-				id = 17
-			}
-		}
-	}
+	effect = { }
 }
 custom_text_box = {
 	name = EDG_BOH_tarot_card_17.tt
@@ -2115,9 +2009,6 @@ custom_button = {
 	name = EDG_BOH_tarot_card_18
 	tooltip = EDG_BOH_tarot_card_18.tt
 	potential = { 
-		NOT = {
-			has_country_flag = EDG_BOH_tarot_card_link_18_flag
-		}
 		check_variable = {
 			which = EDG_BOH_tarot_card_page_var
 			value = 4
@@ -2130,6 +2021,18 @@ custom_button = {
 		}
 	}
 	trigger = { 
+		if = {
+			limit = { 
+				OR = {
+					has_country_flag = EDG_BOH_tarot_index_15_locked_perpetual_flag
+					has_country_flag = EDG_BOH_tarot_card_18_locked_perpetual_flag
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = EDG_BOH_tarot_card_locked_perpetual
+				always = no
+			}
+		}
 		if = {
 			limit = { 
 				has_country_flag = EDG_BOH_select_tarot_index_flag
@@ -2163,42 +2066,21 @@ custom_button = {
 			}
 		}
 	}
-	effect = { 
-		custom_tooltip = EDG_BOHDisasterEvents.20.desc
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_card_18.tooltip
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_link_card.tt
-		hidden_effect = {
-			EDG_BOH_card_link_effect = { id = 18 }
+	effect = {
+		EDG_BOH_tarot_card_click_effect = {
+			id = 18
+			next = 19
+			index = 15
+			event = 20
 		}
 	}
 }
 custom_button = {
 	name = EDG_BOH_tarot_card_link_18
 	tooltip = EDG_BOH_tarot_card_18.tt
-	potential = { 
-		has_country_flag = EDG_BOH_tarot_card_link_18_flag
-		check_variable = {
-			which = EDG_BOH_tarot_card_page_var
-			value = 4
-		}
-		NOT = {
-			check_variable = {
-				which = EDG_BOH_tarot_card_page_var
-				value = 5
-			}
-		}
-	}
+	potential = { always = no }
 	trigger = { }
-	effect = { 
-		custom_tooltip = EDG_BOH_tarot_card_unlink.tt
-		hidden_effect = {
-			EDG_BOH_card_unlocked_effect = {
-				id = 18
-			}
-		}
-	}
+	effect = { }
 }
 custom_text_box = {
 	name = EDG_BOH_tarot_card_18.tt
@@ -2219,9 +2101,6 @@ custom_button = {
 	name = EDG_BOH_tarot_card_19
 	tooltip = EDG_BOH_tarot_card_19.tt
 	potential = { 
-		NOT = {
-			has_country_flag = EDG_BOH_tarot_card_link_19_flag
-		}
 		check_variable = {
 			which = EDG_BOH_tarot_card_page_var
 			value = 4
@@ -2234,6 +2113,18 @@ custom_button = {
 		}
 	}
 	trigger = { 
+		if = {
+			limit = { 
+				OR = {
+					has_country_flag = EDG_BOH_tarot_index_20_locked_perpetual_flag
+					has_country_flag = EDG_BOH_tarot_card_19_locked_perpetual_flag
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = EDG_BOH_tarot_card_locked_perpetual
+				always = no
+			}
+		}
 		if = {
 			limit = { 
 				has_country_flag = EDG_BOH_select_tarot_index_flag
@@ -2267,42 +2158,21 @@ custom_button = {
 			}
 		}
 	}
-	effect = { 
-		custom_tooltip = EDG_BOHDisasterEvents.21.desc
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_card_19.tooltip
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_link_card.tt
-		hidden_effect = {
-			EDG_BOH_card_link_effect = { id = 19 }
+	effect = {
+		EDG_BOH_tarot_card_click_effect = {
+			id = 19
+			next = 20
+			index = 20
+			event = 21
 		}
 	}
 }
 custom_button = {
 	name = EDG_BOH_tarot_card_link_19
 	tooltip = EDG_BOH_tarot_card_19.tt
-	potential = { 
-		has_country_flag = EDG_BOH_tarot_card_link_19_flag
-		check_variable = {
-			which = EDG_BOH_tarot_card_page_var
-			value = 4
-		}
-		NOT = {
-			check_variable = {
-				which = EDG_BOH_tarot_card_page_var
-				value = 5
-			}
-		}
-	}
+	potential = { always = no }
 	trigger = { }
-	effect = { 
-		custom_tooltip = EDG_BOH_tarot_card_unlink.tt
-		hidden_effect = {
-			EDG_BOH_card_unlocked_effect = {
-				id = 19
-			}
-		}
-	}
+	effect = { }
 }
 custom_text_box = {
 	name = EDG_BOH_tarot_card_19.tt
@@ -2323,9 +2193,6 @@ custom_button = {
 	name = EDG_BOH_tarot_card_20
 	tooltip = EDG_BOH_tarot_card_20.tt
 	potential = { 
-		NOT = {
-			has_country_flag = EDG_BOH_tarot_card_link_20_flag
-		}
 		check_variable = {
 			which = EDG_BOH_tarot_card_page_var
 			value = 4
@@ -2338,6 +2205,18 @@ custom_button = {
 		}
 	}
 	trigger = { 
+		if = {
+			limit = { 
+				OR = {
+					has_country_flag = EDG_BOH_tarot_index_19_locked_perpetual_flag
+					has_country_flag = EDG_BOH_tarot_card_20_locked_perpetual_flag
+				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = EDG_BOH_tarot_card_locked_perpetual
+				always = no
+			}
+		}
 		if = {
 			limit = { 
 				has_country_flag = EDG_BOH_select_tarot_index_flag
@@ -2371,42 +2250,21 @@ custom_button = {
 			}
 		}
 	}
-	effect = { 
-		custom_tooltip = EDG_BOHDisasterEvents.22.desc
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_card_20.tooltip
-		custom_tooltip = EDG_SPACE_TT
-		custom_tooltip = EDG_BOH_tarot_link_card.tt
-		hidden_effect = {
-			EDG_BOH_card_link_effect = { id = 20 }
+	effect = {
+		EDG_BOH_tarot_card_click_effect = {
+			id = 20
+			next = 21
+			index = 19
+			event = 22
 		}
 	}
 }
 custom_button = {
 	name = EDG_BOH_tarot_card_link_20
 	tooltip = EDG_BOH_tarot_card_20.tt
-	potential = { 
-		has_country_flag = EDG_BOH_tarot_card_link_20_flag
-		check_variable = {
-			which = EDG_BOH_tarot_card_page_var
-			value = 4
-		}
-		NOT = {
-			check_variable = {
-				which = EDG_BOH_tarot_card_page_var
-				value = 5
-			}
-		}
-	}
+	potential = { always = no }
 	trigger = { }
-	effect = { 
-		custom_tooltip = EDG_BOH_tarot_card_unlink.tt
-		hidden_effect = {
-			EDG_BOH_card_unlocked_effect = {
-				id = 20
-			}
-		}
-	}
+	effect = { }
 }
 custom_text_box = {
 	name = EDG_BOH_tarot_card_20.tt
@@ -2446,36 +2304,11 @@ custom_button = {
 		}
 	}
 	effect = { 
-		custom_tooltip = EDG_BOH_tarot_index_0.explain
-		if = {
-			limit = { 
-				has_country_flag = EDG_BOH_select_tarot_index_flag
-			}
-			custom_tooltip = EDG_SPACE_TT
-			EDG_BOH_tarot_index_link_effect = {
-				id = 0
-			}
-			hidden_effect = {
-				if = {
-					limit = { 
-						check_variable = {
-							which = EDG_BOH_index_0_var
-							value = 0
-						}
-						NOT = {
-							check_variable = {
-								which = EDG_BOH_index_0_var
-								value = 1
-							}
-						}
-					}
-					country_event = {
-						id = EDG_BOHDisasterEvents.122
-					}
-					set_country_flag = EDG_BOH_tarot_index_0_locked_perpetual_flag
-				}
-			}
-			clr_country_flag = EDG_BOH_select_tarot_index_flag
+		EDG_BOH_tarot_index_click_effect = {
+			id = 0
+			card = 17
+			next = 18
+			event = 105
 		}
 	}
 }
@@ -2515,36 +2348,11 @@ custom_button = {
 		}
 	}
 	effect = { 
-		custom_tooltip = EDG_BOH_tarot_index_1.explain
-		if = {
-			limit = { 
-				has_country_flag = EDG_BOH_select_tarot_index_flag
-			}
-			custom_tooltip = EDG_SPACE_TT
-			EDG_BOH_tarot_index_link_effect = {
-				id = 1
-			}
-			hidden_effect = {
-				if = {
-					limit = { 
-						check_variable = {
-							which = EDG_BOH_index_1_var
-							value = 0
-						}
-						NOT = {
-							check_variable = {
-								which = EDG_BOH_index_1_var
-								value = 1
-							}
-						}
-					}
-					country_event = {
-						id = EDG_BOHDisasterEvents.121
-					}
-					set_country_flag = EDG_BOH_tarot_index_1_locked_perpetual_flag
-				}
-			}
-			clr_country_flag = EDG_BOH_select_tarot_index_flag
+		EDG_BOH_tarot_index_click_effect = {
+			id = 1
+			card = 6
+			next = 7
+			event = 116
 		}
 	}
 }
@@ -2584,36 +2392,11 @@ custom_button = {
 		}
 	}
 	effect = { 
-		custom_tooltip = EDG_BOH_tarot_index_2.explain
-		if = {
-			limit = { 
-				has_country_flag = EDG_BOH_select_tarot_index_flag
-			}
-			custom_tooltip = EDG_SPACE_TT
-			EDG_BOH_tarot_index_link_effect = {
-				id = 2
-			}
-			hidden_effect = {
-				if = {
-					limit = { 
-						check_variable = {
-							which = EDG_BOH_index_2_var
-							value = 0
-						}
-						NOT = {
-							check_variable = {
-								which = EDG_BOH_index_2_var
-								value = 1
-							}
-						}
-					}
-					country_event = {
-						id = EDG_BOHDisasterEvents.120
-					}
-					set_country_flag = EDG_BOH_tarot_index_2_locked_perpetual_flag
-				}
-			}
-			clr_country_flag = EDG_BOH_select_tarot_index_flag
+		EDG_BOH_tarot_index_click_effect = {
+			id = 2
+			card = 12
+			next = 13
+			event = 110
 		}
 	}
 }
@@ -2653,36 +2436,11 @@ custom_button = {
 		}
 	}
 	effect = { 
-		custom_tooltip = EDG_BOH_tarot_index_3.explain
-		if = {
-			limit = { 
-				has_country_flag = EDG_BOH_select_tarot_index_flag
-			}
-			custom_tooltip = EDG_SPACE_TT
-			EDG_BOH_tarot_index_link_effect = {
-				id = 3
-			}
-			hidden_effect = {
-				if = {
-					limit = { 
-						check_variable = {
-							which = EDG_BOH_index_3_var
-							value = 0
-						}
-						NOT = {
-							check_variable = {
-								which = EDG_BOH_index_3_var
-								value = 1
-							}
-						}
-					}
-					country_event = {
-						id = EDG_BOHDisasterEvents.119
-					}
-					set_country_flag = EDG_BOH_tarot_index_3_locked_perpetual_flag
-				}
-			}
-			clr_country_flag = EDG_BOH_select_tarot_index_flag
+		EDG_BOH_tarot_index_click_effect = {
+			id = 3
+			card = 7
+			next = 8
+			event = 115
 		}
 	}
 }
@@ -2722,36 +2480,11 @@ custom_button = {
 		}
 	}
 	effect = { 
-		custom_tooltip = EDG_BOH_tarot_index_4.explain
-		if = {
-			limit = { 
-				has_country_flag = EDG_BOH_select_tarot_index_flag
-			}
-			custom_tooltip = EDG_SPACE_TT
-			EDG_BOH_tarot_index_link_effect = {
-				id = 4
-			}
-			hidden_effect = {
-				if = {
-					limit = { 
-						check_variable = {
-							which = EDG_BOH_index_4_var
-							value = 0
-						}
-						NOT = {
-							check_variable = {
-								which = EDG_BOH_index_4_var
-								value = 1
-							}
-						}
-					}
-					country_event = {
-						id = EDG_BOHDisasterEvents.118
-					}
-					set_country_flag = EDG_BOH_tarot_index_4_locked_perpetual_flag
-				}
-			}
-			clr_country_flag = EDG_BOH_select_tarot_index_flag
+		EDG_BOH_tarot_index_click_effect = {
+			id = 4
+			card = 2
+			next = 3
+			event = 120
 		}
 	}
 }
@@ -2791,36 +2524,11 @@ custom_button = {
 		}
 	}
 	effect = { 
-		custom_tooltip = EDG_BOH_tarot_index_5.explain
-		if = {
-			limit = { 
-				has_country_flag = EDG_BOH_select_tarot_index_flag
-			}
-			custom_tooltip = EDG_SPACE_TT
-			EDG_BOH_tarot_index_link_effect = {
-				id = 5
-			}
-			hidden_effect = {
-				if = {
-					limit = { 
-						check_variable = {
-							which = EDG_BOH_index_5_var
-							value = 0
-						}
-						NOT = {
-							check_variable = {
-								which = EDG_BOH_index_5_var
-								value = 1
-							}
-						}
-					}
-					country_event = {
-						id = EDG_BOHDisasterEvents.117
-					}
-					set_country_flag = EDG_BOH_tarot_index_5_locked_perpetual_flag
-				}
-			}
-			clr_country_flag = EDG_BOH_select_tarot_index_flag
+		EDG_BOH_tarot_index_click_effect = {
+			id = 5
+			card = 5
+			next = 6
+			event = 117
 		}
 	}
 }
@@ -2860,36 +2568,11 @@ custom_button = {
 		}
 	}
 	effect = { 
-		custom_tooltip = EDG_BOH_tarot_index_6.explain
-		if = {
-			limit = { 
-				has_country_flag = EDG_BOH_select_tarot_index_flag
-			}
-			custom_tooltip = EDG_SPACE_TT
-			EDG_BOH_tarot_index_link_effect = {
-				id = 6
-			}
-			hidden_effect = {
-				if = {
-					limit = { 
-						check_variable = {
-							which = EDG_BOH_index_6_var
-							value = 0
-						}
-						NOT = {
-							check_variable = {
-								which = EDG_BOH_index_6_var
-								value = 1
-							}
-						}
-					}
-					country_event = {
-						id = EDG_BOHDisasterEvents.116
-					}
-					set_country_flag = EDG_BOH_tarot_index_6_locked_perpetual_flag
-				}
-			}
-			clr_country_flag = EDG_BOH_select_tarot_index_flag
+		EDG_BOH_tarot_index_click_effect = {
+			id = 6
+			card = 1
+			next = 2
+			event = 121
 		}
 	}
 }
@@ -2929,36 +2612,11 @@ custom_button = {
 		}
 	}
 	effect = { 
-		custom_tooltip = EDG_BOH_tarot_index_7.explain
-		if = {
-			limit = { 
-				has_country_flag = EDG_BOH_select_tarot_index_flag
-			}
-			custom_tooltip = EDG_SPACE_TT
-			EDG_BOH_tarot_index_link_effect = {
-				id = 7
-			}
-			hidden_effect = {
-				if = {
-					limit = { 
-						check_variable = {
-							which = EDG_BOH_index_7_var
-							value = 0
-						}
-						NOT = {
-							check_variable = {
-								which = EDG_BOH_index_7_var
-								value = 1
-							}
-						}
-					}
-					country_event = {
-						id = EDG_BOHDisasterEvents.115
-					}
-					set_country_flag = EDG_BOH_tarot_index_7_locked_perpetual_flag
-				}
-			}
-			clr_country_flag = EDG_BOH_select_tarot_index_flag
+		EDG_BOH_tarot_index_click_effect = {
+			id = 7
+			card = 4
+			next = 5
+			event = 118
 		}
 	}
 }
@@ -2998,36 +2656,11 @@ custom_button = {
 		}
 	}
 	effect = { 
-		custom_tooltip = EDG_BOH_tarot_index_8.explain
-		if = {
-			limit = { 
-				has_country_flag = EDG_BOH_select_tarot_index_flag
-			}
-			custom_tooltip = EDG_SPACE_TT
-			EDG_BOH_tarot_index_link_effect = {
-				id = 8
-			}
-			hidden_effect = {
-				if = {
-					limit = { 
-						check_variable = {
-							which = EDG_BOH_index_8_var
-							value = 0
-						}
-						NOT = {
-							check_variable = {
-								which = EDG_BOH_index_8_var
-								value = 1
-							}
-						}
-					}
-					country_event = {
-						id = EDG_BOHDisasterEvents.114
-					}
-					set_country_flag = EDG_BOH_tarot_index_8_locked_perpetual_flag
-				}
-			}
-			clr_country_flag = EDG_BOH_select_tarot_index_flag
+		EDG_BOH_tarot_index_click_effect = {
+			id = 8
+			card = 8
+			next = 9
+			event = 114
 		}
 	}
 }
@@ -3067,36 +2700,11 @@ custom_button = {
 		}
 	}
 	effect = { 
-		custom_tooltip = EDG_BOH_tarot_index_9.explain
-		if = {
-			limit = { 
-				has_country_flag = EDG_BOH_select_tarot_index_flag
-			}
-			custom_tooltip = EDG_SPACE_TT
-			EDG_BOH_tarot_index_link_effect = {
-				id = 9
-			}
-			hidden_effect = {
-				if = {
-					limit = { 
-						check_variable = {
-							which = EDG_BOH_index_9_var
-							value = 0
-						}
-						NOT = {
-							check_variable = {
-								which = EDG_BOH_index_9_var
-								value = 1
-							}
-						}
-					}
-					country_event = {
-						id = EDG_BOHDisasterEvents.113
-					}
-					set_country_flag = EDG_BOH_tarot_index_9_locked_perpetual_flag
-				}
-			}
-			clr_country_flag = EDG_BOH_select_tarot_index_flag
+		EDG_BOH_tarot_index_click_effect = {
+			id = 9
+			card = 16
+			next = 17
+			event = 106
 		}
 	}
 }
@@ -3136,36 +2744,11 @@ custom_button = {
 		}
 	}
 	effect = { 
-		custom_tooltip = EDG_BOH_tarot_index_10.explain
-		if = {
-			limit = { 
-				has_country_flag = EDG_BOH_select_tarot_index_flag
-			}
-			custom_tooltip = EDG_SPACE_TT
-			EDG_BOH_tarot_index_link_effect = {
-				id = 10
-			}
-			hidden_effect = {
-				if = {
-					limit = { 
-						check_variable = {
-							which = EDG_BOH_index_10_var
-							value = 0
-						}
-						NOT = {
-							check_variable = {
-								which = EDG_BOH_index_10_var
-								value = 1
-							}
-						}
-					}
-					country_event = {
-						id = EDG_BOHDisasterEvents.112
-					}
-					set_country_flag = EDG_BOH_tarot_index_10_locked_perpetual_flag
-				}
-			}
-			clr_country_flag = EDG_BOH_select_tarot_index_flag
+		EDG_BOH_tarot_index_click_effect = {
+			id = 10
+			card = 10
+			next = 11
+			event = 112
 		}
 	}
 }
@@ -3205,36 +2788,8 @@ custom_button = {
 		}
 	}
 	effect = { 
-		custom_tooltip = EDG_BOH_tarot_index_11.explain
-		if = {
-			limit = { 
-				has_country_flag = EDG_BOH_select_tarot_index_flag
-			}
-			custom_tooltip = EDG_SPACE_TT
-			EDG_BOH_tarot_index_link_effect = {
-				id = 11
-			}
-			# hidden_effect = {
-			# 	if = {
-			# 		limit = { 
-			# 			check_variable = {
-			# 				which = EDG_BOH_index_11_var
-			# 				value = 0
-			# 			}
-			# 			NOT = {
-			# 				check_variable = {
-			# 					which = EDG_BOH_index_11_var
-			# 					value = 1
-			# 				}
-			# 			}
-			# 		}
-			# 		country_event = {
-			# 			id = EDG_BOHDisasterEvents.112
-			# 		}
-			# 		set_country_flag = EDG_BOH_tarot_index_11_locked_perpetual_flag
-			# 	}
-			# }
-			clr_country_flag = EDG_BOH_select_tarot_index_flag
+		EDG_BOH_tarot_index_click_effect = {
+			id = 11
 		}
 	}
 }
@@ -3274,36 +2829,11 @@ custom_button = {
 		}
 	}
 	effect = { 
-		custom_tooltip = EDG_BOH_tarot_index_12.explain
-		if = {
-			limit = { 
-				has_country_flag = EDG_BOH_select_tarot_index_flag
-			}
-			custom_tooltip = EDG_SPACE_TT
-			EDG_BOH_tarot_index_link_effect = {
-				id = 12
-			}
-			hidden_effect = {
-				if = {
-					limit = { 
-						check_variable = {
-							which = EDG_BOH_index_12_var
-							value = 0
-						}
-						NOT = {
-							check_variable = {
-								which = EDG_BOH_index_12_var
-								value = 1
-							}
-						}
-					}
-					country_event = {
-						id = EDG_BOHDisasterEvents.111
-					}
-					set_country_flag = EDG_BOH_tarot_index_12_locked_perpetual_flag
-				}
-			}
-			clr_country_flag = EDG_BOH_select_tarot_index_flag
+		EDG_BOH_tarot_index_click_effect = {
+			id = 12
+			card = 9
+			next = 10
+			event = 113
 		}
 	}
 }
@@ -3343,36 +2873,11 @@ custom_button = {
 		}
 	}
 	effect = { 
-		custom_tooltip = EDG_BOH_tarot_index_13.explain
-		if = {
-			limit = { 
-				has_country_flag = EDG_BOH_select_tarot_index_flag
-			}
-			custom_tooltip = EDG_SPACE_TT
-			EDG_BOH_tarot_index_link_effect = {
-				id = 13
-			}
-			hidden_effect = {
-				if = {
-					limit = { 
-						check_variable = {
-							which = EDG_BOH_index_13_var
-							value = 0
-						}
-						NOT = {
-							check_variable = {
-								which = EDG_BOH_index_13_var
-								value = 1
-							}
-						}
-					}
-					country_event = {
-						id = EDG_BOHDisasterEvents.110
-					}
-					set_country_flag = EDG_BOH_tarot_index_13_locked_perpetual_flag
-				}
-			}
-			clr_country_flag = EDG_BOH_select_tarot_index_flag
+		EDG_BOH_tarot_index_click_effect = {
+			id = 13
+			card = 3
+			next = 4
+			event = 119
 		}
 	}
 }
@@ -3412,36 +2917,11 @@ custom_button = {
 		}
 	}
 	effect = { 
-		custom_tooltip = EDG_BOH_tarot_index_14.explain
-		if = {
-			limit = { 
-				has_country_flag = EDG_BOH_select_tarot_index_flag
-			}
-			custom_tooltip = EDG_SPACE_TT
-			EDG_BOH_tarot_index_link_effect = {
-				id = 14
-			}
-			hidden_effect = {
-				if = {
-					limit = { 
-						check_variable = {
-							which = EDG_BOH_index_14_var
-							value = 0
-						}
-						NOT = {
-							check_variable = {
-								which = EDG_BOH_index_14_var
-								value = 1
-							}
-						}
-					}
-					country_event = {
-						id = EDG_BOHDisasterEvents.109
-					}
-					set_country_flag = EDG_BOH_tarot_index_14_locked_perpetual_flag
-				}
-			}
-			clr_country_flag = EDG_BOH_select_tarot_index_flag
+		EDG_BOH_tarot_index_click_effect = {
+			id = 14
+			card = 0
+			next = 1
+			event = 122
 		}
 	}
 }
@@ -3481,36 +2961,11 @@ custom_button = {
 		}
 	}
 	effect = { 
-		custom_tooltip = EDG_BOH_tarot_index_15.explain
-		if = {
-			limit = { 
-				has_country_flag = EDG_BOH_select_tarot_index_flag
-			}
-			custom_tooltip = EDG_SPACE_TT
-			EDG_BOH_tarot_index_link_effect = {
-				id = 15
-			}
-			hidden_effect = {
-				if = {
-					limit = { 
-						check_variable = {
-							which = EDG_BOH_index_15_var
-							value = 0
-						}
-						NOT = {
-							check_variable = {
-								which = EDG_BOH_index_15_var
-								value = 1
-							}
-						}
-					}
-					country_event = {
-						id = EDG_BOHDisasterEvents.108
-					}
-					set_country_flag = EDG_BOH_tarot_index_15_locked_perpetual_flag
-				}
-			}
-			clr_country_flag = EDG_BOH_select_tarot_index_flag
+		EDG_BOH_tarot_index_click_effect = {
+			id = 15
+			card = 18
+			next = 19
+			event = 104
 		}
 	}
 }
@@ -3550,36 +3005,11 @@ custom_button = {
 		}
 	}
 	effect = { 
-		custom_tooltip = EDG_BOH_tarot_index_16.explain
-		if = {
-			limit = { 
-				has_country_flag = EDG_BOH_select_tarot_index_flag
-			}
-			custom_tooltip = EDG_SPACE_TT
-			EDG_BOH_tarot_index_link_effect = {
-				id = 16
-			}
-			hidden_effect = {
-				if = {
-					limit = { 
-						check_variable = {
-							which = EDG_BOH_index_16_var
-							value = 0
-						}
-						NOT = {
-							check_variable = {
-								which = EDG_BOH_index_16_var
-								value = 1
-							}
-						}
-					}
-					country_event = {
-						id = EDG_BOHDisasterEvents.107
-					}
-					set_country_flag = EDG_BOH_tarot_index_16_locked_perpetual_flag
-				}
-			}
-			clr_country_flag = EDG_BOH_select_tarot_index_flag
+		EDG_BOH_tarot_index_click_effect = {
+			id = 16
+			card = 11
+			next = 12
+			event = 111
 		}
 	}
 }
@@ -3619,36 +3049,11 @@ custom_button = {
 		}
 	}
 	effect = { 
-		custom_tooltip = EDG_BOH_tarot_index_17.explain
-		if = {
-			limit = { 
-				has_country_flag = EDG_BOH_select_tarot_index_flag
-			}
-			custom_tooltip = EDG_SPACE_TT
-			EDG_BOH_tarot_index_link_effect = {
-				id = 17
-			}
-			hidden_effect = {
-				if = {
-					limit = { 
-						check_variable = {
-							which = EDG_BOH_index_17_var
-							value = 0
-						}
-						NOT = {
-							check_variable = {
-								which = EDG_BOH_index_17_var
-								value = 1
-							}
-						}
-					}
-					country_event = {
-						id = EDG_BOHDisasterEvents.106
-					}
-					set_country_flag = EDG_BOH_tarot_index_17_locked_perpetual_flag
-				}
-			}
-			clr_country_flag = EDG_BOH_select_tarot_index_flag
+		EDG_BOH_tarot_index_click_effect = {
+			id = 17
+			card = 13
+			next = 14
+			event = 109
 		}
 	}
 }
@@ -3688,36 +3093,11 @@ custom_button = {
 		}
 	}
 	effect = { 
-		custom_tooltip = EDG_BOH_tarot_index_18.explain
-		if = {
-			limit = { 
-				has_country_flag = EDG_BOH_select_tarot_index_flag
-			}
-			custom_tooltip = EDG_SPACE_TT
-			EDG_BOH_tarot_index_link_effect = {
-				id = 18
-			}
-			hidden_effect = {
-				if = {
-					limit = { 
-						check_variable = {
-							which = EDG_BOH_index_18_var
-							value = 0
-						}
-						NOT = {
-							check_variable = {
-								which = EDG_BOH_index_18_var
-								value = 1
-							}
-						}
-					}
-					country_event = {
-						id = EDG_BOHDisasterEvents.105
-					}
-					set_country_flag = EDG_BOH_tarot_index_18_locked_perpetual_flag
-				}
-			}
-			clr_country_flag = EDG_BOH_select_tarot_index_flag
+		EDG_BOH_tarot_index_click_effect = {
+			id = 18
+			card = 14
+			next = 15
+			event = 108
 		}
 	}
 }
@@ -3757,36 +3137,11 @@ custom_button = {
 		}
 	}
 	effect = { 
-		custom_tooltip = EDG_BOH_tarot_index_19.explain
-		if = {
-			limit = { 
-				has_country_flag = EDG_BOH_select_tarot_index_flag
-			}
-			custom_tooltip = EDG_SPACE_TT
-			EDG_BOH_tarot_index_link_effect = {
-				id = 19
-			}
-			hidden_effect = {
-				if = {
-					limit = { 
-						check_variable = {
-							which = EDG_BOH_index_19_var
-							value = 0
-						}
-						NOT = {
-							check_variable = {
-								which = EDG_BOH_index_19_var
-								value = 1
-							}
-						}
-					}
-					country_event = {
-						id = EDG_BOHDisasterEvents.104
-					}
-					set_country_flag = EDG_BOH_tarot_index_19_locked_perpetual_flag
-				}
-			}
-			clr_country_flag = EDG_BOH_select_tarot_index_flag
+		EDG_BOH_tarot_index_click_effect = {
+			id = 19
+			card = 20
+			next = 21
+			event = 102
 		}
 	}
 }
@@ -3826,36 +3181,11 @@ custom_button = {
 		}
 	}
 	effect = { 
-		custom_tooltip = EDG_BOH_tarot_index_20.explain
-		if = {
-			limit = { 
-				has_country_flag = EDG_BOH_select_tarot_index_flag
-			}
-			custom_tooltip = EDG_SPACE_TT
-			EDG_BOH_tarot_index_link_effect = {
-				id = 20
-			}
-			hidden_effect = {
-				if = {
-					limit = { 
-						check_variable = {
-							which = EDG_BOH_index_20_var
-							value = 0
-						}
-						NOT = {
-							check_variable = {
-								which = EDG_BOH_index_20_var
-								value = 1
-							}
-						}
-					}
-					country_event = {
-						id = EDG_BOHDisasterEvents.103
-					}
-					set_country_flag = EDG_BOH_tarot_index_20_locked_perpetual_flag
-				}
-			}
-			clr_country_flag = EDG_BOH_select_tarot_index_flag
+		EDG_BOH_tarot_index_click_effect = {
+			id = 20
+			card = 19
+			next = 20
+			event = 103
 		}
 	}
 }
@@ -3895,36 +3225,11 @@ custom_button = {
 		}
 	}
 	effect = { 
-		custom_tooltip = EDG_BOH_tarot_index_21.explain
-		if = {
-			limit = { 
-				has_country_flag = EDG_BOH_select_tarot_index_flag
-			}
-			custom_tooltip = EDG_SPACE_TT
-			EDG_BOH_tarot_index_link_effect = {
-				id = 21
-			}
-			hidden_effect = {
-				if = {
-					limit = { 
-						check_variable = {
-							which = EDG_BOH_index_21_var
-							value = 0
-						}
-						NOT = {
-							check_variable = {
-								which = EDG_BOH_index_21_var
-								value = 1
-							}
-						}
-					}
-					country_event = {
-						id = EDG_BOHDisasterEvents.102
-					}
-					set_country_flag = EDG_BOH_tarot_index_21_locked_perpetual_flag
-				}
-			}
-			clr_country_flag = EDG_BOH_select_tarot_index_flag
+		EDG_BOH_tarot_index_click_effect = {
+			id = 21
+			card = 15
+			next = 16
+			event = 107
 		}
 	}
 }
@@ -4055,6 +3360,8 @@ custom_button = {
 	tooltip = EDG_BOH_tarot_open_button.tt
 	potential = { 
 		has_country_flag = EDG_BOH_enable_tarot_window_flag
+		has_country_flag = EDG_BOH_unlock_tarot_window_flag
+		EDG_BOH_tarot_disaster_active_trigger = yes
 	}
 	trigger = { }
 	effect = { 
@@ -4066,6 +3373,177 @@ custom_button = {
 		}
 		else = {
 			set_country_flag = EDG_BOH_disable_tarot_window_flag
+		}
+	}
+}
+
+# 第六次胡斯十字军：游击光复与围城夜袭按钮
+custom_button = {
+	name = EDG_BOH_guerrilla_recapture_button
+	tooltip = EDG_BOH_guerrilla_recapture_button.tt
+	potential = {
+		from = {
+			has_disaster = EDG_BOH_sixth_crusade
+		}
+		owned_by = from
+		is_core = from
+		NOT = {
+			controlled_by = from
+		}
+	}
+	trigger = {
+		NOT = {
+			units_in_province = 1
+		}
+		NOT = {
+			has_province_modifier = EDG_BOH_guerrilla_recapture_cd
+		}
+		if = {
+			limit = {
+				from = {
+					has_country_flag = EDG_BOH_guerrilla_recapture_discount_flag
+				}
+			}
+			from = {
+				has_government_power = {
+					mechanic_type = EDG_BOH_develpment_storage_manpower_mechanic
+					power_type = EDG_BOH_develpment_storage_manpower
+					value = 3
+				}
+			}
+		}
+		else = {
+			from = {
+				has_government_power = {
+					mechanic_type = EDG_BOH_develpment_storage_manpower_mechanic
+					power_type = EDG_BOH_develpment_storage_manpower
+					value = 5
+				}
+			}
+		}
+	}
+	effect = {
+		if = {
+			limit = {
+				from = {
+					has_country_flag = EDG_BOH_guerrilla_recapture_discount_flag
+				}
+			}
+			custom_tooltip = EDG_BOH_guerrilla_recapture_button.upgraded.tt
+			custom_tooltip = EDG_SPACE_TT
+			from = {
+				add_government_power = {
+					mechanic_type = EDG_BOH_develpment_storage_manpower_mechanic
+					power_type = EDG_BOH_develpment_storage_manpower
+					value = -3
+				}
+			}
+			add_devastation = -5
+		}
+		else = {
+			custom_tooltip = EDG_BOH_guerrilla_recapture_button.base.tt
+			custom_tooltip = EDG_SPACE_TT
+			from = {
+				add_government_power = {
+					mechanic_type = EDG_BOH_develpment_storage_manpower_mechanic
+					power_type = EDG_BOH_develpment_storage_manpower
+					value = -5
+				}
+			}
+		}
+		change_controller = from
+		add_province_modifier = {
+			name = EDG_BOH_guerrilla_recapture_cd
+			duration = 60
+		}
+		hidden_effect = {
+			from = {
+				change_variable = {
+					which = EDG_BOH_guerrilla_recapture_count
+					value = 1
+				}
+			}
+		}
+	}
+}
+
+custom_button = {
+	name = EDG_BOH_guerrilla_siege_raid_button
+	tooltip = EDG_BOH_guerrilla_siege_raid_button.tt
+	potential = {
+		from = {
+			has_disaster = EDG_BOH_sixth_crusade
+		}
+		owned_by = from
+		controlled_by = from
+		has_siege = yes
+	}
+	trigger = {
+		has_fort_building_trigger = yes
+		NOT = {
+			has_province_modifier = EDG_BOH_guerrilla_night_raid_prov
+		}
+		if = {
+			limit = {
+				from = {
+					has_country_flag = EDG_BOH_guerrilla_raid_upgrade_flag
+				}
+			}
+			from = {
+				manpower = 1.5
+				adm_power = 15
+				dip_power = 15
+				mil_power = 15
+			}
+		}
+		else = {
+			from = {
+				manpower = 2
+				adm_power = 20
+				dip_power = 20
+				mil_power = 20
+			}
+		}
+	}
+	effect = {
+		if = {
+			limit = {
+				from = {
+					has_country_flag = EDG_BOH_guerrilla_raid_upgrade_flag
+				}
+			}
+			custom_tooltip = EDG_BOH_guerrilla_siege_raid_button.upgraded.tt
+			custom_tooltip = EDG_SPACE_TT
+			from = {
+				add_manpower = -1.5
+				add_adm_power = -15
+				add_dip_power = -15
+				add_mil_power = -15
+			}
+			change_siege = -10
+		}
+		else = {
+			custom_tooltip = EDG_BOH_guerrilla_siege_raid_button.base.tt
+			custom_tooltip = EDG_SPACE_TT
+			from = {
+				add_manpower = -2
+				add_adm_power = -20
+				add_dip_power = -20
+				add_mil_power = -20
+			}
+			change_siege = -5
+		}
+		add_province_modifier = {
+			name = EDG_BOH_guerrilla_night_raid_prov
+			duration = 45
+		}
+		hidden_effect = {
+			from = {
+				change_variable = {
+					which = EDG_BOH_guerrilla_raid_count
+					value = 1
+				}
+			}
 		}
 	}
 }

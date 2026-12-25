@@ -1,0 +1,1851 @@
+namespace = EDG_BOHTestEvents
+
+# ==============================================================================
+# EDG_BOH 调试专用事件（全部为 hidden = yes + is_triggered_only = yes）
+# 控制台调用示例：event EDG_BOHTestEvents.1
+#
+# 编号索引：
+#   1  - 6  ：主线推进（跳过第一段 / 完美驾崩 / 重置 / 事件链推进至两大灾难前夕）
+#   10 - 16 ：转胡斯 / 第二段三条路线触发事件或静默切换（塔波尔/毕卡特） / 清空分支
+#   20 - 23 ：第三阶段任务树旗标切换（含 Pos 17-23 公社治理树自动配齐政体）
+#   100-115 ：逆位圣牌灾难（启动、线索、资源、影响力、30月、决战、毕卡特链、结算、重置）
+#   200-208 ：第六次胡斯十字军灾难（起手、无宣战启动、决议、游击升级与计数、月数、胜负结算、重置）
+#   300-307 ：发展度存储条、国力补给、通用扩展开关、后期里程碑、水晶之都、阶层与车垒
+#   400-405 ：公社治理树（Pos 17-23）专项测试（开局环境、接管计数、造核档位、里程碑事件、清整合冷却）
+#   500-510 ：塔波尔/公社圣杯远征战区切换与调试（战区 1-5 切换、解锁战区锁、战区事件、3_1 手测兵力、战区 4/5 完结）
+# ==============================================================================
+
+# ------------------------------------------------------------------------------
+# 一、主线与任务树阶段推进
+# ------------------------------------------------------------------------------
+
+# 1. 一键跳过第一段任务（纯设 flag 刷新任务树，不触发驾崩弹窗与割地/独立）
+country_event = {
+	id = EDG_BOHTestEvents.1
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		set_global_flag = EDG_death_of_Sigismund
+		swap_non_generic_missions = yes
+	}
+
+	option = {
+	}
+}
+
+# 2. 完整模拟第一段完美通关并触发西吉斯蒙德驾崩事件（保留 MEI/H07 与稳定度）
+country_event = {
+	id = EDG_BOHTestEvents.2
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		if = {
+			limit = {
+				NOT = { has_global_flag = EDG_death_of_Sigismund }
+			}
+			set_country_flag = EDG_BOH_mission_3_3_mei_keep
+			set_country_flag = EDG_BOH_mission_3_3_h07_keep
+			set_country_flag = EDG_BOH_mission_5_5_flag
+			complete_mission = EDG_BOH_mission_3_4
+			country_event = {
+				id = EDG_flavor_BOH.1
+			}
+		}
+		else = {
+			swap_non_generic_missions = yes
+		}
+	}
+
+	option = {
+	}
+}
+
+# 3. 重置第一段任务旗标（退回西吉斯蒙德驾崩前任务树）
+country_event = {
+	id = EDG_BOHTestEvents.3
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		clr_global_flag = EDG_death_of_Sigismund
+		swap_non_generic_missions = yes
+	}
+
+	option = {
+	}
+}
+
+# 4. 一键提进度至【逆位圣牌灾难】前夕（事件链推进：驾崩 -> 转胡斯 -> 战火再临 -> 塔波尔崛起）
+country_event = {
+	id = EDG_BOHTestEvents.4
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		if = {
+			limit = { NOT = { has_global_flag = EDG_death_of_Sigismund } }
+			set_country_flag = EDG_BOH_mission_3_3_mei_keep
+			set_country_flag = EDG_BOH_mission_3_3_h07_keep
+			set_country_flag = EDG_BOH_mission_5_5_flag
+			complete_mission = EDG_BOH_mission_3_4
+			country_event = {
+				id = EDG_flavor_BOH.1
+			}
+		}
+		if = {
+			limit = { NOT = { religion = hussite } }
+			change_religion = hussite
+		}
+		266 = {
+			if = {
+				limit = { NOT = { religion = hussite } }
+				change_religion = hussite
+			}
+		}
+		add_church_power = 200
+		complete_mission = EDG_BOH_mission_hussites_3_1
+		if = {
+			limit = { NOT = { has_reform = EDG_BOH_prague_clause } }
+			country_event = {
+				id = EDG_BOHEvents.2
+			}
+		}
+		clr_country_flag = EDG_BOH_inversion_of_tarot_end_flag
+		clr_country_flag = EDG_BOH_tarot_resolved_flag
+		clr_country_flag = EDG_BOH_crusade_missions_active_flag
+		clr_country_flag = EDG_BOH_tapol_conquest_missions_flag
+		clr_country_flag = EDG_BOH_grail_conquest_missions_flag
+		country_event = {
+			id = EDG_BOHEvents.10
+		}
+		swap_non_generic_missions = yes
+	}
+
+	option = {
+	}
+}
+
+# 5. 一键提进度至【第六次胡斯十字军灾难】前夕（事件驱动：经塔波尔路线，触发 EDG_BOHEvents.18）
+country_event = {
+	id = EDG_BOHTestEvents.5
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		if = {
+			limit = { NOT = { has_global_flag = EDG_death_of_Sigismund } }
+			set_country_flag = EDG_BOH_mission_3_3_mei_keep
+			set_country_flag = EDG_BOH_mission_3_3_h07_keep
+			set_country_flag = EDG_BOH_mission_5_5_flag
+			complete_mission = EDG_BOH_mission_3_4
+			country_event = {
+				id = EDG_flavor_BOH.1
+			}
+		}
+		if = {
+			limit = { NOT = { religion = hussite } }
+			change_religion = hussite
+		}
+		266 = {
+			if = {
+				limit = { NOT = { religion = hussite } }
+				change_religion = hussite
+			}
+		}
+		add_church_power = 200
+		complete_mission = EDG_BOH_mission_hussites_3_1
+		complete_mission = EDG_BOH_mission_hussites_3_4
+		complete_mission = EDG_BOH_mission_hussites_3_5
+		set_country_flag = EDG_BOH_inversion_of_tarot_end_flag
+		set_country_flag = EDG_BOH_tarot_resolved_flag
+		set_country_flag = EDG_BOH_tarot_tabor_victory_flag
+		set_country_flag = EDG_BOH_tarot_war_tabor_win_flag
+		clr_country_flag = EDG_BOH_sixth_crusade_chain_started_flag
+		clr_country_flag = EDG_BOH_sixth_crusade_active_flag
+		clr_country_flag = EDG_BOH_sixth_crusade_ended_flag
+		clr_country_flag = EDG_BOH_sixth_crusade_victory_flag
+		clr_country_flag = EDG_BOH_sixth_crusade_defeat_flag
+		clr_country_flag = EDG_BOH_sixth_crusade_init_done_flag
+		country_event = {
+			id = EDG_BOHEvents.18
+		}
+	}
+
+	option = {
+	}
+}
+
+# 6. 一键提进度至【第六次胡斯十字军灾难】前夕（事件驱动：经毕卡特路线，触发 EDG_BOHEvents.20）
+country_event = {
+	id = EDG_BOHTestEvents.6
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		if = {
+			limit = { NOT = { has_global_flag = EDG_death_of_Sigismund } }
+			set_country_flag = EDG_BOH_mission_3_3_mei_keep
+			set_country_flag = EDG_BOH_mission_3_3_h07_keep
+			set_country_flag = EDG_BOH_mission_5_5_flag
+			complete_mission = EDG_BOH_mission_3_4
+			country_event = {
+				id = EDG_flavor_BOH.1
+			}
+		}
+		if = {
+			limit = { NOT = { religion = hussite } }
+			change_religion = hussite
+		}
+		266 = {
+			if = {
+				limit = { NOT = { religion = hussite } }
+				change_religion = hussite
+			}
+		}
+		add_church_power = 200
+		complete_mission = EDG_BOH_mission_hussites_3_1
+		complete_mission = EDG_BOH_mission_hussites_3_4
+		complete_mission = EDG_BOH_mission_hussites_3_5
+		set_country_flag = EDG_BOH_inversion_of_tarot_end_flag
+		set_country_flag = EDG_BOH_tarot_resolved_flag
+		set_country_flag = EDG_BOH_tarot_tabor_victory_flag
+		set_country_flag = EDG_BOH_tarot_war_tabor_win_flag
+		set_country_flag = EDG_BOH_unlock_picart_flag
+		set_country_flag = EDG_BOH_picart_whisper_flag
+		clr_country_flag = EDG_BOH_sixth_crusade_chain_started_flag
+		clr_country_flag = EDG_BOH_sixth_crusade_active_flag
+		clr_country_flag = EDG_BOH_sixth_crusade_ended_flag
+		clr_country_flag = EDG_BOH_sixth_crusade_victory_flag
+		clr_country_flag = EDG_BOH_sixth_crusade_defeat_flag
+		clr_country_flag = EDG_BOH_sixth_crusade_init_done_flag
+		country_event = {
+			id = EDG_BOHEvents.20
+		}
+	}
+
+	option = {
+	}
+}
+
+# 10. 一键转胡斯派并在布拉格（266）生成胡斯宗教中心
+country_event = {
+	id = EDG_BOHTestEvents.10
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		if = {
+			limit = {
+				NOT = { religion = hussite }
+			}
+			change_religion = hussite
+		}
+		266 = {
+			if = {
+				limit = {
+					NOT = { religion = hussite }
+				}
+				change_religion = hussite
+			}
+			add_reform_center = hussite
+		}
+		add_church_power = 200
+	}
+
+	option = {
+	}
+}
+
+# 11. 触发【塔波尔正统派】路线事件（EDG_BOHEvents.18，自动完成 2_6 并换政体改革）
+country_event = {
+	id = EDG_BOHTestEvents.11
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		set_global_flag = EDG_death_of_Sigismund
+		if = {
+			limit = { NOT = { religion = hussite } }
+			change_religion = hussite
+		}
+		add_church_power = 200
+		clr_country_flag = EDG_BOH_grail_branch_flag
+		clr_country_flag = EDG_BOH_picart_branch_flag
+		country_event = {
+			id = EDG_BOHEvents.18
+		}
+	}
+
+	option = {
+	}
+}
+
+# 12. 触发【圣杯温和派】路线事件（EDG_BOHEvents.19，自动完成 3_6 并赋予四准则改革）
+country_event = {
+	id = EDG_BOHTestEvents.12
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		set_global_flag = EDG_death_of_Sigismund
+		if = {
+			limit = { NOT = { religion = hussite } }
+			change_religion = hussite
+		}
+		add_church_power = 200
+		clr_country_flag = EDG_BOH_tapol_government_flag
+		clr_country_flag = EDG_BOH_picart_branch_flag
+		if = {
+			limit = { NOT = { government = monarchy } }
+			change_government = monarchy
+		}
+		add_government_reform = EDG_BOH_prague_clause
+		country_event = {
+			id = EDG_BOHEvents.19
+		}
+	}
+
+	option = {
+	}
+}
+
+# 13. 触发【毕卡特公社】路线事件（EDG_BOHEvents.20，自动完成 4_6 并换政体改革）
+country_event = {
+	id = EDG_BOHTestEvents.13
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		set_global_flag = EDG_death_of_Sigismund
+		if = {
+			limit = { NOT = { religion = hussite } }
+			change_religion = hussite
+		}
+		add_church_power = 200
+		clr_country_flag = EDG_BOH_grail_branch_flag
+		set_country_flag = EDG_BOH_unlock_picart_flag
+		set_country_flag = EDG_BOH_picart_whisper_flag
+		country_event = {
+			id = EDG_BOHEvents.20
+		}
+	}
+
+	option = {
+	}
+}
+
+# 14. 清空第二段第 6 行路线旗标（注：EU4 已完成的 mission 无法脚本回退，仅清旗标与刷新任务）
+country_event = {
+	id = EDG_BOHTestEvents.14
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		clr_country_flag = EDG_BOH_pos6_path_chosen_flag
+		clr_country_flag = EDG_BOH_tapol_government_flag
+		clr_country_flag = EDG_BOH_grail_branch_flag
+		clr_country_flag = EDG_BOH_picart_branch_flag
+		swap_non_generic_missions = yes
+	}
+
+	option = {
+	}
+}
+
+# 15. 静默切换为【塔波尔公社】政体与旗标（不弹窗、不自动触发第六次十字军起手链）
+country_event = {
+	id = EDG_BOHTestEvents.15
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		set_global_flag = EDG_death_of_Sigismund
+		if = {
+			limit = { NOT = { religion = hussite } }
+			change_religion = hussite
+		}
+		add_church_power = 200
+		clr_country_flag = EDG_BOH_grail_branch_flag
+		clr_country_flag = EDG_BOH_picart_branch_flag
+		set_country_flag = EDG_BOH_pos6_path_chosen_flag
+		set_country_flag = EDG_BOH_tapol_government_flag
+		complete_mission = EDG_BOH_mission_hussites_2_6
+		if = {
+			limit = { NOT = { government = theocracy } }
+			change_government = theocracy
+		}
+		add_government_reform = EDG_BOH_commune_of_tabor
+		swap_non_generic_missions = yes
+	}
+
+	option = {
+	}
+}
+
+# 16. 静默切换为【毕卡特公社】政体与旗标（不弹窗、不自动触发第六次十字军起手链）
+country_event = {
+	id = EDG_BOHTestEvents.16
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		set_global_flag = EDG_death_of_Sigismund
+		if = {
+			limit = { NOT = { religion = hussite } }
+			change_religion = hussite
+		}
+		add_church_power = 200
+		clr_country_flag = EDG_BOH_grail_branch_flag
+		set_country_flag = EDG_BOH_pos6_path_chosen_flag
+		set_country_flag = EDG_BOH_tapol_government_flag
+		set_country_flag = EDG_BOH_picart_branch_flag
+		set_country_flag = EDG_BOH_unlock_picart_flag
+		set_country_flag = EDG_BOH_picart_whisper_flag
+		complete_mission = EDG_BOH_mission_hussites_4_6
+		if = {
+			limit = { NOT = { government = republic } }
+			change_government = republic
+		}
+		add_government_reform = EDG_BOH_picart_commune
+		swap_non_generic_missions = yes
+	}
+
+	option = {
+	}
+}
+
+# 20. 激活第三阶段【第六次十字军游击战】任务树旗标并刷新任务
+country_event = {
+	id = EDG_BOHTestEvents.20
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		set_global_flag = EDG_death_of_Sigismund
+		clr_country_flag = EDG_BOH_tapol_conquest_missions_flag
+		clr_country_flag = EDG_BOH_grail_conquest_missions_flag
+		clr_country_flag = EDG_BOH_sixth_crusade_ended_flag
+		clr_country_flag = EDG_BOH_hide_council_missions_flag
+		set_country_flag = EDG_BOH_crusade_missions_active_flag
+		swap_non_generic_missions = yes
+	}
+
+	option = {
+	}
+}
+
+# 21. 激活第三阶段【塔波尔/公社治理】任务树旗标并刷新任务（若尚未处于公社政体则自动切入塔波尔公社，确保 Pos 17-23 正常显示）
+country_event = {
+	id = EDG_BOHTestEvents.21
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		set_global_flag = EDG_death_of_Sigismund
+		if = {
+			limit = { NOT = { religion = hussite } }
+			change_religion = hussite
+		}
+		if = {
+			limit = {
+				NOT = { has_reform = EDG_BOH_commune_of_tabor }
+				NOT = { has_reform = EDG_BOH_picart_commune }
+			}
+			if = {
+				limit = { NOT = { government = theocracy } }
+				change_government = theocracy
+			}
+			add_government_reform = EDG_BOH_commune_of_tabor
+			set_country_flag = EDG_BOH_pos6_path_chosen_flag
+			set_country_flag = EDG_BOH_tapol_government_flag
+		}
+		clr_country_flag = EDG_BOH_crusade_missions_active_flag
+		clr_country_flag = EDG_BOH_grail_conquest_missions_flag
+		clr_country_flag = EDG_BOH_tapol_theater_2_flag
+		clr_country_flag = EDG_BOH_tapol_theater_3_flag
+		clr_country_flag = EDG_BOH_tapol_theater_4_flag
+		clr_country_flag = EDG_BOH_tapol_theater_5_flag
+		clr_country_flag = EDG_BOH_tapol_theater_locked_flag
+		set_country_flag = EDG_BOH_tapol_conquest_missions_flag
+		swap_non_generic_missions = yes
+	}
+
+	option = {
+	}
+}
+
+# 22. 激活第三阶段【圣杯征服】任务树旗标并刷新任务
+country_event = {
+	id = EDG_BOHTestEvents.22
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		set_global_flag = EDG_death_of_Sigismund
+		clr_country_flag = EDG_BOH_crusade_missions_active_flag
+		clr_country_flag = EDG_BOH_tapol_conquest_missions_flag
+		set_country_flag = EDG_BOH_grail_conquest_missions_flag
+		swap_non_generic_missions = yes
+	}
+
+	option = {
+	}
+}
+
+# 23. 退出第三阶段任务树，退回胡斯初始任务树
+country_event = {
+	id = EDG_BOHTestEvents.23
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		set_global_flag = EDG_death_of_Sigismund
+		clr_country_flag = EDG_BOH_crusade_missions_active_flag
+		clr_country_flag = EDG_BOH_tapol_conquest_missions_flag
+		clr_country_flag = EDG_BOH_grail_conquest_missions_flag
+		clr_country_flag = EDG_BOH_sixth_crusade_ended_flag
+		clr_country_flag = EDG_BOH_hide_council_missions_flag
+		clr_country_flag = EDG_BOH_tapol_theater_2_flag
+		clr_country_flag = EDG_BOH_tapol_theater_3_flag
+		clr_country_flag = EDG_BOH_tapol_theater_4_flag
+		clr_country_flag = EDG_BOH_tapol_theater_5_flag
+		clr_country_flag = EDG_BOH_tapol_theater_locked_flag
+		swap_non_generic_missions = yes
+	}
+
+	option = {
+	}
+}
+
+# ------------------------------------------------------------------------------
+# 二、逆位圣牌灾难（EDG_BOH_inversion_of_tarot）专项调试
+# ------------------------------------------------------------------------------
+
+# 100. 一键启动逆位圣牌灾难（满足要求 + 清结束旗标 + 拉满 100% 进度，次月爆发）
+country_event = {
+	id = EDG_BOHTestEvents.100
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		if = {
+			limit = { NOT = { religion = hussite } }
+			change_religion = hussite
+		}
+		set_global_flag = EDG_BOH_rise_of_tapol_flag
+		clr_country_flag = EDG_BOH_inversion_of_tarot_end_flag
+		clr_country_flag = EDG_BOH_tarot_resolved_flag
+		add_disaster_progress = {
+			disaster = EDG_BOH_inversion_of_tarot
+			value = 100
+		}
+	}
+
+	option = {
+	}
+}
+
+# 101. 仅满足逆位圣牌灾难前置条件（不拉进度条，自然每月 +25% 读条）
+country_event = {
+	id = EDG_BOHTestEvents.101
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		if = {
+			limit = { NOT = { religion = hussite } }
+			change_religion = hussite
+		}
+		set_global_flag = EDG_BOH_rise_of_tapol_flag
+		clr_country_flag = EDG_BOH_inversion_of_tarot_end_flag
+		clr_country_flag = EDG_BOH_tarot_resolved_flag
+	}
+
+	option = {
+	}
+}
+
+# 102. 开启塔罗牌面板并解锁前 3 条线索（含新旗标 EDG_BOH_unlock_tarot_window_flag）
+country_event = {
+	id = EDG_BOHTestEvents.102
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		clr_country_flag = EDG_BOH_disable_tarot_window_flag
+		set_country_flag = EDG_BOH_unlock_tarot_window_flag
+		if = {
+			limit = { NOT = { has_country_flag = EDG_BOH_enable_tarot_window_flag } }
+			set_country_flag = EDG_BOH_enable_tarot_window_flag
+			EDG_BOH_index_initialize_effect = yes
+		}
+		set_country_flag = EDG_BOH_start_survey_flag
+		set_country_flag = EDG_BOH_has_clue_flag
+		if = {
+			limit = {
+				NOT = {
+					check_variable = {
+						which = EDG_BOH_clue_var
+						value = 3
+					}
+				}
+			}
+			set_variable = {
+				which = EDG_BOH_clue_var
+				value = 3
+			}
+		}
+	}
+
+	option = {
+	}
+}
+
+# 103. 开启塔罗牌面板并解锁全部 21 张牌底线索
+country_event = {
+	id = EDG_BOHTestEvents.103
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		clr_country_flag = EDG_BOH_disable_tarot_window_flag
+		set_country_flag = EDG_BOH_unlock_tarot_window_flag
+		if = {
+			limit = { NOT = { has_country_flag = EDG_BOH_enable_tarot_window_flag } }
+			set_country_flag = EDG_BOH_enable_tarot_window_flag
+			EDG_BOH_index_initialize_effect = yes
+		}
+		set_country_flag = EDG_BOH_start_survey_flag
+		set_country_flag = EDG_BOH_has_clue_flag
+		set_variable = {
+			which = EDG_BOH_clue_var
+			value = 21
+		}
+	}
+
+	option = {
+	}
+}
+
+# 104. 补满塔罗牌决战三项资源（士气/补给/人力全部拉满至上限 250）
+country_event = {
+	id = EDG_BOHTestEvents.104
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		EDG_BOH_tarot_resource_effect = {
+			morale = 250
+			supply = 250
+			manpower = 250
+		}
+	}
+
+	option = {
+	}
+}
+
+# 105. 圣杯派影响力 +100
+country_event = {
+	id = EDG_BOHTestEvents.105
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		EDG_BOH_tarot_influence_effect = {
+			grail = 100
+		}
+	}
+
+	option = {
+	}
+}
+
+# 106. 塔波尔派影响力 +100
+country_event = {
+	id = EDG_BOHTestEvents.106
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		EDG_BOH_tarot_influence_effect = {
+			tabor = 100
+		}
+	}
+
+	option = {
+	}
+}
+
+# 107. 跳过 30 个月等待（下月 .300 自动完成 3_5 并触发归正大会，且解锁「挥师决战」决议）
+country_event = {
+	id = EDG_BOHTestEvents.107
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		if = {
+			limit = {
+				NOT = {
+					check_variable = {
+						which = EDG_BOH_tarot_months_var
+						value = 30
+					}
+				}
+			}
+			set_variable = {
+				which = EDG_BOH_tarot_months_var
+				value = 30
+			}
+		}
+	}
+
+	option = {
+	}
+}
+
+# 108. 补满资源并直接触发塔罗牌决战主线（EDG_BOHDisasterEvents.500）
+country_event = {
+	id = EDG_BOHTestEvents.108
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		if = {
+			limit = {
+				NOT = { has_country_flag = EDG_BOH_tarot_support_grail_flag }
+				NOT = { has_country_flag = EDG_BOH_tarot_support_tabor_flag }
+			}
+			set_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 250
+			supply = 250
+			manpower = 250
+		}
+		set_variable = {
+			which = EDG_BOH_tarot_months_var
+			value = 30
+		}
+		complete_mission = EDG_BOH_mission_hussites_3_5
+		set_country_flag = EDG_BOH_tarot_synod_fired_flag
+		set_country_flag = EDG_BOH_tarot_war_started_flag
+		country_event = {
+			id = EDG_BOHDisasterEvents.500
+		}
+	}
+
+	option = {
+	}
+}
+
+# 109. 立即以【圣杯派胜利】触发灾难结束（下月自动走 on_end = .400 弹出结算并分发 .19）
+country_event = {
+	id = EDG_BOHTestEvents.109
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		clr_country_flag = EDG_BOH_tarot_war_tabor_win_flag
+		clr_country_flag = EDG_BOH_tarot_tabor_victory_flag
+		clr_country_flag = EDG_BOH_tarot_no_victory_flag
+		set_country_flag = EDG_BOH_tarot_war_grail_win_flag
+		set_country_flag = EDG_BOH_tarot_resolved_flag
+	}
+
+	option = {
+	}
+}
+
+# 110. 立即以【塔波尔派胜利】触发灾难结束（下月自动走 on_end = .400 弹出结算并分发 .18/.20）
+country_event = {
+	id = EDG_BOHTestEvents.110
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		clr_country_flag = EDG_BOH_tarot_war_grail_win_flag
+		clr_country_flag = EDG_BOH_tarot_grail_victory_flag
+		clr_country_flag = EDG_BOH_tarot_no_victory_flag
+		set_country_flag = EDG_BOH_tarot_war_tabor_win_flag
+		set_country_flag = EDG_BOH_tarot_resolved_flag
+	}
+
+	option = {
+	}
+}
+
+# 111. 全面重置逆位圣牌灾难旗标与变量（便于重复测试）
+country_event = {
+	id = EDG_BOHTestEvents.111
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		clr_country_flag = EDG_BOH_inversion_of_tarot_end_flag
+		clr_country_flag = EDG_BOH_tarot_resolved_flag
+		clr_country_flag = EDG_BOH_tarot_grail_victory_flag
+		clr_country_flag = EDG_BOH_tarot_tabor_victory_flag
+		clr_country_flag = EDG_BOH_tarot_no_victory_flag
+		clr_country_flag = EDG_BOH_tarot_war_started_flag
+		clr_country_flag = EDG_BOH_tarot_war_grail_win_flag
+		clr_country_flag = EDG_BOH_tarot_war_tabor_win_flag
+		clr_country_flag = EDG_BOH_tarot_attacker_tabor_flag
+		clr_country_flag = EDG_BOH_tarot_attacker_grail_flag
+		clr_country_flag = EDG_BOH_tarot_520_started_flag
+		clr_country_flag = EDG_BOH_tarot_vysehrad_taken_flag
+		clr_country_flag = EDG_BOH_tarot_522_started_flag
+		clr_country_flag = EDG_BOH_tarot_luznice_breached_flag
+		clr_country_flag = EDG_BOH_tarot_synod_fired_flag
+		clr_country_flag = EDG_BOH_unlock_tarot_window_flag
+		clr_country_flag = EDG_BOH_enable_tarot_window_flag
+		clr_country_flag = EDG_BOH_disable_tarot_window_flag
+		clr_country_flag = EDG_BOH_start_survey_flag
+		clr_country_flag = EDG_BOH_has_clue_flag
+		clr_country_flag = EDG_BOH_tarot_all_investigated_flag
+		clr_country_flag = EDG_BOH_tarot_support_grail_flag
+		clr_country_flag = EDG_BOH_tarot_support_tabor_flag
+		clr_country_flag = EDG_BOH_unlock_picart_flag
+		clr_country_flag = EDG_BOH_tarot_state_grail_flag
+		clr_country_flag = EDG_BOH_tarot_state_tabor_flag
+		clr_country_flag = EDG_BOH_tarot_state_stalemate_flag
+		remove_country_modifier = EDG_BOH_tarot_state_grail
+		remove_country_modifier = EDG_BOH_tarot_state_tabor
+		remove_country_modifier = EDG_BOH_tarot_state_stalemate
+		set_variable = { which = EDG_BOH_clue_var value = 0 }
+		set_variable = { which = EDG_BOH_tarot_investigated_count_var value = 0 }
+		set_variable = { which = EDG_BOH_tarot_months_var value = 0 }
+		set_variable = { which = EDG_BOH_tarot_state_months_var value = 0 }
+		set_variable = { which = EDG_BOH_tarot_tick_var value = 0 }
+		EDG_BOH_tarot_sync_compare_vars_effect = yes
+	}
+
+	option = {
+	}
+}
+
+# 112. 直接解锁毕卡特秘密线条件（配合 .110 在 .400 中可选毕卡特选项）
+country_event = {
+	id = EDG_BOHTestEvents.112
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		set_country_flag = EDG_BOH_unlock_picart_flag
+		set_country_flag = EDG_BOH_picart_whisper_flag
+	}
+
+	option = {
+	}
+}
+
+# 113. 在灾难中直接触发分歧起点事件链（EDG_BOHEvents.16 -> 自动衔接选边事件 .1）
+country_event = {
+	id = EDG_BOHTestEvents.113
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		complete_mission = EDG_BOH_mission_hussites_3_4
+		country_event = {
+			id = EDG_BOHEvents.16
+		}
+	}
+
+	option = {
+	}
+}
+
+# 114. 直接触发布拉格归正大会（EDG_BOHEvents.17）
+country_event = {
+	id = EDG_BOHTestEvents.114
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		set_country_flag = EDG_BOH_tarot_synod_fired_flag
+		complete_mission = EDG_BOH_mission_hussites_3_5
+		country_event = {
+			id = EDG_BOHEvents.17
+		}
+	}
+
+	option = {
+	}
+}
+
+# 115. 触发毕卡特交涉解锁事件链（EDG_BOHDisasterEvents.25 -> .26 -> .27 -> .28）
+country_event = {
+	id = EDG_BOHTestEvents.115
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		country_event = {
+			id = EDG_BOHDisasterEvents.25
+		}
+	}
+
+	option = {
+	}
+}
+
+# ------------------------------------------------------------------------------
+# 三、第六次胡斯十字军灾难（EDG_BOH_sixth_crusade）调试
+# ------------------------------------------------------------------------------
+
+# 200. 一键触发第六次胡斯十字军完整起手链（寻找领袖并宣战 -> 启动灾难）
+country_event = {
+	id = EDG_BOHTestEvents.200
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		clr_country_flag = EDG_BOH_sixth_crusade_ended_flag
+		clr_country_flag = EDG_BOH_sixth_crusade_victory_flag
+		clr_country_flag = EDG_BOH_sixth_crusade_defeat_flag
+		clr_country_flag = EDG_BOH_sixth_crusade_init_done_flag
+		set_country_flag = EDG_BOH_sixth_crusade_chain_started_flag
+		country_event = {
+			id = EDG_BOHDisasterEvents.600
+		}
+	}
+
+	option = {
+	}
+}
+
+# 201. 仅开启第六次胡斯十字军灾难状态（不自动向外宣战，次月爆发）
+country_event = {
+	id = EDG_BOHTestEvents.201
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		clr_country_flag = EDG_BOH_sixth_crusade_ended_flag
+		clr_country_flag = EDG_BOH_sixth_crusade_victory_flag
+		clr_country_flag = EDG_BOH_sixth_crusade_defeat_flag
+		clr_country_flag = EDG_BOH_sixth_crusade_init_done_flag
+		set_country_flag = EDG_BOH_sixth_crusade_active_flag
+		add_disaster_progress = {
+			disaster = EDG_BOH_sixth_crusade
+			value = 100
+		}
+	}
+
+	option = {
+	}
+}
+
+# 202. 解锁全部 4 个十字军战时调度决议并清除冷却
+country_event = {
+	id = EDG_BOHTestEvents.202
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		set_country_flag = EDG_BOH_unlock_crusade_dec_manpower_flag
+		set_country_flag = EDG_BOH_unlock_crusade_dec_tax_conv_flag
+		set_country_flag = EDG_BOH_unlock_crusade_dec_prod_conv_flag
+		set_country_flag = EDG_BOH_unlock_crusade_dec_relief_flag
+		remove_country_modifier = EDG_BOH_crusade_dec_manpower_cd
+		remove_country_modifier = EDG_BOH_crusade_dec_tax_conv_cd
+		remove_country_modifier = EDG_BOH_crusade_dec_prod_conv_cd
+		remove_country_modifier = EDG_BOH_crusade_dec_relief_cd
+	}
+
+	option = {
+	}
+}
+
+# 203. 立即以【第六次十字军胜利】结算结束（触发 EDG_BOHDisasterEvents.608 白和并清理）
+country_event = {
+	id = EDG_BOHTestEvents.203
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		set_country_flag = EDG_BOH_sixth_crusade_victory_flag
+		country_event = {
+			id = EDG_BOHDisasterEvents.608
+		}
+	}
+
+	option = {
+	}
+}
+
+# 204. 重置第六次胡斯十字军灾难旗标与计数（便于重复测试）
+country_event = {
+	id = EDG_BOHTestEvents.204
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		clr_country_flag = EDG_BOH_sixth_crusade_chain_started_flag
+		clr_country_flag = EDG_BOH_sixth_crusade_active_flag
+		clr_country_flag = EDG_BOH_sixth_crusade_ended_flag
+		clr_country_flag = EDG_BOH_sixth_crusade_victory_flag
+		clr_country_flag = EDG_BOH_sixth_crusade_defeat_flag
+		clr_country_flag = EDG_BOH_sixth_crusade_init_done_flag
+		clr_country_flag = EDG_BOH_crusade_missions_active_flag
+		clr_country_flag = EDG_BOH_hide_council_missions_flag
+		set_variable = { which = EDG_BOH_crusade_months value = 0 }
+		set_variable = { which = EDG_BOH_crusade_month_bonus value = 0 }
+		set_variable = { which = EDG_BOH_crusade_ws_relax value = 0 }
+		set_variable = { which = EDG_BOH_guerrilla_recapture_count value = 0 }
+		set_variable = { which = EDG_BOH_guerrilla_raid_count value = 0 }
+		every_owned_province = {
+			limit = { has_province_modifier = EDG_BOH_guerrilla_quagmire_prov }
+			remove_province_modifier = EDG_BOH_guerrilla_quagmire_prov
+		}
+		swap_non_generic_missions = yes
+	}
+
+	option = {
+	}
+}
+
+# 205. 强化游击按钮并清除全境游击冷却，额外增加 24 个月十字军月数加成
+country_event = {
+	id = EDG_BOHTestEvents.205
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		set_country_flag = EDG_BOH_guerrilla_recapture_discount_flag
+		set_country_flag = EDG_BOH_guerrilla_raid_upgrade_flag
+		every_owned_province = {
+			remove_province_modifier = EDG_BOH_guerrilla_recapture_cd
+			remove_province_modifier = EDG_BOH_guerrilla_night_raid_prov
+		}
+		change_variable = {
+			which = EDG_BOH_crusade_month_bonus
+			value = 24
+		}
+	}
+
+	option = {
+	}
+}
+
+# 206. 十字军持续月数 +36（便于测试 .607 月度阶梯胜利判定）
+country_event = {
+	id = EDG_BOHTestEvents.206
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		change_variable = {
+			which = EDG_BOH_crusade_months
+			value = 36
+		}
+	}
+
+	option = {
+	}
+}
+
+# 207. 触发【第六次十字军战败】结算事件（EDG_BOHDisasterEvents.609）
+country_event = {
+	id = EDG_BOHTestEvents.207
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		country_event = {
+			id = EDG_BOHDisasterEvents.609
+		}
+	}
+
+	option = {
+	}
+}
+
+# 208. 补齐游击光复/夜袭次数与持续月数（用于直接验收 EDG_BOH_mission_crusade_2_4 等任务）
+country_event = {
+	id = EDG_BOHTestEvents.208
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		change_variable = {
+			which = EDG_BOH_guerrilla_recapture_count
+			value = 10
+		}
+		change_variable = {
+			which = EDG_BOH_guerrilla_raid_count
+			value = 7
+		}
+		if = {
+			limit = {
+				NOT = {
+					check_variable = {
+						which = EDG_BOH_crusade_months
+						value = 30
+					}
+				}
+			}
+			set_variable = {
+				which = EDG_BOH_crusade_months
+				value = 30
+			}
+		}
+	}
+
+	option = {
+	}
+}
+
+# ------------------------------------------------------------------------------
+# 四、独有机制、里程碑事件与国力辅助
+# ------------------------------------------------------------------------------
+
+# 300. 三套发展度存储条各 +1000（可多次调用叠加，上限 10000）
+country_event = {
+	id = EDG_BOHTestEvents.300
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		add_government_power = {
+			mechanic_type = EDG_BOH_develpment_storage_tax_mechanic
+			power_type = EDG_BOH_develpment_storage_tax
+			value = 1000
+		}
+		add_government_power = {
+			mechanic_type = EDG_BOH_develpment_storage_production_mechanic
+			power_type = EDG_BOH_develpment_storage_production
+			value = 1000
+		}
+		add_government_power = {
+			mechanic_type = EDG_BOH_develpment_storage_manpower_mechanic
+			power_type = EDG_BOH_develpment_storage_manpower
+			value = 1000
+		}
+	}
+
+	option = {
+	}
+}
+
+# 301. 清空三套发展度存储条
+country_event = {
+	id = EDG_BOHTestEvents.301
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		add_government_power = {
+			mechanic_type = EDG_BOH_develpment_storage_tax_mechanic
+			power_type = EDG_BOH_develpment_storage_tax
+			value = -10000
+		}
+		add_government_power = {
+			mechanic_type = EDG_BOH_develpment_storage_production_mechanic
+			power_type = EDG_BOH_develpment_storage_production
+			value = -10000
+		}
+		add_government_power = {
+			mechanic_type = EDG_BOH_develpment_storage_manpower_mechanic
+			power_type = EDG_BOH_develpment_storage_manpower
+			value = -10000
+		}
+	}
+
+	option = {
+	}
+}
+
+# 302. 常规国力补给包（金币/三色点数/人力/稳定/教会力量/改革进度）
+country_event = {
+	id = EDG_BOHTestEvents.302
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		add_treasury = 5000
+		add_adm_power = 999
+		add_dip_power = 999
+		add_mil_power = 999
+		add_manpower = 50
+		add_stability = 3
+		add_church_power = 200
+		change_government_reform_progress = 500
+		add_legitimacy = 100
+		add_devotion = 100
+		add_republican_tradition = 100
+	}
+
+	option = {
+	}
+}
+
+# 303. 解锁任务通用扩展功能旗标（核心获取、人力建筑面板、扩展建筑组等）
+country_event = {
+	id = EDG_BOHTestEvents.303
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		set_country_flag = EDG_BOH_get_core_from_gm_flag
+		set_country_flag = EDG_enable_manpower_building_window_flag
+		set_country_flag = EDG_enable_expand_building_group_flag
+		set_country_flag = EDG_enable_expand_building_artillery_foundry_flag
+		set_country_flag = EDG_enable_expand_building_pasture_flag
+		set_country_flag = EDG_enable_expand_building_fortress_flag
+		set_country_flag = EDG_enable_expand_building_mine_flag
+		set_country_flag = EDG_enable_build_baseball_flag
+	}
+
+	option = {
+	}
+}
+
+# 304. 触发第二段共有线尾声里程碑事件（行政重塑 .21 + 狂想曲 .22 + 地上天国 .23）
+country_event = {
+	id = EDG_BOHTestEvents.304
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		country_event = { id = EDG_BOHEvents.21 }
+		country_event = { id = EDG_BOHEvents.22 }
+		country_event = { id = EDG_BOHEvents.23 }
+	}
+
+	option = {
+	}
+}
+
+# 305. 改造 1771 为「水晶之都」达标状态，并给布拉格（266）补齐大学与降自治
+country_event = {
+	id = EDG_BOHTestEvents.305
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		1771 = {
+			if = {
+				limit = { owned_by = root }
+				add_local_autonomy = -100
+				if = {
+					limit = { NOT = { base_production = 10 } }
+					add_base_production = 10
+				}
+				if = {
+					limit = { NOT = { development = 30 } }
+					add_base_tax = 10
+					add_base_manpower = 10
+				}
+				if = {
+					limit = {
+						NOT = { has_building = temple }
+						NOT = { has_building = cathedral }
+						NOT = { has_building = courthouse }
+						NOT = { has_building = town_hall }
+						NOT = { has_building = state_house }
+					}
+					add_building = temple
+				}
+				if = {
+					limit = {
+						NOT = { has_building = workshop }
+						NOT = { has_building = counting_house }
+					}
+					add_building = workshop
+				}
+				if = {
+					limit = {
+						NOT = { has_building = marketplace }
+						NOT = { has_building = trade_depot }
+						NOT = { has_building = stock_exchange }
+					}
+					add_building = marketplace
+				}
+			}
+		}
+		266 = {
+			if = {
+				limit = { owned_by = root }
+				add_local_autonomy = -100
+				if = {
+					limit = { NOT = { has_building = university } }
+					add_building = university
+				}
+			}
+		}
+	}
+
+	option = {
+	}
+}
+
+# 306. 拉满四大阶层忠诚度（贵族、教士、市民、农民）
+country_event = {
+	id = EDG_BOHTestEvents.306
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		add_estate_loyalty = { estate = estate_nobles loyalty = 40 }
+		add_estate_loyalty = { estate = estate_church loyalty = 40 }
+		add_estate_loyalty = { estate = estate_burghers loyalty = 40 }
+		add_estate_loyalty = { estate = estate_EDG_peasants loyalty = 40 }
+	}
+
+	option = {
+	}
+}
+
+# 307. 备齐「战争车垒」条件并尝试触发古莱戈罗德事件（EDG_BOHEvents.500）
+country_event = {
+	id = EDG_BOHTestEvents.307
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		set_variable = {
+			which = EDG_BOH_build_baseball_var
+			value = 10
+		}
+		set_country_flag = EDG_BOH_mission_hussites_3_10_flag
+		set_country_flag = EDG_enable_build_baseball_flag
+		clr_country_flag = EDG_already_use_gulay_gorod_flag
+		if = {
+			limit = {
+				mil_tech = 6
+				unit_type = EDG_Peasant_groups
+			}
+			country_event = {
+				id = EDG_BOHEvents.500
+			}
+		}
+	}
+
+	option = {
+	}
+}
+
+# ------------------------------------------------------------------------------
+# 五、公社治理任务树（Pos 17-23）与一键造核专项调试
+# ------------------------------------------------------------------------------
+
+# 400. 一键进入【公社治理（Pos 17-23）】测试态（胡斯 + 塔波尔公社 + 刷新任务树 + 发展度存储各+500 + 基础补给）
+country_event = {
+	id = EDG_BOHTestEvents.400
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		set_global_flag = EDG_death_of_Sigismund
+		if = {
+			limit = { NOT = { religion = hussite } }
+			change_religion = hussite
+		}
+		add_church_power = 200
+		if = {
+			limit = {
+				NOT = { has_reform = EDG_BOH_commune_of_tabor }
+				NOT = { has_reform = EDG_BOH_picart_commune }
+			}
+			if = {
+				limit = { NOT = { government = theocracy } }
+				change_government = theocracy
+			}
+			add_government_reform = EDG_BOH_commune_of_tabor
+			set_country_flag = EDG_BOH_pos6_path_chosen_flag
+			set_country_flag = EDG_BOH_tapol_government_flag
+		}
+		clr_country_flag = EDG_BOH_crusade_missions_active_flag
+		clr_country_flag = EDG_BOH_grail_conquest_missions_flag
+		clr_country_flag = EDG_BOH_tapol_theater_2_flag
+		clr_country_flag = EDG_BOH_tapol_theater_3_flag
+		clr_country_flag = EDG_BOH_tapol_theater_4_flag
+		clr_country_flag = EDG_BOH_tapol_theater_5_flag
+		clr_country_flag = EDG_BOH_tapol_theater_locked_flag
+		set_country_flag = EDG_BOH_tapol_conquest_missions_flag
+		add_government_power = {
+			mechanic_type = EDG_BOH_develpment_storage_tax_mechanic
+			power_type = EDG_BOH_develpment_storage_tax
+			value = 500
+		}
+		add_government_power = {
+			mechanic_type = EDG_BOH_develpment_storage_production_mechanic
+			power_type = EDG_BOH_develpment_storage_production
+			value = 500
+		}
+		add_government_power = {
+			mechanic_type = EDG_BOH_develpment_storage_manpower_mechanic
+			power_type = EDG_BOH_develpment_storage_manpower
+			value = 500
+		}
+		add_treasury = 2000
+		add_adm_power = 500
+		add_dip_power = 500
+		add_mil_power = 500
+		swap_non_generic_missions = yes
+	}
+
+	option = {
+	}
+}
+
+# 401. 公社战时接管省份计数 +25（可叠加，用于验收 1_19 战地接收与 1_21 战地供给网）
+country_event = {
+	id = EDG_BOHTestEvents.401
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		change_variable = {
+			which = EDG_BOH_commune_seized_provinces_var
+			value = 25
+		}
+	}
+
+	option = {
+	}
+}
+
+# 402. 解锁【一键公社造核】决议（完成 3_17 公社章程 + 补三项存储条各 +200）
+country_event = {
+	id = EDG_BOHTestEvents.402
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		complete_mission = EDG_BOH_mission_commune_3_17
+		add_government_power = {
+			mechanic_type = EDG_BOH_develpment_storage_tax_mechanic
+			power_type = EDG_BOH_develpment_storage_tax
+			value = 200
+		}
+		add_government_power = {
+			mechanic_type = EDG_BOH_develpment_storage_production_mechanic
+			power_type = EDG_BOH_develpment_storage_production
+			value = 200
+		}
+		add_government_power = {
+			mechanic_type = EDG_BOH_develpment_storage_manpower_mechanic
+			power_type = EDG_BOH_develpment_storage_manpower
+			value = 200
+		}
+	}
+
+	option = {
+	}
+}
+
+# 403. 一键完成全部 15 个公社治理任务（Pos 17-23，用于测满级四桶造核减费与战时接管满档效果）
+country_event = {
+	id = EDG_BOHTestEvents.403
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		complete_mission = EDG_BOH_mission_commune_3_17
+		complete_mission = EDG_BOH_mission_commune_2_18
+		complete_mission = EDG_BOH_mission_commune_3_18
+		complete_mission = EDG_BOH_mission_commune_4_18
+		complete_mission = EDG_BOH_mission_commune_1_19
+		complete_mission = EDG_BOH_mission_commune_5_19
+		complete_mission = EDG_BOH_mission_commune_2_20
+		complete_mission = EDG_BOH_mission_commune_3_20
+		complete_mission = EDG_BOH_mission_commune_4_20
+		complete_mission = EDG_BOH_mission_commune_1_21
+		complete_mission = EDG_BOH_mission_commune_5_21
+		complete_mission = EDG_BOH_mission_commune_2_22
+		complete_mission = EDG_BOH_mission_commune_3_22
+		complete_mission = EDG_BOH_mission_commune_4_22
+		complete_mission = EDG_BOH_mission_commune_3_23
+		swap_non_generic_missions = yes
+	}
+
+	option = {
+	}
+}
+
+# 404. 触发公社治理树三大里程碑事件（群山之外的弟兄 .24 + 方言自治权 .25 + 千年王国 .26）
+country_event = {
+	id = EDG_BOHTestEvents.404
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		country_event = { id = EDG_BOHEvents.24 }
+		country_event = { id = EDG_BOHEvents.25 }
+		country_event = { id = EDG_BOHEvents.26 }
+	}
+
+	option = {
+	}
+}
+
+# 405. 清除全国所有省份的「公社整合」缓冲修正（便于立即重复测试一键公社造核）
+country_event = {
+	id = EDG_BOHTestEvents.405
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		every_owned_province = {
+			limit = {
+				OR = {
+					has_province_modifier = EDG_BOH_commune_integration_1
+					has_province_modifier = EDG_BOH_commune_integration_2
+					has_province_modifier = EDG_BOH_commune_integration_3
+				}
+			}
+			remove_province_modifier = EDG_BOH_commune_integration_1
+			remove_province_modifier = EDG_BOH_commune_integration_2
+			remove_province_modifier = EDG_BOH_commune_integration_3
+		}
+	}
+
+	option = {
+	}
+}
+
+# ------------------------------------------------------------------------------
+# 六、塔波尔/公社圣杯远征战区切换与调试
+# ------------------------------------------------------------------------------
+
+# 500. 一键切换至【战区一・倾覆之塔】（德意志/北意，完成 3_1 与 hub_3_4 并保持可自由切换战区）
+country_event = {
+	id = EDG_BOHTestEvents.500
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		set_global_flag = EDG_death_of_Sigismund
+		if = {
+			limit = { NOT = { religion = hussite } }
+			change_religion = hussite
+		}
+		if = {
+			limit = {
+				NOT = { has_reform = EDG_BOH_commune_of_tabor }
+				NOT = { has_reform = EDG_BOH_picart_commune }
+			}
+			if = {
+				limit = { NOT = { government = theocracy } }
+				change_government = theocracy
+			}
+			add_government_reform = EDG_BOH_commune_of_tabor
+			set_country_flag = EDG_BOH_pos6_path_chosen_flag
+			set_country_flag = EDG_BOH_tapol_government_flag
+		}
+		clr_country_flag = EDG_BOH_crusade_missions_active_flag
+		clr_country_flag = EDG_BOH_grail_conquest_missions_flag
+		clr_country_flag = EDG_BOH_tapol_theater_2_flag
+		clr_country_flag = EDG_BOH_tapol_theater_3_flag
+		clr_country_flag = EDG_BOH_tapol_theater_4_flag
+		clr_country_flag = EDG_BOH_tapol_theater_5_flag
+		clr_country_flag = EDG_BOH_tapol_theater_locked_flag
+		set_country_flag = EDG_BOH_tapol_conquest_missions_flag
+		complete_mission = EDG_BOH_mission_tapol_3_1
+		complete_mission = EDG_BOH_mission_tapol_hub_3_4
+		swap_non_generic_missions = yes
+	}
+
+	option = {
+	}
+}
+
+# 501. 一键切换至【战区二・烈火之车】（波兰/波罗的海/罗斯，完成 hub_3_5 前置并保持枢纽未锁定）
+country_event = {
+	id = EDG_BOHTestEvents.501
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		set_global_flag = EDG_death_of_Sigismund
+		if = {
+			limit = { NOT = { religion = hussite } }
+			change_religion = hussite
+		}
+		if = {
+			limit = {
+				NOT = { has_reform = EDG_BOH_commune_of_tabor }
+				NOT = { has_reform = EDG_BOH_picart_commune }
+			}
+			if = {
+				limit = { NOT = { government = theocracy } }
+				change_government = theocracy
+			}
+			add_government_reform = EDG_BOH_commune_of_tabor
+			set_country_flag = EDG_BOH_pos6_path_chosen_flag
+			set_country_flag = EDG_BOH_tapol_government_flag
+		}
+		clr_country_flag = EDG_BOH_crusade_missions_active_flag
+		clr_country_flag = EDG_BOH_grail_conquest_missions_flag
+		set_country_flag = EDG_BOH_tapol_conquest_missions_flag
+		complete_mission = EDG_BOH_mission_tapol_3_1
+		complete_mission = EDG_BOH_mission_tapol_hub_3_4
+		complete_mission = EDG_BOH_mission_tapol_hub_3_5
+		EDG_BOH_set_tapol_theater_effect = { theater = 2 }
+		clr_country_flag = EDG_BOH_tapol_theater_locked_flag
+	}
+
+	option = {
+	}
+}
+
+# 502. 一键切换至【战区三・东方之星】（匈牙利/巴尔干/君堡，完成 hub_2_6 前置并保持枢纽未锁定）
+country_event = {
+	id = EDG_BOHTestEvents.502
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		set_global_flag = EDG_death_of_Sigismund
+		if = {
+			limit = { NOT = { religion = hussite } }
+			change_religion = hussite
+		}
+		if = {
+			limit = {
+				NOT = { has_reform = EDG_BOH_commune_of_tabor }
+				NOT = { has_reform = EDG_BOH_picart_commune }
+			}
+			if = {
+				limit = { NOT = { government = theocracy } }
+				change_government = theocracy
+			}
+			add_government_reform = EDG_BOH_commune_of_tabor
+			set_country_flag = EDG_BOH_pos6_path_chosen_flag
+			set_country_flag = EDG_BOH_tapol_government_flag
+		}
+		clr_country_flag = EDG_BOH_crusade_missions_active_flag
+		clr_country_flag = EDG_BOH_grail_conquest_missions_flag
+		set_country_flag = EDG_BOH_tapol_conquest_missions_flag
+		complete_mission = EDG_BOH_mission_tapol_3_1
+		complete_mission = EDG_BOH_mission_tapol_hub_3_4
+		complete_mission = EDG_BOH_mission_tapol_hub_3_5
+		complete_mission = EDG_BOH_mission_tapol_hub_2_6
+		EDG_BOH_set_tapol_theater_effect = { theater = 3 }
+		clr_country_flag = EDG_BOH_tapol_theater_locked_flag
+	}
+
+	option = {
+	}
+}
+
+# 503. 一键切换至【战区四・审判之日】（法兰西/伊比利亚，完成 hub_3_6 前置并补齐战区四宣称，保持枢纽未锁定）
+country_event = {
+	id = EDG_BOHTestEvents.503
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		set_global_flag = EDG_death_of_Sigismund
+		if = {
+			limit = { NOT = { religion = hussite } }
+			change_religion = hussite
+		}
+		if = {
+			limit = {
+				NOT = { has_reform = EDG_BOH_commune_of_tabor }
+				NOT = { has_reform = EDG_BOH_picart_commune }
+			}
+			if = {
+				limit = { NOT = { government = theocracy } }
+				change_government = theocracy
+			}
+			add_government_reform = EDG_BOH_commune_of_tabor
+			set_country_flag = EDG_BOH_pos6_path_chosen_flag
+			set_country_flag = EDG_BOH_tapol_government_flag
+		}
+		clr_country_flag = EDG_BOH_crusade_missions_active_flag
+		clr_country_flag = EDG_BOH_grail_conquest_missions_flag
+		set_country_flag = EDG_BOH_tapol_conquest_missions_flag
+		complete_mission = EDG_BOH_mission_tapol_3_1
+		complete_mission = EDG_BOH_mission_tapol_hub_3_4
+		complete_mission = EDG_BOH_mission_tapol_hub_3_5
+		complete_mission = EDG_BOH_mission_tapol_hub_3_6
+		EDG_add_claim = { area = champagne_area }
+		EDG_add_claim = { area = west_burgundy_area }
+		EDG_add_claim = { area = bourgogne_area }
+		EDG_add_claim = { area = catalonia_area }
+		EDG_add_claim = { area = aragon_area }
+		EDG_add_claim = { area = valencia_area }
+		EDG_BOH_set_tapol_theater_effect = { theater = 4 }
+		clr_country_flag = EDG_BOH_tapol_theater_locked_flag
+	}
+
+	option = {
+	}
+}
+
+# 504. 一键切换至【战区五・应许之世】（不列颠/斯堪的纳维亚，完成 hub_4_6 前置并补齐战区五宣称，保持枢纽未锁定）
+country_event = {
+	id = EDG_BOHTestEvents.504
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		set_global_flag = EDG_death_of_Sigismund
+		if = {
+			limit = { NOT = { religion = hussite } }
+			change_religion = hussite
+		}
+		if = {
+			limit = {
+				NOT = { has_reform = EDG_BOH_commune_of_tabor }
+				NOT = { has_reform = EDG_BOH_picart_commune }
+			}
+			if = {
+				limit = { NOT = { government = theocracy } }
+				change_government = theocracy
+			}
+			add_government_reform = EDG_BOH_commune_of_tabor
+			set_country_flag = EDG_BOH_pos6_path_chosen_flag
+			set_country_flag = EDG_BOH_tapol_government_flag
+		}
+		clr_country_flag = EDG_BOH_crusade_missions_active_flag
+		clr_country_flag = EDG_BOH_grail_conquest_missions_flag
+		set_country_flag = EDG_BOH_tapol_conquest_missions_flag
+		complete_mission = EDG_BOH_mission_tapol_3_1
+		complete_mission = EDG_BOH_mission_tapol_hub_3_4
+		complete_mission = EDG_BOH_mission_tapol_hub_3_5
+		complete_mission = EDG_BOH_mission_tapol_hub_4_6
+		EDG_add_claim = { area = home_counties_area }
+		EDG_add_claim = { area = east_anglia_area }
+		EDG_add_claim = { area = wessex_area }
+		EDG_add_claim = { area = jutland_area }
+		EDG_add_claim = { area = denmark_area }
+		EDG_add_claim = { area = skaneland_area }
+		EDG_BOH_set_tapol_theater_effect = { theater = 5 }
+		clr_country_flag = EDG_BOH_tapol_theater_locked_flag
+	}
+
+	option = {
+	}
+}
+
+# 505. 解除战区枢纽锁定（清 locked_flag + 完成 3_1 与 hub_3_4，方便直接在任务面板点击 hub_3_5/2_6/3_6/4_6 手动切换）
+country_event = {
+	id = EDG_BOHTestEvents.505
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		clr_country_flag = EDG_BOH_tapol_theater_locked_flag
+		complete_mission = EDG_BOH_mission_tapol_3_1
+		complete_mission = EDG_BOH_mission_tapol_hub_3_4
+	}
+
+	option = {
+	}
+}
+
+# 506. 触发战区一风味与里程碑事件（致全基督教世界宣言 .27 + 博登湖晨雾 .32 + 金玺化灰 .33 + 台伯河圣杯 .34）
+country_event = {
+	id = EDG_BOHTestEvents.506
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		country_event = { id = EDG_BOHEvents.27 }
+		country_event = { id = EDG_BOHEvents.32 }
+		country_event = { id = EDG_BOHEvents.33 }
+		country_event = { id = EDG_BOHEvents.34 }
+	}
+
+	option = {
+	}
+}
+
+# 507. 备齐「圣杯战争（3_1）」手测兵力与人力（清第六次十字军状态，首都生成 40 队步兵并补满人力）
+country_event = {
+	id = EDG_BOHTestEvents.507
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		set_country_flag = EDG_BOH_sixth_crusade_victory_flag
+		set_country_flag = EDG_BOH_sixth_crusade_ended_flag
+		clr_country_flag = EDG_BOH_sixth_crusade_active_flag
+		clr_country_flag = EDG_BOH_crusade_missions_active_flag
+		add_manpower = 100
+		while = {
+			limit = { NOT = { army_size = 40 } }
+			capital_scope = { infantry = root }
+		}
+	}
+
+	option = {
+	}
+}
+
+# 508. 一键完成【战区四・审判之日】全部 12 个任务并解除战区锁定
+country_event = {
+	id = EDG_BOHTestEvents.508
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		complete_mission = EDG_BOH_mission_tapol_t4_1_1
+		complete_mission = EDG_BOH_mission_tapol_t4_1_2
+		complete_mission = EDG_BOH_mission_tapol_t4_1_3
+		complete_mission = EDG_BOH_mission_tapol_t4_2_1
+		complete_mission = EDG_BOH_mission_tapol_t4_2_3
+		complete_mission = EDG_BOH_mission_tapol_t4_2_4
+		complete_mission = EDG_BOH_mission_tapol_t4_4_1
+		complete_mission = EDG_BOH_mission_tapol_t4_4_3
+		complete_mission = EDG_BOH_mission_tapol_t4_4_4
+		complete_mission = EDG_BOH_mission_tapol_t4_5_1
+		complete_mission = EDG_BOH_mission_tapol_t4_5_2
+		complete_mission = EDG_BOH_mission_tapol_t4_5_3
+		clr_country_flag = EDG_BOH_tapol_theater_locked_flag
+		swap_non_generic_missions = yes
+	}
+
+	option = {
+	}
+}
+
+# 509. 一键完成【战区五・应许之世】全部 12 个任务并解除战区锁定
+country_event = {
+	id = EDG_BOHTestEvents.509
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		complete_mission = EDG_BOH_mission_tapol_t5_1_1
+		complete_mission = EDG_BOH_mission_tapol_t5_1_2
+		complete_mission = EDG_BOH_mission_tapol_t5_1_3
+		complete_mission = EDG_BOH_mission_tapol_t5_2_1
+		complete_mission = EDG_BOH_mission_tapol_t5_2_3
+		complete_mission = EDG_BOH_mission_tapol_t5_2_4
+		complete_mission = EDG_BOH_mission_tapol_t5_4_1
+		complete_mission = EDG_BOH_mission_tapol_t5_4_3
+		complete_mission = EDG_BOH_mission_tapol_t5_4_4
+		complete_mission = EDG_BOH_mission_tapol_t5_5_1
+		complete_mission = EDG_BOH_mission_tapol_t5_5_2
+		complete_mission = EDG_BOH_mission_tapol_t5_5_3
+		clr_country_flag = EDG_BOH_tapol_theater_locked_flag
+		swap_non_generic_missions = yes
+	}
+
+	option = {
+	}
+}
+
+# 510. 触发战区四与战区五切入事件（审判之日 .30 + 应许之世 .31）
+country_event = {
+	id = EDG_BOHTestEvents.510
+	is_triggered_only = yes
+	hidden = yes
+
+	immediate = {
+		country_event = { id = EDG_BOHEvents.30 }
+		country_event = { id = EDG_BOHEvents.31 }
+	}
+
+	option = {
+	}
+}

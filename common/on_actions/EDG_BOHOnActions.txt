@@ -9,8 +9,393 @@ on_startup = {
 	}
 
 }
+on_adm_development = {
+	if = {
+		limit = {
+			owner = {
+				has_country_flag = EDG_BOH_mission_hussites_5_11_flag
+			}
+			OR = {
+				trade_goods = iron
+				trade_goods = copper
+			}
+		}
+		set_variable = { EDG_BOH_province_var = 0 }
+		export_to_variable = {
+			which = EDG_BOH_province_var
+			value = trigger_value:development
+		}
+		multiply_variable = {
+			which = EDG_BOH_province_var
+			value = 2
+		}
+		while = {
+			limit = { 
+				check_variable = {
+					which = EDG_BOH_province_var
+					value = 1
+				}
+			}
+			subtract_variable = {
+				which = EDG_BOH_province_var
+				value = 1
+			}
+			owner = {
+				add_treasury = 1
+			}
+		}
+	}
+	if = {
+		limit = {
+			owner = {
+				has_country_flag = EDG_BOH_mission_hussites_1_11_flag
+			}
+			trade_goods = cloth
+		}
+		add_base_production = 1
+	}
+}
+on_dip_development = {
+	if = {
+		limit = {
+			owner = {
+				has_country_flag = EDG_BOH_mission_hussites_5_11_flag
+			}
+			OR = {
+				trade_goods = iron
+				trade_goods = copper
+			}
+		}
+		set_variable = { EDG_BOH_province_var = 0 }
+		export_to_variable = {
+			which = EDG_BOH_province_var
+			value = trigger_value:development
+		}
+		multiply_variable = {
+			which = EDG_BOH_province_var
+			value = 2
+		}
+		while = {
+			limit = { 
+				check_variable = {
+					which = EDG_BOH_province_var
+					value = 1
+				}
+			}
+			subtract_variable = {
+				which = EDG_BOH_province_var
+				value = 1
+			}
+			owner = {
+				add_treasury = 1
+			}
+		}
+	}
+	if = {
+		limit = {
+			owner = {
+				has_country_flag = EDG_BOH_mission_hussites_4_11_flag
+			}
+			trade_goods = gold
+		}
+		set_variable = { EDG_BOH_province_var = 0 }
+		export_to_variable = {
+			which = EDG_BOH_province_var
+			value = trigger_value:development
+		}
+		multiply_variable = {
+			which = EDG_BOH_province_var
+			value = 2
+		}
+		while = {
+			limit = { 
+				check_variable = {
+					which = EDG_BOH_province_var
+					value = 1
+				}
+			}
+			subtract_variable = {
+				which = EDG_BOH_province_var
+				value = 1
+			}
+			owner = {
+				add_treasury = 1
+			}
+		}
+	}
+	if = {
+		limit = {
+			owner = {
+				has_country_flag = EDG_BOH_mission_hussites_1_11_flag
+			}
+			trade_goods = cloth
+		}
+		add_base_production = 1
+	}
+	if = {
+		limit = {
+			owner = {
+				has_country_flag = EDG_BOH_mission_hussites_5_13_flag
+			}
+			OR = {
+				trade_goods = gold
+				trade_goods = iron
+				trade_goods = copper
+				trade_goods = coal
+			}
+		}
+		owner = {
+			add_government_power = {
+				mechanic_type = EDG_BOH_develpment_storage_tax_mechanic
+				power_type = EDG_BOH_develpment_storage_tax
+				value = 1
+			}
+		}
+	}
+}
+on_mil_development = {
+	if = {
+		limit = {
+			owner = {
+				has_country_flag = EDG_BOH_mission_hussites_5_11_flag
+			}
+			OR = {
+				trade_goods = iron
+				trade_goods = copper
+			}
+		}
+		set_variable = { EDG_BOH_province_var = 0 }
+		export_to_variable = {
+			which = EDG_BOH_province_var
+			value = trigger_value:development
+		}
+		multiply_variable = {
+			which = EDG_BOH_province_var
+			value = 2
+		}
+		while = {
+			limit = { 
+				check_variable = {
+					which = EDG_BOH_province_var
+					value = 1
+				}
+			}
+			subtract_variable = {
+				which = EDG_BOH_province_var
+				value = 1
+			}
+			owner = {
+				add_treasury = 1
+			}
+		}
+	}
+	if = {
+		limit = {
+			owner = {
+				has_country_flag = EDG_BOH_mission_hussites_1_11_flag
+			}
+			trade_goods = cloth
+		}
+		add_base_production = 1
+	}
+}
+on_adm_tech_taken = {
+	if = {
+		limit = {
+			has_country_flag = EDG_BOH_admin_grail_flag
+		}
+		add_government_power = {
+			mechanic_type = EDG_BOH_develpment_storage_tax_mechanic
+			power_type = EDG_BOH_develpment_storage_tax
+			value = 15
+		}
+		add_prestige = 5
+	}
+}
+on_dip_tech_taken = {
+	if = {
+		limit = {
+			has_country_flag = EDG_BOH_admin_picart_flag
+		}
+		add_government_power = {
+			mechanic_type = EDG_BOH_develpment_storage_production_mechanic
+			power_type = EDG_BOH_develpment_storage_production
+			value = 15
+		}
+		add_mercantilism = 1
+	}
+}
 on_mil_tech_taken = {
 	events = {
 		EDG_BOHEvents.500
+	}
+}
+on_war_won = {
+	if = {
+		limit = {
+			has_country_flag = EDG_BOH_admin_tabor_flag
+		}
+		change_government_reform_progress = 5
+		random_list = {
+			1 = {
+				add_government_power = {
+					mechanic_type = EDG_BOH_develpment_storage_tax_mechanic
+					power_type = EDG_BOH_develpment_storage_tax
+					value = 5
+				}
+			}
+			1 = {
+				add_government_power = {
+					mechanic_type = EDG_BOH_develpment_storage_production_mechanic
+					power_type = EDG_BOH_develpment_storage_production
+					value = 5
+				}
+			}
+			1 = {
+				add_government_power = {
+					mechanic_type = EDG_BOH_develpment_storage_manpower_mechanic
+					power_type = EDG_BOH_develpment_storage_manpower
+					value = 5
+				}
+			}
+		}
+	}
+}
+on_siege_lost_province = {
+	if = {
+		limit = {
+			root = {
+				has_province_modifier = EDG_BOH_baseball_defense
+			}
+		}
+		remove_province_modifier = EDG_BOH_baseball_defense
+	}
+	if = {
+		limit = {
+			root = {
+				has_province_modifier = EDG_BOH_baseball_defense_up
+			}
+		}
+		remove_province_modifier = EDG_BOH_baseball_defense_up
+	}
+}
+on_siege_won_province = {
+	if = {
+		limit = {
+			province_id = 266
+			NOT = { controlled_by = owner }
+			owner = {
+				OR = {
+					tag = BOH
+					was_tag = BOH
+				}
+				has_disaster = EDG_BOH_sixth_crusade
+				NOT = { has_country_flag = EDG_BOH_sixth_crusade_defeat_flag }
+				any_war_enemy_country = {
+					controls = 266
+				}
+			}
+		}
+		owner = {
+			country_event = {
+				id = EDG_BOHDisasterEvents.609
+			}
+		}
+	}
+}
+on_barrage = {
+	if = {
+		limit = {
+			root = {
+				has_country_flag = EDG_BOH_mission_hussites_2_9_flag
+			}
+		}
+		from = {
+			add_devastation = 100
+		}
+	}
+}
+on_province_culture_changed = {
+	if = {
+		limit = {
+			has_province_modifier = EDG_BOH_policy_of_assimilation
+		}
+		remove_province_modifier = EDG_BOH_policy_of_assimilation
+	}
+}
+on_province_culture_converted = {
+	if = {
+		limit = {
+			has_province_modifier = EDG_BOH_policy_of_assimilation
+		}
+		remove_province_modifier = EDG_BOH_policy_of_assimilation
+	}
+	if = {
+		limit = {
+			culture = czech
+			owner = {
+				has_country_flag = EDG_BOH_mission_hussites_2_14_flag
+			}
+		}
+		owner = {
+			add_dip_power = 2
+		}
+	}
+}
+on_institution_embracement = {
+	if = {
+		limit = {
+			has_country_flag = EDG_BOH_mission_hussites_3_14_flag
+		}
+		add_adm_power = 100
+		add_dip_power = 100
+		add_mil_power = 100
+	}
+}
+on_province_religion_converted = {
+	if = {
+		limit = {
+			religion = hussite
+			owner = {
+				has_country_flag = EDG_BOH_mission_hussites_4_14_flag
+			}
+		}
+		owner = {
+			add_adm_power = 5
+		}
+	}
+	if = {
+		limit = {
+			religion = hussite
+			owner = {
+				has_country_flag = EDG_BOH_mission_hussites_3_16_flag
+			}
+		}
+		add_devastation = -100
+		owner = {
+			random_list = {
+				1 = {
+					add_government_power = {
+						mechanic_type = EDG_BOH_develpment_storage_tax_mechanic
+						power_type = EDG_BOH_develpment_storage_tax
+						value = 1
+					}
+				}
+				1 = {
+					add_government_power = {
+						mechanic_type = EDG_BOH_develpment_storage_production_mechanic
+						power_type = EDG_BOH_develpment_storage_production
+						value = 1
+					}
+				}
+				1 = {
+					add_government_power = {
+						mechanic_type = EDG_BOH_develpment_storage_manpower_mechanic
+						power_type = EDG_BOH_develpment_storage_manpower
+						value = 1
+					}
+				}
+			}
+		}
 	}
 }

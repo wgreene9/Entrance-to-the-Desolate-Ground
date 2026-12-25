@@ -124,7 +124,7 @@ guiTypes = {
         }
 		instantTextBoxType = {
             name = "recommended_dlcs"
-            position = { x=23 y=157 }
+            position = { x=-8000 y=-8000 }
             font = "standard_font"
 			format = center
 			text = "RECOMMENDED_DLCS"
@@ -135,7 +135,7 @@ guiTypes = {
 		listboxType =  {
 			# List of recommended_dlc_entry
 			name = "recommended_dlc_icons_list"
-			position = { x=55 y=193 }
+			position = { x=-8000 y=-8000 }
 			backGround = ""
 			size = { x=1000 y=1000 } # These get inverted by horizontal = yes
 			Orientation = "UPPER_LEFT"
@@ -183,6 +183,522 @@ guiTypes = {
 			# List of interesting countries
 			name = "interesting_countries"
 			position = { x=780 y=195 }
+			backGround = ""
+			size = { x=1000 y=1000 }
+			Orientation = "UPPER_LEFT"
+			spacing = -5
+			borderSize = { x=0 y=0 }
+		}
+	}
+
+    windowType = {
+        name = "EDG_recommended_nations_landing_page"
+        backGround = ""
+        position = { x=-668 y=-586 }
+        size = { x=1337 y=1172 }
+        if_resolution = { min_height = 1064 max_height = 1171 position = { x=-668 y=-640 } }
+        if_resolution = { max_height = 1063 position = { x=-668 y=-693 } }
+        Orientation = "CENTER"
+        moveable = 0
+        fullscreen = no
+        iconType = {
+            name = "EDG_recommended_nations_bg"
+            position = { x=0 y=214 }
+            spriteType = "GFX_EDG_recommended_nations_board"
+        }
+        iconType = {
+            name = "EDG_recommended_nations_banner"
+            position = { x=0 y=0 }
+            if_resolution = { max_height = 1171 position = { x=-8000 y=0 } }
+            spriteType = "GFX_EDG_recommended_nations_banner"
+        }
+        iconType = {
+            name = "EDG_recommended_nations_title"
+            position = { x=-8000 y=108 }
+            if_resolution = { min_height = 1064 max_height = 1171 position = { x=0 y=108 } }
+            spriteType = "GFX_EDG_recommended_nations_title"
+        }
+        guiButtonType = {
+            name = "EDG_shield_VOL"
+            position = { x=303 y=218 }
+            quadTextureSprite = "GFX_EDG_hover_VOL"
+        }
+        guiButtonType = {
+            name = "EDG_shield_AEL"
+            position = { x=381 y=218 }
+            quadTextureSprite = "GFX_EDG_hover_AEL"
+        }
+        guiButtonType = {
+            name = "EDG_shield_ZAZ"
+            position = { x=459 y=218 }
+            quadTextureSprite = "GFX_EDG_hover_ZAZ"
+        }
+        guiButtonType = {
+            name = "EDG_shield_SCO"
+            position = { x=537 y=218 }
+            quadTextureSprite = "GFX_EDG_hover_SCO"
+        }
+        guiButtonType = {
+            name = "EDG_shield_CBI"
+            position = { x=615 y=218 }
+            quadTextureSprite = "GFX_EDG_hover_CBI"
+        }
+        guiButtonType = {
+            name = "EDG_shield_WUR"
+            position = { x=693 y=218 }
+            quadTextureSprite = "GFX_EDG_hover_WUR"
+        }
+        guiButtonType = {
+            name = "EDG_shield_MRK"
+            position = { x=771 y=218 }
+            quadTextureSprite = "GFX_EDG_hover_MRK"
+        }
+        guiButtonType = {
+            name = "EDG_shield_BUL"
+            position = { x=849 y=218 }
+            quadTextureSprite = "GFX_EDG_hover_BUL"
+        }
+        guiButtonType = {
+            name = "EDG_shield_MLO"
+            position = { x=927 y=218 }
+            quadTextureSprite = "GFX_EDG_hover_MLO"
+        }
+        guiButtonType = {
+            name = "EDG_shield_FRA"
+            position = { x=1005 y=218 }
+            quadTextureSprite = "GFX_EDG_hover_FRA"
+        }
+        guiButtonType = {
+            name = "EDG_shield_ARL"
+            position = { x=1083 y=218 }
+            quadTextureSprite = "GFX_EDG_hover_ARL"
+        }
+        guiButtonType = {
+            name = "EDG_shield_AKK"
+            position = { x=1161 y=218 }
+            quadTextureSprite = "GFX_EDG_hover_AKK"
+        }
+        guiButtonType = {
+            name = "EDG_shield_PIT"
+            position = { x=303 y=316 }
+            quadTextureSprite = "GFX_EDG_hover_PIT"
+        }
+        guiButtonType = {
+            name = "EDG_shield_SAX"
+            position = { x=381 y=316 }
+            quadTextureSprite = "GFX_EDG_hover_SAX"
+        }
+        guiButtonType = {
+            name = "EDG_shield_LIT"
+            position = { x=459 y=316 }
+            quadTextureSprite = "GFX_EDG_hover_LIT"
+        }
+        guiButtonType = {
+            name = "EDG_shield_GOL"
+            position = { x=537 y=316 }
+            quadTextureSprite = "GFX_EDG_hover_GOL"
+        }
+        guiButtonType = {
+            name = "EDG_shield_TBR"
+            position = { x=615 y=316 }
+            quadTextureSprite = "GFX_EDG_hover_TBR"
+        }
+        guiButtonType = {
+            name = "EDG_shield_FYM"
+            position = { x=693 y=316 }
+            quadTextureSprite = "GFX_EDG_hover_FYM"
+        }
+        guiButtonType = {
+            name = "EDG_shield_GSR"
+            position = { x=771 y=316 }
+            quadTextureSprite = "GFX_EDG_hover_GSR"
+        }
+        guiButtonType = {
+            name = "EDG_shield_HZB"
+            position = { x=849 y=316 }
+            quadTextureSprite = "GFX_EDG_hover_HZB"
+        }
+        guiButtonType = {
+            name = "EDG_shield_MHM"
+            position = { x=927 y=316 }
+            quadTextureSprite = "GFX_EDG_hover_MHM"
+        }
+        guiButtonType = {
+            name = "EDG_shield_BRI"
+            position = { x=1005 y=316 }
+            quadTextureSprite = "GFX_EDG_hover_BRI"
+        }
+        guiButtonType = {
+            name = "EDG_shield_H02"
+            position = { x=1083 y=316 }
+            quadTextureSprite = "GFX_EDG_hover_H02"
+        }
+        guiButtonType = {
+            name = "EDG_shield_LOT"
+            position = { x=1161 y=316 }
+            quadTextureSprite = "GFX_EDG_hover_LOT"
+        }
+        guiButtonType = {
+            name = "EDG_shield_SMO"
+            position = { x=303 y=414 }
+            quadTextureSprite = "GFX_EDG_hover_SMO"
+        }
+        guiButtonType = {
+            name = "EDG_shield_RIG"
+            position = { x=381 y=414 }
+            quadTextureSprite = "GFX_EDG_hover_RIG"
+        }
+        guiButtonType = {
+            name = "EDG_shield_BDH"
+            position = { x=459 y=414 }
+            quadTextureSprite = "GFX_EDG_hover_BDH"
+        }
+        guiButtonType = {
+            name = "EDG_shield_SWE"
+            position = { x=537 y=414 }
+            quadTextureSprite = "GFX_EDG_hover_SWE"
+        }
+        guiButtonType = {
+            name = "EDG_shield_CAT"
+            position = { x=615 y=414 }
+            quadTextureSprite = "GFX_EDG_hover_CAT"
+        }
+        guiButtonType = {
+            name = "EDG_shield_ASU"
+            position = { x=693 y=414 }
+            quadTextureSprite = "GFX_EDG_hover_ASU"
+        }
+        guiButtonType = {
+            name = "EDG_shield_GOT"
+            position = { x=771 y=414 }
+            quadTextureSprite = "GFX_EDG_hover_GOT"
+        }
+        guiButtonType = {
+            name = "EDG_shield_TEU"
+            position = { x=849 y=414 }
+            quadTextureSprite = "GFX_EDG_hover_TEU"
+        }
+        guiButtonType = {
+            name = "EDG_shield_HSA"
+            position = { x=927 y=414 }
+            quadTextureSprite = "GFX_EDG_hover_HSA"
+        }
+        guiButtonType = {
+            name = "EDG_shield_ETH"
+            position = { x=1005 y=414 }
+            quadTextureSprite = "GFX_EDG_hover_ETH"
+        }
+        guiButtonType = {
+            name = "EDG_shield_SWI"
+            position = { x=1083 y=414 }
+            quadTextureSprite = "GFX_EDG_hover_SWI"
+        }
+        guiButtonType = {
+            name = "EDG_shield_GEN"
+            position = { x=1161 y=414 }
+            quadTextureSprite = "GFX_EDG_hover_GEN"
+        }
+        guiButtonType = {
+            name = "EDG_shield_WAL"
+            position = { x=303 y=512 }
+            quadTextureSprite = "GFX_EDG_hover_WAL"
+        }
+        guiButtonType = {
+            name = "EDG_shield_SHY"
+            position = { x=381 y=512 }
+            quadTextureSprite = "GFX_EDG_hover_SHY"
+        }
+        guiButtonType = {
+            name = "EDG_shield_MOS"
+            position = { x=459 y=512 }
+            quadTextureSprite = "GFX_EDG_hover_MOS"
+        }
+        guiButtonType = {
+            name = "EDG_shield_MAZ"
+            position = { x=537 y=512 }
+            quadTextureSprite = "GFX_EDG_hover_MAZ"
+        }
+        guiButtonType = {
+            name = "EDG_shield_BYZ"
+            position = { x=615 y=512 }
+            quadTextureSprite = "GFX_EDG_hover_BYZ"
+        }
+        guiButtonType = {
+            name = "EDG_shield_HUN"
+            position = { x=693 y=512 }
+            quadTextureSprite = "GFX_EDG_hover_HUN"
+        }
+        guiButtonType = {
+            name = "EDG_shield_H04"
+            position = { x=771 y=512 }
+            quadTextureSprite = "GFX_EDG_hover_H04"
+        }
+        guiButtonType = {
+            name = "EDG_shield_FRN"
+            position = { x=849 y=512 }
+            quadTextureSprite = "GFX_EDG_hover_FRN"
+        }
+        guiButtonType = {
+            name = "EDG_shield_BOH"
+            position = { x=927 y=512 }
+            quadTextureSprite = "GFX_EDG_hover_BOH"
+        }
+        guiButtonType = {
+            name = "EDG_shield_VEN"
+            position = { x=303 y=610 }
+            quadTextureSprite = "GFX_EDG_hover_VEN"
+        }
+        guiButtonType = {
+            name = "EDG_shield_BRA"
+            position = { x=381 y=610 }
+            quadTextureSprite = "GFX_EDG_hover_BRA"
+        }
+        guiButtonType = {
+            name = "EDG_shield_ORM"
+            position = { x=459 y=610 }
+            quadTextureSprite = "GFX_EDG_hover_ORM"
+        }
+        guiButtonType = {
+            name = "EDG_shield_ENG"
+            position = { x=537 y=610 }
+            quadTextureSprite = "GFX_EDG_hover_ENG"
+        }
+        guiButtonType = {
+            name = "EDG_shield_TVE"
+            position = { x=887 y=610 }
+            quadTextureSprite = "GFX_EDG_hover_TVE"
+        }
+        guiButtonType = {
+            name = "EDG_shield_SMI"
+            position = { x=965 y=610 }
+            quadTextureSprite = "GFX_EDG_hover_SMI"
+        }
+        guiButtonType = {
+            name = "EDG_shield_WOL"
+            position = { x=1043 y=610 }
+            quadTextureSprite = "GFX_EDG_hover_WOL"
+        }
+        guiButtonType = {
+            name = "EDG_shield_LER"
+            position = { x=303 y=708 }
+            quadTextureSprite = "GFX_EDG_hover_LER"
+        }
+        guiButtonType = {
+            name = "EDG_shield_CDC"
+            position = { x=381 y=708 }
+            quadTextureSprite = "GFX_EDG_hover_CDC"
+        }
+        guiButtonType = {
+            name = "EDG_shield_KAZ"
+            position = { x=459 y=708 }
+            quadTextureSprite = "GFX_EDG_hover_KAZ"
+        }
+        guiButtonType = {
+            name = "EDG_shield_H07"
+            position = { x=887 y=708 }
+            quadTextureSprite = "GFX_EDG_hover_H07"
+        }
+        guiButtonType = {
+            name = "EDG_shield_SUG"
+            position = { x=965 y=708 }
+            quadTextureSprite = "GFX_EDG_hover_SUG"
+        }
+        guiButtonType = {
+            name = "EDG_shield_BAH"
+            position = { x=303 y=806 }
+            quadTextureSprite = "GFX_EDG_hover_BAH"
+        }
+        guiButtonType = {
+            name = "EDG_shield_FEO"
+            position = { x=381 y=806 }
+            quadTextureSprite = "GFX_EDG_hover_FEO"
+        }
+        guiButtonType = {
+            name = "EDG_shield_AK2"
+            position = { x=459 y=806 }
+            quadTextureSprite = "GFX_EDG_hover_AK2"
+        }
+        guiButtonType = {
+            name = "EDG_shield_KNI"
+            position = { x=887 y=806 }
+            quadTextureSprite = "GFX_EDG_hover_KNI"
+        }
+        guiButtonType = {
+            name = "EDG_shield_LEB"
+            position = { x=965 y=806 }
+            quadTextureSprite = "GFX_EDG_hover_LEB"
+        }
+        guiButtonType = {
+            name = "EDG_shield_MEN"
+            position = { x=1043 y=806 }
+            quadTextureSprite = "GFX_EDG_hover_MEN"
+        }
+        guiButtonType = {
+            name = "EDG_shield_LST"
+            position = { x=1121 y=806 }
+            quadTextureSprite = "GFX_EDG_hover_LST"
+        }
+        guiButtonType = {
+            name = "EDG_shield_TIM"
+            position = { x=303 y=904 }
+            quadTextureSprite = "GFX_EDG_hover_TIM"
+        }
+        guiButtonType = {
+            name = "EDG_shield_BDX"
+            position = { x=381 y=904 }
+            quadTextureSprite = "GFX_EDG_hover_BDX"
+        }
+        guiButtonType = {
+            name = "EDG_shield_TOV"
+            position = { x=887 y=904 }
+            quadTextureSprite = "GFX_EDG_hover_TOV"
+        }
+        guiButtonType = {
+            name = "EDG_shield_MAM"
+            position = { x=965 y=904 }
+            quadTextureSprite = "GFX_EDG_hover_MAM"
+        }
+        guiButtonType = {
+            name = "EDG_shield_HOL"
+            position = { x=1043 y=904 }
+            quadTextureSprite = "GFX_EDG_hover_HOL"
+        }
+        guiButtonType = {
+            name = "EDG_shield_TAB"
+            position = { x=303 y=1002 }
+            quadTextureSprite = "GFX_EDG_hover_TAB"
+        }
+        guiButtonType = {
+            name = "EDG_shield_LBV"
+            position = { x=887 y=1002 }
+            quadTextureSprite = "GFX_EDG_hover_LBV"
+        }
+        guiButtonType = {
+            name = "EDG_shield_FDM"
+            position = { x=965 y=1002 }
+            quadTextureSprite = "GFX_EDG_hover_FDM"
+        }
+        guiButtonType = {
+            name = "EDG_shield_KTP"
+            position = { x=1043 y=1002 }
+            quadTextureSprite = "GFX_EDG_hover_KTP"
+        }
+
+        iconType ={
+			name = "dlc_browser_bg"
+			spriteType = "GFX_dlc_browser_expansion_bg"
+			position = { x=-8000 y=-8000 }
+		}
+
+		iconType ={
+			name = "dlc_header_image"
+			spriteType = "LANDING_GENERIC_HEADER_PICTURE"
+			position = { x=-8000 y=-8000 }
+		}
+
+        instantTextBoxType = {
+            name = "dlc_title"
+            position = { x=-8000 y=-8000 }
+            font = "vic_22"
+            borderSize = { x=4 y=4 }
+            text = "STATISTICS"
+            maxWidth = 736
+            maxHeight = 25
+            format = center
+        }
+        instantTextBoxType = {
+            name = "dlc_desc_title"
+            position = { x=-8000 y=-8000 }
+            font = "standard_font"
+			text = "DLC_FEATURES"
+            maxWidth = 400
+            maxHeight = 330
+        }
+
+        instantTextBoxType = {
+            name = "dlc_desc"
+            position = { x=-8000 y=-8000 }
+            font = "standard_font"
+            maxWidth = 400
+            maxHeight = 330
+        }
+		instantTextBoxType = {
+            name = "dlc_flavor_title"
+            position = { x=-8000 y=-8000 }
+            font = "standard_font"
+			text = "DLC_DESCRIPTION"
+            maxWidth = 400
+            maxHeight = 330
+        }
+
+		instantTextBoxType = {
+            name = "dlc_flavor"
+            position = { x=-8000 y=-8000 }
+            font = "standard_font"
+            maxWidth = 400
+            maxHeight = 330
+        }
+		instantTextBoxType = {
+            name = "recommended_dlcs"
+            position = { x=-8000 y=-8000 }
+            font = "standard_font"
+			format = center
+			text = "RECOMMENDED_DLCS"
+            maxWidth = 100
+            maxHeight = 330
+        }
+
+		listboxType =  {
+			# List of recommended_dlc_entry
+			name = "recommended_dlc_icons_list"
+			position = { x=-8000 y=-8000 }
+			backGround = ""
+			size = { x=1000 y=1000 } # These get inverted by horizontal = yes
+			Orientation = "UPPER_LEFT"
+			horizontal = 0
+			spacing = -2
+			borderSize = { x=0 y=0 }
+		}
+
+		guiButtonType = {
+			name = "back_button"
+			quadTextureSprite = "button_type_1"
+			position = { x=-8000 y=-8000 }
+			buttonText = "BACK"
+			buttonFont = "vic_18"
+		}
+
+		guiButtonType = {
+			name = "view_in_store_button"
+			quadTextureSprite = "button_type_1"
+			position = { x=-8000 y=-8000 }
+			buttonText = "VIEW_ON_STORE"
+			buttonFont = "vic_18"
+		}
+
+		guiButtonType = {
+            name = "close_button"
+            position = { x = 1271 y = 24 }
+            if_resolution = { min_height = 1064 max_height = 1171 position = { x=1271 y=132 } }
+            if_resolution = { max_height = 1063 position = { x=1271 y=224 } }
+            quadTextureSprite = "GFX_EDG_recommended_nations_close"
+            shortcut = "ESCAPE"
+            clicksound = back_click
+        }
+		instantTextBoxType = {
+            name = "recommended_countries"
+            position = { x=-8000 y=-8000 }
+            font = "standard_font"
+			format = center
+			text = "RECOMMENDED_COUNTRIES"
+            maxWidth = 100
+            maxHeight = 330
+        }
+
+		listboxType =  {
+			# List of interesting countries
+			name = "interesting_countries"
+			position = { x=-8000 y=-8000 }
 			backGround = ""
 			size = { x=1000 y=1000 }
 			Orientation = "UPPER_LEFT"
@@ -264,7 +780,7 @@ guiTypes = {
 
 		instantTextBoxType = {
             name = "dlc_recommended"
-            position = { x=307 y=530 }
+            position = { x=-8000 y=-8000 }
             font = "standard_font"
             borderSize = { x=4 y=4 }
             text = "RECOMMENDED_DLCS"
@@ -276,7 +792,7 @@ guiTypes = {
 		listboxType =  {
 			# List of recommended_dlc_entry
 			name = "recommended_dlc_icons_list"
-			position = { x=330 y=558 }
+			position = { x=-8000 y=-8000 }
 			backGround= ""
 			size = { x=1000 y=1000 } # These get inverted by horizontal = yes
 			Orientation = "UPPER_LEFT"

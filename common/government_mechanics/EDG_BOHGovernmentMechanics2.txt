@@ -5,19 +5,20 @@ EDG_BOH_develpment_storage_production_mechanic = {
 		has_dlc = "Rights of Man"
 	}
 	powers = {
-		EDG_BOH_develpment_storage_prodcution = {
+		EDG_BOH_develpment_storage_production = {
 			min = 0
-			max = 1000
-			gui = EDG_BOH_develpment_storage_prodcution_mech
+			max = 5000
+			gui = EDG_BOH_develpment_storage_production_mech
 			base_monthly_growth = 0
 			scaled_modifier = {
 				start_value = 0
-				end_value = 1000
+				end_value = 5000
 				trigger = {
 					has_reform = EDG_BOH_prague_clause
 				}
 				modifier = { 
 					production_efficiency = 1
+					development_cost_modifier = -0.5
 					development_cost = -1
 					land_morale = -0.25
 					governing_capacity_modifier = -0.25
@@ -26,7 +27,7 @@ EDG_BOH_develpment_storage_production_mechanic = {
 			
 			scaled_modifier = {
 				start_value = 0
-				end_value = 1000
+				end_value = 5000
 				trigger = {
 					OR = {
 						has_reform = EDG_BOH_commune_of_tabor
@@ -39,6 +40,54 @@ EDG_BOH_develpment_storage_production_mechanic = {
 					global_trade_goods_size_modifier = 0.5
 					governing_cost = 0.25
 					land_morale = -0.25
+				}
+			}
+			scaled_modifier = {
+				start_value = 0
+				end_value = 5000
+				trigger = {
+					has_country_flag = EDG_BOH_mission_hussites_1_13_flag
+				}
+				modifier = {
+					build_cost = -0.15
+					global_trade_goods_size_modifier = 0.25
+				}
+			}
+			scaled_modifier = {
+				start_value = 0
+				end_value = 5000
+				trigger = {
+					has_country_flag = EDG_BOH_mission_hussites_5_15_flag
+				}
+				modifier = {
+					monthly_EDG_BOH_develpment_storage_manpower = 1
+				}
+			}
+			scaled_modifier = {
+				start_value = 0
+				end_value = 5000
+				trigger = {
+					has_country_flag = EDG_BOH_mission_hussites_3_16_flag
+					has_reform = EDG_BOH_prague_clause
+				}
+				modifier = {
+					land_morale = 0.25
+					governing_capacity_modifier = 0.25
+				}
+			}
+			scaled_modifier = {
+				start_value = 0
+				end_value = 5000
+				trigger = {
+					has_country_flag = EDG_BOH_mission_hussites_3_16_flag
+					OR = {
+						has_reform = EDG_BOH_commune_of_tabor
+						has_reform = EDG_BOH_picart_commune
+					}
+				}
+				modifier = {
+					governing_cost = -0.25
+					land_morale = 0.25
 				}
 			}
 		}

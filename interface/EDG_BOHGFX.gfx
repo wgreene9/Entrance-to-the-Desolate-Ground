@@ -200,4 +200,299 @@ spriteTypes = {
 		texturefile = "gfx/event_pictures/EDG_tarot.dds"
 		alwaystransparent = yes
 	}
+
+	spriteType = {
+		name = "GFX_EDG_BOH_develpment_storage_interactions_1"
+		texturefile = "gfx/interface/government_mechanics/mechanic_EDG_BOH_develpment_storage_interactions_1.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_develpment_storage_interactions_2"
+		texturefile = "gfx/interface/government_mechanics/mechanic_EDG_BOH_develpment_storage_interactions_2.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_develpment_storage_interactions_3"
+		texturefile = "gfx/interface/government_mechanics/mechanic_EDG_BOH_develpment_storage_interactions_3.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+
+	spriteType = {
+		name = "GFX_disaster_EDG_BOH_sixth_crusade"
+		texturefile = "gfx/interface/disasters/EDG_BOH_sixth_crusade.dds"
+		noOfFrames = 3
+		loadType = "INGAME"
+	}
+
+	# HRE UI Overhaul (Plan C Triptych)
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_bg"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_bg.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_bg_extended"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_bg_extended.dds"
+		loadType = "INGAME"
+		transparencecheck = yes
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_button"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_button.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_join_league_button"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_join_league_button.dds"
+		loadType = "INGAME"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_join_heretic_league_button"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_join_heretic_league_button.dds"
+		loadType = "INGAME"
+		noOfFrames = 3
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_no"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_no.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_yes"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_yes.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_1_no"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_1_no.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_1_yes"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_1_yes.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_2_no"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_2_no.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_2_yes"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_2_yes.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_3_no"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_3_no.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_3_yes"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_3_yes.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_4_no"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_4_no.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_4_yes"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_4_yes.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_5_no"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_5_no.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_5_yes"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_5_yes.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_6_no"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_6_no.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_6_yes"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_6_yes.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_7_no"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_7_no.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_7_yes"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_7_yes.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_8_no"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_8_no.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_8_yes"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_8_yes.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_9_no"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_9_no.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_9_yes"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_9_yes.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_10_no"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_10_no.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_10_yes"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_10_yes.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_11_no"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_11_no.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_11_yes"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_11_yes.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_12_no"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_12_no.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_12_yes"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_12_yes.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_13_no"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_13_no.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_13_yes"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_13_yes.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_14_no"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_14_no.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_14_yes"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_14_yes.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_15_no"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_15_no.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_15_yes"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_15_yes.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_16_no"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_16_no.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_16_yes"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_16_yes.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_17_no"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_17_no.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_17_yes"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_17_yes.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_18_no"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_18_no.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_18_yes"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_18_yes.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_19_no"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_19_no.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_19_yes"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_19_yes.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_20_no"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_20_no.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_20_yes"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_20_yes.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_21_no"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_21_no.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_EDG_BOH_hre_minor_reform_21_yes"
+		texturefile = "gfx/interface/hre/EDG_BOH_hre_minor_reform_21_yes.dds"
+		loadType = "INGAME"
+	}
+
+	# Custom advisor portraits (reusing vanilla textures)
+	spriteType = {
+		name = "GFX_advisor_EDG_calixtines_bishop"
+		texturefile = "gfx//interface//advisors//theologian.dds"
+		noOfFrames = 1
+		norefcount = yes
+		effectFile = "gfx/FX/buttonstate.lua"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_advisor_EDG_tabor_bishop"
+		texturefile = "gfx//interface//advisors//inquisitor.dds"
+		noOfFrames = 1
+		norefcount = yes
+		effectFile = "gfx/FX/buttonstate.lua"
+		loadType = "INGAME"
+	}
 }

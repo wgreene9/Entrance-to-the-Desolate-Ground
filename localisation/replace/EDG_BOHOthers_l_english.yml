@@ -1,13 +1,283 @@
 ﻿l_english:
- EDG_BOH_Fromedness_hussite:0 "9hu‚„úV„váw¯e>m"
- desc_EDG_BOH_Fromedness_hussite:0 "áw¯eb‰N„vqVÍTKNñmÜv^NêSjPYu(WT0W„v´f›RfkÅˆÿvQ-N'YÏ‘•^BSlOåNÊSS5Ïeý=fvQàVžR„váO’VÿàVdk¾–åN(Wíwöeô•KN…Q‰V•^kbd–0"
+ EDG_BOH_rootedness_hussite:0 "9hu‚„úV„váw¯e>m"
+ desc_EDG_BOH_rootedness_hussite:0 "áw¯eb‰N„vqVÍTKNñmÜv^NêSjPYu(WT0W„v´f›RfkÅˆÿvQ-N'YÏ‘•^BSlOåNÊSS5Ïeý=fvQàVžR„váO’VÿàVdk¾–åN(Wíwöeô•KN…Q‰V•^kbd–0"
  EDG_BOH_spread_of_radicalism:0 "ÀoÛ>mTw"
  desc_EDG_BOH_spread_of_radicalism:0 ""
  EDG_BOH_replenishing_rural_population:0 "EQžRaNQgºNãS"
  desc_EDG_BOH_replenishing_rural_population:0 ""
+ EDG_BOH_our_polish_brothers:0 "bìN„vâlpQDQV"
+ desc_EDG_BOH_our_polish_brothers:0 ""
+ EDG_BOH_united_poland:0 "ßuNâlpQ"
+ desc_EDG_BOH_united_poland:0 ""
+ EDG_BOH_policy_of_assimilation:0 "TS?eVr"
+ desc_EDG_BOH_policy_of_assimilation:0 ""
+ EDG_BOH_downfall_of_the_northern_crusaders:0 "S¹eASWR›Q„v+gï"
+ desc_EDG_BOH_downfall_of_the_northern_crusaders:0 ""
+ EDG_BOH_disorganized_army:0 "÷mqN„v›Q–"
+ desc_EDG_BOH_disorganized_army:0 ""
+ EDG_BOH_develop_industries:0 "µNNÑSUS"
+ desc_EDG_BOH_develop_industries:0 ""
+ EDG_BOH_forging_of_cannons:0 "ø”®påTz‚"
+ desc_EDG_BOH_forging_of_cannons:0 ""
+ EDG_BOH_use_of_muskets:0 "éegkpªg”^(u"
+ desc_EDG_BOH_use_of_muskets:0 ""
+ EDG_BOH_military_organizational_conflicts:0 "›Q‹NÄuÇu„v…QèÛwþv"
+ desc_EDG_BOH_military_organizational_conflicts:0 "1Wog>m„v›Q‹N†˜üRàQNNý=f5ÏeÿvQIN›RÍN6q=fåNSú^ßu»lN„v‘šëXNÇ–cOuQNbÄubÿFO=f:N†NnxÝOwIN„vÜw)Rw<rÜu†N'YÏ‘„vœQlwIN›Q0–Nwáw¯e„v×e^Q!kØ˜lbŽN^Éb<hKNNÿùRŽN*geg„v›Q‹NÄuÇuÓu„gtSÛeQ†NàeObk„v‰Nº‹0èRƒ:NVf„vc%c˜R²‹:N”^SV8T6ef’Wb=g„vÏuŒšv^ÛLˆ¨c^ÿFOÝOˆR>mOçe¿R›Rž^'Yÿ›Q‹N9ei—ûNÍ‘SÜ0"
+ EDG_BOH_cooperative_combat:0 "OSTjOb"
+ desc_EDG_BOH_cooperative_combat:0 ""
+ EDG_BOH_reorganize_the_military:0 "Í‘Äuè–"
+ desc_EDG_BOH_reorganize_the_military:0 ""
+ EDG_BOH_ensure_supply:0 "nxÝO›Q‹NeˆÙu"
+ desc_EDG_BOH_ensure_supply:0 ""
+ EDG_BOH_baseball_defense:0 "f’W2–¡V"
+ desc_EDG_BOH_baseball_defense:0 ""
+ EDG_BOH_baseball_defense_up:0 "f’W2–¡V"
+ desc_EDG_BOH_baseball_defense_up:0 ""
+ EDG_BOH_comfort_people:0 "‰RšblO"
+ desc_EDG_BOH_comfort_people:0 ""
+ EDG_BOH_tarot_gilded_chalice:0 "N•Ñ‘1WogSOßu"
+ desc_EDG_BOH_tarot_gilded_chalice:0 ""
+ EDG_BOH_tarot_clay_chalice:0 "—|v–1W™KN<y"
+ desc_EDG_BOH_tarot_clay_chalice:0 ""
+ EDG_BOH_tarot_strict_pulpit:0 "%Nµc²‹iW"
+ desc_EDG_BOH_tarot_strict_pulpit:0 ""
+ EDG_BOH_tarot_open_preaching:0 "ê1u±R²‹"
+ desc_EDG_BOH_tarot_open_preaching:0 ""
+ EDG_BOH_danube_preachers:0 "YYt³l^Sw"
+ desc_EDG_BOH_danube_preachers:0 ""
+ EDG_BOH_bavarian_submission:0 "ôTO)RšNãg"
+ desc_EDG_BOH_bavarian_submission:0 ""
+ EDG_BOH_carpathian_bastion:0 "ŽUSôT!–!X’W"
+ desc_EDG_BOH_carpathian_bastion:0 ""
+ EDG_BOH_pannonian_granary:0 "Xoú‹<SšN®|ÓN"
+ desc_EDG_BOH_pannonian_granary:0 ""
+ EDG_BOH_danube_hegemon:0 "YYt³l8—IN"
+ desc_EDG_BOH_danube_hegemon:0 ""
+ EDG_BOH_storm_approaching:0 "qSè–2keg"
+ desc_EDG_BOH_storm_approaching:0 "^Éb<h^?e…SÞYžX>m†NáTYkS–v^ågS†Npe¶R0WNpSJW0Wˆb—‚föeb`Y†NSOb—Néy^ÿFOÏk*NºNý,T—VÁ‰ÎW™XYck(WZwÆ–„vÎ˜ðX0"
+ EDG_BOH_tabor_undercurrent:0 "qS0W—fAm"
+ desc_EDG_BOH_tabor_undercurrent:0 "˜Rœ^ùRaNÎ‘ô•„vÀoÛ^SAwNêS<wí•NêS<w0b²Óu–„vœQ+YNåT.SVËYêÑS(W7ŒÓNTÍdÃu•ÛwNÞ·gÿÂrípck(WÖSãNOuç`0"
+ EDG_BOH_cautious_prep:0 "(ŒSNa®V"
+ desc_EDG_BOH_cautious_prep:0 "^Éb<hâe*gTqS0W¥YOSÿmN*gÿfçe5Ïe%cN`SR0˜RXTìNØžØžn¹pNw®|ÓN0Ñ‘“^NÆRchÿY—P,rNWWYs|ú‹¨šLrPN0"
+ EDG_BOH_reformation_synod:0 "RVck'YOÿ1Wogckßu"
+ desc_EDG_BOH_reformation_synod:0 ""
+ EDG_BOH_synod_militant:0 "RVck'YOÿlQ>yyó—"
+ desc_EDG_BOH_synod_militant:0 ""
+ EDG_BOH_synod_free_thought:0 "RVck'YOÿê1u`¨"
+ desc_EDG_BOH_synod_free_thought:0 ""
+ EDG_BOH_tabor_orthodoxy:0 "TXâlSckßu"
+ desc_EDG_BOH_tabor_orthodoxy:0 ""
+ EDG_BOH_reformed_four_articles:0 "Í‘QXÛVÆQR"
+ desc_EDG_BOH_reformed_four_articles:0 ""
+ EDG_BOH_grail_burgher_accord:0 "^lLˆOOSšR"
+ desc_EDG_BOH_grail_burgher_accord:0 ""
+ EDG_BOH_grail_noble_accord:0 "5Ïe^ýVOSšR"
+ desc_EDG_BOH_grail_noble_accord:0 ""
+ EDG_BOH_picart_synthesis:0 "ÕkaSyr°eéy^"
+ desc_EDG_BOH_picart_synthesis:0 ""
+ EDG_BOH_guild_reform_mod:0 "LˆO9ei—"
+ desc_EDG_BOH_guild_reform_mod:0 ""
+ EDG_BOH_mining_code_prov:0 "ÿw:Sb‡eÕl"
+ desc_EDG_BOH_mining_code_prov:0 ""
+ EDG_BOH_mining_code_mod:0 "âl‰s|šNÿwÕl"
+ desc_EDG_BOH_mining_code_mod:0 ""
+ EDG_BOH_admin_adaptation_base:0 "˜RÚPSOû|i—°e"
+ desc_EDG_BOH_admin_adaptation_base:0 ""
+ EDG_BOH_admin_fallback:0 "te˜LˆwLˆ?e"
+ desc_EDG_BOH_admin_fallback:0 ""
+ EDG_BOH_worker_peasant_unity:0 "åTœQNSO"
+ desc_EDG_BOH_worker_peasant_unity:0 ""
+ EDG_BOH_rhapsody_pastoral:0 "Âró`òf·0uíVPNàz"
+ desc_EDG_BOH_rhapsody_pastoral:0 ""
+ EDG_BOH_rhapsody_march:0 "Âró`òf·áw¯eÛLˆòf"
+ desc_EDG_BOH_rhapsody_march:0 ""
+ EDG_BOH_heaven_on_earth:0 "0WN)YýV"
+ desc_EDG_BOH_heaven_on_earth:0 ""
+ EDG_BOH_heaven_grail_echo:0 "éy^ÞVÍT"
+ desc_EDG_BOH_heaven_grail_echo:0 ""
+ EDG_BOH_heaven_picart_echo:0 "lQ>yÞVÍT"
+ desc_EDG_BOH_heaven_picart_echo:0 ""
+ EDG_BOH_tarot_chalice_compromise:0 "Ye:Sê³Q1WhV"
+ desc_EDG_BOH_tarot_chalice_compromise:0 "‹s÷^Øž¸‹T0WYe:SêLˆ³QšRåNö”ogØ=f—|v–Lˆ1W™<yÿ‹†*gs^o`^yfRKN‰NÿtS‚föeŒT†NaNÎ‘ô•„vQRÔb)V.V0"
+ EDG_BOH_tarot_licensed_preachers:0 "wcKQí‹^S"
+ desc_EDG_BOH_tarot_licensed_preachers:0 "Ïu‹s÷^8hÑSgbgq„v^Sw·ƒÆQåNwcKQí‹²‹Sÿâe‰Ršb†N4nBlÍkí‹yó—„vlOÿÈSSÇÀoŠº‹!c(W†N^Æ–KNY0"
+ EDG_BOH_tarot_grain_requisition:0 ":VVäV®|"
+ desc_EDG_BOH_tarot_grain_requisition:0 "áT‘š4xVQg-N0W–zNIƒ›W„b¡lÑž¦žÿ‹†‚föeEQžR†NMR¿u›Q®|0‹SNO†N‰QuQw9ÿtS©‹aNô•ïy(`añm0"
+ EDG_BOH_tarot_rural_supply_net:0 "—fQeˆÙu"
+ desc_EDG_BOH_tarot_rural_supply_net:0 "¿l³l7ŒN—gSú”V„vlô•Ï…®|¹p:NWS›QÐc›O†NnnN­e„vÙu‰QNuQXTÿsS¿O‹sý„vz®|&ŒQàVdk'Y:N)4l0"
+ EDG_BOH_tarot_fair_grain_purchase:0 "6e-›Q®|"
+ desc_EDG_BOH_tarot_fair_grain_purchase:0 "‹s÷^	c^÷N˜bö”TœQ+YV-Ñž¦žÿÝOOO†NaNÎ‘„vãS®|NËy6eu¡‹ÿ¹ƒXQgK„NöeMQŽN¨Raƒ0"
+ EDG_BOH_tarot_monastery_armories:0 "¹ƒX›Q°h“^"
+ desc_EDG_BOH_tarot_monastery_armories:0 " RúVT„v¹ƒXîOSb–|QjO!X’WNkpoƒ“^ÿbrbr|bˆRNw‹vö”N7ŒirÐSÿmNM–NO†Nø”®pNteY›Q°h„vV=e0"
+ EDG_BOH_tarot_distributed_arms:0 "aNÎ‘ce°h"
+ desc_EDG_BOH_tarot_distributed_arms:0 "îOb–“^?b-N„v•Ûw0Á”2uNÑžkpoƒ«ˆRÑSÙuT0WlQ>yluQÿVßRekRS„v¦^Nb,g'Y:N9eÂ‰ÿ0W¹e¦N–KNôf R¾–oš0"
+ EDG_BOH_tarot_crown_arsenal:0 "‹s Q›Q—r"
+ desc_EDG_BOH_tarot_crown_arsenal:0 "	Nµ^¹ƒXîOb–„vkpoƒN›Q°h6eRV‹s QßuNŒèbÿckÄ‰›Q„vªu‹VNkphVPŸSýw›RàVdk×SÊv*SEm0"
+ EDG_BOH_tarot_forced_mining:0 "b%NvµN"
+ desc_EDG_BOH_tarot_forced_mining:0 "ˆR›QS•†N“^yr³u—Éb„vÿwãSN÷TSÿ<ëÿwåT<fYNjP0WVÇ‘ö”ÿwåNôuû|›Q9ÿ‹vö”ÚnÚnAmeQ‹sý„vTöeÿ•NN„v(`lmN(W„`6qïyZw0"
+ EDG_BOH_tarot_miners_charter:0 "ÿwåT¦uàz"
+ desc_EDG_BOH_tarot_miners_charter:0 ")íwåTöeNteîO=e²bQWSbceg†NÿwåTìN„v1uwˆåb4bÿKS¡r˜Rr„vÿwzËbbeu	g)4lÿÿw:SµNúQNR—îXVßRtSaÑS3zeP0"
+ EDG_BOH_tarot_miners_relief:0 "šbd`NîO."
+ desc_EDG_BOH_tarot_miners_relief:0 "‹s÷^èb>kšbd`LX¹e2O¡Nwv^ RÅˆ’c4lÞufÿ‚föe‰Ršb†NŽ¨R„vö”ÿwåT.SÿÝOOO†Nâl‰s|šN„vø”^‹T	0"
+ EDG_BOH_tarot_noble_envoys:0 "¹ƒXÆRO"
+ desc_EDG_BOH_tarot_noble_envoys:0 "×SØž¸‹„v5ÏeÆRO(WWlšN^ýVø‹¯O«R÷^ô•zˆ”V¿uÿ‹†äNT†Ú‹„váw¯eáOOÃVuÌZ™–ÿtS:N^Éb<hbceg†NÍs5„vYèhTËezzô•0"
+ EDG_BOH_tarot_anti_rome_fervor:0 "ícÑSLeIN2a"
+ desc_EDG_BOH_tarot_anti_rome_fervor:0 "5Ïe—fYe÷^„vÆRáOlQKNŽNOTÿT0Wáw¯eáOOIN2akXºÿ›QlMckSáOðN„v—e×VØš¨mÿ5Ïe„^íVhTmRÎ˜ðXdž3U0"
+ EDG_BOH_tarot_noble_hush_money:0 "ácÄg0tÑ‘"
+ desc_EDG_BOH_tarot_noble_hush_money:0 "‹s÷^cbNÆRáOŸSöNT‰m‹N5Ïe0tÖSÍ‘Ñ‘ÿNÅNEQžR†Nœ^“^ÿôfPdk(W5ÏeWPRÌ‘Çuw†NN.VàebV„v3wîvÆRQ0"
+ EDG_BOH_tarot_latin_orthodoxy:0 "ÉbNÏußu"
+ desc_EDG_BOH_tarot_latin_orthodoxy:0 "ågyaNÎ‘ÁyžRû‹Ïuísôu²b†Nckßu^yLwºNXT„vÊ‘ÏuCgZNzPcéy^ÿmN©‹úWBSáOOùR‹sý„vsÌVôfñmNBS0"
+ EDG_BOH_tarot_czech_scripture_circles:0 "wcKQí‹û‹ÏuÎ˜no"
+ desc_EDG_BOH_tarot_czech_scripture_circles:0 "M^ÎWÊjOJWNQgK„„vwcKQí‹û‹Ïuís©‹Æ‹WRN`¨KNÎ˜…6qtQwÿÍkí‹yó—.OM†NqS7ŒNaNÎ‘0"
+ EDG_BOH_tarot_regulated_study_circles:0 "˜R¡RfR>y"
+ desc_EDG_BOH_tarot_regulated_study_circles:0 "Ïu‹s÷^NYeOqQT¡RšR„vwcKQí‹Ïu,g(WT0W¨c^ÿâeán³†Ns^lxû‹1WŠ„v4nBlÿmNMQ†NÇÀoVô‹Ënu0"
+ EDG_BOH_tarot_parish_authority:0 "Í‘3uCgÄg"
+ desc_EDG_BOH_tarot_parish_authority:0 "‹s÷^%NÍ‹¥e1ÁyLˆ1W™:NíPŠÿ:V›R9V‹S†NaNÎ‘•w„vðX¿RÿYe:Séy^—VåN‚fôuÿQgK„ô•„v—fAmtSaoaÈp0"
+ EDG_BOH_tarot_fellowship_communion:0 "qQ†˜1W™"
+ desc_EDG_BOH_tarot_fellowship_communion:0 "‹s÷^OwpÛ0uô•NœQ+YqQ>Nv–—xÿ'Y'Yšbs^†NaNÎ‘„vNánv^Ÿ‚†NR—îX•b›Qÿ=UìräNØš²P„vYeO^yLwñma1Y¿R0"
+ EDG_BOH_tarot_shared_sabbath:0 "RöeLˆ<y"
+ desc_EDG_BOH_tarot_shared_sabbath:0 "˜RrÒRäN2N>m•VINåeLˆ<yöe°0’NNIe¦‹ÿ‹†6qŒmN¡lýw‰V•^ô‹gùR¹eÿóS©‹QRÔb)V.V„vQgK„Í‘RV‰RR0"
+ EDG_BOH_tarot_sacred_glassware:0 "4lvfhV¿v"
+ desc_EDG_BOH_tarot_sacred_glassware:0 ")RXb…håeÇ‘‘zãSçp6R„v¾|Ž1WhVNiV—zÜÑû•TÿâepV>f†Nâl‰s|šNåTJW„vðXgÿmN:NYeOûmN†N„^%Nl>m0"
+ EDG_BOH_tarot_civic_glassware:0 "»sƒt^•"
+ desc_EDG_BOH_tarot_civic_glassware:0 "'YybÉ^÷Nw(u„v¶R(uhV¿vNIS(uoƒötnnN­eÐŽVT0W^G•N%„0Wÿ>fW„ÐcGS†NåTJWµNHeN%„.¿O)R0"
+ EDG_BOH_tarot_booming_kilns:0 "‰pkpNo`"
+ desc_EDG_BOH_tarot_booming_kilns:0 ")RXb…håeÇ‘„v»sƒtåTJW Rx°e‘z0<fYnísÿYeO1WhVNl(u'±rPŸ4Yv^Ûÿ¿lfS³lFUï&^ÞVÚnÚn‹vö”0"
+ EDG_BOH_tarot_uni_old_order:0 "ÉbNçe6R"
+ desc_EDG_BOH_tarot_uni_old_order:0 ""
+ EDG_BOH_tarot_uni_czech_takeover:0 "wcKQŒc!h"
+ desc_EDG_BOH_tarot_uni_czech_takeover:0 ""
+ EDG_BOH_tarot_uni_dual_chairs:0 "žX¾‹²‹-^"
+ desc_EDG_BOH_tarot_uni_dual_chairs:0 ""
+ EDG_BOH_tarot_debased_groschen:0 "ºcÅ”±R^"
+ desc_EDG_BOH_tarot_debased_groschen:0 ""
+ EDG_BOH_tarot_sound_coinage:0 "³r‚ö”^"
+ desc_EDG_BOH_tarot_sound_coinage:0 ""
+ EDG_BOH_tarot_wartime_script:0 "böe°e^"
+ desc_EDG_BOH_tarot_wartime_script:0 ""
+ EDG_BOH_tarot_censored_hymnal:0 ".RšR1WLk"
+ desc_EDG_BOH_tarot_censored_hymnal:0 ""
+ EDG_BOH_tarot_militant_hymns:0 "bLkÛVw"
+ desc_EDG_BOH_tarot_militant_hymns:0 ""
+ EDG_BOH_tarot_dual_hymnals:0 "1WLkv^R"
+ desc_EDG_BOH_tarot_dual_hymnals:0 ""
+ EDG_BOH_tarot_guild_monopoly:0 "‘R‘ìr`S"
+ desc_EDG_BOH_tarot_guild_monopoly:0 ""
+ EDG_BOH_tarot_rural_brewing:0 "aNÎ‘Áy‘"
+ desc_EDG_BOH_tarot_rural_brewing:0 ""
+ EDG_BOH_tarot_wartime_ale_tax:0 "böeR‘z"
+ desc_EDG_BOH_tarot_wartime_ale_tax:0 ""
+ EDG_BOH_tarot_peasant_allotments:0 "Ye0uRVœQ"
+ desc_EDG_BOH_tarot_peasant_allotments:0 ""
+ EDG_BOH_tarot_noble_seizure:0 "5Ïe|Q0u"
+ desc_EDG_BOH_tarot_noble_seizure:0 ""
+ EDG_BOH_tarot_crown_custody:0 "‹s†˜ãN¡r"
+ desc_EDG_BOH_tarot_crown_custody:0 ""
+ EDG_BOH_tarot_moravian_privileges:0 "idÉbôušNyrCg"
+ desc_EDG_BOH_tarot_moravian_privileges:0 ""
+ EDG_BOH_tarot_moravian_neutrality:0 "idÉbôušNÂ‰g"
+ desc_EDG_BOH_tarot_moravian_neutrality:0 ""
+ EDG_BOH_tarot_moravian_resentment:0 "idÉbôušN(`2a"
+ desc_EDG_BOH_tarot_moravian_resentment:0 ""
+ EDG_BOH_tarot_dual_tolls:0 "2NaSv^Ëz"
+ desc_EDG_BOH_tarot_dual_tolls:0 ""
+ EDG_BOH_tarot_grail_roads:0 "‹sýFUS"
+ desc_EDG_BOH_tarot_grail_roads:0 ""
+ EDG_BOH_tarot_free_passages:0 "4xaSLˆ"
+ desc_EDG_BOH_tarot_free_passages:0 ""
+ EDG_BOH_tarot_m_lipany_bystander:0 "jOÁXNÂ‰"
+ desc_EDG_BOH_tarot_m_lipany_bystander:0 ""
+ EDG_BOH_tarot_m_tabor_denounced:0 "¥e:NíPIN"
+ desc_EDG_BOH_tarot_m_tabor_denounced:0 ""
+ EDG_BOH_tarot_m_grail_defied:0 "“Š4xö”og"
+ desc_EDG_BOH_tarot_m_grail_defied:0 ""
+ EDG_BOH_tarot_p_artisan_boom:0 "åTJWtQúe"
+ desc_EDG_BOH_tarot_p_artisan_boom:0 ""
+ EDG_BOH_tarot_p_artisan_flight:0 "åT.SYAm"
+ desc_EDG_BOH_tarot_p_artisan_flight:0 ""
+ EDG_BOH_guerrilla_quagmire_prov:0 "qS—g&qW"
+ desc_EDG_BOH_guerrilla_quagmire_prov:0 "aNÎ‘YY¾‹OZWÁXÿµOeu›Qñmw–ˆmwålmo0"
+ EDG_BOH_crusade_prague_vanguard:0 "‹sý%`Y"
+ desc_EDG_BOH_crusade_prague_vanguard:0 "^Éb<hhQÎW›Ql't%`îOQr2–¿uv^ RúVÎW2–ÿ“Š‰kñbkSÄžÑ‘KNÎW0"
+ EDG_BOH_crusade_scorched_roads:0 "­eehÝuS"
+ desc_EDG_BOH_crusade_scorched_roads:0 "aNÎ‘!nãSKSpeÆbÁkÿ˜RS2NµO&qWCSÌ‘ÿµOeu›QeˆÙup‚¾–0ekeSôup‚0"
+ EDG_BOH_crusade_enemy_forage:0 "Î‘àeNb c"
+ desc_EDG_BOH_crusade_enemy_forage:0 "ASWR›Q(Wâl‰s|šNaNÎ‘ÛVYQbzzÿ®|ãyNuQXTeˆÙuw–eQ¯gíz0"
+ EDG_BOH_crusade_local_scouts:0 "aNÎ‘3wîv"
+ desc_EDG_BOH_crusade_local_scouts:0 "ÛVkQ¾„vœQ+YN—gÎ‘¥ePåeY.O›QÅ`ÿäNLe›QLˆ*ŽàeNbAbV0"
+ EDG_BOH_crusade_mountain_ambush:0 "ôV%„OûQ"
+ desc_EDG_BOH_crusade_mountain_ambush:0 "áw¯e8nûQ–OXbqS—gi–˜–ÍSY­ˆpbôVÎWLe›QÿäNIeÎWuQlš(W®pkpNmcw-Næ‚N*XŠ0"
+ EDG_BOH_crusade_miner_garrison:0 "ÿwåTúV’W"
+ desc_EDG_BOH_crusade_miner_garrison:0 "ÿwåTN.SºNOS©RˆR›Q RúVÎW±WNQWSåT‹Nÿ‰^X2–¿uZWå‚Ðxów0"
+ EDG_BOH_crusade_flash_uprising:0 "^G•Y:Y"
+ desc_EDG_BOH_crusade_flash_uprising:0 "Y­ˆzûQ–:YÞVÎWG•2–¡Rv^ÅS•²N‰SÿLe›Q¾–åN(Wíwg…QÍ‘teIe¿R0"
+ EDG_BOH_crusade_zizka_spirit:0 "Ào±RˆR›Q"
+ desc_EDG_BOH_crusade_zizka_spirit:0 "lb·pgVaS„v'Yf’WbÕlQ¦^(Wâl‰s|šNÃqwÿhQƒXˆR›QëXl'Y=c0úVˆR…Vôc0"
+ EDG_BOH_crusade_wagon_barricades:0 "ïœ–ßLe"
+ desc_EDG_BOH_crusade_wagon_barricades:0 "T0W'YSNQgãSM¾‹bfœ–xNÒblšÿ'YE^ßÞn†NASWR›Q„vLˆ›Q:g¨R0"
  EDG_BOH_use_block_play:0 "f’Wb=g"
  desc_EDG_BOH_use_block_play:0 ""
-
+ EDG_BOH_crusade_hidden_granaries:0 "0W–zXR®|"
+ desc_EDG_BOH_crusade_hidden_granaries:0 "aNÎ‘0W–zNqS—gówŸz¥Y„UÝOXRNwböe®|ãyNö”¨Pÿôuû|NwlQ>yböe„v0?ehTl0"
+ EDG_BOH_crusade_enemy_pamphlets:0 "Vïz.OUS"
+ desc_EDG_BOH_crusade_enemy_pamphlets:0 "pSán¹eŠŸ¨RN.kw™íc2—„v.OUSAmeQLe%„NaNÎ‘ÿäNASWR›QNNºNÃVnmŽ0Ç–cOuQ(`ðX‹S0"
+ EDG_BOH_crusade_civic_relief:0 "lQ>yqQNm"
+ desc_EDG_BOH_crusade_civic_relief:0 "lQ>yT›Ql	c7bRÑS®|­pNšbd`ÿˆR›QN^lqQˆRÎW±W0TÇNLeþV0"
+ EDG_BOH_crusade_war_debt:0 "›Q9¯gíz"
+ desc_EDG_BOH_crusade_war_debt:0 "Ðw™FUSm*b­eTT¦0?eIcm‰Á‰˜wÿ:PðSØšQrN„vIeÎW'Y›QëXlNOK„0Û1Ync0"
+ EDG_BOH_crusade_coalition_discord:0 "Tw›Q»yÃV"
+ desc_EDG_BOH_crusade_coalition_discord:0 "èRø‹¯O„v‡sHQ²duQäNTw›Q…QèsÌVÛVwÿMR¿uOSŒ1Yup0eˆÙuŒèbßÞn0"
+ EDG_BOH_crusade_mutiny_wave:0 "Tw›Q×TØS"
+ desc_EDG_BOH_crusade_mutiny_wave:0 "•g.kw™Ne™²uÈuŽNVr%„xU×TØSÿASWR›QIe¿RàQNNw–eQhQb—jPFd0"
+ EDG_BOH_crusade_unyielding_prague:0 "dRÎWTÃV"
+ desc_EDG_BOH_crusade_unyielding_prague:0 "ÄžÑ‘KNÎW›Ql‰kˆRNÿµuO:VLe¯s:O¦NøRekN©‹0"
+ EDG_BOH_commune_oe_capacity_1:0 "lQ>y†ußWb‹I"
+ desc_EDG_BOH_commune_oe_capacity_1:0 ""
+ EDG_BOH_commune_oe_capacity_2:0 "lQ>y†ußWb‹II"
+ desc_EDG_BOH_commune_oe_capacity_2:0 ""
+ EDG_BOH_commune_oe_capacity_3:0 "lQ>y†ußWb‹III"
+ desc_EDG_BOH_commune_oe_capacity_3:0 ""
+ EDG_BOH_commune_oe_capacity_4:0 "lQ>y†ußWb‹IV"
+ desc_EDG_BOH_commune_oe_capacity_4:0 ""
+ EDG_BOH_commune_oe_capacity_5:0 "lQ>y†ußWb‹V"
+ desc_EDG_BOH_commune_oe_capacity_5:0 ""
+ EDG_BOH_commune_academies_1:0 "lQ>yfN°‹XTSOû|"
+ desc_EDG_BOH_commune_academies_1:0 ""
+ EDG_BOH_commune_academies_2:0 "èw7bŒQM|"
+ desc_EDG_BOH_commune_academies_2:0 ""
+ EDG_BOH_commune_academies_3:0 "lQ>yI`¡R…S"
+ desc_EDG_BOH_commune_academies_3:0 ""
+ EDG_BOH_commune_requisition_1:0 "b0WVÑSSOû|"
+ desc_EDG_BOH_commune_requisition_1:0 ""
+ EDG_BOH_commune_requisition_2:0 "åNb‰Qb"
+ desc_EDG_BOH_commune_requisition_2:0 ""
+ EDG_BOH_commune_culture_1:0 "V>elQ>yè•Ûi"
+ desc_EDG_BOH_commune_culture_1:0 ""
+ EDG_BOH_commune_culture_2:0 "NlDQVO"
+ desc_EDG_BOH_commune_culture_2:0 ""
+ EDG_BOH_commune_culture_3:0 "Yí‹ê»llQ>y"
+ desc_EDG_BOH_commune_culture_3:0 ""
+ EDG_BOH_millennial_kingdom_tabor:0 "CSt^‹sýV"
+ desc_EDG_BOH_millennial_kingdom_tabor:0 ""
+ EDG_BOH_free_commune_union_picart:0 "ê1ulQ>yTwßv"
+ desc_EDG_BOH_free_commune_union_picart:0 ""
+ EDG_BOH_commune_integration_1:0 "lQ>yteT"
+ desc_EDG_BOH_commune_integration_1:0 ""
+ EDG_BOH_commune_integration_2:0 "lQ>yteT"
+ desc_EDG_BOH_commune_integration_2:0 ""
+ EDG_BOH_commune_integration_3:0 "lQ>yteT"
+ desc_EDG_BOH_commune_integration_3:0 ""
+ EDG_BOH_commune_reformation_1:0 "1WognfN^S"
+ desc_EDG_BOH_commune_reformation_1:0 ""
+ EDG_BOH_commune_reformation_2:0 "YeµNlQ	g"
+ desc_EDG_BOH_commune_reformation_2:0 ""
+ EDG_BOH_commune_reformation_3:0 "Á”‹VRVÃV"
+ desc_EDG_BOH_commune_reformation_3:0 ""
+ EDG_BOH_commune_cadastre_1:0 "lQµNnN"
+ desc_EDG_BOH_commune_cadastre_1:0 ""
+ EDG_BOH_commune_cadastre_2:0 "O>y0"
+ desc_EDG_BOH_commune_cadastre_2:0 ""
+ 
 
 
  EDG_BOH_tarot_modifier_index_0:0 "•šRLrb—"
@@ -49,6 +319,7 @@
  EDG_BOH_tarot_modifier_index_18:0 "•šRLrb—"
  desc_EDG_BOH_tarot_modifier_index_18:0 ""
  EDG_BOH_tarot_modifier_index_19:0 "•šRLrb—"
+ 
  desc_EDG_BOH_tarot_modifier_index_19:0 ""
  EDG_BOH_tarot_modifier_index_20:0 "•šRLrb—"
  desc_EDG_BOH_tarot_modifier_index_20:0 ""
@@ -57,7 +328,7 @@
 
 
  EDG_BOH_prague_clause:0 "1Wog>mÛVÆQR"
- EDG_BOH_prague_clause_desc:0 "1Wog>mjO:Náw¯e>m-N„v9eo‚>mÿIN‰1u-NS5ÏeNbåb²bÿvQIN‰²u†˜:N^Éb<h'YfR„vYeˆcìNNbÐcúQ„vÿIN‰Ðc¼p:NÛVagÿsS^Éb<hÛVag>k0\n,rNÿ1Wog>m‰Bl±R.O^y„vŠº‹0ÖNìNNbtã‰„vÙÍyê1uÿ–™HQ1S=f(WÝO	g9eo‚„vúWcwYeO„vÅ`bVNÛLˆÍS)YINYe„v±R.Oê1u0\n,rŒNÿ1Wog>m‰Bl×OºN(uR‘og†˜1W™ÿÙmN=fÖNìNÖST:N1Wog>m„v1uegÿÙ*N‰BlÍS.f†N-NIr6–µuN*Nyr	g„v?agÿˆmmp)YINYeOfRô‹ŒTÄuÇu-NúVšRNeg„v-NNªuçP±O6–µu„vyrŠk0WMO0DµN6–µu„vs^Ir`ó`(W—RYe„vYcˆNÿ(WSVöe=UNïSåNtã‰„vwcKQ-NIr6–µuaÆ‹„vbVV-Nhˆ°s†NúQeg0(u2NÍybVV†˜1W™„v‰Bl=fšNú‹+Y„vlšyrôuÐcúQ„vÿÖNuóOþVžRLˆÙN‰Bl0áw¯e‹†6q¡l	gÐcúQÙ*N‰BlÿFOSV^Éb<h„v¸‹Ygr^ÎN1414t^wVËY(u2NÍybVVÙuêñT„váO’Vˆc1W™„vöePÿSVöeòTÏu«ˆÚVy(W·^¯efW(ƒÑvñr-N„váw¯eùRÙÍyêNVhˆ:y^Tÿ(uR‘og†˜×S1W™„v¹eVmN—V0R†N'YèRáw¯e>m5ÏeŒTlO„v=ecÿNbåNáw¯e>mŠbR‘ogIu(WêñT„v×e^NÿfkhVNÿIR(WpSàzNIrIr0\n,r	NÿÍSùRçP±O6–µu„vN×O?eCgÿÎNwOYeONýwåb	g0µN0ÙNaghˆ°s-NIr6–µuÍSùR>mNbÐcúQ„vÉ^÷NYeO„v‰Bl0TöeÿS5ÏemNŠbÙNagwjOžR°sêñT‰BlP–6R)YINYeçP±O6–µuyrCg„v?ag„vVïz0Ç»S„v'Y5ÏeN¥c×S^Éb<hag>k„vvQYOTagÿuóÒbÝu1Wog‰BlÿtS)R(u,r	Nageg c:YYeOŒTúRb–„v†˜0W0dkYÿºNl²OmNÙuÙN‰Blûm R†NêñT„v…Q¹R0ÖNìNŠbÙN‰BlwbÍSùRSú^Ye6–6R¦^ŒTžR°syó—fNN4g.tuImŒTºNºNs^Irtó`„v—e‰N„v:V'YfkhV0\n,rÛVÿ¯rÍ‘'Y„vÇ1YŒTNRùRŽN±R.O^y„vŠº‹„vP–6RýÅV‰˜×SYZ0Ù*N‰Bl(W-NIr6–µuŒTS5Ïe„vãS4YNNbhˆ°s„v=fN*NˆVS„v?agÿëwckYe’V„vÇ1Yÿ>fW„ÖNìN(WSú^>yO„vjO(uÿéTúV9eo‚„vYeO0œQlŒTKbåTNwÙu,rÛVagûm R†Nôv¥cåNÍSùRSú^IN:Nîv„v„væSNÍyaIN0ùRŽNÖNìNÿ¥c×SÙNag1S=fÂS Rïyg—e‰Nÿ1S=f(W‰wSONé`»leRJRwÿ1S=fˆmmpNNãNãN„v‹SëŒTNlQck0ºNl.OYeëX(Wã‰Ê‘Ù*Nag‡eöeÿôv¥c÷SìS²OÔbQRúQ˜—ÿnkb^y„vœghíVÿNÅN‰7R°eYeOÿwN‰(W°e„vúWNxN9e.te*N>yOÓu„g0\n^Éb<hÛVag>k1uŽN:ONfnx'`wïSåN«ˆ1Wog>mNb¥c×SÿmNïSåN«ˆckßu>mÿsSTXâlS>m	ÿNb¥c×S0FO=f1Wog>m(u^Éb<hag>kegP–6RêñT„vhQè²u†˜ÿwùRTXâlS>megô‹ÿÙ›Nag>kNÇ=f‰NÖSžR°sKNE–„vtó`„v,rNek0TöeTXâlS>mŒT1Wog>mùRÙÛVag„vtã‰ÈSÝuNN7h0"
+ EDG_BOH_prague_clause_desc:0 "1Wog>mjO:Náw¯e>m-N„v9eo‚>mÿIN‰1u-NS5ÏeNbåb²bÿvQIN‰²u†˜:N^Éb<h'YfR„vYeˆcìNNbÐcúQ„vÿIN‰Ðc¼p:NÛVagÿsS^Éb<hÛVag>k0\n,rNÿ1Wog>m‰Bl±R.O^y„vŠº‹0ÖNìNNbtã‰„vÙÍyê1uÿ–™HQ1S=f(WÝO	g9eo‚„vúWcwYeO„vÅ`bVNÛLˆÍS)YINYe„v±R.Oê1u0\n,rŒNÿ1Wog>m‰Bl×OºN(uR‘og†˜1W™ÿÙmN=fÖNìNÖST:N1Wog>m„v1uegÿÙ*N‰BlÍS.f†N-NIr6–µuN*Nyr	g„v?agÿˆmmp)YINYeOfRô‹ŒTÄuÇu-NúVšRNeg„v-NNªuçP±O6–µu„vyrŠk0WMO0DµN6–µu„vs^Ir`ó`(W—RYe„vYcˆNÿ(WSVöe=UNïSåNtã‰„vwcKQ-NIr6–µuaÆ‹„vbVV-Nhˆ°s†NúQeg0(u2NÍybVV†˜1W™„v‰Bl=fšNú‹+Y„vlšyrôuÐcúQ„vÿÖNuóOþVžRLˆÙN‰Bl0áw¯e‹†6q¡l	gÐcúQÙ*N‰BlÿFOSV^Éb<h„v¸‹Ygr^ÎN1414t^wVËY(u2NÍybVVÙuêñT„váO’Vˆc1W™„vöePÿSVöeòTÏu«ˆÚVy(W·^¯efW(ƒÑvñr-N„váw¯eùRÙÍyêNVhˆ:y^Tÿ(uR‘og†˜×S1W™„v¹eVmN—V0R†N'YèRáw¯e>m5ÏeŒTlO„v=ecÿNbåNáw¯e>mŠbR‘ogIu(WêñT„v×e^NÿfkhVNÿIR(WpSàzNIrIr0\n,r	NÿÍSùRçP±O6–µu„vN×O?eCgÿÎNwOYeONýwåb	g0µN0ÙNaghˆ°s-NIr6–µuÍSùR>mNbÐcúQ„vÉ^÷NYeO„v‰Bl0TöeÿS5ÏemNŠbÙNagwjOžR°sêñT‰BlP–6R)YINYeçP±O6–µuyrCg„v?ag„vVïz0Ç»S„v'Y5ÏeN¥c×S^Éb<hag>k„vvQYOTagÿuóÒbÝu1Wog‰BlÿtS)R(u,r	Nageg c:YYeOŒTúRb–„v†˜0W0dkYÿºNl²OmNÙuÙN‰Blûm R†NêñT„v…Q¹R0ÖNìNŠbÙN‰BlwbÍSùRSú^Ye6–6R¦^ŒTžR°syó—fNN4g.tuImŒTºNºNs^Irtó`„v—e‰N„v:V'YfkhV0\n,rÛVÿ¯rÍ‘'Y„vÇ1YŒTNRùRŽN±R.O^y„vŠº‹„vP–6RýÅV‰˜×SYZ0Ù*N‰Bl(W-NIr6–µuŒTS5Ïe„vãS4YNNbhˆ°s„v=fN*NˆVS„v?agÿëwckYe’V„vÇ1Yÿ>fW„ÖNìN(WSú^>yO„vjO(uÿéTúV9eo‚„vYeO0œQlŒTKbåTNwÙu,rÛVagûm R†Nôv¥cåNÍSùRSú^IN:Nîv„v„væSNÍyaIN0ùRŽNÖNìNÿ¥c×SÙNag1S=fÂS Rïyg—e‰Nÿ1S=f(W‰wSONé`»leRJRwÿ1S=fˆmmpNNãNãN„v‹SëŒTNlQck0ºNl.OYeëX(Wã‰Ê‘Ù*Nag‡eöeÿôv¥c÷SìS²OÔbQRúQ˜—ÿnkb^y„vœghíVÿNÅN‰7R°eYeOÿwN‰(W°e„vúWNxN9e.te*N>yOÓu„g0\n^Éb<hÛVag>k1uŽN:ONfnx'`wïSåN«ˆ1Wog>mNb¥c×SÿmNïSåN«ˆckßu>mÿsSTXâlS>m	ÿNb¥c×S0FO=f1Wog>m(u^Éb<hag>kegP–6RêñT„vhQè²u†˜ÿwùRTXâlS>megô‹ÿÙ›Nag>kNÇ=f‰NÖSžR°sKNE–„vtó`„v,rNekÿTöeTXâlS>mŒT1Wog>mùRÙÛVag„vtã‰ÈSÝuNN7h0"
  EDG_BOH_commune_of_tabor:0 "TXâlSlQ>y"
  EDG_BOH_commune_of_tabor_desc:0 "áw¯eckßu>m„vúW,gIN.V:N-NNªuºNlVïz-NçubNeg„vNbŒNCSt^*Ys^ô‹ÿsS°s(W8^ô‹„vCSµyt^ININÿw(W-NNªui—‹TYe>máO’V-NAmLˆ„vsS=fMRCSt^‹sýVô‹ÿÖNìN²‹:NúWcwS,rŒN!kM–4NºNô•ÿ–TS(W0WNú^ËzN*N1uN^ôv¥cßu»l„vÿx^yŒTckIN„v‹sýV0Ù¿O=fTXâlS5–%„8hÃV„vœQls^l²O„vÂ‰¹p„vyr¹p0\nTXâlS>m­ešRÿú^Ëz(WeRJR6RNb—„vNLu=fàeÕl•EN„vÿCSt^„vckIN‹sýVˆVëV1S‰žR°sÿ±öe0WNS¡l	gýV‹sÿ¡l	gßu»lwŒTãlÿNRPczŒTßyyVS«ˆŸ^d–ÿ´f›RS‰ˆmmpÿºNl‰ÏPDQVÐY¹Y±7huImN»S0Áy	g0µNmN¡l	g†NÿNbåNNR	g0µN„vºN1S‰«ˆ2RY‰kj0\nTXâlS>mÕ‹þVú^ËzN*N––¦u¦u0WÖNìNNbó`aŒ„v>yO0Ø(WRg„vNqSIm¨Röegÿ1SêÑS0WµNu†Nir(D™es^GWRM‘„vàV.t0¸‹YœQl»y¶RàQ)YÿI`‰&^Nß˜®|ÿ0R†NÆ–T0W¹pÿ1SŠbhQèß˜®|>e(WNwÿ6qTÆ–SOO(u0(WœQlb‰N„vÛz-Nÿyr+R=f(Wb‰NRgÿTXâlS>mþfªR›R¨cLˆÙÍyNb	gwINwN‹Vs^Ir„vŸSR0(WTXâlS,g0W„vÄuÇu-NÿÙÍyŸSR—V0Ryr+Rf>f„vhˆ°sÿ(W±Ì‘ÿwINœQlOþVú^ËzNÍyNÅVO(ub„vŒT`O„vIrWR<w„v>yOÄuÇu0Œ0R†NTXâlSw&^	gÑ‘±”ÿÖN1SÅV‰˜Šb±”²NeQlQ“^ÿÙÍylQ“^8^ý=f¾‹(W^:WN„vNêS'Yvh0Nb	gÎNLeºN±Ì‘²N'„v0irý«ˆSVjOlQqQ0µNÿRVc%c˜R=eM‘ÿv^	cgq‰Bl—‰RÙuÏk*Nè–bbëX0Nb	geg0RTXâlS„vºNýêðyDQVÐY¹Y0IrµuîT+Rˆmmp†N0‡YsY(WTXâlSNQY(WHSÎN„v0WMO0p`p`øvÍSÿˆVY‡YsY=fTXâlS>mè–„vïygbëX0TXâlSlQ>y„vhQSObXTRb2N*NJSpeÿJSpeºNÏu8^Y(WŒRhQb—eÆQY¶r`ÿæSYJSpeºNRÎN‹NuµNIm¨RÿÖNìNˆVëV0W1SÛLˆ†NÅV‰Ä‰!j„vfkhVÿÅˆwQÿ9VoƒŒTÐ“åTwQ„vuµN0\n¡rtTXâlSlQ>y„v=f1uTXâlS>mhQSOO®‹¨c	úQeg„vc%c˜R0c%c˜R=fÈu«ŽLwÿ«N	g›Q‹N¹eb—„vhQCgÿ	gsQhQTXâlS„vyr+RÍ‘'Y„vî•˜˜	göe(WhQSOO®‹Nã‰³Q0âl‰s|šNƒX…Q'YÏ‘„vÎW^ŒTaNQgýegRVD–TXâlS>mÿT0W:S„vT*NlQ>yÓuTweg¿OÄubyrŠk„vTßvDQVO0Ù›NlQ>y(WNRúW,gî•˜˜NýÅV‰˜eSLˆTXâlS>mÊSvQc%c˜R„v³Q®‹0\n‹†ô‹TXâlS>m>f°súQAS³„vqQŒTININ>PTÿFOêS	gvQ-Ng:NÀoÛwMb²‹:NêñT=fqQŒTININRPRÿteSOegwTXâlS>mÍN6q=fåN^yfR:NINüR„v>yOÓu„gÿvQú^Ëz„vgtó`>yOÓu„g¿O=fCSt^‹sýVV„v^yCglQ>ySOû|0"
  EDG_BOH_picart_commune:0 "ÕkaSyrlQ>y"
@@ -75,6 +346,27 @@
  EDG_BOH_commune_elects_the_bishop_desc:0 ""
  EDG_BOH_twelve_treaties_of_prague:0 "^Éb<hASŒNag¦u"
  EDG_BOH_twelve_treaties_of_prague_desc:0 "‚Yœgô‹^Éb<hÛVag>k=f1Wog>m!jÊ|„vÆQRÿ=fTXâlS>m²u†˜„vÏ–bVÿ±HN^Éb<hASŒNag¦uR—r=fwckaINN„vLˆ¨RcüR²u†˜ÿvQ(WÛVag>k„vúWNxKNNÛLˆ†NÆQRÆuSÿÊVìb†NœQlŒT^Éb<hs^l„vnfMÉ‹BlÿáQN¥c×SwýSåNfkÅˆ´f›R:VëvQ¥c×S0"
+ EDG_POL_sword_of_hus:0 "áw¯eKNQR"
+ EDG_POL_sword_of_hus_desc:0 ""
+ EDG_BOH_zizka_military_ordinance:0 "0pgVaS›Q‹V0"
+ EDG_BOH_zizka_military_ordinance_desc:0 "1423t^ÿòv<wßu^lb·pgVaS(WkxßpN…Qµ‹„v9Y-N˜^†NW„T„v0›Q‹V00ÙèÁ”NˆÕlxQ‰V•^Sb4x†N-NNªuSú^›Q–	cè•,rRRSQS„vçe‹Oÿàeº‹úQ«Ž>fk„vâl^s|šN†˜INÿØ=fKbcþ”·g„vaNÎ‘œQ+Yÿ(Wf’WKNN†v:NDQVÿáQÝ—b›QäN0Åd»ybfbÁyÏ…b)RÁTwÿN‹VËeåNTIr%Nw‘„vRZÿuóYåNgR0\n\n0›Q‹V0%Nyè–(WLˆ›Q-N–a«R cçpNgÿÄ‰šRNb	g4·ƒ„v0irN®|ãyÅV‰˜‰`peN²NlQ“^ÿ1ucšR„vøS“^˜RßuN‰v°‹0	c—RM‘ÿbMRhQ›Q‰˜ê0WwyJT0Øš1U1WTÿåN%Nf„v—RYeT†Ú‹ÝQZwëXl0ck=fO`—ÙWYÑNNÑãNckÄ‰›Q„vÁ”‹VÿfåeLNTKNO,‚„vœQlwIN›QMb—VåN(WÁ”þ”•‰k„vbfT¹eÛ‚YNÿN!kÈSN!k‰|Žx†N'k2m‘šëXâV„v„šÂr²Q•0"
+ mechanic_EDG_BOH_zizka_military_ordinance_attributes_yes:0 "b‰Ngô•§R›Q(uDn§!„vmcw§GÏQJS§!"
+ EDG_BOH_bratrici_mercenaries:0 "ODQVOcOuQ"
+ EDG_BOH_bratrici_mercenaries_desc:0 "+o•„váw¯eb‰NI•.†NNãNêSÂa—Vf’W0kpó”Nþ”·g„vLwNbëX0SVbkp(Wâl^s|šNy0W‚fGkÿ'YybN?aÍ‘ÔœQ0u0mNN¯wTçe†˜INNO4Y„vOwuQÓub›Q‹NTßvÿêðyDQVOÿBratYíci	ÿÿ¿lidÉbôušN0¯emOKQ²qSNâlpQ¹ƒXú^ËzwN*N*NfkÅˆ%„’W0\n\nÙ²«ŽÏuŒvb„váw¯ewuQåN%NÆR„vÎ‘bf5–ŒT`NOu‰k„vkphVPŸSû•T-N'kÿâeýwjO:N‹s QblQ>yg•)R„vHQ•ÛVYVOÿmN8^×SÇ–ŽNhT¹TINNÎWG•ÿ(WVýVÖNaN„vb:WN(ukxßp.O­d1Wog„vZT0SÙ=e8n»yŽNSú^SOû|KNY„vê1ufkÅˆ³ueQSO6Rÿ¿OIrŽN:Nâl^s|šNácOO†NNÄg–öeïSåN:RT-N'kÛV¹e„v)RR0"
+ EDG_BOH_lower_consistory:0 "^Éb<hN¢g:gb–"
+ EDG_BOH_lower_consistory_desc:0 "(WFd1WlšYe÷^„v¡r–Tÿ)nŒT„v1Wog>mv^*gÏPÀoÛlQ>y±7h‰V•^Ÿ^d–^yLwSOû|ÿw=f(W^Éb<hú^ËzwìrËzêIN„vYeOgØš¡rt:g„gN¢g:gb–ÿDolní konzistoY	ÿÿåN:S+RŽNfåe)YINYe'YINYegbŒc„vN¢g:gb–0\n\nN¢g:gb–1uågt'YfR„v^yfRUxëX01Wog>mgr^NIrµu®‹O	>m„vN×OãNhˆqQTÄubÿ1ûNMQhQýVYe:SøSÎ”0¡RšRwcKQí‹<yÜbêNhv^ÑvcwYeO0WµN„vnÉ^ÐjO0ƒR(WÝOYu1W‹N^y1W'`N>yOéy^„vTöeÿZWšRMckS×OºN|Q†˜1WSO1WNˆ„vCg)RÿOYeOâeNQb:NÌQŒšŽN‹s QKNN„vWlšýV-NKNýVÿmNb:N‹s÷^‰Ršb0W¹e0YeSlO„v3zúVñgów0"
+ EDG_BOH_peace_of_kutna_hora:0 "0“^yr³u—Éb—RYeŒT¦u0"
+ EDG_BOH_peace_of_kutna_hora_desc:0 "Ïu†SÇpeASt^NˆNkp„v•dÂˆTÿ^Éb<h„vgb?ewnaÆ‹0RÿUS`—kpR¶gNRQRàeÕl©‹NTáOðN„vãlwckRVÃV01485t^ÿâl^s|šNIrµu®‹O(Wö”ÿwÍ‘G•“^yr³u—ÉbÓu†NNè—Ê`'k2m„v—RYeŒTs^ÕlxQ0\n\nŒT¦uckVb²‹1Wog>mN.Oßu)YINYeO(W‹sýVƒX…Q«N	gs^Ir„vÕl‹V0WMOÿybkûNUO†˜INbÎWG•:VëãlÝÌwo‚ÃV9e—Rÿv^ÝOœ–ÌS¹eáO’VTêåb	gYeXN“X0W„vCg)R0jO:N'k2mgéenxËzYe>mqQXRŸSR„vb‡eªRàzKNNÿ0“^yr³u—Éb—RYeŒT¦u0NÅNšbs^†Nâl^s|šN‹s Q†˜…Qè„vñmÍ‘ÂˆÕuÿôfT·Va×VN-N'kø‹¦-f:y†N^Éb<h…ŠöeãN„v?e»ll¦^0"
+ EDG_BOH_bohemian_diet_and_defensors:0 "âl^s|šNIrµu'Y®‹O"
+ EDG_BOH_bohemian_diet_and_defensors_desc:0 "(Wâl^s|šN„v?e»l.Oßu-Nÿ‹s QÎNegN=fTINÁy	g„v¶RµNÿw=f1uIrµuqQTSOXbØN„v^y1WLwCg0–Nw0VÉbê¯eÉb+YW0WÕlxQ0„v˜^N²bYe˜RÿDefensoYi	ÿ6R¦^„vnxËzÿ1u'Y5Ïe0‘šëXãNhˆN‹s¶Rê1uÎW^^lqQTÄub„vâl^s|šNIrµu'Y®‹Ob:NýV¶RÐl„vwck-N¢g0\n\náQVz0±Rb0îO¢‹0^Éb<hÛVÆQR0CNó‹sMOçubÿ†v‰˜Ïu'Y®‹O¡R®‹ybÆQÿ®‹Oôf	úQ·VØšgÍ‘„v²bYe˜R8^‰š^Éb<hÿÑvcw‹s÷^N¢g:gb–j`ˆRáOðNê1uNÕlßuQY¦u0ÙÍyS‹sCg05Ïe0ÎWG•^lNYeO'tÆRFcÑu„vIrµuªR?eÿOâl^s|šN—VåN(Wž^'Y†ußW…QØšHeŒ¨R0zNl›RÿMQÍ‘HŽN6R´f?ebàe?eœ^…QqN„v†‰™0"
+ EDG_BOH_treaty_of_universal_peace:0 "0úWcwYeNLuŒTs^ßv¦u0"
+ EDG_BOH_treaty_of_universal_peace_desc:0 "SVâlpg^Éb·V„vOåePW(W^Éb<hÎW!XïO°wÛVR”NÂˆ„v'k2möeÿN*N…ŠöeãNpeŒvt^„vR'Y„gó`(WŠ®vwSNÞ‹u†N0úWcwYeNLuŒTs^ßv¦u00Ùè1uâl^s|šN‹s÷^T'kF–ø‹ýV˜^„vŒTs^ªRàzÿ'YÆwRdV†NWlšYe‡vN^y1WWlš‡v^„vóØšòNÁˆCgÿlwÐc®‹1u'k2mTINCgýV¶R(Ws^Ir’Nle„vúWNxNÓu8lENŒTs^Tßv0\n\nßv¦uIN.V¾‹Ëz8^¾‹„vTýVãNhˆ'YO0ìrËz„výVE–òNÁˆÕl­^NqQT2–kS›QÿåNÕl‹VÁˆ³QÖSãNAmNˆVOÿTwTNRúWcwYe¦ýVµb¡VYè:VLev^ÝOœ–FUïEu0fåe«ˆYe÷^¥e:NVïzâTtz„v^Éb<hÿ‚YÊNckåNt'`„vÕl¦^NŒTs^„v×e^Í‘QX'kF–éy^ÿ±RJTN*N1u1WogV†˜„vhQ°e'k2möeãNòT6qM–4N0"
+ EDG_BOH_communal_tubs_system:0 "^:WlQµNvh6R¦^"
+ EDG_BOH_communal_tubs_system_desc:0 "TXâlSú^ÎWKNRÿwINwþf(W2—)Y^:WNFdwàQêS‰lÍ‘„vaj(g'YvhÿáQ•bTYlQ>ywàeº‹+ÌRÿ†v‰˜S–«Ž:d&^„vö”^0–™p™NYO®|•beQvh-Nÿ1ulQ>ygb‹NßuN‰v°‹v^	cºN4YN›Q—M‘Ùu0–NwTXâlSlQ>yÎNqSÅT!X’WoØS:Nßu»lte*Nâl^s|šN„v?eCgÿÙàQêSŽrK–„v(gvhmNGSNS:NNWY%NÆRw·QûS„vhQýVirDßuyrSOû|0\n\n(WdkSO6RNÿçe5Ïe„v„^íV0ÿwqSNîOSb–0uµNKSpe6eRVlQ	gÿT0WlQ>y¾‹Ëz˜RÓNNÁ”äyÿ%N<h8hšRãS®|šR˜0åTJWŸS™eN›Q°hM‘Ôkÿ‰V•^ÖSˆm†NÁyFUäVïyNSú^Û‚Pc0KS¡rÙN6R¦^àQNN¹bd–†N.Oßu„v'^z6eÿtSSÏkN’|Ñž¦ž0ÏkN-•uÁ”ý¾|ÆQlS:N=e‘dlQ>yÐlN1Wb:ghV„vNˆ‰w0"
+ EDG_BOH_warriors_of_god_mobilization:0 "hQl†vuQ"
+ EDG_BOH_warriors_of_god_mobilization_desc:0 "`OìN=fN^„vbëXÿj`ˆRBy„v‹VÕlÿHyBlN^„v‡^QOÿ`NwáOõVMRLˆÿgÈuÅVSNByTÜwÿÙ–™ÍT‰Vâl^s|šNqS7Œ„vbLkÿNÅN=fTXâlS'Y›Q„v²Q•÷SÒ‰ÿôf=fte*NlQ>y>yOÓu„g„vwžR™Qgq0\n\n:N†N–öeÎûQegêÛVb—kQ¹e„vASWR›QNSú^Tw›QÿTXâlSlQ>yžRLˆ‰V•^„vhQlböe¨RXT6RÿNb	gbt^>yXTR:N2NísnÿfÿJSpeºNåe8^ÍdÃukpó”0þ”·gNf’Wb=gÿ–öeÆQYTYtMR¿uÿæSNJSºNRYu(WT¹ewjO0Ç‘ÿwNø”.›Q°h0sS¿O=flQ>y„v‡YsYNSt^ÿ¦N(WôVÎWb-NbÅbwîOQrW’W0¬qnqíp¹lCNóc°hˆR›W„vÍ‘ûN0(WTXâlSºN<w-Nÿ¡l	gÁeÂ‰„vãlÿ=U	gKbc1WogNÁ”hV0(WSNVŸCSt^‹sýV„vbëX0"
+ EDG_BOH_unity_of_the_brethren:0 "wmSQY(ƒúWDQVO"
+ EDG_BOH_unity_of_the_brethren_desc:0 "(W1Wog>m„v*jZ¥YOSNTXâlS>m„vàeObkAmNˆKNô•ÿWSâl^s|šN`ó`¶R|V—V·wmSQY(ƒúW(W0áOðNKNQ0-NÑSúQ†NNðX—KwÑSiw„v(î•ÿSVQeNIN„vYeO«bNÔv2u0ácw¾lNˆ„vÁ”QRöeÿƒRNçeNLu„v´fTÈS	gUOVÿ×SvQ`ó`aìSÿŒS&P†N>mû|>Pg„vÕkaSyr9eo‚wNaNÎ‘áO’V(WfætS·VqS7ŒÓubDQVOÿJednota bratrská	ÿ0\n\nDQVORdV†Néeggïz>m„vÂríp4xOWÿlwIN.VåN‰V•^„vs^Ir0’N©R³R¨R0ÍSbËR¹RNhQlYe²wegõLˆyó—0ÖNìN(WÏkNµ^Qg>ytQžRwcKQí‹fRXN(gImWRpSJWÿ©‹œQ+YNåT.S„vPRsY†výwÆ‹‡e­eWR0x`NŽbz‚0(WDQVO„vV†˜Nÿâl^s|šNFd1†N—RYeOPgbNSú^·g•ÿSjONGråTJW—gËz0`noŒm¨R0EQánR.›R„vê1uƒlW0"
 
  EDG_BOH_develpment_storage_tax_mechanic:0 "§YúWNxDn§!Æ–-N"
  ability_EDG_BOH_develpment_storage_tax_mechanic:0 "§YúWNxDn§!Æ–-N"
@@ -85,27 +377,79 @@
 
  EDG_BOH_develpment_storage_production_mechanic:0 "§GuµNDn§!Æ–-N"
  ability_EDG_BOH_develpment_storage_production_mechanic:0 "§GuµNDn§!Æ–-N"
- EDG_BOH_develpment_storage_prodcution:0 "§GuµNDn§!"
- EDG_BOH_develpment_storage_prodcution_desc:0 "§GuµNDn§!ãNhˆNw>yOIm¨R-N³RjONb—„virDÿø‹‚YåTwQ0rrjuIrÿ=fÐcØšuµN›RNbÅV‰˜„virÁT0\n\n§GuµNDn§!àeÕlê6qžX•ÿêSýwÇØš„v§YúWNxDn§!„v RbegžX•(§R1Wog>mN(u§!)ÿTöeïSåNÇ§YyrŠk§!„v§TwýN’N¨R§!SbìN»lN§G8hÃV§!NáOðN:N§Yáw¯e>m„v§!wýN§TúWNxuµN§!lbcweg0"
- EDG_BOH_develpment_storage_prodcution_gain_modifier:0 "§GuµNDn§!Ðc›O„vîOck"
- monthly_EDG_BOH_develpment_storage_prodcution:0 "g¦^§GuµNDn§!"
+ EDG_BOH_develpment_storage_production:0 "§GuµNDn§!"
+ EDG_BOH_develpment_storage_production_desc:0 "§GuµNDn§!ãNhˆNw>yOIm¨R-N³RjONb—„virDÿø‹‚YåTwQ0rrjuIrÿ=fÐcØšuµN›RNbÅV‰˜„virÁT0\n\n§GuµNDn§!àeÕlê6qžX•ÿêSýwÇØš„v§YúWNxDn§!„v RbegžX•(§R1Wog>mN(u§!)ÿTöeïSåNÇ§YyrŠk§!„v§TwýN’N¨R§!SbìN»lN§G8hÃV§!NáOðN:N§Yáw¯e>m„v§!wýN§TúWNxuµN§!lbcweg0"
+ EDG_BOH_develpment_storage_production_gain_modifier:0 "§GuµNDn§!Ðc›O„vîOck"
+ monthly_EDG_BOH_develpment_storage_production:0 "g¦^§GuµNDn§!"
 
  EDG_BOH_develpment_storage_manpower_mechanic:0 "§R›Q(uDn§!Æ–-N"
  ability_EDG_BOH_develpment_storage_manpower_mechanic:0 "§R›Q(uDn§!Æ–-N"
  EDG_BOH_develpment_storage_manpower:0 "§R›Q(uDn§!"
- EDG_BOH_develpment_storage_manpower_desc:0 "§R›Q(uDn§!ãNhˆNwT´f›RfkÅˆøvsQ„vÅˆYhV°hÿ(uegaˆÏ‘lQ>y„vteSO›Q‹N¶rµQ0\n\n§R›Q(uDn§!àeÕlê6qžX•ÿêSýwÇØš„v§YúWNxDn§!„v RbegžX•(§R1Wog>mN(u§!)ÿTöeÇ§YyrŠk§!„v§TwýN’N¨R§!SbìN»lN§G8hÃV§!NáOðN:N§Yáw¯e>m„v§!wýN§RúWNxºN›R§!lbcweg0"
+ EDG_BOH_develpment_storage_manpower_desc:0 "§R›Q(uDn§!ãNhˆNwT´f›RfkÅˆøvsQ„vÅˆYhV°hÿ(uegaˆÏ‘lQ>y„vteSO›Q‹N¶rµQ0\n\n§R›Q(uDn§!àeÕlê6qžX•ÿêSýwÇØš„v§YúWNxDn§!„v RbegžX•(§R1Wog>mN(u§!)ÿTöeÇ§YyrŠk§!„v§TwýN’N¨R§!SbìN»lN§G8hÃV§!NáOðN:N§Yáw¯e>m„v§!wýN§RúWNxºN›R§!lbcweg0\n\n§Yb‰Ngô•§!„v§R›Q(uDn§!SO§Gê6qpˆÏQ§!"
  EDG_BOH_develpment_storage_manpower_gain_modifier:0 "§R›Q(uDn§!Ðc›O„vîOck"
  monthly_EDG_BOH_develpment_storage_manpower:0 "g¦^§R›Q(uDn§!"
 
+ EDG_BOH_develpment_storage_interactions_1:0 "6R.›Q(uirD"
+ EDG_BOH_develpment_storage_interactions_1_desc:0 ""
+ EDG_BOH_develpment_storage_interactions_2:0 "·ƒÖSuµND™e"
+ EDG_BOH_develpment_storage_interactions_2_desc:0 ""
+ EDG_BOH_develpment_storage_interactions_3:0 "VÇ‘úWNxirD"
+ EDG_BOH_develpment_storage_interactions_3_desc:0 ""
+
  EDG_BOH_province_control_button.tt:0 "ôf9e’N¨RbVV"
  EDG_BOH_province_control_button.effect.tt:0 "ôf9e§OÆ–-N§!/§TRM‘§!!jV"
+ EDG_BOH_province_control_button.sub.tt:0 "SVMR:N§OÆ–-N§!!jV"
+ EDG_BOH_province_control_button.add.tt:0 "SVMR:N§TRM‘§!!jV"
  EDG_BOH_button_remove_tax.tt:0 "Æ–-N§YúWNxDn§!"
  EDG_BOH_button_add_tax.tt:0 "RM‘§YúWNxDn§!"
  EDG_BOH_button_remove_production.tt:0 "Æ–-N§GuµNDn§!"
  EDG_BOH_button_add_production.tt:0 "RM‘§YuµNDn§!"
  EDG_BOH_button_remove_manpower.tt:0 "Æ–-N§R›Q(uDn§!"
  EDG_BOH_button_add_manpower.tt:0 "RM‘§R›Q(uDn§!"
-
+ EDG_BOH_province_add_batch_button.tt:0 "ôf9e§TRM‘§!chMO(SVMR:§Y[From.GetEDGBOHAddDevMode]§!)"
+ EDG_BOH_province_add_batch_button.effect.tt:0 "ªV¯sRbc§TRM‘§!ybÏ‘chMO(§Y1§!/§Y5§!/§Y15§!/§Y RóNP–§!)"
+ EDG_BOH_dev_mode_add_1_to_5.tt:0 "SVMR§TRM‘§!chMOÿ§Y1§!(¹pûQRbc:N§G5§!)"
+ EDG_BOH_dev_mode_add_5_to_15.tt:0 "SVMR§TRM‘§!chMOÿ§Y5§!(¹pûQRbc:N§G15§!)"
+ EDG_BOH_dev_mode_add_15_to_max.tt:0 "SVMR§TRM‘§!chMOÿ§Y15§!(¹pûQRbc:N§G RóNP–§!)"
+ EDG_BOH_dev_mode_add_max_to_1.tt:0 "SVMR§TRM‘§!chMOÿ§Y RóNP–§!(¹pûQRbc:N§G1§!)"
+ EDG_BOH_province_sub_batch_button.tt:0 "ôf9e§OÆ–-N§!chMO(SVMR:§Y[From.GetEDGBOHSubDevMode]§!)"
+ EDG_BOH_province_sub_batch_button.effect.tt:0 "ªV¯sRbc§OÆ–-N§!ybÏ‘chMO(§Y1§!/§Y5§!/§Y15§!/§YÏQóNP–§!)"
+ EDG_BOH_dev_mode_sub_1_to_5.tt:0 "SVMR§OÆ–-N§!chMOÿ§Y1§!(¹pûQRbc:N§G5§!)"
+ EDG_BOH_dev_mode_sub_5_to_15.tt:0 "SVMR§OÆ–-N§!chMOÿ§Y5§!(¹pûQRbc:N§G15§!)"
+ EDG_BOH_dev_mode_sub_15_to_max.tt:0 "SVMR§OÆ–-N§!chMOÿ§Y15§!(¹pûQRbc:N§GÏQóNP–§!)"
+ EDG_BOH_dev_mode_sub_max_to_1.tt:0 "SVMR§OÆ–-N§!chMOÿ§YÏQóNP–§!(¹pûQRbc:N§G1§!)"
+ EDG_BOH_dev_cap_25.tt:0 "25"
+ EDG_BOH_dev_cap_50.tt:0 "50"
+ EDG_BOH_dev_cap_100.tt:0 "100"
+ EDG_BOH_dev_mode_1.tt:0 "1"
+ EDG_BOH_dev_mode_5.tt:0 "5"
+ EDG_BOH_dev_mode_15.tt:0 "15"
+ EDG_BOH_dev_mode_add_max_25.tt:0 " RóNP–(25)"
+ EDG_BOH_dev_mode_add_max_50.tt:0 " RóNP–(50)"
+ EDG_BOH_dev_mode_add_max_100.tt:0 " RóNP–(100)"
+ EDG_BOH_dev_mode_sub_max.tt:0 "ÏQóNP–(gNO1)"
+ EDG_BOH_button_add_tax_5.effect.tt:0 "ybÏ‘§TRM‘§!gY§Y5§!¹p§YúWNxDn§!(Ïk¹pÐc›O§G+1§!úWNxz6e0§G-5%§!ê»l¦^ÿæ‰ÊSÑSUS¦^NP–§Y[From.GetEDGBOHAddDevCap]§!bDnN³öejPbk)"
+ EDG_BOH_button_add_tax_15.effect.tt:0 "ybÏ‘§TRM‘§!gY§Y15§!¹p§YúWNxDn§!(Ïk¹pÐc›O§G+1§!úWNxz6e0§G-5%§!ê»l¦^ÿæ‰ÊSÑSUS¦^NP–§Y[From.GetEDGBOHAddDevCap]§!bDnN³öejPbk)"
+ EDG_BOH_button_add_tax_max.effect.tt:0 "ybÏ‘§TRM‘§!§YúWNxDn§!ôvówýNÑSUS¦^¾0RNP–§Y[From.GetEDGBOHAddDevCap]§!(Ïk¹pÐc›O§G+1§!úWNxz6e0§G-5%§!ê»l¦^ÿDnN³öejPbk)"
+ EDG_BOH_button_add_production_5.effect.tt:0 "ybÏ‘§TRM‘§!gY§Y5§!¹p§GuµNDn§!(Ïk¹pÐc›O§G+1§!úWNxuµN0§G-5%§!ê»l¦^ÿæ‰ÊSÑSUS¦^NP–§Y[From.GetEDGBOHAddDevCap]§!bDnN³öejPbk)"
+ EDG_BOH_button_add_production_15.effect.tt:0 "ybÏ‘§TRM‘§!gY§Y15§!¹p§GuµNDn§!(Ïk¹pÐc›O§G+1§!úWNxuµN0§G-5%§!ê»l¦^ÿæ‰ÊSÑSUS¦^NP–§Y[From.GetEDGBOHAddDevCap]§!bDnN³öejPbk)"
+ EDG_BOH_button_add_production_max.effect.tt:0 "ybÏ‘§TRM‘§!§GuµNDn§!ôvówýNÑSUS¦^¾0RNP–§Y[From.GetEDGBOHAddDevCap]§!(Ïk¹pÐc›O§G+1§!úWNxuµN0§G-5%§!ê»l¦^ÿDnN³öejPbk)"
+ EDG_BOH_button_add_manpower_5.effect.tt:0 "ybÏ‘§TRM‘§!gY§Y5§!¹p§R›Q(uDn§!(Ïk¹pÐc›O§G+1§!úWNxºN›R0§G-5%§!ê»l¦^ÿæ‰ÊSÑSUS¦^NP–§Y[From.GetEDGBOHAddDevCap]§!bDnN³öejPbk)"
+ EDG_BOH_button_add_manpower_15.effect.tt:0 "ybÏ‘§TRM‘§!gY§Y15§!¹p§R›Q(uDn§!(Ïk¹pÐc›O§G+1§!úWNxºN›R0§G-5%§!ê»l¦^ÿæ‰ÊSÑSUS¦^NP–§Y[From.GetEDGBOHAddDevCap]§!bDnN³öejPbk)"
+ EDG_BOH_button_add_manpower_max.effect.tt:0 "ybÏ‘§TRM‘§!§R›Q(uDn§!ôvówýNÑSUS¦^¾0RNP–§Y[From.GetEDGBOHAddDevCap]§!(Ïk¹pÐc›O§G+1§!úWNxºN›R0§G-5%§!ê»l¦^ÿDnN³öejPbk)"
+ EDG_BOH_button_remove_tax_5.effect.tt:0 "ybÏ‘§OÆ–-N§!gY§Y5§!¹p§YúWNxDn§!(Ïk¹p§R-1§!úWNxz6e0§R+5%§!ê»l¦^ÿúWNxz6eM–ó§Y1§!b¨PÏ‘¾NP–§Y5000§!öejPbk)"
+ EDG_BOH_button_remove_tax_15.effect.tt:0 "ybÏ‘§OÆ–-N§!gY§Y15§!¹p§YúWNxDn§!(Ïk¹p§R-1§!úWNxz6e0§R+5%§!ê»l¦^ÿúWNxz6eM–ó§Y1§!b¨PÏ‘¾NP–§Y5000§!öejPbk)"
+ EDG_BOH_button_remove_tax_max.effect.tt:0 "ybÏ‘§OÆ–-N§!§YúWNxDn§!ôvóúWNxz6eM–ó§Y1§!b¨PÏ‘¾NP–§Y5000§!(Ïk¹p§R-1§!úWNxz6e0§R+5%§!ê»l¦^)"
+ EDG_BOH_button_remove_production_5.effect.tt:0 "ybÏ‘§OÆ–-N§!gY§Y5§!¹p§GuµNDn§!(Ïk¹p§R-1§!úWNxuµN0§R+5%§!ê»l¦^ÿúWNxuµNM–ó§Y1§!b¨PÏ‘¾NP–§Y5000§!öejPbk)"
+ EDG_BOH_button_remove_production_15.effect.tt:0 "ybÏ‘§OÆ–-N§!gY§Y15§!¹p§GuµNDn§!(Ïk¹p§R-1§!úWNxuµN0§R+5%§!ê»l¦^ÿúWNxuµNM–ó§Y1§!b¨PÏ‘¾NP–§Y5000§!öejPbk)"
+ EDG_BOH_button_remove_production_max.effect.tt:0 "ybÏ‘§OÆ–-N§!§GuµNDn§!ôvóúWNxuµNM–ó§Y1§!b¨PÏ‘¾NP–§Y5000§!(Ïk¹p§R-1§!úWNxuµN0§R+5%§!ê»l¦^)"
+ EDG_BOH_button_remove_manpower_5.effect.tt:0 "ybÏ‘§OÆ–-N§!gY§Y5§!¹p§R›Q(uDn§!(Ïk¹p§R-1§!úWNxºN›R0§R+5%§!ê»l¦^ÿúWNxºN›RM–ó§Y1§!b¨PÏ‘¾NP–§Y5000§!öejPbk)"
+ EDG_BOH_button_remove_manpower_15.effect.tt:0 "ybÏ‘§OÆ–-N§!gY§Y15§!¹p§R›Q(uDn§!(Ïk¹p§R-1§!úWNxºN›R0§R+5%§!ê»l¦^ÿúWNxºN›RM–ó§Y1§!b¨PÏ‘¾NP–§Y5000§!öejPbk)"
+ EDG_BOH_button_remove_manpower_max.effect.tt:0 "ybÏ‘§OÆ–-N§!§R›Q(uDn§!ôvóúWNxºN›RM–ó§Y1§!b¨PÏ‘¾NP–§Y5000§!(Ïk¹p§R-1§!úWNxºN›R0§R+5%§!ê»l¦^)"
+ EDG_BOH_build_baseball_var:0 "òTú^Ëzf’W2–¡V!kpe"
+ EDG_BOH_get_core_from_gm_effect.tt:0 "SVMR§YòTRM‘Dn!kpe§!ÿ§G[EDG_BOH_get_core_count.GetValue]§!"
+ EDG_BOH_get_core_from_gm_effect.modifier.tt:0 "§YNðîOckcíugô•§!ÿ§RàeÕl§!QùRå‹wýN§OÆ–-N§!b§TRM‘§!Dn"
+ EDG_BOH_get_core_count:0 "òTRM‘Dn!kpe"
 
  estate_EDG_peasants_religios_state:0 "—RYeýV¶R"
  estate_EDG_peasants_religios_state_desc:0 ""
@@ -135,7 +479,7 @@
  EDG_BOH_inversion_of_tarot:0 "§RMO1WLr§!"
  EDG_BOH_grail_influence:0 "§O1Wog>m§!qVÍT›R"
  EDG_BOH_tabor_influence:0 "§RTXâlS>m§!qVÍT›R"
-
+ EDG_BOH_inversion_of_tarot_can_end_tt:0 "§Röe:g*g0R§!"
 
  EDG_calixtines_bishop:0 "§Y1Wog>m'YINYe§!"
  EDG_calixtines_bishop_desc:0 ""
@@ -148,6 +492,10 @@
  EDG_BOH_survey_of_keli_desc:0 ""
  EDG_BOH_survey_of_keli.trigger.tt:0 "§R¿u0tØ*gnm°s§!"
  EDG_BOH_survey_of_keli.trigger_clue.tt:0 "§G¿u0tòTnm°s§!"
+ EDG_BOH_toggle_tarot_window_title:0 "Œte—zãS"
+ EDG_BOH_toggle_tarot_window_desc:0 "§YMO1WLr§!—zãS¡l	gúVšR„vLub—eQãSÿïS(WdkRbcƒR„v>f:y¶r`ÿHeœgNëVwc.•§Yv§!øvT0"
+ EDG_BOH_toggle_tarot_window.open.tt:0 "§YMO1WLr§!—zãSSVMRYŽN§RsQí•§!¶r`ÿ¹pûQTS§GSbV§!"
+ EDG_BOH_toggle_tarot_window.close.tt:0 "§YMO1WLr§!—zãSSVMRYŽN§GSbV§!¶r`ÿ¹pûQTS§RsQí•§!"
 
 
  EDG_BOH_tarot_close_button.tt:0 "sQí•—zãS"
@@ -160,113 +508,93 @@
  EDG_BOH_tarot_index_locked_perpetual:0 "§TLrb—§!òTã‰gv^§R8lEN•šRÿ§!"
  EDG_BOH_tarot_card_locked_perpetual:0 "§GLr•^§!òTã‰gv^§R8lEN•šRÿ§!"
  EDG_BOH_tarot_card_0.tt:0 "§O[From.GetTarotCardId0]§!"
- EDG_BOH_tarot_card_0.tooltip:0 "¨cKmLrb—ÿ§Yaw§!  §YK`ºN§!  §YPTºN§!"
+ EDG_BOH_tarot_card_0.tooltip:0 "¨cKmLrb—ÿ§YT›=g^§!|§Y‚‚6R§!|§YØšTX§!" #‚‚6R·´rŠ
  EDG_BOH_tarot_card_1.tt:0 "§O[From.GetTarotCardId1]§!"
-  EDG_BOH_tarot_card_1.tooltip:0 ""
+ EDG_BOH_tarot_card_1.tooltip:0 "¨cKmLrb—ÿ§YK`ºN§!|§Yv`T›§!|§YØšTX§!" #K`ºN·Wìp
  EDG_BOH_tarot_card_2.tt:0 "§O[From.GetTarotCardId2]§!"
- EDG_BOH_tarot_card_2.tooltip:0 ""
-
+ EDG_BOH_tarot_card_2.tooltip:0 "¨cKmLrb—ÿ§Ybf§!|§Yaw§!|§Y‡v^§!" #‡v^·ÌwV
  EDG_BOH_tarot_card_3.tt:0 "§O[From.GetTarotCardId3]§!"
- EDG_BOH_tarot_card_3.tooltip:0 ""
-
+ EDG_BOH_tarot_card_3.tooltip:0 "¨cKmLrb—ÿ§Y‰k^y§!|§Yg®N§!|§Y¡R2R§!" #‰k^y·äX0•
  EDG_BOH_tarot_card_4.tt:0 "§O[From.GetTarotCardId4]§!"
- EDG_BOH_tarot_card_4.tooltip:0 ""
-
+ EDG_BOH_tarot_card_4.tooltip:0 "¨cKmLrb—ÿ§Y›RÏ‘§!|§Ybf§!|§Y‡v^§!" #bf·1Y¹u
  EDG_BOH_tarot_card_5.tt:0 "§O[From.GetTarotCardId5]§!"
- EDG_BOH_tarot_card_5.tooltip:0 ""
-
+ EDG_BOH_tarot_card_5.tooltip:0 "¨cKmLrb—ÿ§Y–ëX§!|§Y‚‚6R§!|§YYe‡v§!" #Ye‡v·grw
  EDG_BOH_tarot_card_6.tt:0 "§O[From.GetTarotCardId6]§!"
- EDG_BOH_tarot_card_6.tooltip:0 ""
-
+ EDG_BOH_tarot_card_6.tooltip:0 "¨cKmLrb—ÿ§YsYmyøS§!|§YT›=g^§!|§Yv`T›§!" #T›=g^·¨XÕu
  EDG_BOH_tarot_card_7.tt:0 "§O[From.GetTarotCardId7]§!"
- EDG_BOH_tarot_card_7.tooltip:0 ""
-
-
+ EDG_BOH_tarot_card_7.tooltip:0 "¨cKmLrb—ÿ§YckIN§!|§Y‚‚6R§!|§YsY‡v§!" #sY‡v·Á”äy
  EDG_BOH_tarot_card_8.tt:0 "§O[From.GetTarotCardId8]§!"
- EDG_BOH_tarot_card_8.tooltip:0 ""
-
-
+ EDG_BOH_tarot_card_8.tooltip:0 "¨cKmLrb—ÿ§Y›RÏ‘§!|§Y–ëX§!|§Y‚‚6R§!" #›RÏ‘·ÿwop
  EDG_BOH_tarot_card_9.tt:0 "§O[From.GetTarotCardId9]§!"
- EDG_BOH_tarot_card_9.tooltip:0 ""
-
+ EDG_BOH_tarot_card_9.tooltip:0 "¨cKmLrb—ÿ§YckIN§!|§YPTºN§!|§Yaw§!" #PTºN··g(g
  EDG_BOH_tarot_card_10.tt:0 "§O[From.GetTarotCardId10]§!"
- EDG_BOH_tarot_card_10.tooltip:0 ""
-
+ EDG_BOH_tarot_card_10.tooltip:0 "¨cKmLrb—ÿ§YØšTX§!|§Y‰k^y§!|§Y‹TÐKNn§!" #‹TÐKNn·nŸ
  EDG_BOH_tarot_card_11.tt:0 "§O[From.GetTarotCardId11]§!"
- EDG_BOH_tarot_card_11.tooltip:0 ""
-
+ EDG_BOH_tarot_card_11.tooltip:0 "¨cKmLrb—ÿ§YØšTX§!|§Yv`T›§!|§Y¡R2R§!" #ØšTX·ŽxiV
  EDG_BOH_tarot_card_12.tt:0 "§O[From.GetTarotCardId12]§!"
- EDG_BOH_tarot_card_12.tooltip:0 ""
-
+ EDG_BOH_tarot_card_12.tooltip:0 "¨cKmLrb—ÿ§YsY‡v§!|§YsYmyøS§!|§Y–ëX§!" #sYmyøS·ØžÊ‹
  EDG_BOH_tarot_card_13.tt:0 "§O[From.GetTarotCardId13]§!"
- EDG_BOH_tarot_card_13.tooltip:0 ""
-
+ EDG_BOH_tarot_card_13.tooltip:0 "¨cKmLrb—ÿ§Y–ëX§!|§Y*Y3–§!|§Yff§!" #ff·¿Rkp
  EDG_BOH_tarot_card_14.tt:0 "§O[From.GetTarotCardId14]§!"
- EDG_BOH_tarot_card_14.tooltip:0 ""
-
+ EDG_BOH_tarot_card_14.tooltip:0 "¨cKmLrb—ÿ§Yg®N§!|§YØšTX§!|§Yv`T›§!" #g®N·YèT
  EDG_BOH_tarot_card_15.tt:0 "§O[From.GetTarotCardId15]§!"
- EDG_BOH_tarot_card_15.tooltip:0 ""
-
+ EDG_BOH_tarot_card_15.tooltip:0 "¨cKmLrb—ÿ§Y‹TÐKNn§!|§YNLu§!|§YT›=g^§!" #NLu·ÛV…–
  EDG_BOH_tarot_card_16.tt:0 "§O[From.GetTarotCardId16]§!"
- EDG_BOH_tarot_card_16.tooltip:0 ""
-
+ EDG_BOH_tarot_card_16.tooltip:0 "¨cKmLrb—ÿ§YYe‡v§!|§YsYmyøS§!|§Y–ëX§!" #–ëX·‹kwS
  EDG_BOH_tarot_card_17.tt:0 "§O[From.GetTarotCardId17]§!"
- EDG_BOH_tarot_card_17.tooltip:0 ""
-
+ EDG_BOH_tarot_card_17.tooltip:0 "¨cKmLrb—ÿ§Yaw§!|§YPTºN§!|§Yff§!" #aw·î•
  EDG_BOH_tarot_card_18.tt:0 "§O[From.GetTarotCardId18]§!"
- EDG_BOH_tarot_card_18.tooltip:0 ""
-
+ EDG_BOH_tarot_card_18.tooltip:0 "¨cKmLrb—ÿ§YYe‡v§!|§Yv`T›§!|§YckIN§!" #v`T›·OPÁ‰
  EDG_BOH_tarot_card_19.tt:0 "§O[From.GetTarotCardId19]§!"
- EDG_BOH_tarot_card_19.tooltip:0 ""
-
+ EDG_BOH_tarot_card_19.tooltip:0 "¨cKmLrb—ÿ§Yv`T›§!|§YckIN§!|§Y¡R2R§!" #¡R2R·v`Š
  EDG_BOH_tarot_card_20.tt:0 "§O[From.GetTarotCardId20]§!"
- EDG_BOH_tarot_card_20.tooltip:0 ""
+ EDG_BOH_tarot_card_20.tooltip:0 "¨cKmLrb—ÿ§YØšTX§!|§Y*Y3–§!|§Y‰k^y§!" #*Y3–·ìpSf
 
 
  EDG_BOH_tarot_index_0.tt:0 "§O[From.GetTarotIndexId0]§!"
- EDG_BOH_tarot_index_0.explain:0 "§Oaw§!\n\n'Y?–aS±Lr-N,rN.V=fawÿ0hˆ:y¡l	gÿ1S‹YÏPNàeNbåwÿÈS‹YÏPt…+T†NÔkvQƒRLrMOôf'Y„vjo›R0Ù.VLrv^¡l	gyr+R„vz˜^šRMOÿv^N(W1-21„vz˜^KN-Nÿ=f0WMOÔkƒyrŠk„vLr0KNNbåN:N0ÿmNïSåNô‹=fNR„vVïzbwÈuÓu0\n\n§TMOÊ‘IN§!ÿ’Qi–„vLˆ¨RÿýBlïSýw'`ÿÍ‘Æ‰¦hó`ÿàeÆ‰ir(„vmc1Yÿ»yV¶RíVÿ÷+ƒIr"
+ EDG_BOH_tarot_index_0.explain:0 "§Oaw§!\n\n'Y?–aS±Lr-N,rN.V=fawÿ0hˆ:y¡l	gÿ1S‹YÏPNàeNbåwÿÈS‹YÏPt…+T†NÔkvQƒRLrMOôf'Y„vjo›R0Ù.VLrv^¡l	gyr+R„vz˜^šRMOÿv^N(W1-21„vz˜^KN-Nÿ=f0WMOÔkƒyrŠk„vLr0KNNbåN:N0ÿmNïSåNô‹=fNR„vVïzbwÈuÓu0\n\n§GckMOÊ‘IN§!ÿ-T°e„vVïzÿ¯uwNdÚ‹ÿàeOuMRLˆÿ›btSN×O„vmgÿ`±btó`ŽN*gåw„vÅe0\n§TMOÊ‘IN§!ÿ’Qi–„vLˆ¨RÿýBlïSýw'`ÿÍ‘Æ‰¦hó`ÿàeÆ‰ir(„vmc1Yÿ»yV¶RíVÿ÷+ƒIr0"
  EDG_BOH_tarot_index_1.tt:0 "§O[From.GetTarotIndexId1]§!"
- EDG_BOH_tarot_index_1.explain:0 "§OT›=g^§!\n\nLrb—:NWlš^yÝ‹„vø‹^y.OáOO¨XN)Rÿ	gNwêáO„vr¹RŒT¯p¯p	g^y„v<wiw0T›=g^:N,rN.VLrÿmN—f:yNw`O,g«ŽmN=f*NT›=g^ÿêñTýwÍdµu‡R™R„v›RÏ‘0\n\n§TMOÊ‘IN§!ÿa×V›R„…1Vÿw4Y¾–ÿpeQ•ï‹„v¹eTÿåwÆ‹N³ÿ«ˆ—šŒT1Y%0"
+ EDG_BOH_tarot_index_1.explain:0 "§OT›=g^§!\n\nLrb—:NWlš^yÝ‹„vø‹^y.OáOO¨XN)Rÿ	gNwêáO„vr¹RŒT¯p¯p	g^y„v<wiw0T›=g^:N,rN.VLrÿmN—f:yNw`O,g«ŽmN=f*NT›=g^ÿêñTýwÍdµu‡R™R„v›RÏ‘0\n\n§GckMOÊ‘IN§!ÿ4ZŸq„vŽbz‚ÿR.›RNLˆ¨R›Rÿ„UŽNŸlNhˆ¾ÿÂa—VÐ(uKb-N„våTwQNDnÿSaõVSjO°sžR0\n§TMOÊ‘IN§!ÿa×V›R„…1Vÿw4Y¾–ÿpeQ•ï‹„v¹eTÿåwÆ‹N³ÿ«ˆ—šŒT1Y%0"
  EDG_BOH_tarot_index_2.tt:0 "§O[From.GetTarotIndexId2]§!"
- EDG_BOH_tarot_index_2.explain:0 "§OsYmyNy§!\n\nN*Njwf„vºNbwsYºNÿïSýwjOúQN*N‹Y³QšR0Ù*N1Wm„vsYmyøSÿïzck0WPWNwÿKb-NØÿbNwNwSfNÿÁ‹fyYEQánzfgaÿ>eÃV²NÙuyY»S³QšR‹Y†N0\n\n§TMOÊ‘IN§!ÿÇŽNmVvÿàeåwÿ*ÃVÿîvIQíwEmÿêSÃVÇØšÿOPîT„v2R­eÿ	gÇRàeŒÿê‹TNáQ0"
+ EDG_BOH_tarot_index_2.explain:0 "§OsYmyøS§!\n\nN*Njwf„vºNbwsYºNÿïSýwjOúQN*N‹Y³QšR0Ù*N1Wm„vsYmyøSÿïzck0WPWNwÿKb-NØÿbNwNwSfNÿÁ‹fyYEQánzfgaÿ>eÃV²NÙuyY»S³QšR‹Y†N0\n\n§GckMOÊ‘IN§!ÿ‰lY—NmßRÿOe•„vôvÉ‰ÿm‰`–ØytSˆRãS‚Yötÿ(WhˆaŒN7^U^KNTÝOcn’‘NKQ6R0\n§TMOÊ‘IN§!ÿÇŽNmVvÿàeåwÿ*ÃVÿîvIQíwEmÿêSÃVÇØšÿOPîT„v2R­eÿ	gÇRàeŒÿê‹TNáQ0"
  EDG_BOH_tarot_index_3.tt:0 "§O[From.GetTarotIndexId3]§!"
- EDG_BOH_tarot_index_3.explain:0 ""
+ EDG_BOH_tarot_index_3.explain:0 "§OsY‡v§!\n\nsY‡vïzPWŽN0Nv™„v¦ž0uN—g(gKNô•ÿ4Y4bf QÿaŒVNw'Y0W00N6eNuuNo`„vËn‰QKN›R0yYN`—RQRßu¡VNºNÿw=fåN¡RžR„vgq™e00N³N‡^²bˆROOu‹Tö^íu„v9húW0\n\n§GckMOÊ‘IN§!ÿ0Nv™N6e·ƒÿ)n–f„v‡^²bÿu:g„vö^íuÿŽžR0W„vgq™eÿ(W%NÛ‚„vNSÌ‘ˆROO)nq™N^g0\n§TMOÊ‘IN§!ÿ.SONNRƒœ‚ÿÇ¦^µc6RN%NÛ‚ÿR.›R¯gízÿÅ`au»yÿàV&q|pw1Y»SÎN¹RNËn‰Q0"
  EDG_BOH_tarot_index_4.tt:0 "§O[From.GetTarotIndexId4]§!"
- EDG_BOH_tarot_index_4.explain:0 ""
+ EDG_BOH_tarot_index_4.explain:0 "§O‡v^§!\n\n‡v^«Ž«bZW2uïzPWŽN°Q·Q„vówx‹sµ^KNNÿKbácaŒVCgÄg„vCgVgNRtÿãNhˆNwN×OCgZ0Nˆ	éy^0†uLuNNïS¨RGd„vÄ‰R0ÖN=fâe	gSO6R„v=eñgÿmN=f1ûNNZ%N„vS«Ž0\n\n§GckMOÊ‘IN§!ÿ3zúV„vCgZÿéy^Nªu‹VÿÅbSVNßu¡VÿíQPt'`NÁ”UˆROOâe	g„v†uLu0¶RNN0WMO0\n§TMOÊ‘IN§!ÿCgZ)TLXÿõPSNN*jÿéy^1YµcÿúVgbŽNZ†Tÿb=f‰V•^¨RGdv^ÌwVŸS	g„v«ŽýNNÄ‰R0"
  EDG_BOH_tarot_index_5.tt:0 "§O[From.GetTarotIndexId5]§!"
- EDG_BOH_tarot_index_5.explain:0 ""
+ EDG_BOH_tarot_index_5.explain:0 "§OYe‡v§!\n\nYe‡vïzPWŽN1Wµ^KNNÿKbc	NÍ‘ASWRCgVgÿNFdNwaŒVV=T)YýVNN×OKNè•„v²NÉS¥”S0ÖN=fáOðN0.OßuN^y1W‹VÕl„và‹Ê‘wÿ1:N÷„váO’VcVuªVâe	géy^„vSï0\n\n§GckMOÊ‘IN§!ÿ.OßuNáOðNÿ¾|^ycVÿuªVYeINNÄ‰­‹ÿàVŽN“ŠŠÿ(Wéy^NqQTSO-NûR—V‡^²b0\n§TMOÊ‘IN§!ÿ(‘uCgZÿSb4xbÄ‰ÿOP»yckßuYeagÿòvÎNbõPSÿ(Wçe	gáOðN¨RGdTpTÀoÛNæSŸJŽ„V0"
  EDG_BOH_tarot_index_6.tt:0 "§O[From.GetTarotIndexId6]§!"
- EDG_BOH_tarot_index_6.explain:0 ""
+ EDG_BOH_tarot_index_6.explain:0 "§OK`ºN§!\n\nLrb—ÏcØuNw(WËpípIQ’‚N|Vdkøvg„v7usYÿâeaŒVNwupB›„vQYTN²NÆR„vßv¦uÿmN—fÏ…NwÙzËz(W”SïãS„vp‚¾–‰béb01rNbú‹ôuû|NwºNÃV„vRV^SÿtSmNg¹Rf(WÕ‹¢cN¨RGd-N)TÂˆ0\n\n§GckMOÊ‘IN§!ÿ²NÆR„vÞÓuÿàVNßv¦uÿ|VdkáOûNÿz˜ÎN,gÃV„v‰bébÿ(WqQ1žNvbc-N:dKbTLˆ0\n§TMOÊ‘IN§!ÿsQû|4xÂˆÿs‘uNÌwÛSÿ²NKb•dÁk“ŠŠÿ•ï‹„v‰bébÿ(Wñ‹Ñ`b¨Raƒ-NpT»yÃV»y·V0"
  EDG_BOH_tarot_index_7.tt:0 "§O[From.GetTarotIndexId7]§!"
- EDG_BOH_tarot_index_7.explain:0 ""
+ EDG_BOH_tarot_index_7.explain:0 "§Obf§!\n\n«Ž«bf°b2u„vmšKbf6qËzŽNbfKNNÿÅNíQZWšR„va×V¿Oošg†N2N9S*b6qøvÍS„vÉbfKN‹Q0ƒRãNhˆNw«bFƒ©eØh„vVg2k0cƒw„vVÿåNÊS(WgRÈp²Qz-Nbrbrác't0óu„vŒcµc›R0\n\n§GckMOÊ‘IN§!ÿÇRŽVôvMRÿKQLe6RÜwÿ:V'Y„va×V›RNêµcÿíQP³Q­eN•’‚²Q4xÍ‘Í‘I–xb—Vcƒw0\n§TMOÊ‘IN§!ÿ‰V•^1Yµcÿ÷1Y¹eTÿœËƒ’QÛÿñmw–ålÖmwÛôu7ŒÿVåN:N²P„v•’‚NcƒwKSpe>P†‰0"
  EDG_BOH_tarot_index_8.tt:0 "§O[From.GetTarotIndexId8]§!"
- EDG_BOH_tarot_index_8.explain:0 ""
+ EDG_BOH_tarot_index_8.explain:0 "§O›RÏ‘§!\n\nNMO^yÅ`‰lY—„vsYPR‰‰šbs^Âr´fÄ–îr„v›Ûkÿv^*g¨R(uRQRbÁ”þ”ÿÅNåN)nŒTwZWç—„v…Q(WšR›R¿Oošg†Ns‹Q0wck„v›RÏ‘ÎNN(WŽNðX6V›Ríz„vî†r^ÿw(WŽNôvb——fAmöe„vÎN¹RNKQ6R0\n\n§GckMOÊ‘IN§!ÿ…Q(W„vÇRlÿåNÔgKQRÿ‰l3zNÍVwÿíQP·QY—ŒTç—'`	cOOŽ¨RNqS:gÿŽN‹^—fYˆROO®VIQ0\n§TMOÊ‘IN§!ÿ=`æaN¨RGdÿêb`‘uÿ›RNÎNÃVÿÅ`êu1Yµcbån(uî†›Rÿ(WÍ‘‹SKNN1Y»SšR›R0"
  EDG_BOH_tarot_index_9.tt:0 "§O[From.GetTarotIndexId9]§!"
- EDG_BOH_tarot_index_9.explain:0 ""
+ EDG_BOH_tarot_index_9.explain:0 "§O–ëX§!\n\n«Ž«bppˆ„vwwÄbNw•Vgÿìrê+OËz(WÒRÂR„vØšYÿKb-NÐcNwNÏvgq®NN®VIQ„vdRop0ÖNIN¨RÜ»ySN„vµU±VN·u‰Nÿ(W+o•„vìrY-NÞV¯nÇŽV0‰lÀmzfgaÿY—Y—ˆRgSS„vwøv0\n\n§GckMOÊ‘IN§!ÿ‰l`N…QwÿÐcopBl0tÿÜ»yµU±V„vn’‘ÿÞV¯nçeûR—Vwåwÿ(WdRÂR-NˆR²bÍs5„v°‹ÆV0\n§TMOÊ‘IN§!ÿdRûPN·Q.oÿ°sžRÿúVekêSÿ‰lºnŽNH–çeŽV‹NwÒbÝuËNeQN‹Nÿb=fàVÇRËb»yww–eQ÷+ƒ0"
  EDG_BOH_tarot_index_10.tt:0 "§O[From.GetTarotIndexId10]§!"
- EDG_BOH_tarot_index_10.explain:0 ""
+ EDG_BOH_tarot_index_10.explain:0 "§O‹TÐKNn§!\n\n¬`ŽN‘Nïz„vèT'YnØv8lNjPGk0Wl¨RÿhTmIRNw^yØy„v&r÷SNÛV¹e^y‹Qÿur¨RNwNô•Nir„vtQpˆwK„0ƒRaŒVNwàeÕl—bÒb„vöeÐAml0ªV¯sŽVY„vàVœgÿåNÊS…ŠºN›RŒcµc„v‹TÐhù0\n\n§GckMOÊ‘IN§!ÿÐ¿RAmlÿQY:gNl˜bÿz˜”^öe¿RÿhTwYËY„vªV¯sÿ‹TÐ„vŸn¨c¨RNS¿RpT°e„v6–µk0\n§TMOÊ‘IN§!ÿÛvgwpˆÿ1YµcNjPÞnÿ•ENmcwÈuóKS4Yÿ„SÐ¥c5Žwóÿàe›RI–!cèTn)TOWNâešRÓuNS„vM–4N0"
  EDG_BOH_tarot_index_11.tt:0 "§O[From.GetTarotIndexId11]§!"
- EDG_BOH_tarot_index_11.explain:0 ""
+ EDG_BOH_tarot_index_11.explain:0 "§OckIN§!\n\nckINsY^yïzPWŽNówµ^KNô•ÿæTKb3z3zïzs^·QÁ”)YäyÿóSKb'tácÒRIQÛQËQ„vÌSR•QR0yYN:NÅ`êuNb¨RÿmNN×SZ†Š™„K…ÿ=UåN·QY—„vCgaˆNàeÅ`„v³Q­eÿ:NNô•NRàVœgK„NgÈu„vÁˆšR0\n\n§GckMOÊ‘IN§!ÿlQckNÁˆ­eÿCgaˆ)RVÿbÅb1ûNÿf¨=f^—NwøvÿåN·QY—„vt'`b—ùRÅV‰˜jOúQ„v‰béb0\n§TMOÊ‘IN§!ÿOP‡˜NNlQÿÁˆ³Qÿ1Yaˆ„v:S¦^ÿ«ˆÁyÃVbOPÁ‰™„K…ÌS<wÿgbQRtS1Y†N”^	g„vRøR0"
  EDG_BOH_tarot_index_12.tt:0 "§O[From.GetTarotIndexId12]§!"
- EDG_BOH_tarot_index_12.explain:0 ""
+ EDG_BOH_tarot_index_12.explain:0 "§OPTºN§!\n\nNT7uPR«ˆóu0tP¬`ŽNIm(g*jhKNNÿÌS²NàStS^yr‚‰Ræ‹ÿNëkNÁ‰1cNbNÛuæ‚0ÖNv^^—«ˆ¨R¦l:N6–NÚVÿw=fIN¨R	éb×SNjPÞnÿP1u ˜P„vÆ‰Ò‰N‚föe„vzrrrÿ»SbcÖSÁeºNwNÁ‰„vþVŒ0\n\n§GckMOÊ‘IN§!ÿu?a×SÿbcMO`wÿKQ6RNIr…Vÿ:N†NôfñmÜ„vîv„vIN¨RbÅbÔYHS0×S±bzrrr0\n§TMOÊ‘IN§!ÿ’V³R„v1cNbÿòvîvzrrrÿúVgbñTÁ‰ÿw–eQõPNStSN?a>eKbÿb=f:NàeaIN„vgbõV‹v‹vwKSÃV›R0"
  EDG_BOH_tarot_index_13.tt:0 "§O[From.GetTarotIndexId13]§!"
- EDG_BOH_tarot_index_13.explain:0 ""
+ EDG_BOH_tarot_index_13.explain:0 "§O‰k^y§!\n\n«Ž«bÑž2u„v·šÅš‘šëX‘šNw‹vlšekŽÇŸSÎ‘ÿàeº‹T‹sØ=fœQ+Y†vàeÕlI–!cÖN„vek0‰k^yv^NUS¯uasTNw°Q·Q„vNg.bÿôfãNhˆNwçeéy^Nçeu‹T„v‰V•^ÈuÓuÿåNÊSSÃWK„šRT„v‰lÂRNôfÿf0\n\n§GckMOÊ‘IN§!ÿÈuÓuNJT+RÿàeïSKcÞV„v»Sÿçe‹Nir„v‰V•^ˆm¡Nÿ(W‰kÂRNRƒÉQ-NÎegàeÕlÞV4Y„vgRØS0\n§TMOÊ‘IN§!ÿ—bÒbÈuÓuÿjPÞnNMRÿ¡NB›*g‰RÿIRa©cÖvòT6qPKg„v°sžRÿb=f(W‰kNS-NYuNá‹V„vYu‹vN¬`õV0"
  EDG_BOH_tarot_index_14.tt:0 "§O[From.GetTarotIndexId14]§!"
- EDG_BOH_tarot_index_14.explain:0 ""
+ EDG_BOH_tarot_index_14.explain:0 "§O‚‚6R§!\n\n•NwÌSü„v)YON)Ž(WžR0W0NxmeQ4lb—ÿS2NêS1Wog-N„v²mSOÍSY>PPŒŒTÿNëkNÁ‰ülm0ƒRaŒVNw·QY—„vKQ6R0p`‚YvQR„vkpPNŒŒTKNSÿ=U	gˆROOs^aˆÿ¹eýwSùRËzKNir‡:NNSO0\n\n§GckMOÊ‘IN§!ÿs^aˆN‚‚6Rÿp`SV„vRøRÿwÃVŒŒTÿåN)nŒTNKQ6RSã‰ùRËzÿ(W3zeP-NûR—VŒTŒ0\n§TMOÊ‘IN§!ÿgïzN1Yaˆÿ%`Ž’QÛÿ1Y»SRøRÿ·QípùRËz¾–åNøv¹RÿgÈuàVÇ¦^OPgbwÛbô)TƒnN¸pÂˆ0"
  EDG_BOH_tarot_index_15.tt:0 "§O[From.GetTarotIndexId15]§!"
- EDG_BOH_tarot_index_15.explain:0 ""
+ EDG_BOH_tarot_index_15.explain:0 "§Ov`T›§!\n\n•NwÌSÒ‰N`‡ü„vv`T›ØvŽŽN—fówKNNÿ2NT7usY«ˆŒg®W„vÁ”þ”ôb(WƒR„vNÿvQžRêS‰8OKb¿Oýw1c1ÿtSuKN‚Yt™0W‰lºnvQ-N0ƒRaŒVNw–Øy„vgbõV0qSi–„vñ‹Ñ`ÿåNÊSºNÃVñmYN?arR‚„vOPgbNµu¹R0\n\n§GckMOÊ‘IN§!ÿgbõVNñ‹Ñ`ÿ‰lºnŽNOPÁ‰b2kõVÿfåwqSi–ÍN—f-Nµu¹Rÿ«ˆàebV„v·g•mgtSN?aËb«Ž0\n§TMOÊ‘IN§!ÿ1c1mgÿwzÊ†Ñ`ÿ‹S‘b„vv`õV‰V•^1Yµcÿb=fOþVSb4xçe•tS`WeQôfñm„v¯uÂr0"
  EDG_BOH_tarot_index_16.tt:0 "§O[From.GetTarotIndexId16]§!"
- EDG_BOH_tarot_index_16.explain:0 ""
+ EDG_BOH_tarot_index_16.explain:0 "§OØšTX§!\n\nNS:Rîv„v÷–—ˆR-N×wËz(WíSÁXN„vØš8wówTXÿTXv˜„v‹s Q«ˆÈpkpŽcûÿTX-NKNºNÓN‡v`WK„0ƒRãNhˆNwú^Ëz(W1V9húWN„véy^²š6q)TLXÿaŒVNwàeïSKcÞV„vÁkmp0ÆbÁkNgRÈp¨Raƒ0\n\n§GckMOÊ‘IN§!ÿ²š6q)TLXÿgRØSNŒpxyÿØš™X>P†‰ÿ•ENïy=t„vÂˆÕu¬wô•rÑSÿNRZ†GP„v‰R3z«ˆ‰V•^‰|Žx0\n§TMOÊ‘IN§!ÿIRaÆbÁkÿö^tSÈu¾–MQ„v®WLXÿÒbÝuckÆ‰qS:gÿb=fàV…QèµuVwËWNôfè`Èp„vxy9h0"
  EDG_BOH_tarot_index_17.tt:0 "§O[From.GetTarotIndexId17]§!"
- EDG_BOH_tarot_index_17.explain:0 ""
+ EDG_BOH_tarot_index_17.explain:0 "§Off§!\n\n‰lY—àe‘N„vYzzNÿf°ê•ÁpNw„oˆo„v®VIQÿNMOsYPRê(WªnTuÿSKb-N2NêSv–ötÌ‘„vn4lnnN­e0W>PeQ'Y0WN³lAm0µuOÑžY+o•wÒR·QÿffO6q:N÷„vYLˆºNYuNwN¹bNî•egY„v®VIQN^g0\n\n§GckMOÊ‘IN§!ÿ®VIQN^gÿRY—„v—uaÿNBlÞV¥b„v>PèlN„Uaÿ(WÒRYNÝug-N:NTLˆwYuXRYO)nNcV0\n§TMOÊ‘IN§!ÿ^g:n+ƒÿáOõV¨RGdÿ²uë`N1Ygÿ‹†ÍNXRNN®VkptS«ˆ+o•ÑžY‹S—V˜UNÇl0"
  EDG_BOH_tarot_index_18.tt:0 "§O[From.GetTarotIndexId18]§!"
- EDG_BOH_tarot_index_18.explain:0 ""
+ EDG_BOH_tarot_index_18.explain:0 "§Og®N§!\n\nè`‹v„vWgØš¬`ŽN÷þ–%V+o„v4lb—KNNÿ¸S¹×wËzNw2Nµ^‹^—f„vØšTXÿ¬rürùRNwZ†‰^„vgqVÂr.TNbk0g®N˜bSúQ„vIQ¿uTeg!jÊ|wmbòfÿãNhˆNwjoÏ…(W—fYÌ‘„vP`ç`0AmŠ0‰^aŒN|VdksÌV0\n\n§GckMOÊ‘IN§!ÿ÷þ–N‰^aŒÿ*gåw„vP`ç`ÿAmŠNsÌVÿ(WwNnhQŒŒ„v—fYÌ‘Iƒ(g†vuQ0ùRqVêÊ`0\n§TMOÊ‘IN§!ÿ÷þ–nceÿRƒÞ‹„vï‹O4lK„ówúQÿ—f-NËn•„vP`La1Yµcÿb=f«ˆIRa>e'Y„v4–qVnK…tzf0"
  EDG_BOH_tarot_index_19.tt:0 "§O[From.GetTarotIndexId19]§!"
- EDG_BOH_tarot_index_19.explain:0 ""
+ EDG_BOH_tarot_index_19.explain:0 "§O*Y3–§!\n\nËpíp„vÈpåeØšcŽNàe‘N„vtfzzÿNNIQ’‚ŠÇØš™Xgq®N'Y0W„vÏkN*NÒ‰K„ÿNYuNøRïS›OÏ…«Ž„v4–qV0ƒRâeaŒVNwIQf0fWÚ‹N4xSfÿmNasTNwNRØyÆRý(W:Rîv„v‹v<fN²uëkÕk°s0àeNbAbV0\n\n§GckMOÊ‘IN§!ÿÈpåe4xSfÿwøv'Y‹vÿëkàen©c„vfWÚ‹ÿqšce—fY4–>—ÿäNNR*OÅˆ(W:Rîv„våeIQNàeYïSÏ…0\n§TMOÊ‘IN§!ÿ|pºN„vwøvÿÇ¦^„vËpípNqÁkÿíw‚f„vZ†„Ytffÿ(WIQ)YSåeKNN´f2—úQäNºN¾–åNôvÆ‰„v‹kw‘°sžR0"
  EDG_BOH_tarot_index_20.tt:0 "§O[From.GetTarotIndexId20]§!"
- EDG_BOH_tarot_index_20.explain:0 ""
+ EDG_BOH_tarot_index_20.explain:0 "§O¡R2R§!\n\nØš)YKNN„v)YO9TÍT•÷Sÿ‰lawŽNúh(g-N„vOºN·u·uw«Ž¬b4YÿÎ¥cgÈu„v±R2RNn—r0ƒRaŒVNwwøvlQVT„vI`n—r0ÍT‰V3wTu„vOðXµU×TÿåNÊSàeÕlÞV„všRj0É‰’‘NàVœg¥b”^0\n\n§GckMOÊ‘IN§!ÿlQV±R2RÿÉ‰’‘Nn—rÿwøvQ¾–©cÖvÿOðXµU×T-NÎegàeÕl„všRjNgÈu³Q­e0\n§TMOÊ‘IN§!ÿòvîvšRjÿOPgb„vcµcÿÒbÝuÍS`N>P,Tÿ(W²Å`Ào2aNv`a’T‚š-N©cÖv†Nwck„v9hn0"
  EDG_BOH_tarot_index_21.tt:0 "§O[From.GetTarotIndexId21]§!"
- EDG_BOH_tarot_index_21.explain:0 ""
+ EDG_BOH_tarot_index_21.explain:0 "§ONLu§!\n\nèT'Y„vgBh±‚¯s–™>SøvÞ„gbí•T„vW¯sÿÛVÒ‰¯sÕuNwaŒVÛV¹e„v^y‹Qÿ¯s-NKNºNÿY`ÎN¹RÿèŠ†NN×O„v†uLuNé…ñr0ƒRãNhˆNw+o•Åe„v=NWánÿmNaŒVNwö–ce„v¿u0tÈuŽN%NNT0WÞbteSO0\n\n§GckMOÊ‘IN§!ÿWánN=ÿí•T„vW¯sÿÛV¹e|T”^ÿSb4xŸS	g„v†uLuNI–”–ÿRce„vNS¿RGlbŒRte„vhQŒŒ0\n§TMOÊ‘IN§!ÿS*gŒRÓu„ví•¯sÿ1Yµc„v…ö^ÿçeéy^„v¹Lu«ˆ:VLˆ¹bs^ÿ—fAm(WàeºNßRÉ‰Y„`6qÇub'YQ0"
 
 
  EDG_BOH_tarot_card_left_page_button.tt:0 "NNu˜"
@@ -309,3 +637,347 @@
  peasant_cavalry_25_1:0 "9eo‚f’W"
  peasant_cavalry_25_2:0 "…©R‘šuQ"
  peasant_cavalry_32_1:0 "HQÛf’W"
+
+
+ EDG_expand_building_locked_tooltiip:0 "å‹ú^Qr§RS*gã‰•§!"
+
+
+
+ EDG_BOH_build_baseball.tt:0 "ú^Ëz§Yf’W2–¡V§!"
+ EDG_BOH_build_baseball.effect.tt:0 "NðîOckS(Wå‹wýN§Y«ˆvQÖNºN`S†˜§!öe§R0N1Y§!"
+ EDG_BOH_remove_baseball.tt:0 "²dd–§Yf’W2–¡V§!"
+ EDG_BOH_remove_baseball.effect.tt:0 "§GÔØ§!ú^Ëz§Yf’W2–¡V§!öemc1Y„v§Yè–§!"
+ EDG_BOH_crystal_capital_modifier:0 "4lvfKNý"
+ desc_EDG_BOH_crystal_capital_modifier:0 ")RXb…håeÇ‘„v4lvfåTJWû•T'k2mÿêS‰Ùµ^ÎW^ÝOcAucƒv^åb	gåT:Wÿ4lvf8f¿Oýw:Nâl‰s|šN&^egnnN­e„v0ÌR0"
+ EDG_BOH_prague_university_modifier:0 "ågt'YfR"
+ desc_EDG_BOH_prague_university_modifier:0 "^Éb<h„vågt'YfR:N-N'kfRw‘NÆ–KN0WÿêS‰'YfRySËzNPNýV¶R3zšRÿÙµ^ÎW^„vÑSUSNfRÆ‹¿O¸„¸„åeN0"
+ EDG_BOH_national_narrative:0 "lÏeÙS‹N"
+ desc_EDG_BOH_national_narrative:0 "âl‰s|šNºNåNwcKQí‹.O‚˜HQˆ„vcƒwÿlÏe²‹TzzMRØš¨mÿ‡eS‡TNºN›R¨RXTýàVdk×SÊv0ÏkSVN*NwýN„v‡eSlØS:NwcKQ‡eSÿýV¶RS·ƒ—V§G2§!Y²N¹ppe0"
+ EDG_BOH_education_boom:0 "Ye²wnfÊS"
+ desc_EDG_BOH_education_boom:0 "fRXN'YfRM^âl‰s|šNÿBlåwípÅ`-^wShQýVÿÑyŽbÛekN`ó`R°ePŸ4Yv^Û0ÏkSVýV¶R¥c³uNÍy`noÿS·ƒ—V§G100§!Lˆ?e0Y²NN›Q‹N¹ppe0"
+ EDG_BOH_religious_function:0 "—RYeLwýw"
+ desc_EDG_BOH_religious_function:0 "áw¯e>m.OYeëXM^hQýVÿ1Wog„vYeò‹ñmeQºNÃVÿáOðN„v.O­dôf RØšHe	g^0ÏkSVN*NwýN«ˆbŸR.OYe:Náw¯e>mÿýV¶RS·ƒ—V§G5§!Lˆ?e¹ppe0"
+ EDG_BOH_flax_weaving:0 "šN»žÇu."
+ desc_EDG_BOH_flax_weaving:0 "âl‰s|šN„vÇu^LˆOåeYNjPÿšN»žÆu^Eu•-N'kÆ–^0"
+ EDG_BOH_silesian_industry:0 "‰Ì‘‰šNåTN:S"
+ desc_EDG_BOH_silesian_industry:0 "‰Ì‘‰šN„vÿwqSN”q‰pp1žNo`ÿåTN0ÌRÚnÚnweg0"
+ EDG_BOH_czech_industry:0 "wcKQåTN:S"
+ desc_EDG_BOH_czech_industry:0 "âl‰s|šNy0W„våT:WÞœ!k	hÔkÿåTNÄ‰!j QÝu-N'k0"
+ EDG_BOH_slovak_industry:0 "¯emOKQåTN:S"
+ desc_EDG_BOH_slovak_industry:0 "¯emOKQ„vÜ”ÿwNÁ”.Sú”åeYAuÙVÿ›QåTžR›R¸„¸„åeN0"
+ EDG_BOH_golden_city:0 "ÄžÑ‘KNÎW"
+ desc_EDG_BOH_golden_city:0 "^Éb<h„vTX|i(W3–IQN q qu‰ÿÄžÑ‘„vcƒIQ©‹'k2mµOîv0"
+ EDG_BOH_silesian_industry_prov:0 "‰Ì‘‰šNåTN:S"
+ desc_EDG_BOH_silesian_industry_prov:0 "‰Ì‘‰šN„vÿwqSN”q‰p„gb†Nâl‰s|šN„vz6e=eñgÿÙGrW0W„vÑSUSb,g'YE^M–NO0"
+ EDG_BOH_czech_industry_prov:0 "wcKQåTN:S"
+ desc_EDG_BOH_czech_industry_prov:0 "âl‰s|šNy0W„våT:WÞœ!k	hÔkÿuµN„vŽbz‚ QÝu-N'kÿÑSUSb,g–KNM–NO0"
+ EDG_BOH_slovak_industry_prov:0 "¯emOKQåTN:S"
+ desc_EDG_BOH_slovak_industry_prov:0 "¯emOKQ„vÿwqSNÁ”.Sú”‰Q²w†NOYePîX³R›RÿÙGrW0W„vÑSUSb,g'YE^M–NO0"
+ EDG_BOH_tarot_back_tabor_title:0 "vbcTXâlS>m"
+ EDG_BOH_tarot_back_tabor_desc:0 "D©RTXâlS>m„v^SwNÆ–OÿbcÖSÖNìN(Wlô•„vðX¿R0Nt^…QêSýwhˆfN!kËz:W0"
+ EDG_BOH_tarot_calm_grail_title:0 "‰Ršb1Wog>m"
+ EDG_BOH_tarot_calm_grail_desc:0 "´R÷‹1Wog>m„v5ÏeNINYeÿbcÖSÖNìN‚föe„vTjO0Nt^…QêSýwhˆfN!kËz:W0"
+ EDG_BOH_tarot_view_influence_title:0 "ågw2N>mqVÍT›R"
+ EDG_BOH_tarot_view_influence_desc:0 "ågw1Wog>mNTXâlS>mSVMR„vqVÍT›RÿNP–200	ÿÿåNÊS³Qb(u„v	NÍyDn0"
+ EDG_BOH_tarot_view_influence.tt:0 "§Y1Wog>m§!qVÍT›Rÿ[Root.EDG_BOH_grail_influence.GetValue]\n§RTXâlS>m§!qVÍT›Rÿ[Root.EDG_BOH_tabor_influence.GetValue]"
+ EDG_BOH_tarot_state_grail:0 "1Wog>m`SO"
+ desc_EDG_BOH_tarot_state_grail:0 ""
+ EDG_BOH_tarot_state_tabor:0 "TXâlS>m`SO"
+ desc_EDG_BOH_tarot_state_tabor:0 ""
+ EDG_BOH_tarot_state_stalemate:0 "¿RGW›RLe"
+ desc_EDG_BOH_tarot_state_stalemate:0 ""
+ EDG_BOH_tarot_r_grail_order:0 "1Wog>m„véy^"
+ desc_EDG_BOH_tarot_r_grail_order:0 ""
+ EDG_BOH_tarot_r_tabor_fervor:0 "TXâlS>m„vípñV"
+ desc_EDG_BOH_tarot_r_tabor_fervor:0 ""
+ EDG_BOH_tarot_r_unrest_up:0 "lô•šš¨R"
+ desc_EDG_BOH_tarot_r_unrest_up:0 ""
+ EDG_BOH_tarot_r_unrest_down:0 "ºNÃVz‰R"
+ desc_EDG_BOH_tarot_r_unrest_down:0 ""
+ EDG_BOH_tarot_r_tax_up:0 "ýV“^Û&"
+ desc_EDG_BOH_tarot_r_tax_up:0 ""
+ EDG_BOH_tarot_r_production_up:0 "åTJWofl"
+ desc_EDG_BOH_tarot_r_production_up:0 ""
+ EDG_BOH_tarot_r_manpower_up:0 "VßRípno"
+ desc_EDG_BOH_tarot_r_manpower_up:0 ""
+ EDG_BOH_tarot_r_trade_up:0 "FUïEu"
+ desc_EDG_BOH_tarot_r_trade_up:0 ""
+ EDG_BOH_tarot_r_study_up:0 "fRÎ˜tQ	q"
+ desc_EDG_BOH_tarot_r_study_up:0 ""
+ EDG_BOH_tarot_r_morale_up:0 "TÇNLeþV"
+ desc_EDG_BOH_tarot_r_morale_up:0 ""
+ EDG_BOH_tarot_m_lipany_purge:0 ")R^<S„vn—r"
+ desc_EDG_BOH_tarot_m_lipany_purge:0 ""
+ EDG_BOH_tarot_m_lipany_aid:0 "—f-N¥cNm"
+ desc_EDG_BOH_tarot_m_lipany_aid:0 ""
+ EDG_BOH_tarot_m_tabor_leader:0 "TXâlS„v†˜–ˆ"
+ desc_EDG_BOH_tarot_m_tabor_leader:0 ""
+ EDG_BOH_tarot_m_grail_pact:0 "ö”ogTßv"
+ desc_EDG_BOH_tarot_m_grail_pact:0 ""
+ EDG_BOH_tarot_m_revelation:0 "wøv-f:y"
+ desc_EDG_BOH_tarot_m_revelation:0 ""
+ EDG_BOH_tarot_m_mediation:0 "Y¦ŒjP"
+ desc_EDG_BOH_tarot_m_mediation:0 ""
+ EDG_BOH_tarot_m_martyr:0 "^SwKN“X"
+ desc_EDG_BOH_tarot_m_martyr:0 ""
+ EDG_BOH_tarot_m_common_chest:0 "lQµN±r"
+ desc_EDG_BOH_tarot_m_common_chest:0 ""
+ EDG_BOH_tarot_m_synod:0 "ŒTOYOâl"
+ desc_EDG_BOH_tarot_m_synod:0 ""
+ EDG_BOH_tarot_m_patronage:0 "RRhˆfÇËz:W"
+ desc_EDG_BOH_tarot_m_patronage:0 ""
+ EDG_BOH_bohemian_settlers:0 "âl^s|šNûyl"
+ EDG_BOH_tarot_p_iconoclasm:0 "1WÏP4xOWYOâl"
+ EDG_BOH_tarot_m_border_unrest:0 "¹0WNR"
+ desc_EDG_BOH_bohemian_settlers:0 ""
+ desc_EDG_BOH_tarot_p_iconoclasm:0 ""
+ desc_EDG_BOH_tarot_m_border_unrest:0 ""
+ EDG_BOH_tarot_morale_var:0 "§YëXl§!"
+ EDG_BOH_tarot_supply_var:0 "§YirD§!"
+ EDG_BOH_tarot_manpower_var:0 "§YºN›R§!"
+ EDG_BOH_tarot_alloc_morale_var:0 "§YŒM‘·ëXl§!"
+ EDG_BOH_tarot_alloc_supply_var:0 "§YŒM‘·irD§!"
+ EDG_BOH_tarot_alloc_manpower_var:0 "§YŒM‘·ºN›R§!"
+ EDG_BOH_tarot_used_morale_var:0 ",g:W•beQ·ëXl"
+ EDG_BOH_tarot_used_supply_var:0 ",g:W•beQ·irD"
+ EDG_BOH_tarot_used_manpower_var:0 ",g:W•beQ·ºN›R"
+ EDG_BOH_tarot_tmp_var:0 "ÿ4Nöe	ÿ"
+ EDG_BOH_tarot_enemy_morale_var:0 "Le¹e·ëXl"
+ EDG_BOH_tarot_enemy_supply_var:0 "Le¹e·irD"
+ EDG_BOH_tarot_enemy_manpower_var:0 "Le¹e·ºN›R"
+ EDG_BOH_tarot_ready_for_war.tt:0 "§YMO1WLr§!Œp¾–òTcíuán30*Ng"
+ EDG_BOH_tarot_go_to_war_title:0 "%c^³Qb"
+ EDG_BOH_tarot_go_to_war_desc:0 "Œp¾–VËYán§Y30§!*NgTïSgbLˆÿgbLˆT³QbIN¿u§Yê¨R¨cÛ§!\n\n§YgTN:WbyV„vÜw§!³QšR…QbÜw0VbTàeÕl-NjPbk0"
+ EDG_BOH_tarot_go_to_war.tt:0 "§R³QbrÑS§!\nIN¿uê¨R¨cÛÿgÈuÜw1uT:WbyV„v2RšR³QšR"
+ EDG_BOH_tarot_buy_supply_title:0 "Ç‘-›Q—"
+ EDG_BOH_tarot_buy_supply_desc:0 "±‚9§Y100§!Ñ‘^-eQ®|IƒNuQXTÿeˆEQ§YirD§!N§YºN›R§!\n\n§Y180§!)Y…QêSýwÇ‘-N!k0"
+ EDG_BOH_tarot_view_resource.tt:0 "SVMR§YXRÏ‘§!\nëXl[Root.EDG_BOH_tarot_morale_var.GetValue]0irD[Root.EDG_BOH_tarot_supply_var.GetValue]0ºN›R[Root.EDG_BOH_tarot_manpower_var.GetValue]\n§YŒM‘<P§!\nëXl[Root.EDG_BOH_tarot_alloc_morale_var.GetValue]0irD[Root.EDG_BOH_tarot_alloc_supply_var.GetValue]0ºN›R[Root.EDG_BOH_tarot_alloc_manpower_var.GetValue]\n\nèlaÿ§YŒM‘<P§!…Ç§YXRÏ‘§!öeÿSôv¥cO(uiRYO„v§YXRÏ‘§!ÛLˆYt"
+ EDG_BOH_tarot_battle_start.tt:0 "§YVb§!\n•beQÖS§YŒM‘<P§!N§YXRÏ‘§!-NƒSwÿ§Y7)Y§!T.Oegb¥b0ŒM‘<PïS(W³Q®‹Ì‘žXÏQÿc,g—zãSŒteTÍ‘°e¬`jPÿsSïSw0R°epe<P0\n\n§YirD§!cbd–•beQÏ‘ÿ§YºN›R§!úVšRmcw15\n\n·ƒÜw§YëXl§!+10ÿK„%§YëXl§!-150§YºN›R§!Qmc50\n\n	Ny˜-N§YbN2Ny˜§!sS·ƒÜwÿ•beQ§YNNOŽN§!Le¹e<PsS—r§GbN§!å‹y˜\n\nêSbNy˜öeÿå‚å‹y˜§Y†˜HQ20åNN§!NK„%2Ny˜-N	gNy˜§YK„TN…Ç10§!ÿT7h2R·ƒÜw"
+ EDG_BOH_tarot_war_end_tabor.tt:0 "§RTXâlS>m§!b—V…Qbÿ§RTXâlS>m§!qVÍT›R+60ÿ§O1Wog>m§!qVÍT›R-60\n§YMO1WLr§!Œp¾–Óumg"
+ EDG_BOH_tarot_war_end_grail.tt:0 "§O1Wog>m§!b—V…Qbÿ§O1Wog>m§!qVÍT›R+60ÿ§RTXâlS>m§!qVÍT›R-60\n§YMO1WLr§!Œp¾–Óumg"
+ EDG_BOH_tarot_m_buy_cooldown:0 "›Q—Ç‘--N"
+ desc_EDG_BOH_tarot_m_buy_cooldown:0 "›Q—˜Rck(Wn¹p°e0R„v®|IƒNuQXTÿJSt^…QàeÕlQ!kÇ‘-0"
+ EDG_BOH_tarot_battle_enemy.tt:0 "§RLe¹eM‘n§!\nëXl[Root.EDG_BOH_tarot_enemy_morale_var.GetValue]\nirD[Root.EDG_BOH_tarot_enemy_supply_var.GetValue]\nºN›R[Root.EDG_BOH_tarot_enemy_manpower_var.GetValue]"
+ EDG_BOH_tarot_alloc_morale_up_title:0 "ëXlŒM‘§G+10§!"
+ EDG_BOH_tarot_alloc_morale_down_title:0 "ëXlŒM‘§R-10§!"
+ EDG_BOH_tarot_alloc_morale_up_desc:0 "ŠbÏk:WbyV„v§YëXl§!•beQNP–ÐcØš100…ÇXRÏ‘„vèRNO•beQ0"
+ EDG_BOH_tarot_alloc_morale_down_desc:0 "ŠbÏk:WbyV„v§YëXl§!•beQNP–M–NO100"
+ EDG_BOH_tarot_alloc_morale_up.tt:0 "§YŒM‘·ëXl§!*g¾NP–250"
+ EDG_BOH_tarot_alloc_morale_down.tt:0 "§YŒM‘·ëXl§!NNOŽN10"
+ EDG_BOH_tarot_alloc_supply_up_title:0 "irDŒM‘§G+10§!"
+ EDG_BOH_tarot_alloc_supply_down_title:0 "irDŒM‘§R-10§!"
+ EDG_BOH_tarot_alloc_supply_up_desc:0 "ŠbÏk:WbyV„v§YirD§!•beQNP–ÐcØš100…ÇXRÏ‘„vèRNO•beQ0"
+ EDG_BOH_tarot_alloc_supply_down_desc:0 "ŠbÏk:WbyV„v§YirD§!•beQNP–M–NO100"
+ EDG_BOH_tarot_alloc_supply_up.tt:0 "§YŒM‘·irD§!*g¾NP–250"
+ EDG_BOH_tarot_alloc_supply_down.tt:0 "§YŒM‘·irD§!NNOŽN10"
+ EDG_BOH_tarot_alloc_manpower_up_title:0 "ºN›RŒM‘§G+10§!"
+ EDG_BOH_tarot_alloc_manpower_down_title:0 "ºN›RŒM‘§R-10§!"
+ EDG_BOH_tarot_alloc_manpower_up_desc:0 "ŠbÏk:WbyV„v§YºN›R§!•beQNP–ÐcØš100…ÇXRÏ‘„vèRNO•beQ0"
+ EDG_BOH_tarot_alloc_manpower_down_desc:0 "ŠbÏk:WbyV„v§YºN›R§!•beQNP–M–NO100"
+ EDG_BOH_tarot_alloc_manpower_up.tt:0 "§YŒM‘·ºN›R§!*g¾NP–250"
+ EDG_BOH_tarot_alloc_manpower_down.tt:0 "§YŒM‘·ºN›R§!NNOŽN10"
+ EDG_BOH_tarot_storm_vysehrad_title:0 "®pûQØš!X"
+ EDG_BOH_tarot_storm_vysehrad_desc:0 "TXâlS>m(W³Qb-N:Y—VÛIeCgÿ'Y›QòTuQ4N^Éb<hWS'Yè•Øš!XKNN0YPŸ	Ny˜DnTsSïSNäN:VIe0"
+ EDG_BOH_tarot_storm_vysehrad.tt:0 "§RTXâlS>m§!VËY:VIeØš!XÿSbÍT§RgÈu³Qb§!"
+ EDG_BOH_tarot_besiege_prague_title:0 "ôVIe^Éb<h"
+ EDG_BOH_tarot_besiege_prague_desc:0 "Øš!XòTK„eQTXâlS>mKNKbÿWS›QÍ‘®pòT¶gNTv˜ôvc‹sý0YPŸ	Ny˜DnTsSïSNäNTôV^Éb<h0"
+ EDG_BOH_tarot_besiege_prague.tt:0 "§RTXâlS>m§!hQb—TôV^Éb<hÿSbÍT§R^Éb<hôVÎWb§!"
+ EDG_BOH_tarot_break_luznice_title:0 ":V!nbSåe<SÇ‘³l"
+ EDG_BOH_tarot_break_luznice_desc:0 "1Wog>m(W³Qb-N:Y—VÛIeCgÿMR•òT<ÑTXâlSYôV„vbSåe<SÇ‘³l7Œ2–¿u0YPŸ	Ny˜DnTsSïSNäN4x’W0"
+ EDG_BOH_tarot_break_luznice.tt:0 "§O1Wog>m§!:VIebSåe<SÇ‘³l7Œ2–¿uÿSbÍT§OgÈu³Qb§!"
+ EDG_BOH_tarot_storm_tabor_title:0 "ôVIeTXâlSqS"
+ EDG_BOH_tarot_storm_tabor_desc:0 "bSåe<SÇ‘³l7Œ„vf’W2–¿uòT«ˆÔbd–ÿ1Wog>m'Y›QòTTôVTXâlSqSdRÎW0YPŸ	Ny˜DnTsSïSNäNI`Ie0"
+ EDG_BOH_tarot_storm_tabor.tt:0 "§O1Wog>m§!hQb—I`IeTXâlSqSÿSbÍT§OTXâlSqSIe2–b§!"
+
+
+ cb_EDG_BOH_sixth_crusade:0 ",rmQ!káw¯eASWR›Q"
+ cb_EDG_BOH_sixth_crusade_desc:0 "úWcwYeNLuTwT¨‹Oâl‰s|šNáw¯eVïzÿ“Š:Y^Éb<h0"
+ take_province_EDG_BOH_prague:0 "Ie`S^Éb<h"
+ take_province_EDG_BOH_prague_desc:0 "Ie`Sâl‰s|šNlQ>y„v-N¢g^Éb<h0"
+
+ EDG_BOH_SIXTH_CRUSADE_WAR_NAME:0 ",rmQ!káw¯eASWR›Q"
+ EDG_BOH_PRAGUE_PROVS:0 "^Éb<h"
+ 
+ EDG_BOH_sixth_crusade:0 "§R,rmQ!káw¯eASWR›Q§!"
+ desc_EDG_BOH_sixth_crusade:0 "ÀoÛlQ>y(W^Éb<hŒcCg‰V•^Ào`†N'k2mø‹‹sNYeOÿhQ'kTw›Qck‡åb‹SƒX0âl‰s|šN«ˆëcceckÄ‰›QÿOXbqS—g&qWN8nûQQÜu‰kˆR^Éb<hÿåNg(W÷eåecEN„vˆmw-NÖb®WASWR›Q0"
+ EDG_BOH_crusade_months:0 "ASWR›Qcíugpe"
+ EDG_BOH_crusade_month_bonus:0 "ASWR›Qgpe Rb"
+ EDG_BOH_crusade_ws_relax:0 "ASWR›QbRËRP–"
+ EDG_BOH_crusade_effective_months_tmp:0 "	gHe—bbgpe"
+ EDG_BOH_crusade_max_dev_var:0 "gØšÑSUS¦^"
+ EDG_BOH_crusade_cand_dev_var:0 "P	ÑSUS¦^"
+ EDG_BOH_guerrilla_recapture_count:0 "8nûQIQY!kpe"
+
+ EDG_BOH_guerrilla_raid_count:0 "Y­ˆzôV!kpe"
+ EDG_BOH_guerrilla_recapture_cd:0 "8nûQIQYteYg"
+ EDG_BOH_guerrilla_night_raid_prov:0 "8nûQY­ˆYOâl"
+ EDG_BOH_crusade_dec_manpower_cd:0 "VìSaNÇR·QtS-N"
+ EDG_BOH_crusade_dec_tax_conv_cd:0 "VŒz¨P·QtS-N"
+ EDG_BOH_crusade_dec_prod_conv_cd:0 "lµN›Q°h·QtS-N"
+ EDG_BOH_crusade_dec_relief_cd:0 "lÃVšbd`·QtS-N"
+ EDG_BOH_guerrilla_recapture_button.tt:0 "§Y8nûQIQY§!"
+ EDG_BOH_guerrilla_recapture_button.base.tt:0 "ˆmw§Y5§!¹p›Q(uirDÿ:YÞV§YàeLe›Q§!‰šˆR„v§TñT¹e8hÃV§!wýNµc6RCgÿ·QtS§Y60§!)Y0"
+ EDG_BOH_guerrilla_recapture_button.upgraded.tt:0 "ˆmw§Y3§!¹p›Q(uirDÿ:YÞV§YàeLe›Q§!‰šˆR„v§TñT¹e8hÃV§!wýNµc6RCgÿv^OSV0WRƒŸ^¦^M–NO§G5§!¹pÿ·QtS§Y60§!)Y0"
+ EDG_BOH_guerrilla_siege_raid_button.tt:0 "§YôVÎWY­ˆ§!"
+ EDG_BOH_guerrilla_siege_raid_button.base.tt:0 "ˆmw§Y2k§!ºN›R¨PYN	Ny˜§YTIN¹ppe§!T§Y20§!¹pÿÞVLe›QôVÎWÛ¦^§Y5§!¹pÿv^äNLe›Q(WSV0Wb×SØš˜mcw§Y45§!)Y0"
+ EDG_BOH_guerrilla_siege_raid_button.upgraded.tt:0 "ˆmw§Y1.5k§!ºN›R¨PYN	Ny˜§YTIN¹ppe§!T§Y15§!¹pÿÞVLe›QôVÎWÛ¦^§Y10§!¹pÿv^äNLe›Q(WSV0Wb×SØš˜mcw§Y45§!)Y0"
+ EDG_BOH_crusade_view_status_title:0 "§Y,rmQ!kASWR›Q§!bNS"
+ EDG_BOH_crusade_view_status_desc:0 "ÀhÆ‰SVMR—bbgpe08nûQLˆ¨R!kpeNASWR›Q)TƒnÜw)Rè•Ûi0"
+ EDG_BOH_crusade_view_status.tt:0 "§YSVMR—bbßu¡‹§!\nòTZWcgpeÿ§Y[Root.EDG_BOH_crusade_months.GetValue]§!0 Rbgpeÿ§G[Root.EDG_BOH_crusade_month_bonus.GetValue]§!\n8nûQIQY!kpeÿ§G[Root.EDG_BOH_guerrilla_recapture_count.GetValue]§!\nY­ˆ!kpeÿ§G[Root.EDG_BOH_guerrilla_raid_count.GetValue]§!\n\n§YASWR›Q)TƒnÜw)Rè•Ûi§!ÿ\n-	gHegpe>=§Y48§!NùR§YASWR›Q†˜–ˆ§!b‰NR>=§Y-15§!\n-	gHegpe>=§Y72§!NùR§YASWR›Q†˜–ˆ§!b‰NR>=§Y-35§!\n-	gHegpe>=§Y95§!NùR§YASWR›Q†˜–ˆ§!b‰NR>=§Y-55§!\n-	gHegpe>=§Y120§!\n\n-§R^Éb<h*g1YˆR§!"
+
+ EDG_BOH_crusade_storage_to_manpower_title:0 "VìSaNÇR"
+ EDG_BOH_crusade_storage_to_manpower_desc:0 "¨R(u›Q(uirDfkÅˆqS—gNaNÎ‘ô•„váw¯eluQÿeˆEQžRbTYºN›Rÿ·QtS§Y90§!)Y0"
+ EDG_BOH_crusade_tax_to_mil_storage_title:0 "VŒz¨P"
+ EDG_BOH_crusade_tax_to_mil_storage_desc:0 "S0WN–?S„vz®|Nö”^lèb:N8nûQbYirDÿ·QtS§Y90§!)Y0"
+ EDG_BOH_crusade_prod_to_mil_storage_title:0 "åTJWlµN›Q°h"
+ EDG_BOH_crusade_prod_to_mil_storage_desc:0 "Slô•åTJWµNýwl(uŽNv6Rkpóuªg0þ”·gNkpoƒÿeˆEQ›Q(uirDÿ·QtS§Y90§!)Y0"
+ EDG_BOH_crusade_emergency_relief_title:0 "lÃVšbd`"
+ EDG_BOH_crusade_emergency_relief_desc:0 "ßuyrDÑ‘NåTJWYOµNÿšbd`×SŒp›Ql0‹SNOŒSb¦^v^eˆEQLˆ?eŒ¦^ÿ·QtS§Y180§!)Y0"
+
+ EDG_BOH_commune_mass_core_decision_title:0 "@[Root.GetTag]gbLˆ§YlQ>yNSOS§!"
+ EDG_BOH_commune_mass_core_decision_desc:0 "ßuyrlQ>yXR¨P„v§YúWNxDn§!N§GuµNDn§!ÿ1uNO÷N0RØš÷NOHQ:N^—8hÃVwýNnxËz8hÃV"
+ EDG_BOH_commune_mass_core_decision.allow.tt:0 "åb	gàe0§YlQ>yteT§!0îOck„v§Y^—8hÃVwwýN§!ÿNÌSDnóSYSVMRgNOchïS.8hwýN„v‰Bl"
+ EDG_BOH_commune_mass_core_decision.effect.tt:0 "	cSVMRUS÷N1uNO0RØš:Nàe0lQ>yteT0I–!c„v^—8hÃVwnxËz§G8hÃV§!:[Root.GetEDGBOHCommuneCoreBoth][Root.GetEDGBOHCommuneCoreRel][Root.GetEDGBOHCommuneCoreCul][Root.GetEDGBOHCommuneCoreAny][Root.GetEDGBOHCommuneCoreAutonomy][Root.GetEDGBOHCommuneCoreManpower]"
+ EDG_BOH_commune_core_both_1.tt:0 "\n-T—RYeNòT¥c³u/INAm‡eSwýN:Ïkwˆmw§Y1§!úWNxDnN§Y1§!uµNDn"
+ EDG_BOH_commune_core_both_2.tt:0 "\n-T—RYeNòT¥c³u/INAm‡eSwýN:Ïkwˆmw§Y2§!úWNxDnN§Y2§!uµNDn"
+ EDG_BOH_commune_core_both_3.tt:0 "\n-T—RYeNòT¥c³u/INAm‡eSwýN:Ïkwˆmw§Y3§!úWNxDnN§Y3§!uµNDn"
+ EDG_BOH_commune_core_rel_1.tt:0 "\n-T—RYewýN:Ïkwˆmw§Y1§!úWNxDnN§Y1§!uµNDn"
+ EDG_BOH_commune_core_rel_2.tt:0 "\n-T—RYewýN:Ïkwˆmw§Y2§!úWNxDnN§Y2§!uµNDn"
+ EDG_BOH_commune_core_rel_3.tt:0 "\n-T—RYewýN:Ïkwˆmw§Y3§!úWNxDnN§Y3§!uµNDn"
+ EDG_BOH_commune_core_rel_4.tt:0 "\n-T—RYewýN:Ïkwˆmw§Y4§!úWNxDnN§Y4§!uµNDn"
+ EDG_BOH_commune_core_cul_2.tt:0 "\n-òT¥c³u/INAm‡eSwýN:Ïkwˆmw§Y2§!úWNxDnN§Y2§!uµNDn"
+ EDG_BOH_commune_core_cul_3.tt:0 "\n-òT¥c³u/INAm‡eSwýN:Ïkwˆmw§Y3§!úWNxDnN§Y3§!uµNDn"
+ EDG_BOH_commune_core_cul_4.tt:0 "\n-òT¥c³u/INAm‡eSwýN:Ïkwˆmw§Y4§!úWNxDnN§Y4§!uµNDn"
+ EDG_BOH_commune_core_cul_5.tt:0 "\n-òT¥c³u/INAm‡eSwýN:Ïkwˆmw§Y5§!úWNxDnN§Y5§!uµNDn"
+ EDG_BOH_commune_core_any_3.tt:0 "\n-nfwýN:Ïkwˆmw§Y3§!úWNxDnN§Y3§!uµNDn"
+ EDG_BOH_commune_core_any_4.tt:0 "\n-nfwýN:Ïkwˆmw§Y4§!úWNxDnN§Y4§!uµNDn"
+ EDG_BOH_commune_core_any_5.tt:0 "\n-nfwýN:Ïkwˆmw§Y5§!úWNxDnN§Y5§!uµNDn"
+ EDG_BOH_commune_core_any_6.tt:0 "\n-nfwýN:Ïkwˆmw§Y6§!úWNxDnN§Y6§!uµNDn"
+ EDG_BOH_commune_core_autonomy.tt:0 "\n˜YHeœg:Ïk!k.8hbŸRöeê¨RM–NOå‹w§G15%§!,g0Wê»l¦^"
+ EDG_BOH_commune_core_manpower.tt:0 "\n˜YHeœg:Ïk·ƒ—V§Y1§!*N§T8hÃV§!¿OžX R§Y1§!¹p§R›Q(uDn§!"
+
+ cb_EDG_BOH_expedition_1:0 "ÜV-ØšTX"
+ cb_EDG_BOH_expedition_1_desc:0 "Onc0ôhQúWcwYeNLu±RŠ0,T,rNb:S(·Va×Vd–eY0W)RNâlŽÉb<SšNYø‹¦0m—g0NO0W0a'Y)R,gW)…Qåb	gbýV±Rðy„vLeýV±Rb"
+ cb_EDG_BOH_expedition_2:0 "ÜV-bf"
+ cb_EDG_BOH_expedition_2_desc:0 "T,rŒNb:S(âlŽÉb<SšN0âlpQ0âlW„vwm0œ^X<SšN0ÄOW¯eÊS'k2mLNÉbS)…Qåb	gbýV±Rðy„vLeýV±Rb"
+ cb_EDG_BOH_expedition_3:0 "ÜV-f°"
+ cb_EDG_BOH_expedition_3_desc:0 "T,r	Nb:S(eY0W)RN…QeY0W)R0ŽUSôT!–0ôTSr^ÊSTëXfWN!X)…Qåb	gbýV±Rðy„vLeýV±Rb"
+ cb_EDG_BOH_expedition_4:0 "ÜV-¡R2R"
+ cb_EDG_BOH_expedition_4_desc:0 "T,rÛVb:S(ÕlpQ‰d–m—gYø‹w0OÔk)RšN)…Qåb	gbýV±Rðy„vLeýV±Rb"
+ cb_EDG_BOH_expedition_5:0 "ÜV-NLu"
+ cb_EDG_BOH_expedition_5_desc:0 "T,r”Nb:S(NR ˜²›S0¯e*X„v³uôušN)…Qåb	gbýV±Rðy„vLeýV±Rb"
+
+ take_claim_EDG_BOH_expedition_1:0 "ÜV-ØšTX"
+ take_claim_EDG_BOH_expedition_1_desc:0 "(W,rNb:S:YÖSlQ>y±RðyW0W"
+ take_claim_EDG_BOH_expedition_2:0 "ÜV-bf"
+ take_claim_EDG_BOH_expedition_2_desc:0 "(W,rŒNb:S:YÖSlQ>y±RðyW0W"
+ take_claim_EDG_BOH_expedition_3:0 "ÜV-f°"
+ take_claim_EDG_BOH_expedition_3_desc:0 "(W,r	Nb:S:YÖSlQ>y±RðyW0W"
+ take_claim_EDG_BOH_expedition_4:0 "ÜV-¡R2R"
+ take_claim_EDG_BOH_expedition_4_desc:0 "(W,rÛVb:S:YÖSlQ>y±RðyW0W"
+ take_claim_EDG_BOH_expedition_5:0 "ÜV-NLu"
+ take_claim_EDG_BOH_expedition_5_desc:0 "(W,r”Nb:S:YÖSlQ>y±RðyW0W"
+
+ po_EDG_BOH_commune_annex_1:0 "RRVlQ>y"
+ po_EDG_BOH_commune_annex_1_desc:0 "ö–µOeuib.V0ö–Y²N¹p¥c¡rùR¹e(W,rNb:S(·Va×Vd–eY0W)RNâlŽÉb<SšNY0m—g0NO0W0a'Y)R,gW)hQèåb	gbýV±Rðy„vwýN"
+ CB_ALLOWED_po_EDG_BOH_commune_annex_1:0 "RRVlQ>y"
+ PEACE_po_EDG_BOH_commune_annex_1:0 "RRVlQ>y"
+ po_EDG_BOH_commune_annex_2:0 "RRVlQ>y"
+ po_EDG_BOH_commune_annex_2_desc:0 "ö–µOeuib.V0ö–Y²N¹p¥c¡rùR¹e(W,rŒNb:S(âlŽÉb<SšN0âlpQ0âlW„vwm0œ^X<SšN0ÄOW¯eÊS'k2mLNÉbS)hQèåb	gbýV±Rðy„vwýN"
+ CB_ALLOWED_po_EDG_BOH_commune_annex_2:0 "RRVlQ>y"
+ PEACE_po_EDG_BOH_commune_annex_2:0 "RRVlQ>y"
+ po_EDG_BOH_commune_annex_3:0 "RRVlQ>y"
+ po_EDG_BOH_commune_annex_3_desc:0 "ö–µOeuib.V0ö–Y²N¹p¥c¡rùR¹e(W,r	Nb:S(eY0W)RN…QeY0W)R0ŽUSôT!–0ôTSr^ÊSTëXfWN!X)hQèåb	gbýV±Rðy„vwýN"
+ CB_ALLOWED_po_EDG_BOH_commune_annex_3:0 "RRVlQ>y"
+ PEACE_po_EDG_BOH_commune_annex_3:0 "RRVlQ>y"
+ po_EDG_BOH_commune_annex_4:0 "RRVlQ>y"
+ po_EDG_BOH_commune_annex_4_desc:0 "ö–µOeuib.V0ö–Y²N¹p¥c¡rùR¹e(W,rÛVb:S(ÕlpQ‰d–m—gY0OÔk)RšN)hQèåb	gbýV±Rðy„vwýN"
+ CB_ALLOWED_po_EDG_BOH_commune_annex_4:0 "RRVlQ>y"
+ PEACE_po_EDG_BOH_commune_annex_4:0 "RRVlQ>y"
+ po_EDG_BOH_commune_annex_5:0 "RRVlQ>y"
+ po_EDG_BOH_commune_annex_5_desc:0 "ö–µOeuib.V0ö–Y²N¹p¥c¡rùR¹e(W,r”Nb:S(NR ˜²›S0¯e*X„v³uôušN)hQèåb	gbýV±Rðy„vwýN"
+ CB_ALLOWED_po_EDG_BOH_commune_annex_5:0 "RRVlQ>y"
+ PEACE_po_EDG_BOH_commune_annex_5:0 "RRVlQ>y"
+
+ EDG_BOH_tapol_m_mobilization:0 "ŠqS¨RXT"
+ desc_EDG_BOH_tapol_m_mobilization:0 ""
+ EDG_BOH_tapol_m_zwickau:0 "(ƒôuwfkp"
+ desc_EDG_BOH_tapol_m_zwickau:0 ""
+ EDG_BOH_tapol_m_elbe:0 "fSFU^"
+ desc_EDG_BOH_tapol_m_elbe:0 ""
+ EDG_BOH_tapol_m_weser:0 "s^ŸSÁ”n"
+ desc_EDG_BOH_tapol_m_weser:0 ""
+ EDG_BOH_tapol_m_lothair:0 "±ƒ5ƒYOìp"
+ desc_EDG_BOH_tapol_m_lothair:0 ""
+ EDG_BOH_tapol_m_flanders:0 "NO0WåT:W"
+ desc_EDG_BOH_tapol_m_flanders:0 ""
+ EDG_BOH_tapol_m_eagle_broken:0 ">P†‰^ýV"
+ desc_EDG_BOH_tapol_m_eagle_broken:0 ""
+ EDG_BOH_tapol_m_danube:0 "YYtuQ•"
+ desc_EDG_BOH_tapol_m_danube:0 ""
+ EDG_BOH_tapol_m_swabia:0 "Ëeæt,gÁ”2•"
+ desc_EDG_BOH_tapol_m_swabia:0 ""
+ EDG_BOH_tapol_m_alps:0 "Š­Sf–"
+ desc_EDG_BOH_tapol_m_alps:0 ""
+ EDG_BOH_tapol_m_lombardy:0 "SaåT:W"
+ desc_EDG_BOH_tapol_m_lombardy:0 ""
+ EDG_BOH_tapol_m_venetia:0 "šN—VÌ‘šN^qV"
+ desc_EDG_BOH_tapol_m_venetia:0 ""
+ EDG_BOH_tapol_m_babylon_fallen:0 "ôTÔk&OK„U^"
+ desc_EDG_BOH_tapol_m_babylon_fallen:0 ""
+ EDG_BOH_tapol_m_danzig:0 "wmèn™lS"
+ desc_EDG_BOH_tapol_m_danzig:0 ""
+ EDG_BOH_tapol_m_amber:0 "%tÀsFUï"
+ desc_EDG_BOH_tapol_m_amber:0 ""
+ EDG_BOH_tapol_m_riga:0 "Ì‘ R9‚^W"
+ desc_EDG_BOH_tapol_m_riga:0 ""
+ EDG_BOH_tapol_m_vilna:0 "Œg—g%`Lˆ"
+ desc_EDG_BOH_tapol_m_vilna:0 ""
+ EDG_BOH_tapol_m_ilmen:0 "°QVn¬Q%„"
+ desc_EDG_BOH_tapol_m_ilmen:0 ""
+ EDG_BOH_tapol_m_white_sea:0 "gS»Q=n"
+ desc_EDG_BOH_tapol_m_white_sea:0 ""
+ EDG_BOH_tapol_m_vistula:0 "ôu¯eætÐvS"
+ desc_EDG_BOH_tapol_m_vistula:0 ""
+ EDG_BOH_tapol_m_black_soil:0 "ÑžW0Nz"
+ desc_EDG_BOH_tapol_m_black_soil:0 ""
+ EDG_BOH_tapol_m_dnieper:0 "Ñ‘è••k•"
+ desc_EDG_BOH_tapol_m_dnieper:0 ""
+ EDG_BOH_tapol_m_birch_flax:0 "‹vfh»žºu"
+ desc_EDG_BOH_tapol_m_birch_flax:0 ""
+ EDG_BOH_tapol_m_volga_frost:0 "—ŸSf’W"
+ desc_EDG_BOH_tapol_m_volga_frost:0 ""
+ EDG_BOH_tapol_m_ural_snow:0 "ê–­SÁ”	"
+ desc_EDG_BOH_tapol_m_ural_snow:0 ""
+ EDG_BOH_tapol_m_ostmark:0 "NƒXÁ”S"
+ desc_EDG_BOH_tapol_m_ostmark:0 ""
+ EDG_BOH_tapol_m_ragusa:0 "ÉbäS(„FU9‚"
+ desc_EDG_BOH_tapol_m_ragusa:0 ""
+ EDG_BOH_tapol_m_drina:0 "ôTSr^ö”	"
+ desc_EDG_BOH_tapol_m_drina:0 ""
+ EDG_BOH_tapol_m_ohrid:0 "¯eÉb+YäS<y"
+ desc_EDG_BOH_tapol_m_ohrid:0 ""
+ EDG_BOH_tapol_m_attica:0 "?–ÐcaSfRÎ˜"
+ desc_EDG_BOH_tapol_m_attica:0 ""
+ EDG_BOH_tapol_m_aegean:0 "1r4t*‚h"
+ desc_EDG_BOH_tapol_m_aegean:0 ""
+ EDG_BOH_tapol_m_buda:0 "YYt³l=V"
+ desc_EDG_BOH_tapol_m_buda:0 ""
+ EDG_BOH_tapol_m_puszta:0 "nf¯eTXlš²"
+ desc_EDG_BOH_tapol_m_puszta:0 ""
+ EDG_BOH_tapol_m_siebenburgen:0 "NÎWÁX’W"
+ desc_EDG_BOH_tapol_m_siebenburgen:0 ""
+ EDG_BOH_tapol_m_iron_gates:0 "NYYt®|‚"
+ desc_EDG_BOH_tapol_m_iron_gates:0 ""
+ EDG_BOH_tapol_m_balkan_passes:0 "Š˜–kp®p"
+ desc_EDG_BOH_tapol_m_balkan_passes:0 ""
+ EDG_BOH_tapol_m_golden_horn:0 "wmáShff"
+ desc_EDG_BOH_tapol_m_golden_horn:0 ""
+ EDG_BOH_kalich_commune:0 "aS)RÀNlQ>y"
+ EDG_BOH_kalich_commune_ADJ:0 "aS)RÀNlQ>y"
+
+
+
+ EDG_string_start_bohemia:0 "lQCQ1444t^„vËyÎ˜ÂbÇOSTXæt³lTuÿ^y1WWlš^ýV‡v^0âl^s|šNNSYr)RýV‹s§Y‰	T¯e™„·V§!òTekeQÎ˜Ûp‹kt^0jO:NHQ‡vågtÛVNKNPRNbSîh!X‹sggT„vÎd)YèTñgÿÙMOSfYýVí‹Š0ípwˆ‘šëXÎ˜Å–„v^‹sþfŽN·^¯efW(ƒ'YlQO®‹²NKbÈuÓuYeO'YRÂˆÿtSmNàVÝ¦uSwcKQ^yfR¶R§Ylb·áw¯e§!NkpRñgÿ(W^ýVÃV¹pÃq†NN:Wõuö^ŒNAS‹0óÊNYOìp*g„q„v§Ráw¯eb‰N§!0\n\nbkpKN-Nÿ1Wog×e^NRSúQÛV¡w*b6qNT„v*mAmÿåNœQl0ÿwåTN•^BSlO:NúWr^„v§RTXâlS>m§!êé‹áw¯eckßuÿþf(Wlb·pgVaS‡s†˜NåNSÜwY0-^wShQýV>	NRKNŒN„vÎWG•aNÎ‘ÿåN^Éb<h^l0-NµNNèR'Y5Ïe:N–™„v§O1Wog>m§!Øš>Nªcž!jÊ|„v0^Éb<hÛVag>k0ÿ(WÁ”kpN¥YOSô•aSaSGdFdÿ1u5ÏeS†˜‡s†˜RÂˆwúQ„v§OdR?Q>m§!XN:gµc6R†NteGridÉbôušNÿS1WogkpÍy­dTNƒXÿw&^	g=Uirr‚iV0g:NÀoÛÂríp„v§RÕkaSyr>m§!‹†(WÍSÛS-N«ˆpgVaS²NKb‰|ŽxÿvQáO’VtSÎN*gÝuùÿOçe–?SŽNqS7ŒN—f÷TKNô•0–Nw1424t^pgVaSÅuN…QèRÂˆ RgRÿwIN›QÈu(W1434t^è`%ŽN)YINYeTw›QKNKbÿ1Wog>mz˜¿RN‡v^¥YOSÿÎ‰	T¯e™„·VeQIN^Éb<h R•QÿwˆRidÉbôušN„v‹k›QR(Wgr^NœQ+YINüRNú^Ëzwö^íuTXâlS.Oßu„v^yCg?eCgÿäNKr²u›RKS„v‡v^àe›RQO0\n\nùR‰	T¯e™„·VwŠÿÙNÇ=fN:Wæ‚©m„v§R1Y%„vÜw)R§!ÿwÑt^¥c5Žwó„vgRØSôfS^ýV¨cT¬`T0Œp¾–'`„v§RætS³uASWR›Q§!àV^XSôušN„vÌwÛSwhQ›Q†‰¡lÿNÅNäNâlpQýV‹sætê¯eæt+Y	NN5–¡N0âlpQ‹sýVR)T»ygÿôf:Y»S†Nw‡v^	šR„vsYZ|QçubºN0&rŒ!X=O5r?–S^÷–^yr„v'`‹T0‚YÊNÿYuÙubSîh!Xž^'YWµN„vêSiRNTS(WA‰‰-N„vWyPR0(WN¹eÿÎ‘ÃVÃRÃR„v§OšNú‹ÀN·SÅ–Ðc§!òTPDd?eKNTèO6qb:NSYr)R„vàe•QKN‹sÿlšNbSºNN^ýV»yÃVòTENÿ(W‰ƒXÿ‚fDd&rŒ!X„v§OÈT^¯e!X¶RÏe§!–™†˜SyrÈp	NNâeSçubÕlpQKQ<SšNÿÈSN†Æ‰NwÒo4NÝuãU„veY0W)RôT,g!XWµNÿùRâl^s|šN‹s QN^ýV‡vMOéeòT‚WŽm	N:Sÿw(W^ýV…Qèÿ&OôT,rlQýVòT„`6qS	¯O-^MOleQs|pQ'YINYeKNKbÿS¹e„vú‹·VlšKQN(„KQîh¦N(WY—P'YmLr„v0Reg0\n\nÍSÂ‰âl^s|šNhTmÿçeéy^„vÂˆÕuéeòTàeYïSÏ…0Ñ»idÉbôušN¹r‚YØš¬`NƒX„výpkpðSÿåeYŸ¨RNwÛV¹eáOOÿ¯emOKQqSô•„váw¯eÍS—baSG•NÝuÿ4xŽxâlpQWSè„vQhY…håeôfòTÖzwáw¯e>m×e^ÿbËz†N1uS5ÏeINüR„v§GÀQSÔYXTO§!0>e<wôf^–„v'kWôTÿ‰¹e„vnm>mNætÒR¦^>m0·Va×V—fAmŒm¨R„vwyJT>måNÊSwmáS|V¸S„vWÉb·V>mÿàeNN(WCUlVNwWlšYe÷^GdGd2k`W„vCgZ0w(Whˆb—RVŽNs^Y—„v§GÄžÑ‘KNÎW§!ÎW™XKNNÿÞt^uQùqYuN„vRƒ0u0²uë`„vœ^“^N–™.Ÿ2Nïz„v†˜IN†v(WwŒšNw‹s÷^ÿ«ˆ¥YOSÝOhQNeg„v1Wog>mckŽN§Yâlpg^Éb·V„vOåe§!¾žN—fêÄ„›RÿY—…Vw‡v^í•NÌS<w„vŸ”ðX0\n\n‰	T¯e™„·VÈuvz¬qNÇÙ:W+o•„vÒR¬QÿSVôuþV¯e'YYeX„v'NŸ”reÍTÿbSîh!X„vž^'Y^ýVÅVS§RW)Tætã‰§!0YuÙuâl^s|šN„vÿvzßz=f«ˆY¦ø‹¯ONYÇN†˜INÜtR„v‹TÐÿØ=fP1uÙ:W)TLX‰V•^Í‘QXêbÿ=f(Wçe^ýV„vYOVf-N3zOO9húWÿªV§O1Wog>m§!KNåNÕlßuNËR¹RQrw°e„véy^ÿ‘bbûN1uqSÎ‘ô•„v§RTXâlSNÕkaSyr§!ÈpkpÍ‘ÃqÿêT`ôvb—-^wShQ'k„v°eASWR›QÿmN‰²NKb8xŽxNb	g´fTNYe÷^„v Q•Qÿ§G1Wog„vkpÍy§!ÍN(WppìpñmYó¨Rÿwâl^s|šNNte*N'k2m„v*gegÿck¬`ŽNdkE–„vNõVKNô•0"
+ string_start_title_bohemia:0 "âl‰s|šN‹sýV"
+ ALL_CORE_PROVINCE_STARTS:0 "Nb	g8hÃVwýN"

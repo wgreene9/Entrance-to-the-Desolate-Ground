@@ -1,7 +1,38 @@
 EDG_FRN_building_trigger = {
 	from = {
-		manpower = $manpower$
+		if = {
+			limit = {
+				NOT = {
+					has_government_mechanic = EDG_BOH_develpment_storage_tax_mechanic
+				}
+			}
+			manpower = $manpower$
+		}
+		else = {
+			[[adm]
+				has_government_power = {
+					mechanic_type = EDG_BOH_develpment_storage_tax_mechanic
+					power_type = EDG_BOH_develpment_storage_tax
+					value = $adm$
+				}
+			]
+			[[dip]
+				has_government_power = {
+					mechanic_type = EDG_BOH_develpment_storage_production_mechanic
+					power_type = EDG_BOH_develpment_storage_production
+					value = $dip$
+				}
+			]
+			[[mil]
+				has_government_power = {
+					mechanic_type = EDG_BOH_develpment_storage_manpower_mechanic
+					power_type = EDG_BOH_develpment_storage_manpower
+					value = $mil$
+				}
+			]
+		}
 	}
+	
 	custom_trigger_tooltip = {
 		tooltip = EDG_FRN_can_build_trigger.tt
 		NOT = {
@@ -28,6 +59,7 @@ EDG_FRN_building_trigger = {
 	# 	}
 	# }
 	num_free_building_slots = 1
+	
 }
 EDG_FRN_can_build_trigger = {
 	custom_trigger_tooltip = {

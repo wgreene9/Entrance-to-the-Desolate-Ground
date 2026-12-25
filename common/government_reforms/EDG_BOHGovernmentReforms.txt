@@ -15,8 +15,11 @@ EDG_BOH_prague_clause = { #圣杯派四准则
 		EDG_peasants_influence_modifier = -0.2
 		EDG_peasants_loyalty_modifier = -0.2
 		may_recruit_female_generals = yes
-		female_advisor_chance = 0.5
-		development_cost = 0.25
+		female_advisor_chance = 0.25
+		development_cost = 0.5
+		development_cost_modifier = 1
+		core_creation = 0.5
+		global_autonomy = -0.25
 	}
 	custom_attributes = {
 		EDG_enable_peasants_estate_ability = yes
@@ -53,6 +56,7 @@ EDG_BOH_commune_of_tabor = { #塔波尔公社
 		reform_progress_growth = 0.25
 	}
 	custom_attributes = {
+		EDG_disable_make_core = yes
 		EDG_disable_exploit_button = yes
 		EDG_disable_improve_button = yes
 		can_see_theocratic_heir_stats = yes
@@ -90,8 +94,19 @@ EDG_BOH_picart_commune = { #毕卡特公社
 		reform_progress_growth = 0.25
 	}
 	custom_attributes = {
+		EDG_disable_make_core = yes
+		EDG_disable_exploit_button = yes
+		EDG_disable_improve_button = yes
 		disables_estate_nobles = yes
 		EDG_enable_peasants_estate_ability = yes
+	}
+	conditional = {
+		allow = { has_dlc = "Domination" }
+		government_abilities = {
+			EDG_BOH_develpment_storage_tax_mechanic
+			EDG_BOH_develpment_storage_production_mechanic
+			EDG_BOH_develpment_storage_manpower_mechanic
+		}
 	}
 }
 EDG_BOH_commune_elects_the_bishop = { #选举主教制度
@@ -160,7 +175,6 @@ EDG_BOH_block_play_peasant = { #改进车垒战术
 	}
 	trigger = {
 		unit_type = EDG_Peasant_groups
-
 	}
 	modifiers = {
 		cavalry_fire = 1
@@ -174,7 +188,6 @@ EDG_BOH_people_preacher = { #人民传教士
 	potential = {
 		religion = hussite
 		OR = {
-			has_reform = EDG_BOH_prague_clause
 			has_reform = EDG_BOH_commune_of_tabor
 			has_reform = EDG_BOH_picart_commune
 		}
@@ -187,5 +200,203 @@ EDG_BOH_people_preacher = { #人民传教士
 	custom_attributes = {
 		disables_estate_church = yes
 		EDG_enable_merge_church_and_peasants = yes
+	}
+}
+EDG_POL_sword_of_hus = { #胡斯之剑
+	icon = "HUSS_1"
+	lock_level_when_selected = yes
+	allow_normal_conversion = no
+	rulers_can_be_generals = yes
+	heirs_can_be_generals = yes
+	valid_for_nation_designer = yes
+	potential = {
+		has_reform = EDG_POL_sword_of_hus
+	}
+	trigger = {
+		has_reform = EDG_POL_sword_of_hus
+	}
+	modifiers = {
+		land_morale = 0.2
+		land_forcelimit_modifier = 0.33
+		land_maintenance_modifier = -0.33
+		army_tradition_decay = -0.01
+	}
+	custom_attributes = {
+		monastic_order = yes
+	}
+}
+EDG_BOH_zizka_military_ordinance = {
+	icon = righteous_army
+	potential = {
+		religion = hussite
+		OR = {
+			has_reform = EDG_BOH_prague_clause
+			has_reform = EDG_BOH_commune_of_tabor
+			has_reform = EDG_BOH_picart_commune
+		}
+	}
+	trigger = {
+		
+	}
+	modifiers = {
+		discipline = 0.05
+		land_attrition = -0.2
+		loot_amount = -1
+	}
+	custom_attributes = {
+		EDG_BOH_zizka_military_ordinance_attributes = yes
+	}
+}
+EDG_BOH_bratrici_mercenaries = {
+	icon = mercenaries
+	potential = {
+		religion = hussite
+		OR = {
+			has_reform = EDG_BOH_prague_clause
+			has_reform = EDG_BOH_commune_of_tabor
+			has_reform = EDG_BOH_picart_commune
+		}
+	}
+	trigger = {
+		
+	}
+	modifiers = {
+		mercenary_discipline = 0.05
+		mercenary_manpower = 0.25
+		merc_maintenance_modifier = -0.15
+		possible_condottieri = 1.0
+		allow_mercenaries_to_split = yes
+	}
+}
+EDG_BOH_lower_consistory = {
+	icon = organising_our_religion_reform
+	potential = {
+		religion = hussite
+		has_reform = EDG_BOH_prague_clause
+	}
+	trigger = {
+		
+	}
+	modifiers = {
+		adm_advisor_cost = -0.15
+		core_creation = -0.1
+		church_power_modifier = 0.25
+		yearly_corruption = -0.05
+		church_loyalty_modifier = 0.1
+	}
+}
+EDG_BOH_peace_of_kutna_hora = {
+	icon = religious_harmony_reform
+	potential = {
+		religion = hussite
+		has_reform = EDG_BOH_prague_clause
+	}
+	trigger = {
+		
+	}
+	modifiers = {
+		tolerance_heretic = 3
+		religious_unity = 0.25
+		diplomatic_reputation = 1
+		num_accepted_cultures = 2
+	}
+
+	custom_attributes = {
+		no_religion_penalty = yes
+	}
+}
+EDG_BOH_bohemian_diet_and_defensors = {
+	icon = bohemian_monarchy
+	potential = {
+		religion = hussite
+		has_reform = EDG_BOH_prague_clause
+	}
+	trigger = {
+		
+	}
+	modifiers = {
+		governing_capacity_modifier = 0.1
+		nobles_loyalty_modifier = 0.1
+		burghers_loyalty_modifier = 0.1
+		EDG_peasants_loyalty_modifier = 0.1
+		parliament_effect_duration = 5
+		parliament_chance_of_decision = 0.15
+		parliament_backing_chance = 0.25
+	}
+	conditional = {
+		allow = { has_dlc = "Domination" }
+		has_parliament = yes
+	}
+}
+EDG_BOH_treaty_of_universal_peace = {
+	icon = articles_of_agreement
+	potential = {
+		religion = hussite
+		has_reform = EDG_BOH_prague_clause
+	}
+	trigger = {
+		
+	}
+	modifiers = {
+		diplomatic_upkeep = 3
+		ae_impact = -0.1
+		reduced_liberty_desire = 15
+		improve_relation_modifier = 0.25
+	}
+
+	custom_attributes = {
+		can_transfer_vassal_wargoal = yes
+	}
+}
+EDG_BOH_communal_tubs_system = {
+	icon = monastic_breweries_reform
+	potential = {
+		religion = hussite
+		has_reform = EDG_BOH_commune_of_tabor
+	}
+	trigger = {
+		
+	}
+	modifiers = {
+		global_tax_modifier = -0.25
+		global_trade_goods_size_modifier = 0.1
+		land_maintenance_modifier = -0.15
+		monthly_EDG_BOH_develpment_storage_tax = 0.5
+		monthly_EDG_BOH_develpment_storage_production = 0.5
+		state_maintenance_modifier = -0.5
+	}
+}
+EDG_BOH_warriors_of_god_mobilization = {
+	icon = religious_permanent_revolution_reform
+	potential = {
+		religion = hussite
+		has_reform = EDG_BOH_commune_of_tabor
+	}
+	trigger = {
+		
+	}
+	modifiers = {
+		global_manpower_modifier = 0.5
+		manpower_recovery_speed = 0.25
+		defensiveness = 0.25
+		garrison_size = 0.25
+	}
+}
+EDG_BOH_unity_of_the_brethren = {
+	icon = enlightenment
+	potential = {
+		religion = hussite
+		has_reform = EDG_BOH_picart_commune
+	}
+	trigger = {
+		
+	}
+	modifiers = {
+		technology_cost = -0.1
+		idea_cost = -0.1
+		innovativeness_gain = 0.5
+		production_efficiency = 0.2
+		war_exhaustion = 0.03
+		monthly_EDG_BOH_develpment_storage_production = 0.5
 	}
 }

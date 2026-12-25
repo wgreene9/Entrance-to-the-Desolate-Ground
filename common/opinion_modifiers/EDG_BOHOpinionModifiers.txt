@@ -1,6 +1,8 @@
 EDG_BOH_hus_em = {
 	opinion = -100
+	yearly_decay = 20
 }
 EDG_BOH_tyrant = {
 	opinion = -100
+	yearly_decay = 20
 }

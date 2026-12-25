@@ -7,6 +7,11 @@
 # "has_example_image" - Define if the dlcs of this category should show the example image at the bottom. DEFAULT: No.
 # "gui" - Name of gui window to use for landing page.
 categories = {
+    EDG_recommended_nations = {
+        show_in_expansion_list = yes
+        has_country_list = yes
+        gui = EDG_recommended_nations_landing_page
+    }
 	expansion = {
 		show_in_expansion_list = yes
 		has_country_list = yes
@@ -178,7 +183,13 @@ dlcs = {
 		gog_url = "expansion_europa_universalis_iv_conquest_of_paradise"
 	}
 
-	dlc011 = {
+	EDG_RECOMMENDED_NATIONS_list = {
+        name = "Women in History"
+        category = EDG_recommended_nations
+        icon = "GFX_EDG_recommended_nations_button"
+    }
+
+    dlc011 = {
 		name = "Conquistadors Unit Pack"
 		id = 241370
 		category = unit_pack

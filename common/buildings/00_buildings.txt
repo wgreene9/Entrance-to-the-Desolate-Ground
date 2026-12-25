@@ -2931,7 +2931,7 @@ state_house = {
 	build_trigger = {
 		NOT = {
 			area_for_scope_province = {
-				owner = { tag = ROOT }
+				owner = { tag = FROM }
 				OR = {
 					has_building = state_house
 					has_construction = state_house
@@ -2943,7 +2943,7 @@ state_house = {
 		NOT = {
 			area_for_scope_province = {
 				NOT = { province_id = ROOT }
-				owner = { tag = ROOT }
+				owner = { tag = FROM }
 				OR = {
 					has_building = state_house
 					has_construction = state_house

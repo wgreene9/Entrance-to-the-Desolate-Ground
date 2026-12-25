@@ -755,6 +755,8 @@ monarchy = {
 				EDG_LKS_Royal_Inspection_Bureau
 				#皇家监管局
 				EDG_KTP_clerical_schools_reform
+				#BOH
+				EDG_BOH_lower_consistory
 			}
 		}
 		military_doctrines = { #军事学说和组织
@@ -929,6 +931,8 @@ monarchy = {
 				#BOH
 				EDG_BOH_block_play
 				EDG_BOH_block_play_peasant
+				EDG_BOH_zizka_military_ordinance
+				EDG_BOH_bratrici_mercenaries
 				EDG_DMR_tank_4
 				# EDG_MAM_mamluks_soldier_4
 				#马赞德兰
@@ -1073,6 +1077,8 @@ monarchy = {
 				EDG_RMG_reform_2
 				#制度变革
 				EDG_KTP_sword_of_gospel_reform
+				#BOH
+				EDG_BOH_bohemian_diet_and_defensors
 			}
 		}
 		state_and_religion = { #国家与宗教
@@ -1202,6 +1208,7 @@ monarchy = {
 				#帝皇信仰
 				#BOH
 				EDG_BOH_people_preacher
+				EDG_BOH_peace_of_kutna_hora
 				EDG_DMR_religion_6
 				#洛塔林吉亚
 				EDG_LOT_dual_church
@@ -1320,6 +1327,8 @@ monarchy = {
 				EDG_FDM_majlis_al_shura_reform
 				#法蒂玛舒拉会议
 				EDG_KTP_general_chapter_reform
+				#BOH
+				EDG_BOH_treaty_of_universal_peace
 			}
 		}
 		economical_matters = { #经济事务
@@ -1987,6 +1996,9 @@ republic = { #共和国政体
 				#BOH
 				EDG_BOH_block_play
 				EDG_BOH_block_play_peasant
+				EDG_BOH_zizka_military_ordinance
+				EDG_BOH_bratrici_mercenaries
+				EDG_BOH_unity_of_the_brethren
 				EDG_FRN_military_engineering
 				EDG_FRN_engineering_headquarters
 				#麦西亚
@@ -2654,6 +2666,7 @@ theocracy = { #神权制
 				#白十字神圣联邦
 				#BOH
 				EDG_BOH_commune_of_tabor
+				EDG_POL_sword_of_hus
 				EDG_KTP_poor_knights_of_christ_and_temple_of_solomon_reform
 			}
 		}
@@ -2755,6 +2768,8 @@ theocracy = { #神权制
 				EDG_KNI_assistance_to_the_suffering
 				#已拯救苦难为己任
 				EDG_KTP_clerical_schools_reform
+				#BOH
+				EDG_BOH_communal_tubs_system
 			}
 		}
 		military_doctrines = { #军事学说和组织
@@ -2869,6 +2884,9 @@ theocracy = { #神权制
 				#BOH
 				EDG_BOH_block_play
 				EDG_BOH_block_play_peasant
+				EDG_BOH_zizka_military_ordinance
+				EDG_BOH_bratrici_mercenaries
+				EDG_BOH_warriors_of_god_mobilization
 				EDG_KTP_sergeant_brethren_reform
 			}
 		}

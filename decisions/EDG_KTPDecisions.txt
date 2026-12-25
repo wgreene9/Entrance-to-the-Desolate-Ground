@@ -66,6 +66,7 @@ country_decisions = {
 		major = yes
 		potential = { mission_completed = EDG_KTP_mission_3_5 }
 		allow = {
+			is_at_war = no
 			is_subject_of_type_with_overlord = {
 				who = PAP
 				type = EDG_PAP_knight_order
@@ -88,14 +89,13 @@ country_decisions = {
 			}
 		}
 		effect = {
-			custom_tooltip = EDG_KTP_protect_the_pope_decision_join_tt
-			hidden_effect = { join_all_defensive_wars_of = PAP }
+			join_all_defensive_wars_of = PAP
 			add_government_power = {
 				mechanic_type = EDG_KTP_papal_suspicion_mechanic
 				power_type = EDG_KTP_papal_suspicion
-				value = -25
+				value = -10
 			}
-			add_papal_influence = 100
+			add_papal_influence = 25
 		}
 		ai_will_do = { factor = 0 }
 	}

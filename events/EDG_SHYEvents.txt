@@ -247,7 +247,7 @@ country_event = {
 			}
 			add_ruler_personality = legendary_conqueror_personality
 		}
-		add_stability_or_adm_power = { amount = 1 }
+		add_stability_or_adm_power = yes
 		add_horde_unity = 50
 		ai_chance = {
 			factor = 1
@@ -264,7 +264,7 @@ country_event = {
 	}
 	option = {
 		name = EDG_SWEEvents.7.bb
-		add_stability_or_adm_power = { amount = 1 }
+		add_stability_or_adm_power = yes
 		trigger = {
 			ai = yes
 			OR = {
@@ -414,23 +414,12 @@ country_event = {
 	title = EDG_SHYEvents.9.name
 	desc = EDG_SHYEvents.9.desc
 	picture = HORDE_ON_HORSEBACK_eventPicture
-	trigger = {
-		any_country = {
-			has_country_flag = EDG_SHY_civil_war_country_flag
-			capital_scope = {
-				controlled_by = root
-			}
-		}
-	}
 
 	immediate = {
 		hidden_effect = {
 			random_country = {
 				limit = {
-					has_country_flag = EDG_SHY_civil_war_country_flag
-					capital_scope = {
-						controlled_by = root
-					}
+					has_country_flag = EDG_SHY_civil_war_lose_country_flag
 				}
 				save_event_target_as = EDG_SHY_civil_war_target
 			}
@@ -439,7 +428,15 @@ country_event = {
 
 	option = {
 		name = EDG_SHYEvents.9.aa
-		inherit = event_target:EDG_SHY_civil_war_target
+		random_country = {
+			limit = {
+				has_country_flag = EDG_SHY_civil_war_lose_country_flag
+			}
+			clr_consort_flag = EDG_SHY_civil_war_lose_country_flag
+			root = {
+				inherit = prev
+			}
+		}
 		add_prestige_or_monarch_power = { amount = 10 }
 	}
 }

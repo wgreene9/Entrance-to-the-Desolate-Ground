@@ -16,7 +16,7 @@ defined_text = {
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_clue_var
-					value = 2
+					value = 1
 				}
 			}
 		}
@@ -41,7 +41,7 @@ defined_text = {
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_clue_var
-					value = 3
+					value = 2
 				}
 			}
 		}
@@ -66,7 +66,7 @@ defined_text = {
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_clue_var
-					value = 4
+					value = 3
 				}
 			}
 		}
@@ -91,7 +91,7 @@ defined_text = {
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_clue_var
-					value = 5
+					value = 4
 				}
 			}
 		}
@@ -116,7 +116,7 @@ defined_text = {
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_clue_var
-					value = 6
+					value = 5
 				}
 			}
 		}
@@ -141,7 +141,7 @@ defined_text = {
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_clue_var
-					value = 7
+					value = 6
 				}
 			}
 		}
@@ -166,7 +166,7 @@ defined_text = {
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_clue_var
-					value = 8
+					value = 7
 				}
 			}
 		}
@@ -191,7 +191,7 @@ defined_text = {
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_clue_var
-					value = 9
+					value = 8
 				}
 			}
 		}
@@ -216,7 +216,7 @@ defined_text = {
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_clue_var
-					value = 10
+					value = 9
 				}
 			}
 		}
@@ -241,7 +241,7 @@ defined_text = {
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_clue_var
-					value = 11
+					value = 10
 				}
 			}
 		}
@@ -266,7 +266,7 @@ defined_text = {
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_clue_var
-					value = 12
+					value = 11
 				}
 			}
 		}
@@ -291,7 +291,7 @@ defined_text = {
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_clue_var
-					value = 13
+					value = 12
 				}
 			}
 		}
@@ -316,7 +316,7 @@ defined_text = {
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_clue_var
-					value = 14
+					value = 13
 				}
 			}
 		}
@@ -341,7 +341,7 @@ defined_text = {
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_clue_var
-					value = 15
+					value = 14
 				}
 			}
 		}
@@ -366,7 +366,7 @@ defined_text = {
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_clue_var
-					value = 16
+					value = 15
 				}
 			}
 		}
@@ -391,7 +391,7 @@ defined_text = {
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_clue_var
-					value = 17
+					value = 16
 				}
 			}
 		}
@@ -416,7 +416,7 @@ defined_text = {
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_clue_var
-					value = 18
+					value = 17
 				}
 			}
 		}
@@ -441,7 +441,7 @@ defined_text = {
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_clue_var
-					value = 19
+					value = 18
 				}
 			}
 		}
@@ -466,7 +466,7 @@ defined_text = {
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_clue_var
-					value = 20
+					value = 19
 				}
 			}
 		}
@@ -491,7 +491,7 @@ defined_text = {
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_clue_var
-					value = 21
+					value = 20
 				}
 			}
 		}
@@ -516,7 +516,7 @@ defined_text = {
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_clue_var
-					value = 22
+					value = 21
 				}
 			}
 		}		
@@ -844,12 +844,12 @@ defined_text = {
 		trigger = {
 			check_variable = {
 				which = EDG_BOH_index_0_var
-				value = 21
+				value = 20
 			}
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_index_0_var
-					value = 22
+					value = 21
 				}
 			}
 		}
@@ -1173,12 +1173,12 @@ defined_text = {
 		trigger = {
 			check_variable = {
 				which = EDG_BOH_index_1_var
-				value = 21
+				value = 20
 			}
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_index_1_var
-					value = 22
+					value = 21
 				}
 			}
 		}
@@ -1501,12 +1501,12 @@ defined_text = {
 		trigger = {
 			check_variable = {
 				which = EDG_BOH_index_2_var
-				value = 21
+				value = 20
 			}
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_index_2_var
-					value = 22
+					value = 21
 				}
 			}
 		}
@@ -1830,12 +1830,12 @@ defined_text = {
 		trigger = {
 			check_variable = {
 				which = EDG_BOH_index_3_var
-				value = 21
+				value = 20
 			}
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_index_3_var
-					value = 22
+					value = 21
 				}
 			}
 		}
@@ -2158,12 +2158,12 @@ defined_text = {
 		trigger = {
 			check_variable = {
 				which = EDG_BOH_index_4_var
-				value = 21
+				value = 20
 			}
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_index_4_var
-					value = 22
+					value = 21
 				}
 			}
 		}
@@ -2486,12 +2486,12 @@ defined_text = {
 		trigger = {
 			check_variable = {
 				which = EDG_BOH_index_5_var
-				value = 21
+				value = 20
 			}
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_index_5_var
-					value = 22
+					value = 21
 				}
 			}
 		}
@@ -2814,12 +2814,12 @@ defined_text = {
 		trigger = {
 			check_variable = {
 				which = EDG_BOH_index_6_var
-				value = 21
+				value = 20
 			}
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_index_6_var
-					value = 22
+					value = 21
 				}
 			}
 		}
@@ -3142,12 +3142,12 @@ defined_text = {
 		trigger = {
 			check_variable = {
 				which = EDG_BOH_index_7_var
-				value = 21
+				value = 20
 			}
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_index_7_var
-					value = 22
+					value = 21
 				}
 			}
 		}
@@ -3470,12 +3470,12 @@ defined_text = {
 		trigger = {
 			check_variable = {
 				which = EDG_BOH_index_8_var
-				value = 21
+				value = 20
 			}
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_index_8_var
-					value = 22
+					value = 21
 				}
 			}
 		}
@@ -3798,12 +3798,12 @@ defined_text = {
 		trigger = {
 			check_variable = {
 				which = EDG_BOH_index_9_var
-				value = 21
+				value = 20
 			}
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_index_9_var
-					value = 22
+					value = 21
 				}
 			}
 		}
@@ -4126,12 +4126,12 @@ defined_text = {
 		trigger = {
 			check_variable = {
 				which = EDG_BOH_index_10_var
-				value = 21
+				value = 20
 			}
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_index_10_var
-					value = 22
+					value = 21
 				}
 			}
 		}
@@ -4454,12 +4454,12 @@ defined_text = {
 		trigger = {
 			check_variable = {
 				which = EDG_BOH_index_11_var
-				value = 21
+				value = 20
 			}
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_index_11_var
-					value = 22
+					value = 21
 				}
 			}
 		}
@@ -4782,12 +4782,12 @@ defined_text = {
 		trigger = {
 			check_variable = {
 				which = EDG_BOH_index_12_var
-				value = 21
+				value = 20
 			}
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_index_12_var
-					value = 22
+					value = 21
 				}
 			}
 		}
@@ -5110,12 +5110,12 @@ defined_text = {
 		trigger = {
 			check_variable = {
 				which = EDG_BOH_index_13_var
-				value = 21
+				value = 20
 			}
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_index_13_var
-					value = 22
+					value = 21
 				}
 			}
 		}
@@ -5438,12 +5438,12 @@ defined_text = {
 		trigger = {
 			check_variable = {
 				which = EDG_BOH_index_14_var
-				value = 21
+				value = 20
 			}
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_index_14_var
-					value = 22
+					value = 21
 				}
 			}
 		}
@@ -5766,12 +5766,12 @@ defined_text = {
 		trigger = {
 			check_variable = {
 				which = EDG_BOH_index_15_var
-				value = 21
+				value = 20
 			}
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_index_15_var
-					value = 22
+					value = 21
 				}
 			}
 		}
@@ -6094,12 +6094,12 @@ defined_text = {
 		trigger = {
 			check_variable = {
 				which = EDG_BOH_index_16_var
-				value = 21
+				value = 20
 			}
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_index_16_var
-					value = 22
+					value = 21
 				}
 			}
 		}
@@ -6422,12 +6422,12 @@ defined_text = {
 		trigger = {
 			check_variable = {
 				which = EDG_BOH_index_17_var
-				value = 21
+				value = 20
 			}
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_index_17_var
-					value = 22
+					value = 21
 				}
 			}
 		}
@@ -6750,12 +6750,12 @@ defined_text = {
 		trigger = {
 			check_variable = {
 				which = EDG_BOH_index_18_var
-				value = 21
+				value = 20
 			}
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_index_18_var
-					value = 22
+					value = 21
 				}
 			}
 		}
@@ -7078,12 +7078,12 @@ defined_text = {
 		trigger = {
 			check_variable = {
 				which = EDG_BOH_index_19_var
-				value = 21
+				value = 20
 			}
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_index_19_var
-					value = 22
+					value = 21
 				}
 			}
 		}
@@ -7406,12 +7406,12 @@ defined_text = {
 		trigger = {
 			check_variable = {
 				which = EDG_BOH_index_20_var
-				value = 21
+				value = 20
 			}
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_index_20_var
-					value = 22
+					value = 21
 				}
 			}
 		}
@@ -7734,14 +7734,316 @@ defined_text = {
 		trigger = {
 			check_variable = {
 				which = EDG_BOH_index_21_var
-				value = 21
+				value = 20
 			}
 			NOT = {
 				check_variable = {
 					which = EDG_BOH_index_21_var
-					value = 22
+					value = 21
 				}
 			}
+		}
+	}
+}
+
+# ================= 公社一体化决议动态提示（仅展示当前已解锁档位与效果） =================
+
+defined_text = {
+	name = GetEDGBOHCommuneCoreBoth
+	random = no
+	text = {
+		localisation_key = EDG_BOH_commune_core_both_1.tt
+		trigger = {
+			mission_completed = EDG_BOH_mission_commune_4_20
+			mission_completed = EDG_BOH_mission_commune_3_22
+			OR = {
+				EDG_BOH_commune_base_cost_3_trigger = yes
+				EDG_BOH_commune_base_cost_4_trigger = yes
+			}
+		}
+	}
+	text = {
+		localisation_key = EDG_BOH_commune_core_both_2.tt
+		trigger = {
+			mission_completed = EDG_BOH_mission_commune_4_20
+			mission_completed = EDG_BOH_mission_commune_3_22
+			EDG_BOH_commune_base_cost_5_trigger = yes
+		}
+	}
+	text = {
+		localisation_key = EDG_BOH_commune_core_both_3.tt
+		trigger = {
+			mission_completed = EDG_BOH_mission_commune_4_20
+			mission_completed = EDG_BOH_mission_commune_3_22
+			NOT = { EDG_BOH_commune_base_cost_3_trigger = yes }
+			NOT = { EDG_BOH_commune_base_cost_4_trigger = yes }
+			NOT = { EDG_BOH_commune_base_cost_5_trigger = yes }
+		}
+	}
+	text = {
+		localisation_key = string_empty
+		trigger = {
+			OR = {
+				NOT = { mission_completed = EDG_BOH_mission_commune_4_20 }
+				NOT = { mission_completed = EDG_BOH_mission_commune_3_22 }
+			}
+		}
+	}
+}
+
+defined_text = {
+	name = GetEDGBOHCommuneCoreRel
+	random = no
+	text = {
+		localisation_key = EDG_BOH_commune_core_rel_1.tt
+		trigger = {
+			mission_completed = EDG_BOH_mission_commune_4_20
+			EDG_BOH_commune_base_cost_3_trigger = yes
+		}
+	}
+	text = {
+		localisation_key = EDG_BOH_commune_core_rel_2.tt
+		trigger = {
+			mission_completed = EDG_BOH_mission_commune_4_20
+			EDG_BOH_commune_base_cost_4_trigger = yes
+		}
+	}
+	text = {
+		localisation_key = EDG_BOH_commune_core_rel_3.tt
+		trigger = {
+			mission_completed = EDG_BOH_mission_commune_4_20
+			EDG_BOH_commune_base_cost_5_trigger = yes
+		}
+	}
+	text = {
+		localisation_key = EDG_BOH_commune_core_rel_4.tt
+		trigger = {
+			mission_completed = EDG_BOH_mission_commune_4_20
+			NOT = { EDG_BOH_commune_base_cost_3_trigger = yes }
+			NOT = { EDG_BOH_commune_base_cost_4_trigger = yes }
+			NOT = { EDG_BOH_commune_base_cost_5_trigger = yes }
+		}
+	}
+	text = {
+		localisation_key = string_empty
+		trigger = {
+			NOT = { mission_completed = EDG_BOH_mission_commune_4_20 }
+		}
+	}
+}
+
+defined_text = {
+	name = GetEDGBOHCommuneCoreCul
+	random = no
+	text = {
+		localisation_key = EDG_BOH_commune_core_cul_2.tt
+		trigger = {
+			mission_completed = EDG_BOH_mission_commune_3_22
+			EDG_BOH_commune_base_cost_3_trigger = yes
+		}
+	}
+	text = {
+		localisation_key = EDG_BOH_commune_core_cul_3.tt
+		trigger = {
+			mission_completed = EDG_BOH_mission_commune_3_22
+			EDG_BOH_commune_base_cost_4_trigger = yes
+		}
+	}
+	text = {
+		localisation_key = EDG_BOH_commune_core_cul_4.tt
+		trigger = {
+			mission_completed = EDG_BOH_mission_commune_3_22
+			EDG_BOH_commune_base_cost_5_trigger = yes
+		}
+	}
+	text = {
+		localisation_key = EDG_BOH_commune_core_cul_5.tt
+		trigger = {
+			mission_completed = EDG_BOH_mission_commune_3_22
+			NOT = { EDG_BOH_commune_base_cost_3_trigger = yes }
+			NOT = { EDG_BOH_commune_base_cost_4_trigger = yes }
+			NOT = { EDG_BOH_commune_base_cost_5_trigger = yes }
+		}
+	}
+	text = {
+		localisation_key = string_empty
+		trigger = {
+			NOT = { mission_completed = EDG_BOH_mission_commune_3_22 }
+		}
+	}
+}
+
+defined_text = {
+	name = GetEDGBOHCommuneCoreAny
+	random = no
+	text = {
+		localisation_key = EDG_BOH_commune_core_any_3.tt
+		trigger = {
+			EDG_BOH_commune_base_cost_3_trigger = yes
+		}
+	}
+	text = {
+		localisation_key = EDG_BOH_commune_core_any_4.tt
+		trigger = {
+			EDG_BOH_commune_base_cost_4_trigger = yes
+		}
+	}
+	text = {
+		localisation_key = EDG_BOH_commune_core_any_5.tt
+		trigger = {
+			EDG_BOH_commune_base_cost_5_trigger = yes
+		}
+	}
+	text = {
+		localisation_key = EDG_BOH_commune_core_any_6.tt
+		trigger = {
+			NOT = { EDG_BOH_commune_base_cost_3_trigger = yes }
+			NOT = { EDG_BOH_commune_base_cost_4_trigger = yes }
+			NOT = { EDG_BOH_commune_base_cost_5_trigger = yes }
+		}
+	}
+}
+
+defined_text = {
+	name = GetEDGBOHCommuneCoreAutonomy
+	random = no
+	text = {
+		localisation_key = EDG_BOH_commune_core_autonomy.tt
+		trigger = {
+			mission_completed = EDG_BOH_mission_commune_5_21
+		}
+	}
+	text = {
+		localisation_key = string_empty
+		trigger = {
+			NOT = { mission_completed = EDG_BOH_mission_commune_5_21 }
+		}
+	}
+}
+
+defined_text = {
+	name = GetEDGBOHCommuneCoreManpower
+	random = no
+	text = {
+		localisation_key = EDG_BOH_commune_core_manpower.tt
+		trigger = {
+			mission_completed = EDG_BOH_mission_commune_3_23
+		}
+	}
+	text = {
+		localisation_key = string_empty
+		trigger = {
+			NOT = { mission_completed = EDG_BOH_mission_commune_3_23 }
+		}
+	}
+}
+
+defined_text = {
+	name = GetEDGBOHAddDevCap
+	random = no
+	text = {
+		localisation_key = EDG_BOH_dev_cap_100.tt
+		trigger = {
+			has_country_flag = EDG_BOH_mission_hussites_3_16_flag
+		}
+	}
+	text = {
+		localisation_key = EDG_BOH_dev_cap_50.tt
+		trigger = {
+			NOT = { has_country_flag = EDG_BOH_mission_hussites_3_16_flag }
+			has_country_flag = EDG_BOH_mission_hussites_3_15_flag
+		}
+	}
+	text = {
+		localisation_key = EDG_BOH_dev_cap_25.tt
+		trigger = {
+			NOT = { has_country_flag = EDG_BOH_mission_hussites_3_16_flag }
+			NOT = { has_country_flag = EDG_BOH_mission_hussites_3_15_flag }
+		}
+	}
+}
+
+defined_text = {
+	name = GetEDGBOHAddDevMode
+	random = no
+	text = {
+		localisation_key = EDG_BOH_dev_mode_add_max_100.tt
+		trigger = {
+			has_country_flag = EDG_BOH_dev_mode_add_max_flag
+			has_country_flag = EDG_BOH_mission_hussites_3_16_flag
+		}
+	}
+	text = {
+		localisation_key = EDG_BOH_dev_mode_add_max_50.tt
+		trigger = {
+			has_country_flag = EDG_BOH_dev_mode_add_max_flag
+			NOT = { has_country_flag = EDG_BOH_mission_hussites_3_16_flag }
+			has_country_flag = EDG_BOH_mission_hussites_3_15_flag
+		}
+	}
+	text = {
+		localisation_key = EDG_BOH_dev_mode_add_max_25.tt
+		trigger = {
+			has_country_flag = EDG_BOH_dev_mode_add_max_flag
+			NOT = { has_country_flag = EDG_BOH_mission_hussites_3_16_flag }
+			NOT = { has_country_flag = EDG_BOH_mission_hussites_3_15_flag }
+		}
+	}
+	text = {
+		localisation_key = EDG_BOH_dev_mode_15.tt
+		trigger = {
+			NOT = { has_country_flag = EDG_BOH_dev_mode_add_max_flag }
+			has_country_flag = EDG_BOH_dev_mode_add_15_flag
+		}
+	}
+	text = {
+		localisation_key = EDG_BOH_dev_mode_5.tt
+		trigger = {
+			NOT = { has_country_flag = EDG_BOH_dev_mode_add_max_flag }
+			NOT = { has_country_flag = EDG_BOH_dev_mode_add_15_flag }
+			has_country_flag = EDG_BOH_dev_mode_add_5_flag
+		}
+	}
+	text = {
+		localisation_key = EDG_BOH_dev_mode_1.tt
+		trigger = {
+			NOT = { has_country_flag = EDG_BOH_dev_mode_add_max_flag }
+			NOT = { has_country_flag = EDG_BOH_dev_mode_add_15_flag }
+			NOT = { has_country_flag = EDG_BOH_dev_mode_add_5_flag }
+		}
+	}
+}
+
+defined_text = {
+	name = GetEDGBOHSubDevMode
+	random = no
+	text = {
+		localisation_key = EDG_BOH_dev_mode_sub_max.tt
+		trigger = {
+			has_country_flag = EDG_BOH_dev_mode_sub_max_flag
+		}
+	}
+	text = {
+		localisation_key = EDG_BOH_dev_mode_15.tt
+		trigger = {
+			NOT = { has_country_flag = EDG_BOH_dev_mode_sub_max_flag }
+			has_country_flag = EDG_BOH_dev_mode_sub_15_flag
+		}
+	}
+	text = {
+		localisation_key = EDG_BOH_dev_mode_5.tt
+		trigger = {
+			NOT = { has_country_flag = EDG_BOH_dev_mode_sub_max_flag }
+			NOT = { has_country_flag = EDG_BOH_dev_mode_sub_15_flag }
+			has_country_flag = EDG_BOH_dev_mode_sub_5_flag
+		}
+	}
+	text = {
+		localisation_key = EDG_BOH_dev_mode_1.tt
+		trigger = {
+			NOT = { has_country_flag = EDG_BOH_dev_mode_sub_max_flag }
+			NOT = { has_country_flag = EDG_BOH_dev_mode_sub_15_flag }
+			NOT = { has_country_flag = EDG_BOH_dev_mode_sub_5_flag }
 		}
 	}
 }

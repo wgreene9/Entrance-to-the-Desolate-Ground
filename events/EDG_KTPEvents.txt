@@ -373,16 +373,11 @@ country_event = {
 	}
 	option = {
 		name = EDG_KTPEvents.12.2
+		trigger = { always = no }
 		custom_tooltip = EDG_KTPEvents.12.2.tt
 		add_country_modifier = {
 			name = EDG_KTPEvents_12_modifier
 			duration = -1
-		}
-		hidden_effect = {
-			country_event = {
-				id = EDG_KTPEvents.127
-				days = 90
-			}
 		}
 	}
 }
@@ -4950,7 +4945,16 @@ country_event = {
 	picture = BATTLE_eventPicture
 	is_triggered_only = yes
 	fire_only_once = yes
-	trigger = { has_country_modifier = EDG_KTPEvents_12_modifier }
+	trigger = { always = no }
+	immediate = {
+		if = {
+			limit = { NOT = { has_country_modifier = EDG_KTPEvents_12_modifier } }
+			add_country_modifier = {
+				name = EDG_KTPEvents_12_modifier
+				duration = -1
+			}
+		}
+	}
 	option = {
 		name = EDG_KTPEvents.127.1
 		hidden_effect = {

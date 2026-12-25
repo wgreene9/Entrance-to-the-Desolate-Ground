@@ -62,10 +62,12 @@ country_event = {
 				duration = 3650
 			}
 		}
-		country_event = {
-			id = EDG_BOHEvents.101
-			days = 26645
-			random = 365
+		59 = {
+			province_event = {
+				id = EDG_BOHEvents.101
+				days = 26645
+				random = 365
+			}
 		}
 	}
 
@@ -158,7 +160,6 @@ country_event = {
 			spawn_rebels = {
 				size = 10
 				type = anti_tax_rebels
-				friend = root
 			}
 		}
 		custom_tooltip = EDG_SPACE_TT
@@ -192,8 +193,21 @@ country_event = {
 				}
 			}
 			MVA = {
-				
+				country_event = {
+					id = EDG_BOHEvents.11
+					days = 3
+				}
 			}
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_country_modifier = {
+			name = EDG_BOH_disorganized_army
+			duration = 1825
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_country_modifier = {
+			name = EDG_BOH_military_organizational_conflicts
+			duration = -1
 		}
 		custom_tooltip = EDG_SPACE_TT
 		add_reform_desire = 0.1
@@ -218,15 +232,6 @@ country_event = {
 	picture = LIBERUM_VETO_eventPicture
 	trigger = {
 		religion_group = christian
-	}
-
-	immediate = {
-		hidden_effect = {
-			country_event = {
-				id = EDG_BOHEvents.103
-				days = 365
-			}
-		}
 	}
 
 	option = {
@@ -255,15 +260,6 @@ country_event = {
 
 	trigger = {
 		religion_group = christian
-	}
-
-	immediate = {
-		hidden_effect = {
-			country_event = {
-				id = EDG_BOHEvents.102
-				days = 365
-			}
-		}
 	}
 
 	option = {
@@ -323,14 +319,6 @@ country_event = {
 	}
 	trigger = {
 		religion_group = christian
-	}
-	immediate = {
-		hidden_effect = {
-			country_event = {
-				id = EDG_BOHEvents.100
-				days = 365
-			}
-		}
 	}
 
 	option = {
@@ -439,16 +427,6 @@ country_event = {
 		religion_group = christian
 	}
 
-	immediate = {
-		hidden_effect = {
-			country_event = {
-				id = EDG_BOHEvents.104
-				days = 180
-				random = 30
-			}
-		}
-	}
-
 	option = {
 		name = EDG_BOHEvents.9.aa
 		custom_tooltip = EDG_flavor_religion_reform_events_tt
@@ -463,6 +441,7 @@ country_event = {
 	title = EDG_BOHEvents.10.name
 	desc = EDG_BOHEvents.10.desc
 	picture = LIBERUM_VETO_eventPicture
+	fire_only_once = yes
 	major = yes
 	trigger = {
 		religion_group = christian
@@ -473,7 +452,23 @@ country_event = {
 		custom_tooltip = EDG_flavor_religion_reform_events_tt
 		if = {
 			limit = { 
-				tag = BOH
+				266 = {
+					NOT = {
+						religion = hussite
+					}
+				}
+			}
+			custom_tooltip = EDG_SPACE_TT
+			266 = {
+				change_religion = hussite
+			}
+		}
+		if = {
+			limit = { 
+				OR = {
+					tag = BOH
+					was_tag = BOH
+				}
 				religion = hussite
 			}
 			custom_tooltip = EDG_SPACE_TT
@@ -492,19 +487,6 @@ country_event = {
 			add_stability = -1
 			custom_tooltip = EDG_SPACE_TT
 		}
-		if = {
-			limit = { 
-				266 = {
-					NOT = {
-						religion = hussite
-					}
-				}
-			}
-			custom_tooltip = EDG_SPACE_TT
-			266 = {
-				change_religion = hussite
-			}
-		}
 		add_reform_desire = 0.05
 		add_prestige_or_monarch_power = { amount = 20 }
 		hidden_effect = {
@@ -517,6 +499,7 @@ country_event = {
 	is_triggered_only = yes
 	title = EDG_BOHEvents.11.name
 	desc = EDG_BOHEvents.11.desc
+	picture = DEFENESTRATION_PRAGUE_eventPicture
 	major = yes
 
 	option = {
@@ -537,7 +520,920 @@ country_event = {
 	}
 }
 country_event = {
+	id = EDG_BOHEvents.12
+	is_triggered_only = yes
+	title = EDG_BOHEvents.12.name
+	desc = EDG_BOHEvents.12.desc
+	picture = CULTURE_eventPicture
+
+	option = {
+		name = EDG_BOHEvents.12.aa
+		custom_tooltip = EDG_BOHEvents.12.aa.effect
+		tooltip = {
+			add_province_modifier = {
+				name = EDG_BOH_policy_of_assimilation
+				duration = -1
+			}
+		}
+		custom_tooltip = EDG_SPACE_TT
+		EDG_add_claim = { area = north_german_region }
+		EDG_add_claim = { area = east_prussia_area }
+		EDG_add_claim = { area = west_prussia_area }
+		
+		hidden_effect = {
+			every_owned_province = {
+				limit = {
+					NOT = {
+						culture = pommeranian
+					}
+					OR = {
+						area = neumark_area
+						area = mittelmark_area
+						area = mecklenburg_area
+						area = vorpommern_area
+						area = hinter_pommern_area
+					}
+				}
+				add_province_modifier = {
+					name = EDG_BOH_policy_of_assimilation
+					duration = -1
+				}
+			}
+			every_owned_province = {
+				limit = {
+					culture = pommeranian
+				}
+				change_culture = EDG_BELA_kashubia
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHEvents.13
+	is_triggered_only = yes
+	title = EDG_BOHEvents.13.name
+	desc = EDG_BOHEvents.13.desc
+	picture = TRADE_GOODS_eventPicture
+
+	option = {
+		name = EDG_BOHEvents.13.aa
+		1771 = {
+			if = {
+				limit = {
+					NOT = {
+						has_manufactory_trigger = yes
+					}
+				}
+				add_manufactory = yes
+			}
+			add_province_triggered_modifier = EDG_BOH_crystal_capital_modifier
+		}
+		add_prestige = 10
+		add_treasury = 200
+	}
+}
+country_event = {
+	id = EDG_BOHEvents.14
+	is_triggered_only = yes
+	title = EDG_BOHEvents.14.name
+	desc = EDG_BOHEvents.14.desc
+	picture = UNIVERSITY_eventPicture
+
+	option = {
+		name = EDG_BOHEvents.14.aa
+		266 = {
+			if = {
+				limit = {
+					NOT = {
+						has_building = university
+					}
+				}
+				add_building_construction = {
+					building = university
+					speed = 1
+					cost = 0
+				}
+			}
+			add_province_triggered_modifier = EDG_BOH_prague_university_modifier
+		}
+		change_innovativeness = 3
+		custom_tooltip = EDG_SPACE_TT
+		custom_tooltip = EDG_BOHEvents.14.aa.effect.tt
+		hidden_effect = {
+			add_stability = 6
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHEvents.15
+	is_triggered_only = yes
+	title = EDG_BOHEvents.15.name
+	desc = EDG_BOHEvents.15.desc
+	picture = TRADE_GOODS_eventPicture
+
+	option = {
+		name = EDG_BOHEvents.15.aa
+		add_prestige = 15
+		add_treasury = 200
+		custom_tooltip = EDG_SPACE_TT
+		add_country_modifier = {
+			name = EDG_BOH_golden_city
+			duration = 7300
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHEvents.16 #裂痕初现
+	is_triggered_only = yes
+	title = EDG_BOHEvents.16.name
+	desc = EDG_BOHEvents.16.desc
+	picture = RELIGIOUS_TURMOIL_eventPicture
+
+	option = { #维护布拉格的秩序
+		name = EDG_BOHEvents.16.aa
+		add_stability_or_adm_power = yes
+		add_treasury = 150
+		custom_tooltip = EDG_SPACE_TT
+		add_country_modifier = {
+			name = EDG_BOH_storm_approaching
+			duration = 1825
+		}
+		if = {
+			limit = {
+				has_disaster = EDG_BOH_inversion_of_tarot
+			}
+			custom_tooltip = EDG_SPACE_TT
+			EDG_BOH_tarot_influence_effect = {
+				grail = 8
+				tabor = -4
+			}
+		}
+	}
+	option = { #默许山地的呼声
+		name = EDG_BOHEvents.16.bb
+		add_church_power = 100
+		add_government_power = {
+			mechanic_type = EDG_BOH_develpment_storage_manpower_mechanic
+			power_type = EDG_BOH_develpment_storage_manpower
+			value = 10
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_country_modifier = {
+			name = EDG_BOH_tabor_undercurrent
+			duration = 1825
+		}
+		if = {
+			limit = {
+				has_disaster = EDG_BOH_inversion_of_tarot
+			}
+			custom_tooltip = EDG_SPACE_TT
+			EDG_BOH_tarot_influence_effect = {
+				grail = -4
+				tabor = 8
+			}
+		}
+	}
+	option = { #闭门观变，暗中筹备
+		name = EDG_BOHEvents.16.cc
+		add_treasury = 100
+		add_adm_power = 35
+		add_dip_power = 35
+		add_mil_power = 35
+		custom_tooltip = EDG_SPACE_TT
+		add_country_modifier = {
+			name = EDG_BOH_cautious_prep
+			duration = 1825
+		}
+	}
+	after = {
+		hidden_effect = {
+			if = {
+				limit = {
+					EDG_BOH_tarot_disaster_active_trigger = yes
+					NOT = { has_country_flag = EDG_BOH_tarot_support_grail_flag }
+					NOT = { has_country_flag = EDG_BOH_tarot_support_tabor_flag }
+				}
+				country_event = {
+					id = EDG_BOHDisasterEvents.1
+					days = 10
+				}
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHEvents.17 
+	is_triggered_only = yes
+	title = EDG_BOHEvents.17.name
+	desc = EDG_BOHEvents.17.desc
+	picture = DEBATE_REPUBLICAN_eventPicture
+
+	option = { 
+		name = EDG_BOHEvents.17.aa
+		EDG_BOH_tarot_influence_effect = {
+			grail = 12
+			tabor = -8
+		}
+		EDG_BOH_tarot_resource_effect = {
+			supply = 25
+			morale = 15
+			manpower = 10
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_country_modifier = {
+			name = EDG_BOH_reformation_synod
+			duration = 3650
+		}
+		custom_tooltip = EDG_SPACE_TT
+		custom_tooltip = EDG_BOHEvents.17.war_ready.tt
+	}
+	option = { 
+		name = EDG_BOHEvents.17.bb
+		EDG_BOH_tarot_influence_effect = {
+			grail = -8
+			tabor = 12
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 25
+			manpower = 25
+			supply = 10
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_country_modifier = {
+			name = EDG_BOH_synod_militant
+			duration = 3650
+		}
+		custom_tooltip = EDG_SPACE_TT
+		custom_tooltip = EDG_BOHEvents.17.war_ready.tt
+	}
+	option = { 
+		name = EDG_BOHEvents.17.cc
+		EDG_BOH_tarot_resource_effect = {
+			morale = 20
+			supply = 20
+			manpower = 20
+		}
+		add_adm_power = 50
+		add_dip_power = 50
+		add_mil_power = 50
+		hidden_effect = {
+			set_country_flag = EDG_BOH_picart_whisper_flag
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_country_modifier = {
+			name = EDG_BOH_synod_free_thought
+			duration = 3650
+		}
+		custom_tooltip = EDG_SPACE_TT
+		custom_tooltip = EDG_BOHEvents.17.war_ready.tt
+	}
+}
+country_event = {
+	id = EDG_BOHEvents.18 #塔波尔的旗帜
+	is_triggered_only = yes
+	title = EDG_BOHEvents.18.name
+	desc = EDG_BOHEvents.18.desc
+	picture = RELIGION_eventPicture
+
+	immediate = {
+		hidden_effect = {
+			complete_mission = EDG_BOH_mission_hussites_2_6
+			set_country_flag = EDG_BOH_pos6_path_chosen_flag
+			set_country_flag = EDG_BOH_tapol_government_flag
+		}
+	}
+
+	option = {
+		name = EDG_BOHEvents.18.aa
+		if = {
+			limit = {
+				NOT = {
+					has_reform = EDG_BOH_commune_of_tabor
+				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						government = theocracy
+					}
+				}
+				change_government = theocracy
+			}
+			add_government_reform = EDG_BOH_commune_of_tabor
+			custom_tooltip = EDG_SPACE_TT
+		}
+		if = {
+			limit = {
+				has_disaster = EDG_BOH_inversion_of_tarot
+			}
+			EDG_BOH_tarot_resource_effect = {
+				morale = 20
+				manpower = 20
+			}
+			custom_tooltip = EDG_SPACE_TT
+		}
+		add_government_power = {
+			mechanic_type = EDG_BOH_develpment_storage_tax_mechanic
+			power_type = EDG_BOH_develpment_storage_tax
+			value = 15
+		}
+		add_government_power = {
+			mechanic_type = EDG_BOH_develpment_storage_production_mechanic
+			power_type = EDG_BOH_develpment_storage_production
+			value = 15
+		}
+		add_government_power = {
+			mechanic_type = EDG_BOH_develpment_storage_manpower_mechanic
+			power_type = EDG_BOH_develpment_storage_manpower
+			value = 15
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_country_modifier = {
+			name = EDG_BOH_tabor_orthodoxy
+			duration = -1
+		}
+		swap_non_generic_missions = yes
+		hidden_effect = {
+			if = {
+				limit = {
+					religion = hussite
+					NOT = { has_country_flag = EDG_BOH_sixth_crusade_chain_started_flag }
+				}
+				set_country_flag = EDG_BOH_sixth_crusade_chain_started_flag
+				country_event = {
+					id = EDG_BOHDisasterEvents.600
+					days = 7
+				}
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHEvents.19 #重塑四准则
+	is_triggered_only = yes
+	title = EDG_BOHEvents.19.name
+	desc = EDG_BOHEvents.19.desc
+	picture = DEBATE_REPUBLICAN_eventPicture
+
+	immediate = {
+		hidden_effect = {
+			complete_mission = EDG_BOH_mission_hussites_3_6
+			set_country_flag = EDG_BOH_pos6_path_chosen_flag
+			set_country_flag = EDG_BOH_grail_branch_flag
+			# 圣杯派实装专属前排任务树后，可取消下方注释（或在对应刷新事件中设置 EDG_BOH_grail_conquest_missions_flag）以立即刷掉归正大会 5 个任务：
+			# set_country_flag = EDG_BOH_hide_council_missions_flag
+		}
+	}
+
+	option = { #向市民与行会倾斜
+		name = EDG_BOHEvents.19.aa
+		add_country_modifier = {
+			name = EDG_BOH_reformed_four_articles
+			duration = -1
+		}
+		if = {
+			limit = {
+				has_disaster = EDG_BOH_inversion_of_tarot
+			}
+			custom_tooltip = EDG_SPACE_TT
+			EDG_BOH_tarot_resource_effect = {
+				supply = 25
+			}
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_estate_loyalty = {
+			estate = estate_burghers
+			loyalty = 15
+		}
+		add_country_modifier = {
+			name = EDG_BOH_grail_burgher_accord
+			duration = 7300
+		}
+		swap_non_generic_missions = yes
+	}
+	option = { #向贵族与帝国秩序倾斜
+		name = EDG_BOHEvents.19.bb
+		add_country_modifier = {
+			name = EDG_BOH_reformed_four_articles
+			duration = -1
+		}
+		if = {
+			limit = {
+				has_disaster = EDG_BOH_inversion_of_tarot
+			}
+			custom_tooltip = EDG_SPACE_TT
+			EDG_BOH_tarot_resource_effect = {
+				supply = 25
+			}
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_estate_loyalty = {
+			estate = estate_nobles
+			loyalty = 15
+		}
+		add_country_modifier = {
+			name = EDG_BOH_grail_noble_accord
+			duration = 7300
+		}
+		swap_non_generic_missions = yes
+	}
+}
+country_event = {
+	id = EDG_BOHEvents.20 #公社的新生
+	is_triggered_only = yes
+	title = EDG_BOHEvents.20.name
+	desc = EDG_BOHEvents.20.desc
+	picture = RELIGION_eventPicture
+
+	immediate = {
+		hidden_effect = {
+			complete_mission = EDG_BOH_mission_hussites_4_6
+			set_country_flag = EDG_BOH_pos6_path_chosen_flag
+			set_country_flag = EDG_BOH_tapol_government_flag
+			set_country_flag = EDG_BOH_picart_branch_flag
+		}
+	}
+
+	option = {
+		name = EDG_BOHEvents.20.aa
+		if = {
+			limit = {
+				NOT = {
+					has_reform = EDG_BOH_picart_commune
+				}
+			}
+			if = {
+				limit = {
+					NOT = {
+						government = republic
+					}
+				}
+				change_government = republic
+			}
+			add_government_reform = EDG_BOH_picart_commune
+			custom_tooltip = EDG_SPACE_TT
+		}
+		add_country_modifier = {
+			name = EDG_BOH_picart_synthesis
+			duration = -1
+		}
+		if = {
+			limit = {
+				has_country_flag = EDG_BOH_picart_whisper_flag
+			}
+			custom_tooltip = EDG_SPACE_TT
+			change_government_reform_progress = 50
+			add_church_power = 100
+		}
+		swap_non_generic_missions = yes
+		hidden_effect = {
+			if = {
+				limit = {
+					religion = hussite
+					NOT = { has_country_flag = EDG_BOH_sixth_crusade_chain_started_flag }
+				}
+				set_country_flag = EDG_BOH_sixth_crusade_chain_started_flag
+				country_event = {
+					id = EDG_BOHDisasterEvents.600
+					days = 7
+				}
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHEvents.21 #波西米亚行政重塑
+	is_triggered_only = yes
+	title = EDG_BOHEvents.21.name
+	desc = EDG_BOHEvents.21.desc
+	picture = REFORM_eventPicture
+
+	option = { #圣杯派
+		name = EDG_BOHEvents.21.aa
+		trigger = {
+			has_reform = EDG_BOH_prague_clause
+		}
+		add_adm_power = 100
+		change_government_reform_progress = 50
+		add_country_modifier = {
+			name = EDG_BOH_admin_adaptation_base
+			duration = -1
+		}
+		custom_tooltip = EDG_SPACE_TT
+		custom_tooltip = EDG_BOHEvents.21.aa.tt
+		hidden_effect = {
+			set_country_flag = EDG_BOH_admin_grail_flag
+		}
+	}
+	option = { #塔波尔公社
+		name = EDG_BOHEvents.21.bb
+		trigger = {
+			has_reform = EDG_BOH_commune_of_tabor
+		}
+		add_adm_power = 100
+		change_government_reform_progress = 50
+		add_country_modifier = {
+			name = EDG_BOH_admin_adaptation_base
+			duration = -1
+		}
+		custom_tooltip = EDG_SPACE_TT
+		custom_tooltip = EDG_BOHEvents.21.bb.tt
+		hidden_effect = {
+			set_country_flag = EDG_BOH_admin_tabor_flag
+		}
+	}
+	option = { #毕卡特公社
+		name = EDG_BOHEvents.21.cc
+		trigger = {
+			has_reform = EDG_BOH_picart_commune
+		}
+		add_adm_power = 100
+		change_government_reform_progress = 50
+		add_country_modifier = {
+			name = EDG_BOH_admin_adaptation_base
+			duration = -1
+		}
+		custom_tooltip = EDG_SPACE_TT
+		custom_tooltip = EDG_BOHEvents.21.cc.tt
+		hidden_effect = {
+			set_country_flag = EDG_BOH_admin_picart_flag
+		}
+	}
+	option = { #兜底
+		name = EDG_BOHEvents.21.dd
+		trigger = {
+			NOT = {
+				has_reform = EDG_BOH_prague_clause
+				has_reform = EDG_BOH_commune_of_tabor
+				has_reform = EDG_BOH_picart_commune
+			}
+		}
+		add_adm_power = 100
+		change_government_reform_progress = 50
+		add_country_modifier = {
+			name = EDG_BOH_admin_adaptation_base
+			duration = -1
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_country_modifier = {
+			name = EDG_BOH_admin_fallback
+			duration = -1
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHEvents.22 #波西米亚狂想曲
+	is_triggered_only = yes
+	title = EDG_BOHEvents.22.name
+	desc = EDG_BOHEvents.22.desc
+	picture = CULTURE_eventPicture
+
+	option = {
+		name = EDG_BOHEvents.22.aa
+		add_dip_power = 100
+		change_innovativeness = 5
+		custom_tooltip = EDG_SPACE_TT
+		custom_tooltip = EDG_BOHEvents.22.aa.tt
+		custom_tooltip = EDG_SPACE_TT
+		hidden_effect = {
+			set_country_flag = EDG_BOH_mission_hussites_3_15_flag
+		}
+		266 = {
+			add_province_triggered_modifier = EDG_BOH_rhapsody_pastoral
+			add_province_triggered_modifier = EDG_BOH_rhapsody_march
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHEvents.23 #地上天国
+	is_triggered_only = yes
+	title = EDG_BOHEvents.23.name
+	desc = EDG_BOHEvents.23.desc
+	picture = GREAT_BUILDING_eventPicture
+
+	option = {
+		name = EDG_BOHEvents.23.aa
+		custom_tooltip = EDG_BOHEvents.23.aa.tt
+		hidden_effect = {
+			if = {
+				limit = { 
+					has_country_flag = EDG_BOH_mission_hussites_3_15_flag
+				}
+				clr_country_flag = EDG_BOH_mission_hussites_3_15_flag
+			}
+			set_country_flag = EDG_BOH_mission_hussites_3_16_flag
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_adm_power = 100
+		add_dip_power = 100
+		add_mil_power = 100
+		custom_tooltip = EDG_SPACE_TT
+		add_government_power = {
+			mechanic_type = EDG_BOH_develpment_storage_tax_mechanic
+			power_type = EDG_BOH_develpment_storage_tax
+			value = 25
+		}
+		add_government_power = {
+			mechanic_type = EDG_BOH_develpment_storage_production_mechanic
+			power_type = EDG_BOH_develpment_storage_production
+			value = 25
+		}
+		add_government_power = {
+			mechanic_type = EDG_BOH_develpment_storage_manpower_mechanic
+			power_type = EDG_BOH_develpment_storage_manpower
+			value = 25
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_country_modifier = {
+			name = EDG_BOH_heaven_on_earth
+			duration = -1
+		}
+		if = {
+			limit = {
+				has_reform = EDG_BOH_prague_clause
+			}
+			custom_tooltip = EDG_SPACE_TT
+			add_prestige_or_monarch_power = { amount = 25 }
+			add_country_modifier = {
+				name = EDG_BOH_heaven_grail_echo
+				duration = 7300
+			}
+		}
+		else_if = {
+			limit = {
+				has_reform = EDG_BOH_commune_of_tabor
+			}
+			custom_tooltip = EDG_SPACE_TT
+			add_yearly_manpower = 1.5
+			add_church_power = 100
+		}
+		else_if = {
+			limit = {
+				has_reform = EDG_BOH_picart_commune
+			}
+			custom_tooltip = EDG_SPACE_TT
+			add_church_power = 100
+			add_country_modifier = {
+				name = EDG_BOH_heaven_picart_echo
+				duration = 7300
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHEvents.24
+	is_triggered_only = yes
+	title = EDG_BOHEvents.24.name
+	desc = EDG_BOHEvents.24.desc
+	
+	option = {
+		name = EDG_BOHEvents.24.aa
+		add_country_modifier = {
+			name = EDG_BOH_commune_culture_1
+			duration = -1
+		}
+		custom_tooltip = EDG_SPACE_TT
+		custom_tooltip = EDG_BOH_mission_commune_3_18.prov.tt
+		tooltip = {
+			random_owned_province = {
+				limit = {
+					religion = hussite
+					NOT = { culture = czech }
+				}
+				add_nationalism = -5
+			}
+		}
+		hidden_effect = {
+			every_owned_province = {
+				limit = {
+					religion = hussite
+					NOT = { culture = czech }
+				}
+				add_nationalism = -5
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHEvents.25
+	is_triggered_only = yes
+	title = EDG_BOHEvents.25.name
+	desc = EDG_BOHEvents.25.desc
+	
+	option = {
+		name = EDG_BOHEvents.25.aa
+		remove_country_modifier = EDG_BOH_commune_culture_2
+		add_country_modifier = {
+			name = EDG_BOH_commune_culture_3
+			duration = -1
+		}
+		custom_tooltip = EDG_SPACE_TT
+		custom_tooltip = EDG_BOH_mission_commune_3_22.effect.tt
+	}
+}
+country_event = {
+	id = EDG_BOHEvents.26
+	is_triggered_only = yes
+	title = EDG_BOHEvents.26.name
+	desc = EDG_BOHEvents.26.desc
+	
+	option = {
+		name = EDG_BOHEvents.26.aa
+		if = {
+			limit = { has_country_modifier = EDG_BOH_commune_oe_capacity_1 }
+			remove_country_modifier = EDG_BOH_commune_oe_capacity_1
+		}
+		if = {
+			limit = { has_country_modifier = EDG_BOH_commune_oe_capacity_2 }
+			remove_country_modifier = EDG_BOH_commune_oe_capacity_2
+		}
+		if = {
+			limit = { has_country_modifier = EDG_BOH_commune_oe_capacity_3 }
+			remove_country_modifier = EDG_BOH_commune_oe_capacity_3
+		}
+		if = {
+			limit = { has_country_modifier = EDG_BOH_commune_oe_capacity_4 }
+			remove_country_modifier = EDG_BOH_commune_oe_capacity_4
+		}
+		add_country_modifier = {
+			name = EDG_BOH_commune_oe_capacity_5
+			duration = -1
+		}
+		custom_tooltip = EDG_SPACE_TT
+		custom_tooltip = EDG_BOH_mission_commune_3_23.effect.tt
+		custom_tooltip = EDG_SPACE_TT
+		if = {
+			limit = {
+				has_reform = EDG_BOH_commune_of_tabor
+			}
+			add_country_modifier = {
+				name = EDG_BOH_millennial_kingdom_tabor
+				duration = -1
+			}
+			custom_tooltip = EDG_BOH_mission_commune_3_23.tabor.tt
+		}
+		else_if = {
+			limit = {
+				has_reform = EDG_BOH_picart_commune
+			}
+			add_country_modifier = {
+				name = EDG_BOH_free_commune_union_picart
+				duration = -1
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHEvents.27 #致全基督教世界宣言
+	is_triggered_only = yes
+	title = EDG_BOHEvents.27.name
+	desc = EDG_BOHEvents.27.desc
+	picture = REFORM_eventPicture
+
+	option = {
+		name = EDG_BOHEvents.27.aa
+		complete_mission = EDG_BOH_mission_tapol_hub_3_4
+		set_country_flag = EDG_BOH_tapol_theater_locked_flag
+		override_country_name = EDG_BOH_zion_commune
+		custom_tooltip = EDG_BOHEvents.27.aa.tt
+		if = {
+			limit = { 
+				overlord_of = POL
+			}
+			inherit = POL
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHEvents.28 #烈火之车
+	is_triggered_only = yes
+	title = EDG_BOHEvents.28.name
+	desc = EDG_BOHEvents.28.desc
+	picture = LAND_MILITARY_eventPicture
+
+	option = {
+		name = EDG_BOHEvents.28.aa
+		EDG_BOH_set_tapol_theater_effect = { theater = 2 }
+		custom_tooltip = EDG_BOHEvents.28.aa.tt
+	}
+}
+country_event = {
+	id = EDG_BOHEvents.29 #东方之星
+	is_triggered_only = yes
+	title = EDG_BOHEvents.29.name
+	desc = EDG_BOHEvents.29.desc
+	picture = LAND_MILITARY_eventPicture
+
+	option = {
+		name = EDG_BOHEvents.29.aa
+		EDG_BOH_set_tapol_theater_effect = { theater = 3 }
+		custom_tooltip = EDG_BOHEvents.29.aa.tt
+	}
+}
+country_event = {
+	id = EDG_BOHEvents.30 #审判之日
+	is_triggered_only = yes
+	title = EDG_BOHEvents.30.name
+	desc = EDG_BOHEvents.30.desc
+	picture = LAND_MILITARY_eventPicture
+
+	option = {
+		name = EDG_BOHEvents.30.aa
+		EDG_BOH_set_tapol_theater_effect = { theater = 4 }
+		custom_tooltip = EDG_BOHEvents.30.aa.tt
+	}
+}
+country_event = {
+	id = EDG_BOHEvents.31 #应许之世
+	is_triggered_only = yes
+	title = EDG_BOHEvents.31.name
+	desc = EDG_BOHEvents.31.desc
+	picture = LAND_MILITARY_eventPicture
+
+	option = {
+		name = EDG_BOHEvents.31.aa
+		EDG_BOH_set_tapol_theater_effect = { theater = 5 }
+		custom_tooltip = EDG_BOHEvents.31.aa.tt
+	}
+}
+country_event = {
+	id = EDG_BOHEvents.32 #博登湖的晨雾
+	is_triggered_only = yes
+	title = EDG_BOHEvents.32.name
+	desc = EDG_BOHEvents.32.desc
+	picture = RELIGION_eventPicture
+
+	option = {
+		name = EDG_BOHEvents.32.aa
+		4712 = {
+			if = {
+				limit = { owned_by = ROOT }
+				add_devastation = -100
+				add_base_tax = 1
+				add_base_production = 1
+			}
+		}
+		add_church_power = 50
+		add_prestige_or_monarch_power = { amount = 10 }
+	}
+}
+country_event = {
+	id = EDG_BOHEvents.33 #金玺化灰
+	is_triggered_only = yes
+	title = EDG_BOHEvents.33.name
+	desc = EDG_BOHEvents.33.desc
+	picture = HRE_eventPicture
+
+	option = {
+		name = EDG_BOHEvents.33.aa
+		add_stability_or_adm_power = yes
+		add_war_exhaustion = -2
+		add_prestige_or_monarch_power = { amount = 50 }
+	}
+}
+country_event = {
+	id = EDG_BOHEvents.34 #台伯河上的圣杯
+	is_triggered_only = yes
+	title = EDG_BOHEvents.34.name
+	desc = EDG_BOHEvents.34.desc
+	picture = ST_PETERS_CHURCH_eventPicture
+
+	option = {
+		name = EDG_BOHEvents.34.aa
+		add_government_power = {
+			mechanic_type = EDG_BOH_develpment_storage_tax_mechanic
+			power_type = EDG_BOH_develpment_storage_tax
+			value = 25
+		}
+		add_government_power = {
+			mechanic_type = EDG_BOH_develpment_storage_production_mechanic
+			power_type = EDG_BOH_develpment_storage_production
+			value = 25
+		}
+		118 = {
+			if = {
+				limit = { owned_by = ROOT }
+				add_base_tax = 1
+				add_base_production = 1
+			}
+		}
+	}
+	option = {
+		name = EDG_BOHEvents.34.bb
+		change_innovativeness = 10
+		add_adm_power = 250
+		add_dip_power = 250
+		add_mil_power = 250
+	}
+}
+
+# 宗教改革与逆位圣牌前置链统一挂在省份队列（province_event）上推进，
+# 避免中转国家（BOH / 59 维滕贝格 / 4744 茨维考拥有者）在等待期内被吞并灭国导致断链。
+province_event = {
 	id = EDG_BOHEvents.100
+	title = none
+	desc = none
+	picture = none
 	is_triggered_only = yes
 	hidden = yes
 
@@ -549,15 +1445,21 @@ country_event = {
 					days = 3
 				}
 			}
-			
+			province_event = {
+				id = EDG_BOHEvents.103
+				days = 368
+			}
 		}
 	}
 	option = {
 		
 	}
 }
-country_event = {
+province_event = {
 	id = EDG_BOHEvents.101
+	title = none
+	desc = none
+	picture = none
 	is_triggered_only = yes
 	hidden = yes
 
@@ -569,14 +1471,21 @@ country_event = {
 					days = 3
 				}
 			}
+			province_event = {
+				id = EDG_BOHEvents.102
+				days = 368
+			}
 		}
 	}
 	option = {
 		
 	}
 }
-country_event = {
+province_event = {
 	id = EDG_BOHEvents.102
+	title = none
+	desc = none
+	picture = none
 	is_triggered_only = yes
 	hidden = yes
 
@@ -589,13 +1498,22 @@ country_event = {
 				}
 			}
 		}
+		4744 = {
+			province_event = {
+				id = EDG_BOHEvents.100
+				days = 368
+			}
+		}
 	}
 	option = {
 		
 	}
 }
-country_event = {
+province_event = {
 	id = EDG_BOHEvents.103
+	title = none
+	desc = none
+	picture = none
 	is_triggered_only = yes
 	hidden = yes
 
@@ -608,23 +1526,67 @@ country_event = {
 				}
 			}
 		}
+		266 = {
+			province_event = {
+				id = EDG_BOHEvents.104
+				days = 186
+				random = 30
+			}
+		}
 	}
 	option = {
 		
 	}
 }
-country_event = {
+province_event = {
 	id = EDG_BOHEvents.104
+	title = none
+	desc = none
+	picture = none
 	is_triggered_only = yes
 	hidden = yes
 
 	immediate = {
-		266 = {
-			owner = {
-				# country_event = {
-				# 	id = EDG_BOHEvents.10
-				# 	days = 3
-				# }
+		if = {
+			limit = {
+				exists = BOH
+				BOH = {
+					religion_group = christian
+				}
+			}
+			BOH = {
+				country_event = {
+					id = EDG_BOHEvents.10
+					days = 3
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				any_country = {
+					was_tag = BOH
+					religion_group = christian
+				}
+			}
+			random_country = {
+				limit = {
+					was_tag = BOH
+					religion_group = christian
+				}
+				country_event = {
+					id = EDG_BOHEvents.10
+					days = 3
+				}
+			}
+		}
+		else = {
+			266 = {
+				owner = {
+					country_event = {
+						id = EDG_BOHEvents.10
+						days = 3
+					}
+				}
 			}
 		}
 	}
@@ -668,3 +1630,43 @@ country_event = {
 		
 	}
 }
+country_event = {
+	id = EDG_BOHEvents.501
+	is_triggered_only = yes
+	title = EDG_BOHEvents.501.name
+	desc = EDG_BOHEvents.501.desc
+	picture = LAND_MILITARY_eventPicture
+	major = yes
+
+	option = {
+		
+		name = EDG_BOHEvents.501.aa
+		ai_chance = {
+			factor = 10
+		}
+		add_historical_friend = from
+		from = {
+			add_historical_friend = root
+			create_subject = {
+				subject_type = vassal
+				subject = root
+			}
+			add_liberty_desire = -100
+		}
+	}
+	option = {
+		name = EDG_BOHEvents.501.bb
+		add_historical_friend = from
+		from = {
+			add_historical_friend = root
+		}
+		ai_chance = {
+			factor = 0
+		}
+	}
+}
+
+
+
+
+

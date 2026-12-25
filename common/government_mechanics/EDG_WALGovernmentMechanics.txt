@@ -352,6 +352,20 @@ EDG_WAL_atrocity_mechanic = {
 					which = EDG_WAL_spread_fear_count
 					value = 1
 				}
+				if = {
+					limit = {
+						has_country_flag = EDG_H06_mission_3_26_flag
+					}
+					custom_tooltip = EDG_WAL_atrocity_interactions_3.effect.tt
+					hidden_effect = {
+						add_rebel_progress = {
+							value = -100
+						}
+						every_owned_province = {
+							clear_rebels = yes
+						}
+					}
+				}
 			}
 		}
 	}

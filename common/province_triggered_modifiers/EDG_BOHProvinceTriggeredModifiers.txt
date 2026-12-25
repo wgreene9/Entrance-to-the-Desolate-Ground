@@ -1,0 +1,63 @@
+EDG_BOH_crystal_capital_modifier = {
+	potential = {
+		owner = {
+			has_country_flag = EDG_BOH_mission_hussites_2_11_flag
+		}
+	}
+	trigger = {
+		EDG_BOH_crystal_capital_trigger = yes
+		has_manufactory_trigger = yes
+	}
+	trade_goods_size = 2
+	local_production_efficiency = 0.25
+	province_trade_power_modifier = 0.5
+	local_development_cost_modifier = -0.1
+	local_unrest = -1
+}
+EDG_BOH_prague_university_modifier = {
+	potential = {
+		owner = {
+			has_country_flag = EDG_BOH_mission_hussites_3_13_flag
+		}
+	}
+	trigger = {
+		has_building = university
+		owner = {
+			stability = 1
+		}
+	}
+	local_development_cost = -0.15
+	local_development_cost_modifier = -0.1
+	local_unrest = -1
+}
+EDG_BOH_rhapsody_pastoral = { #狂想曲·田园乐章
+	potential = {
+		always = yes
+	}
+	trigger = {
+		owner = {
+			religion = hussite
+			is_at_war = no
+		}
+	}
+	local_development_cost = -0.15
+	trade_goods_size = 1
+	idea_cost = -0.1
+	advisor_cost = -0.15
+	monthly_splendor = 2
+}
+EDG_BOH_rhapsody_march = { #狂想曲·胡斯进行曲
+	potential = {
+		always = yes
+	}
+	trigger = {
+		owner = {
+			religion = hussite
+			is_at_war = yes
+		}
+	}
+	land_morale = 0.05
+	manpower_recovery_speed = 0.15
+	war_exhaustion = -0.05
+	monthly_EDG_BOH_develpment_storage_manpower = 1
+}

@@ -244,3 +244,26 @@ on_monthly_pulse = {
 		}
 	}
 }
+# country
+# root = winning country, from = location
+on_siege_won_country = {
+	if = {
+		limit = {
+			has_disaster = EDG_SHY_civil_war
+			from = {
+				is_capital_of = owner
+				owner = {
+					has_country_flag = EDG_SHY_civil_war_country_flag
+				}
+			}
+		}
+		from = {
+			owner = {
+				set_country_flag = EDG_SHY_civil_war_lose_country_flag
+			}
+		}
+		country_event = {
+			id = EDG_SHYEvents.9
+		}
+	}
+}

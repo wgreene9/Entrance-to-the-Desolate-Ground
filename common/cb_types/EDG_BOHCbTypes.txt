@@ -1,0 +1,160 @@
+cb_EDG_BOH_sixth_crusade = {
+	valid_for_subject = no
+	is_triggered_only = yes
+	holy_war = yes
+	months = 120
+	ai_peace_desire = -2000
+
+	war_goal = take_province_EDG_BOH_prague
+
+	attacker_disabled_po = {
+		po_demand_provinces
+		po_revoke_cores
+		po_release_vassals
+		po_release_annexed
+		po_return_cores
+		po_change_religion
+		po_become_vassal
+		po_subjugate_vassal
+		po_become_tributary_state
+		po_subjugate_tributary_state
+		po_form_personal_union
+		po_transfer_vassals
+		po_change_government
+	}
+}
+
+# 塔波尔/毕卡特公社：五大战区专属宣战理由（随战区切换自动互斥启用）
+cb_EDG_BOH_expedition_1 = { #远征-高塔
+	valid_for_subject = no
+
+	prerequisites_self = {
+		tag = BOH
+		has_country_flag = EDG_BOH_tapol_conquest_missions_flag
+		mission_completed = EDG_BOH_mission_tapol_3_1
+		is_subject = no
+		NOT = { has_country_flag = EDG_BOH_tapol_theater_2_flag }
+		NOT = { has_country_flag = EDG_BOH_tapol_theater_3_flag }
+		NOT = { has_country_flag = EDG_BOH_tapol_theater_4_flag }
+		NOT = { has_country_flag = EDG_BOH_tapol_theater_5_flag }
+	}
+
+	prerequisites = {
+		FROM = {
+			any_owned_province = {
+				EDG_BOH_expedition_theater_1_province_trigger = yes
+				OR = {
+					is_claim = ROOT
+					is_permanent_claim = ROOT
+				}
+			}
+		}
+	}
+
+	war_goal = take_claim_EDG_BOH_expedition_1
+}
+
+cb_EDG_BOH_expedition_2 = { #远征-战车
+	valid_for_subject = no
+
+	prerequisites_self = {
+		tag = BOH
+		has_country_flag = EDG_BOH_tapol_conquest_missions_flag
+		mission_completed = EDG_BOH_mission_tapol_3_1
+		is_subject = no
+		has_country_flag = EDG_BOH_tapol_theater_2_flag
+	}
+
+	prerequisites = {
+		FROM = {
+			any_owned_province = {
+				EDG_BOH_expedition_theater_2_province_trigger = yes
+				OR = {
+					is_claim = ROOT
+					is_permanent_claim = ROOT
+				}
+			}
+		}
+	}
+
+	war_goal = take_claim_EDG_BOH_expedition_2
+}
+
+cb_EDG_BOH_expedition_3 = { #远征-星辰
+	valid_for_subject = no
+
+	prerequisites_self = {
+		tag = BOH
+		has_country_flag = EDG_BOH_tapol_conquest_missions_flag
+		mission_completed = EDG_BOH_mission_tapol_3_1
+		is_subject = no
+		has_country_flag = EDG_BOH_tapol_theater_3_flag
+	}
+
+	prerequisites = {
+		FROM = {
+			any_owned_province = {
+				EDG_BOH_expedition_theater_3_province_trigger = yes
+				OR = {
+					is_claim = ROOT
+					is_permanent_claim = ROOT
+				}
+			}
+		}
+	}
+
+	war_goal = take_claim_EDG_BOH_expedition_3
+}
+
+cb_EDG_BOH_expedition_4 = { #远征-审判
+	valid_for_subject = no
+
+	prerequisites_self = {
+		tag = BOH
+		has_country_flag = EDG_BOH_tapol_conquest_missions_flag
+		mission_completed = EDG_BOH_mission_tapol_3_1
+		is_subject = no
+		has_country_flag = EDG_BOH_tapol_theater_4_flag
+	}
+
+	prerequisites = {
+		FROM = {
+			any_owned_province = {
+				EDG_BOH_expedition_theater_4_province_trigger = yes
+				OR = {
+					is_claim = ROOT
+					is_permanent_claim = ROOT
+				}
+			}
+		}
+	}
+
+	war_goal = take_claim_EDG_BOH_expedition_4
+}
+
+cb_EDG_BOH_expedition_5 = { #远征-世界
+	valid_for_subject = no
+
+	prerequisites_self = {
+		tag = BOH
+		has_country_flag = EDG_BOH_tapol_conquest_missions_flag
+		mission_completed = EDG_BOH_mission_tapol_3_1
+		is_subject = no
+		has_country_flag = EDG_BOH_tapol_theater_5_flag
+	}
+
+	prerequisites = {
+		FROM = {
+			any_owned_province = {
+				EDG_BOH_expedition_theater_5_province_trigger = yes
+				OR = {
+					is_claim = ROOT
+					is_permanent_claim = ROOT
+				}
+			}
+		}
+	}
+
+	war_goal = take_claim_EDG_BOH_expedition_5
+}
+

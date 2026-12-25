@@ -1106,6 +1106,7 @@ rig_knightage_vissal = { #骑士团
 		modifier = rig_riga_high_devotion_modifier
 		trigger = {
 			overlord = {
+				uses_devotion = yes
 				devotion = 70
 			}
 		}
@@ -1114,11 +1115,9 @@ rig_knightage_vissal = { #骑士团
 		modifier = rig_riga_low_devotion_modifier
 		trigger = {
 			overlord = {
+				uses_devotion = yes
 				NOT = {
-					OR = {
-						devotion = 30
-						government = theocracy
-					}
+					devotion = 30
 				}
 			}
 		}

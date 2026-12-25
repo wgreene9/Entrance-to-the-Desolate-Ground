@@ -1,229 +1,368 @@
-EDG_BOH_tarot_index_link_effect = {
-	custom_tooltip = EDG_BOH_clik_to_link.tt
-	custom_tooltip = EDG_SPACE_TT
-	add_country_modifier = {
-		name = EDG_BOH_tarot_modifier_index_$id$
-		duration = 183
-	}
+EDG_BOH_add_dev_effect = { #from = country this = province
 	hidden_effect = {
-		clr_country_flag = EDG_BOH_tarot_card_link_20_flag
-		clr_country_flag = EDG_BOH_tarot_card_link_19_flag
-		clr_country_flag = EDG_BOH_tarot_card_link_18_flag
-		clr_country_flag = EDG_BOH_tarot_card_link_17_flag
-		clr_country_flag = EDG_BOH_tarot_card_link_16_flag
-		clr_country_flag = EDG_BOH_tarot_card_link_15_flag
-		clr_country_flag = EDG_BOH_tarot_card_link_14_flag
-		clr_country_flag = EDG_BOH_tarot_card_link_13_flag
-		clr_country_flag = EDG_BOH_tarot_card_link_12_flag
-		clr_country_flag = EDG_BOH_tarot_card_link_11_flag
-		clr_country_flag = EDG_BOH_tarot_card_link_10_flag
-		clr_country_flag = EDG_BOH_tarot_card_link_9_flag
-		clr_country_flag = EDG_BOH_tarot_card_link_8_flag
-		clr_country_flag = EDG_BOH_tarot_card_link_7_flag
-		clr_country_flag = EDG_BOH_tarot_card_link_6_flag
-		clr_country_flag = EDG_BOH_tarot_card_link_5_flag
-		clr_country_flag = EDG_BOH_tarot_card_link_4_flag
-		clr_country_flag = EDG_BOH_tarot_card_link_3_flag
-		clr_country_flag = EDG_BOH_tarot_card_link_2_flag
-		clr_country_flag = EDG_BOH_tarot_card_link_1_flag
-		clr_country_flag = EDG_BOH_tarot_card_link_0_flag
-		set_variable = {
-			which = EDG_BOH_index_$id$_var
-			which = EDG_BOH_card_var
+		if = {
+			limit = {
+				OR = {
+					trade_goods = iron
+					trade_goods = copper
+					trade_goods = gold
+				}
+				from = {
+					has_country_flag = EDG_BOH_mission_hussites_5_11_flag
+				}
+				NOT = {
+					has_province_flag = EDG_BOH_mission_hussites_5_11_flag_locked
+				}
+			}
+			set_variable = { EDG_BOH_province_var = 0 }
+			export_to_variable = {
+				which = EDG_BOH_province_var
+				value = trigger_value:development
+			}
+			multiply_variable = {
+				which = EDG_BOH_province_var
+				value = 2
+			}
+			while = {
+				limit = { 
+					check_variable = {
+						which = EDG_BOH_province_var
+						value = 1
+					}
+				}
+				subtract_variable = {
+					which = EDG_BOH_province_var
+					value = 1
+				}
+				from = {
+					add_treasury = 1
+				}
+			}
+			hidden_effect = {
+				set_province_flag = EDG_BOH_mission_hussites_5_11_flag_locked
+			}
 		}
-		EDG_BOH_tarot_clr_index_link_effect = {
-			id = $id$
+	}
+}
+EDG_BOH_remove_dev_effect = {
+	if = {
+		limit = {
+			NOT = {
+				is_core = from
+			}
+			from = {
+				has_country_flag = EDG_BOH_get_core_from_gm_flag
+			}
 		}
+		from = {
+			add_$type$_power = -10
+		}
+	}
+}
+EDG_BOH_get_core_from_gm_effect = {
+	if = {
+		limit = {
+			NOT = {
+				is_core = from
+			}
+		}
+		custom_tooltip = EDG_BOH_get_core_from_gm_effect.tt
+		custom_tooltip = EDG_SPACE_TT
+		# from = {
+		# 	add_$type$_power = -10
+		# }
+		custom_tooltip = EDG_SPACE_TT
 		if = {
 			limit = { 
 				check_variable = {
-					which = EDG_BOH_index_$id$_var
-					value = 20
-				}
-			}
-			set_country_flag = EDG_BOH_tarot_card_link_20_flag
-		}
-		else_if = {
-			limit = { 
-				check_variable = {
-					which = EDG_BOH_index_$id$_var
-					value = 19
-				}
-			}
-			set_country_flag = EDG_BOH_tarot_card_link_19_flag
-		}
-		else_if = {
-			limit = { 
-				check_variable = {
-					which = EDG_BOH_index_$id$_var
-					value = 18
-				}
-			}
-			set_country_flag = EDG_BOH_tarot_card_link_18_flag
-		}
-		else_if = {
-			limit = { 
-				check_variable = {
-					which = EDG_BOH_index_$id$_var
-					value = 17
-				}
-			}
-			set_country_flag = EDG_BOH_tarot_card_link_17_flag
-		}
-		else_if = {
-			limit = { 
-				check_variable = {
-					which = EDG_BOH_index_$id$_var
-					value = 16
-				}
-			}
-			set_country_flag = EDG_BOH_tarot_card_link_16_flag
-		}
-		else_if = {
-			limit = { 
-				check_variable = {
-					which = EDG_BOH_index_$id$_var
-					value = 15
-				}
-			}
-			set_country_flag = EDG_BOH_tarot_card_link_15_flag
-		}
-		else_if = {
-			limit = { 
-				check_variable = {
-					which = EDG_BOH_index_$id$_var
+					which = EDG_BOH_get_core_count
 					value = 14
 				}
 			}
-			set_country_flag = EDG_BOH_tarot_card_link_14_flag
-		}
-		else_if = {
-			limit = { 
-				check_variable = {
-					which = EDG_BOH_index_$id$_var
-					value = 13
-				}
+			add_core = from
+			add_province_modifier = {
+				name = EDG_BOH_comfort_people
+				duration = 1825
 			}
-			set_country_flag = EDG_BOH_tarot_card_link_13_flag
-		}
-		else_if = {
-			limit = { 
-				check_variable = {
-					which = EDG_BOH_index_$id$_var
-					value = 12
-				}
-			}
-			set_country_flag = EDG_BOH_tarot_card_link_12_flag
-		}
-		else_if = {
-			limit = { 
-				check_variable = {
-					which = EDG_BOH_index_$id$_var
-					value = 11
-				}
-			}
-			set_country_flag = EDG_BOH_tarot_card_link_11_flag
-		}
-		else_if = {
-			limit = { 
-				check_variable = {
-					which = EDG_BOH_index_$id$_var
-					value = 10
-				}
-			}
-			set_country_flag = EDG_BOH_tarot_card_link_10_flag
-		}
-		else_if = {
-			limit = { 
-				check_variable = {
-					which = EDG_BOH_index_$id$_var
-					value = 9
-				}
-			}
-			set_country_flag = EDG_BOH_tarot_card_link_9_flag
-		}
-		else_if = {
-			limit = { 
-				check_variable = {
-					which = EDG_BOH_index_$id$_var
-					value = 8
-				}
-			}
-			set_country_flag = EDG_BOH_tarot_card_link_8_flag
-		}
-		else_if = {
-			limit = { 
-				check_variable = {
-					which = EDG_BOH_index_$id$_var
-					value = 7
-				}
-			}
-			set_country_flag = EDG_BOH_tarot_card_link_7_flag
-		}
-		else_if = {
-			limit = { 
-				check_variable = {
-					which = EDG_BOH_index_$id$_var
-					value = 6
-				}
-			}
-			set_country_flag = EDG_BOH_tarot_card_link_6_flag
-		}
-		else_if = {
-			limit = { 
-				check_variable = {
-					which = EDG_BOH_index_$id$_var
-					value = 5
-				}
-			}
-			set_country_flag = EDG_BOH_tarot_card_link_5_flag
-		}
-		else_if = {
-			limit = { 
-				check_variable = {
-					which = EDG_BOH_index_$id$_var
-					value = 4
-				}
-			}
-			set_country_flag = EDG_BOH_tarot_card_link_4_flag
-		}
-		else_if = {
-			limit = { 
-				check_variable = {
-					which = EDG_BOH_index_$id$_var
-					value = 3
-				}
-			}
-			set_country_flag = EDG_BOH_tarot_card_link_3_flag
-		}
-		else_if = {
-			limit = { 
-				check_variable = {
-					which = EDG_BOH_index_$id$_var
-					value = 2
-				}
-			}
-			set_country_flag = EDG_BOH_tarot_card_link_2_flag
-		}
-		else_if = {
-			limit = { 
-				check_variable = {
-					which = EDG_BOH_index_$id$_var
-					value = 1
-				}
-			}
-			set_country_flag = EDG_BOH_tarot_card_link_1_flag
-		}
-		else_if = {
-			limit = { 
-				check_variable = {
-					which = EDG_BOH_index_$id$_var
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_BOH_get_core_from_gm_effect.modifier.tt
+			hidden_effect = {
+				set_variable = {
+					which = EDG_BOH_get_core_count
 					value = 0
 				}
 			}
-			set_country_flag = EDG_BOH_tarot_card_link_0_flag
 		}
-		set_country_flag = EDG_BOH_tarot_index_$id$_locked_flag
+		else = {
+			change_variable = {
+				which = EDG_BOH_get_core_count
+				value = 1
+			}
+		}
+	}
+}
+# 切换批量分配/集中档位：1 -> 5 -> 15 -> 上限 -> 1（省份作用域，from = 国家；参数：mode = add/sub）
+EDG_BOH_cycle_dev_mode_effect = {
+	custom_tooltip = EDG_BOH_province_$mode$_batch_button.effect.tt
+	from = {
+		if = {
+			limit = {
+				has_country_flag = EDG_BOH_dev_mode_$mode$_max_flag
+			}
+			custom_tooltip = EDG_BOH_dev_mode_$mode$_max_to_1.tt
+			hidden_effect = {
+				clr_country_flag = EDG_BOH_dev_mode_$mode$_max_flag
+			}
+		}
+		else_if = {
+			limit = {
+				has_country_flag = EDG_BOH_dev_mode_$mode$_15_flag
+			}
+			custom_tooltip = EDG_BOH_dev_mode_$mode$_15_to_max.tt
+			hidden_effect = {
+				clr_country_flag = EDG_BOH_dev_mode_$mode$_15_flag
+				set_country_flag = EDG_BOH_dev_mode_$mode$_max_flag
+			}
+		}
+		else_if = {
+			limit = {
+				has_country_flag = EDG_BOH_dev_mode_$mode$_5_flag
+			}
+			custom_tooltip = EDG_BOH_dev_mode_$mode$_5_to_15.tt
+			hidden_effect = {
+				clr_country_flag = EDG_BOH_dev_mode_$mode$_5_flag
+				set_country_flag = EDG_BOH_dev_mode_$mode$_15_flag
+			}
+		}
+		else = {
+			custom_tooltip = EDG_BOH_dev_mode_$mode$_1_to_5.tt
+			hidden_effect = {
+				set_country_flag = EDG_BOH_dev_mode_$mode$_5_flag
+			}
+		}
+	}
+}
+# 单次分配发展度原子效果（省份作用域，from = 国家；参数：dev = tax/production/manpower）
+EDG_BOH_add_dev_once_effect = {
+	add_base_$dev$ = 1
+	from = {
+		add_government_power = {
+			mechanic_type = EDG_BOH_develpment_storage_$dev$_mechanic
+			power_type = EDG_BOH_develpment_storage_$dev$
+			value = -1
+		}
+	}
+	EDG_BOH_get_core_from_gm_effect = yes
+	custom_tooltip = EDG_SPACE_TT
+	add_local_autonomy = -5
+	custom_tooltip = EDG_SPACE_TT
+	EDG_BOH_add_dev_effect = yes
+}
+# 批量分配发展度循环封装（隐藏执行，最多循环 count 次，触及上限/资源耗尽/安抚民众修正即止）
+EDG_BOH_add_dev_batch_loop_effect = {
+	hidden_effect = {
+		set_variable = {
+			which = EDG_BOH_dev_batch_counter
+			value = $count$
+		}
+		while = {
+			limit = {
+				check_variable = {
+					which = EDG_BOH_dev_batch_counter
+					value = 1
+				}
+				NOT = {
+					has_province_modifier = EDG_BOH_comfort_people
+				}
+				EDG_BOH_button_add_dev_trigger = {
+					dev = $dev$
+					power = $power$
+				}
+			}
+			subtract_variable = {
+				which = EDG_BOH_dev_batch_counter
+				value = 1
+			}
+			EDG_BOH_add_dev_once_effect = {
+				dev = $dev$
+			}
+		}
+		set_variable = {
+			which = EDG_BOH_dev_batch_counter
+			value = 0
+		}
+	}
+}
+# 分配发展度按钮主效果：按当前分配档位(1/5/15/加至上限)执行（省份作用域，from = 国家）
+EDG_BOH_button_add_dev_effect = {
+	if = {
+		limit = {
+			from = {
+				has_country_flag = EDG_BOH_dev_mode_add_max_flag
+			}
+		}
+		custom_tooltip = EDG_BOH_button_add_$dev$_max.effect.tt
+		if = {
+			limit = {
+				NOT = {
+					is_core = from
+				}
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_BOH_get_core_from_gm_effect.tt
+		}
+		EDG_BOH_add_dev_batch_loop_effect = {
+			dev = $dev$
+			power = $power$
+			count = 100
+		}
+	}
+	else_if = {
+		limit = {
+			from = {
+				has_country_flag = EDG_BOH_dev_mode_add_15_flag
+			}
+		}
+		custom_tooltip = EDG_BOH_button_add_$dev$_15.effect.tt
+		if = {
+			limit = {
+				NOT = {
+					is_core = from
+				}
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_BOH_get_core_from_gm_effect.tt
+		}
+		EDG_BOH_add_dev_batch_loop_effect = {
+			dev = $dev$
+			power = $power$
+			count = 15
+		}
+	}
+	else_if = {
+		limit = {
+			from = {
+				has_country_flag = EDG_BOH_dev_mode_add_5_flag
+			}
+		}
+		custom_tooltip = EDG_BOH_button_add_$dev$_5.effect.tt
+		if = {
+			limit = {
+				NOT = {
+					is_core = from
+				}
+			}
+			custom_tooltip = EDG_SPACE_TT
+			custom_tooltip = EDG_BOH_get_core_from_gm_effect.tt
+		}
+		EDG_BOH_add_dev_batch_loop_effect = {
+			dev = $dev$
+			power = $power$
+			count = 5
+		}
+	}
+	else = {
+		EDG_BOH_add_dev_once_effect = {
+			dev = $dev$
+		}
+	}
+}
+# 单次集中发展度原子效果（省份作用域，from = 国家；参数：dev = tax/production/manpower，power = adm/dip/mil）
+EDG_BOH_remove_dev_once_effect = {
+	add_base_$dev$ = -1
+	from = {
+		add_government_power = {
+			mechanic_type = EDG_BOH_develpment_storage_$dev$_mechanic
+			power_type = EDG_BOH_develpment_storage_$dev$
+			value = 1
+		}
+	}
+	custom_tooltip = EDG_SPACE_TT
+	add_local_autonomy = 5
+	custom_tooltip = EDG_SPACE_TT
+	EDG_BOH_remove_dev_effect = {
+		type = $power$
+	}
+}
+# 批量集中发展度循环封装（隐藏执行，最多循环 count 次，触及最低值1/储量上限5000/点数不足即止）
+EDG_BOH_remove_dev_batch_loop_effect = {
+	hidden_effect = {
+		set_variable = {
+			which = EDG_BOH_dev_batch_counter
+			value = $count$
+		}
+		while = {
+			limit = {
+				check_variable = {
+					which = EDG_BOH_dev_batch_counter
+					value = 1
+				}
+				EDG_BOH_button_remove_dev_trigger = {
+					dev = $dev$
+					power = $power$
+				}
+			}
+			subtract_variable = {
+				which = EDG_BOH_dev_batch_counter
+				value = 1
+			}
+			EDG_BOH_remove_dev_once_effect = {
+				dev = $dev$
+				power = $power$
+			}
+		}
+		set_variable = {
+			which = EDG_BOH_dev_batch_counter
+			value = 0
+		}
+	}
+}
+# 集中发展度按钮主效果：按当前集中档位(1/5/15/减至上限)执行（省份作用域，from = 国家）
+EDG_BOH_button_remove_dev_effect = {
+	if = {
+		limit = {
+			from = {
+				has_country_flag = EDG_BOH_dev_mode_sub_max_flag
+			}
+		}
+		custom_tooltip = EDG_BOH_button_remove_$dev$_max.effect.tt
+		EDG_BOH_remove_dev_batch_loop_effect = {
+			dev = $dev$
+			power = $power$
+			count = 500
+		}
+	}
+	else_if = {
+		limit = {
+			from = {
+				has_country_flag = EDG_BOH_dev_mode_sub_15_flag
+			}
+		}
+		custom_tooltip = EDG_BOH_button_remove_$dev$_15.effect.tt
+		EDG_BOH_remove_dev_batch_loop_effect = {
+			dev = $dev$
+			power = $power$
+			count = 15
+		}
+	}
+	else_if = {
+		limit = {
+			from = {
+				has_country_flag = EDG_BOH_dev_mode_sub_5_flag
+			}
+		}
+		custom_tooltip = EDG_BOH_button_remove_$dev$_5.effect.tt
+		EDG_BOH_remove_dev_batch_loop_effect = {
+			dev = $dev$
+			power = $power$
+			count = 5
+		}
+	}
+	else = {
+		EDG_BOH_remove_dev_once_effect = {
+			dev = $dev$
+			power = $power$
+		}
 	}
 }
 EDG_BOH_index_initialize_effect = {
@@ -234,6 +373,10 @@ EDG_BOH_index_initialize_effect = {
 	set_variable = {
 		which = EDG_BOH_tarot_card_page_var
 		value = 1
+	}
+	set_variable = {
+		which = EDG_BOH_tarot_investigated_count_var
+		value = 0
 	}
 	set_variable = {
 		which = EDG_BOH_index_21_var
@@ -324,480 +467,6 @@ EDG_BOH_index_initialize_effect = {
 		value = 100
 	}
 }
-EDG_BOH_tarot_clr_index_link_effect = {
-	set_country_flag = EDG_BOH_already_operation_$id$_flag
-	set_variable = {
-		which = EDG_BOH_index_var_copy
-		which = EDG_BOH_index_$id$_var
-	}
-	change_variable = {
-		which = EDG_BOH_index_var_copy
-		value = 1
-	}
-	if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_21_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_21_var
-				which = EDG_BOH_index_$id$_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_21_var
-					which = EDG_BOH_index_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_21_var
-			value = 100
-		}
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_20_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_20_var
-				which = EDG_BOH_index_$id$_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_20_var
-					which = EDG_BOH_index_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_20_var
-			value = 100
-		}
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_19_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_19_var
-				which = EDG_BOH_index_$id$_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_19_var
-					which = EDG_BOH_index_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_19_var
-			value = 100
-		}
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_18_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_18_var
-				which = EDG_BOH_index_$id$_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_18_var
-					which = EDG_BOH_index_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_18_var
-			value = 100
-		}
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_17_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_17_var
-				which = EDG_BOH_index_$id$_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_17_var
-					which = EDG_BOH_index_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_17_var
-			value = 100
-		}
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_16_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_16_var
-				which = EDG_BOH_index_$id$_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_16_var
-					which = EDG_BOH_index_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_16_var
-			value = 100
-		}
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_15_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_15_var
-				which = EDG_BOH_index_$id$_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_15_var
-					which = EDG_BOH_index_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_15_var
-			value = 100
-		}
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_14_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_14_var
-				which = EDG_BOH_index_$id$_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_14_var
-					which = EDG_BOH_index_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_14_var
-			value = 100
-		}
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_13_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_13_var
-				which = EDG_BOH_index_$id$_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_13_var
-					which = EDG_BOH_index_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_13_var
-			value = 100
-		}
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_12_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_12_var
-				which = EDG_BOH_index_$id$_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_12_var
-					which = EDG_BOH_index_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_12_var
-			value = 100
-		}
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_11_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_11_var
-				which = EDG_BOH_index_$id$_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_11_var
-					which = EDG_BOH_index_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_11_var
-			value = 100
-		}
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_10_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_10_var
-				which = EDG_BOH_index_$id$_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_10_var
-					which = EDG_BOH_index_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_10_var
-			value = 100
-		}
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_9_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_9_var
-				which = EDG_BOH_index_$id$_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_9_var
-					which = EDG_BOH_index_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_9_var
-			value = 100
-		}
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_8_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_8_var
-				which = EDG_BOH_index_$id$_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_8_var
-					which = EDG_BOH_index_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_8_var
-			value = 100
-		}
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_7_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_7_var
-				which = EDG_BOH_index_$id$_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_7_var
-					which = EDG_BOH_index_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_7_var
-			value = 100
-		}
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_6_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_6_var
-				which = EDG_BOH_index_$id$_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_6_var
-					which = EDG_BOH_index_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_6_var
-			value = 100
-		}
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_5_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_5_var
-				which = EDG_BOH_index_$id$_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_5_var
-					which = EDG_BOH_index_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_5_var
-			value = 100
-		}
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_4_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_4_var
-				which = EDG_BOH_index_$id$_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_4_var
-					which = EDG_BOH_index_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_4_var
-			value = 100
-		}
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_3_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_3_var
-				which = EDG_BOH_index_$id$_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_3_var
-					which = EDG_BOH_index_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_3_var
-			value = 100
-		}
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_2_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_2_var
-				which = EDG_BOH_index_$id$_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_2_var
-					which = EDG_BOH_index_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_2_var
-			value = 100
-		}
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_1_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_1_var
-				which = EDG_BOH_index_$id$_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_1_var
-					which = EDG_BOH_index_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_1_var
-			value = 100
-		}
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_0_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_0_var
-				which = EDG_BOH_index_$id$_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_0_var
-					which = EDG_BOH_index_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_0_var
-			value = 100
-		}
-	}
-	clr_country_flag = EDG_BOH_already_operation_$id$_flag
-}
 EDG_BOH_card_link_effect = {
 	if = {
 		limit = { 
@@ -815,494 +484,1523 @@ EDG_BOH_card_link_effect = {
 		clr_country_flag = EDG_BOH_select_tarot_index_flag
 	}
 }
-EDG_BOH_card_unlocked_effect = {
-	set_variable = {
-		which = EDG_BOH_card_var
-		value = $id$
-	}
-	set_variable = {
-		which = EDG_BOH_card_var_copy
-		which = EDG_BOH_card_var
-	}
-	change_variable = {
-		which = EDG_BOH_card_var_copy
-		value = 1
-	}
-	clr_country_flag = EDG_BOH_tarot_card_link_$id$_flag
+# 点击牌底时显示的内容与动作，按钮的 effect 只需调用本效果。
+# 已揭晓：永久锁定只显示故事描述；正在选择别的牌底只显示提示；
+# 其余显示故事描述与推测牌面，点击开始或取消选择该牌底。
+# 参数：id = 牌底编号，next = 牌底编号 + 1，index = 对应的右侧牌面格，event = 该牌底的故事事件编号
+EDG_BOH_tarot_card_click_effect = {
 	if = {
 		limit = { 
-			check_variable = {
-				which = EDG_BOH_index_21_var
-				which = EDG_BOH_card_var
+			EDG_BOH_tarot_card_revealed_trigger = {
+				next = $next$
 			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_21_var
-					which = EDG_BOH_card_var_copy
+		}
+		if = {
+			limit = { 
+				NOT = {
+					EDG_BOH_tarot_card_free_trigger = {
+						id = $id$
+						index = $index$
+					}
+				}
+			}
+			custom_tooltip = EDG_BOHDisasterEvents.$event$.desc
+		}
+		else = {
+			if = {
+				limit = { 
+					NOT = {
+						EDG_BOH_tarot_card_selected_trigger = {
+							id = $id$
+							next = $next$
+						}
+					}
+				}
+				custom_tooltip = EDG_BOH_tarot_card.trigger.tt
+			}
+			else = {
+				custom_tooltip = EDG_BOHDisasterEvents.$event$.desc
+				custom_tooltip = EDG_SPACE_TT
+				custom_tooltip = EDG_BOH_tarot_card_$id$.tooltip
+				custom_tooltip = EDG_SPACE_TT
+				custom_tooltip = EDG_BOH_tarot_link_card.tt
+				hidden_effect = {
+					EDG_BOH_card_link_effect = { id = $id$ }
 				}
 			}
 		}
-		set_variable = {
-			which = EDG_BOH_index_21_var
-			value = 100
-		}
-		clr_country_flag = EDG_BOH_tarot_index_21_locked_flag
-	}
-	else_if = {
-		limit = { 
-			check_variable = {
-				which = EDG_BOH_index_20_var
-				which = EDG_BOH_card_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_20_var
-					which = EDG_BOH_card_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_20_var
-			value = 100
-		}
-		clr_country_flag = EDG_BOH_tarot_index_20_locked_flag
-	}
-	else_if = {
-		limit = { 
-			check_variable = {
-				which = EDG_BOH_index_19_var
-				which = EDG_BOH_card_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_19_var
-					which = EDG_BOH_card_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_19_var
-			value = 100
-		}
-		clr_country_flag = EDG_BOH_tarot_index_19_locked_flag
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_18_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_18_var
-				which = EDG_BOH_card_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_18_var
-					which = EDG_BOH_card_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_18_var
-			value = 100
-		}
-		clr_country_flag = EDG_BOH_tarot_index_18_locked_flag
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_17_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_17_var
-				which = EDG_BOH_card_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_17_var
-					which = EDG_BOH_card_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_17_var
-			value = 100
-		}
-		clr_country_flag = EDG_BOH_tarot_index_17_locked_flag
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_16_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_16_var
-				which = EDG_BOH_card_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_16_var
-					which = EDG_BOH_card_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_16_var
-			value = 100
-		}
-		clr_country_flag = EDG_BOH_tarot_index_16_locked_flag
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_15_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_15_var
-				which = EDG_BOH_card_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_15_var
-					which = EDG_BOH_card_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_15_var
-			value = 100
-		}
-		clr_country_flag = EDG_BOH_tarot_index_15_locked_flag
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_14_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_14_var
-				which = EDG_BOH_card_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_14_var
-					which = EDG_BOH_card_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_14_var
-			value = 100
-		}
-		clr_country_flag = EDG_BOH_tarot_index_14_locked_flag
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_13_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_13_var
-				which = EDG_BOH_card_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_13_var
-					which = EDG_BOH_card_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_13_var
-			value = 100
-		}
-		clr_country_flag = EDG_BOH_tarot_index_13_locked_flag
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_12_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_12_var
-				which = EDG_BOH_card_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_12_var
-					which = EDG_BOH_card_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_12_var
-			value = 100
-		}
-		clr_country_flag = EDG_BOH_tarot_index_12_locked_flag
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_11_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_11_var
-				which = EDG_BOH_card_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_11_var
-					which = EDG_BOH_card_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_11_var
-			value = 100
-		}
-		clr_country_flag = EDG_BOH_tarot_index_11_locked_flag
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_10_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_10_var
-				which = EDG_BOH_card_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_10_var
-					which = EDG_BOH_card_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_10_var
-			value = 100
-		}
-		clr_country_flag = EDG_BOH_tarot_index_10_locked_flag
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_9_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_9_var
-				which = EDG_BOH_card_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_9_var
-					which = EDG_BOH_card_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_9_var
-			value = 100
-		}
-		clr_country_flag = EDG_BOH_tarot_index_9_locked_flag
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_8_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_8_var
-				which = EDG_BOH_card_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_8_var
-					which = EDG_BOH_card_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_8_var
-			value = 100
-		}
-		clr_country_flag = EDG_BOH_tarot_index_8_locked_flag
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_7_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_7_var
-				which = EDG_BOH_card_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_7_var
-					which = EDG_BOH_card_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_7_var
-			value = 100
-		}
-		clr_country_flag = EDG_BOH_tarot_index_7_locked_flag
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_6_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_6_var
-				which = EDG_BOH_card_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_6_var
-					which = EDG_BOH_card_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_6_var
-			value = 100
-		}
-
-		clr_country_flag = EDG_BOH_tarot_index_6_locked_flag
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_5_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_5_var
-				which = EDG_BOH_card_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_5_var
-					which = EDG_BOH_card_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_5_var
-			value = 100
-		}
-		clr_country_flag = EDG_BOH_tarot_index_5_locked_flag
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_4_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_4_var
-				which = EDG_BOH_card_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_4_var
-					which = EDG_BOH_card_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_4_var
-			value = 100
-		}
-		clr_country_flag = EDG_BOH_tarot_index_4_locked_flag
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_3_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_3_var
-				which = EDG_BOH_card_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_3_var
-					which = EDG_BOH_card_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_3_var
-			value = 100
-		}
-		clr_country_flag = EDG_BOH_tarot_index_3_locked_flag
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_2_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_2_var
-				which = EDG_BOH_card_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_2_var
-					which = EDG_BOH_card_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_2_var
-			value = 100
-		}
-		clr_country_flag = EDG_BOH_tarot_index_2_locked_flag
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_1_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_1_var
-				which = EDG_BOH_card_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_1_var
-					which = EDG_BOH_card_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_1_var
-			value = 100
-		}
-		clr_country_flag = EDG_BOH_tarot_index_1_locked_flag
-	}
-	else_if = {
-		limit = { 
-			NOT = {
-				has_country_flag = EDG_BOH_already_operation_0_flag
-			}
-			check_variable = {
-				which = EDG_BOH_index_0_var
-				which = EDG_BOH_card_var
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_BOH_index_0_var
-					which = EDG_BOH_card_var_copy
-				}
-			}
-		}
-		set_variable = {
-			which = EDG_BOH_index_0_var
-			value = 100
-		}
-		clr_country_flag = EDG_BOH_tarot_index_0_locked_flag
 	}
 }
+# 牌面与牌底吻合后成对永久锁定，累加已完成调查计数，并清除这对组合的临时锁定。
+# 参数：index = 右侧牌面格，id = 牌底编号
+EDG_BOH_tarot_lock_pair_effect = {
+	hidden_effect = {
+		if = {
+			limit = {
+				NOT = {
+					has_country_flag = EDG_BOH_tarot_card_$id$_locked_perpetual_flag
+				}
+			}
+			change_variable = {
+				which = EDG_BOH_tarot_investigated_count_var
+				value = 1
+			}
+		}
+	}
+	set_country_flag = EDG_BOH_tarot_index_$index$_locked_perpetual_flag
+	set_country_flag = EDG_BOH_tarot_card_$id$_locked_perpetual_flag
+	hidden_effect = {
+		remove_country_modifier = EDG_BOH_tarot_modifier_index_$index$
+		clr_country_flag = EDG_BOH_tarot_index_$index$_locked_flag
+		clr_country_flag = EDG_BOH_tarot_card_link_$id$_flag
+	}
+}
+# 21 个调查事件（.102~.122）收尾判定：任意顺序全部完成后排期触发 .202（仅触发一次）。
+EDG_BOH_tarot_check_investigation_complete_effect = {
+	if = {
+		limit = {
+			NOT = {
+				has_country_flag = EDG_BOH_tarot_all_investigated_flag
+			}
+			check_variable = {
+				which = EDG_BOH_tarot_investigated_count_var
+				value = 21
+			}
+		}
+		set_country_flag = EDG_BOH_tarot_all_investigated_flag
+		country_event = {
+			id = EDG_BOHDisasterEvents.202
+			days = 30
+			random = 30
+		}
+	}
+}
+# 点击右侧牌面时显示的内容与动作，牌面按钮的 effect 只需调用本效果。
+# 已永久锁定：在牌面释义后追加对应调查事件的描述；
+# 正在匹配牌底时：仅在牌底与牌面吻合时写入牌面槽并触发调查事件（由事件永久锁定并移除冷却），
+# 不吻合则仅令该牌面进入 6 个月冷却，不保留临时绑定，避免孤儿锁定旗标导致牌面永久卡死。
+# 必填参数：id = 牌面格编号。可选参数（没有对应牌底的牌面不传）：
+#   card = 正确的牌底编号，next = card + 1，event = 该牌底对应的调查事件编号
+EDG_BOH_tarot_index_click_effect = {
+	custom_tooltip = EDG_BOH_tarot_index_$id$.explain
+	[[event]
+	if = {
+		limit = { 
+			has_country_flag = EDG_BOH_tarot_index_$id$_locked_perpetual_flag
+		}
+		custom_tooltip = EDG_SPACE_TT
+		custom_tooltip = EDG_BOHDisasterEvents.$event$.desc
+	}
+	]
+	if = {
+		limit = { 
+			has_country_flag = EDG_BOH_select_tarot_index_flag
+		}
+		custom_tooltip = EDG_SPACE_TT
+		custom_tooltip = EDG_BOH_clik_to_link.tt
+		custom_tooltip = EDG_SPACE_TT
+		add_country_modifier = {
+			name = EDG_BOH_tarot_modifier_index_$id$
+			duration = 183
+		}
+		hidden_effect = {
+			set_variable = {
+				which = EDG_BOH_index_$id$_var
+				value = 100
+			}
+			[[event]
+			if = {
+				limit = { 
+					check_variable = {
+						which = EDG_BOH_card_var
+						value = $card$
+					}
+					NOT = {
+						check_variable = {
+							which = EDG_BOH_card_var
+							value = $next$
+						}
+					}
+				}
+				set_variable = {
+					which = EDG_BOH_index_$id$_var
+					which = EDG_BOH_card_var
+				}
+				country_event = {
+					id = EDG_BOHDisasterEvents.$event$
+				}
+			}
+			]
+			clr_country_flag = EDG_BOH_select_tarot_index_flag
+		}
+	}
+}
+
+# 塔罗牌灾难：同步两派影响力的比较辅助变量（供 scripted_trigger 纯触发判定使用）
+EDG_BOH_tarot_sync_compare_vars_effect = {
+	set_variable = {
+		which = EDG_BOH_tarot_tabor_plus25_var
+		which = EDG_BOH_tabor_influence
+	}
+	change_variable = {
+		which = EDG_BOH_tarot_tabor_plus25_var
+		value = 25
+	}
+	set_variable = {
+		which = EDG_BOH_tarot_tabor_plus26_var
+		which = EDG_BOH_tabor_influence
+	}
+	change_variable = {
+		which = EDG_BOH_tarot_tabor_plus26_var
+		value = 26
+	}
+	set_variable = {
+		which = EDG_BOH_tarot_tabor_plus45_var
+		which = EDG_BOH_tabor_influence
+	}
+	change_variable = {
+		which = EDG_BOH_tarot_tabor_plus45_var
+		value = 45
+	}
+	set_variable = {
+		which = EDG_BOH_tarot_grail_plus25_var
+		which = EDG_BOH_grail_influence
+	}
+	change_variable = {
+		which = EDG_BOH_tarot_grail_plus25_var
+		value = 25
+	}
+	set_variable = {
+		which = EDG_BOH_tarot_grail_plus26_var
+		which = EDG_BOH_grail_influence
+	}
+	change_variable = {
+		which = EDG_BOH_tarot_grail_plus26_var
+		value = 26
+	}
+	set_variable = {
+		which = EDG_BOH_tarot_grail_plus45_var
+		which = EDG_BOH_grail_influence
+	}
+	change_variable = {
+		which = EDG_BOH_tarot_grail_plus45_var
+		value = 45
+	}
+}
+
+# 塔罗牌灾难：将两派影响力严格截断在 0–200，并同步比较辅助变量
+EDG_BOH_tarot_clamp_influence_effect = {
+	if = {
+		limit = {
+			NOT = { check_variable = { which = EDG_BOH_grail_influence value = 0 } }
+		}
+		set_variable = {
+			which = EDG_BOH_grail_influence
+			value = 0
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { which = EDG_BOH_grail_influence value = 200 }
+		}
+		set_variable = {
+			which = EDG_BOH_grail_influence
+			value = 200
+		}
+	}
+	if = {
+		limit = {
+			NOT = { check_variable = { which = EDG_BOH_tabor_influence value = 0 } }
+		}
+		set_variable = {
+			which = EDG_BOH_tabor_influence
+			value = 0
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { which = EDG_BOH_tabor_influence value = 200 }
+		}
+		set_variable = {
+			which = EDG_BOH_tabor_influence
+			value = 200
+		}
+	}
+	EDG_BOH_tarot_sync_compare_vars_effect = yes
+}
+
+# 塔罗牌灾难：改变两派的影响力，并限制在 0–200。未传或为 0 的一方不改变。
+# 参数：grail = 圣杯派变化量，tabor = 塔波尔派变化量（均可为负）
+EDG_BOH_tarot_influence_effect = {
+	[[grail]
+	change_variable = {
+		which = EDG_BOH_grail_influence
+		value = $grail$
+	}
+	]
+	[[tabor]
+	change_variable = {
+		which = EDG_BOH_tabor_influence
+		value = $tabor$
+	}
+	]
+	hidden_effect = {
+		EDG_BOH_tarot_clamp_influence_effect = yes
+	}
+}
+
+# 塔罗牌灾难：每满 3 个月结算一次季度动态拉扯（敌对被动动员 + 高位衰减 + 低位韧性），汇总后统一截断
+EDG_BOH_tarot_quarterly_drift_effect = {
+	set_variable = {
+		which = EDG_BOH_tarot_grail_delta_tmp
+		value = 0
+	}
+	set_variable = {
+		which = EDG_BOH_tarot_tabor_delta_tmp
+		value = 0
+	}
+	# 1. 敌对派系被动动员
+	if = {
+		limit = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		if = {
+			limit = {
+				has_country_flag = EDG_BOH_tarot_war_started_flag
+			}
+			change_variable = {
+				which = EDG_BOH_tarot_tabor_delta_tmp
+				value = 3
+			}
+		}
+		else = {
+			change_variable = {
+				which = EDG_BOH_tarot_tabor_delta_tmp
+				value = 2
+			}
+		}
+	}
+	else_if = {
+		limit = {
+			has_country_flag = EDG_BOH_tarot_support_tabor_flag
+		}
+		if = {
+			limit = {
+				has_country_flag = EDG_BOH_tarot_war_started_flag
+			}
+			change_variable = {
+				which = EDG_BOH_tarot_grail_delta_tmp
+				value = 3
+			}
+		}
+		else = {
+			change_variable = {
+				which = EDG_BOH_tarot_grail_delta_tmp
+				value = 2
+			}
+		}
+	}
+	# 2. 高位边际衰减（基于当期数值，两派分别独立判定）
+	if = {
+		limit = {
+			check_variable = { which = EDG_BOH_grail_influence value = 165 }
+		}
+		change_variable = {
+			which = EDG_BOH_tarot_grail_delta_tmp
+			value = -4
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { which = EDG_BOH_grail_influence value = 130 }
+		}
+		change_variable = {
+			which = EDG_BOH_tarot_grail_delta_tmp
+			value = -2
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { which = EDG_BOH_tabor_influence value = 165 }
+		}
+		change_variable = {
+			which = EDG_BOH_tarot_tabor_delta_tmp
+			value = -4
+		}
+	}
+	else_if = {
+		limit = {
+			check_variable = { which = EDG_BOH_tabor_influence value = 130 }
+		}
+		change_variable = {
+			which = EDG_BOH_tarot_tabor_delta_tmp
+			value = -2
+		}
+	}
+	# 3. 低位游击韧性（<= 50 时 +2，两派分别独立判定）
+	if = {
+		limit = {
+			NOT = { check_variable = { which = EDG_BOH_grail_influence value = 51 } }
+		}
+		change_variable = {
+			which = EDG_BOH_tarot_grail_delta_tmp
+			value = 2
+		}
+	}
+	if = {
+		limit = {
+			NOT = { check_variable = { which = EDG_BOH_tabor_influence value = 51 } }
+		}
+		change_variable = {
+			which = EDG_BOH_tarot_tabor_delta_tmp
+			value = 2
+		}
+	}
+	# 4. 汇总并统一截断
+	change_variable = {
+		which = EDG_BOH_grail_influence
+		which = EDG_BOH_tarot_grail_delta_tmp
+	}
+	change_variable = {
+		which = EDG_BOH_tabor_influence
+		which = EDG_BOH_tarot_tabor_delta_tmp
+	}
+	set_variable = {
+		which = EDG_BOH_tarot_grail_delta_tmp
+		value = 0
+	}
+	set_variable = {
+		which = EDG_BOH_tarot_tabor_delta_tmp
+		value = 0
+	}
+	EDG_BOH_tarot_clamp_influence_effect = yes
+}
+# 塔罗牌灾难：切换当前局势（圣杯派占优 / 塔波尔派占优 / 势均力敌）。
+# 参数：state = grail、tabor 或 stalemate
+EDG_BOH_tarot_set_state_effect = {
+	clr_country_flag = EDG_BOH_tarot_state_grail_flag
+	clr_country_flag = EDG_BOH_tarot_state_tabor_flag
+	clr_country_flag = EDG_BOH_tarot_state_stalemate_flag
+	remove_country_modifier = EDG_BOH_tarot_state_grail
+	remove_country_modifier = EDG_BOH_tarot_state_tabor
+	remove_country_modifier = EDG_BOH_tarot_state_stalemate
+	set_country_flag = EDG_BOH_tarot_state_$state$_flag
+	add_disaster_modifier = {
+		name = EDG_BOH_tarot_state_$state$
+		duration = -1
+		disaster = EDG_BOH_inversion_of_tarot
+	}
+	set_variable = {
+		which = EDG_BOH_tarot_state_months_var
+		value = 0
+	}
+}
+
+# 塔罗牌灾难：增减决战用的三种资源存量（士气、物资、人力），并限制在 0–250。未传的资源不改变。
+# 参数：morale、supply、manpower = 变化量（可为负）
+EDG_BOH_tarot_resource_effect = {
+	[[morale]
+	change_variable = {
+		which = EDG_BOH_tarot_morale_var
+		value = $morale$
+	}
+	]
+	[[supply]
+	change_variable = {
+		which = EDG_BOH_tarot_supply_var
+		value = $supply$
+	}
+	]
+	[[manpower]
+	change_variable = {
+		which = EDG_BOH_tarot_manpower_var
+		value = $manpower$
+	}
+	]
+	hidden_effect = {
+		[[morale]
+		if = {
+			limit = {
+				NOT = {
+					check_variable = {
+						which = EDG_BOH_tarot_morale_var
+						value = 1
+					}
+				}
+			}
+			set_variable = {
+				which = EDG_BOH_tarot_morale_var
+				value = 0
+			}
+		}
+		if = {
+			limit = {
+				check_variable = {
+					which = EDG_BOH_tarot_morale_var
+					value = 251
+				}
+			}
+			set_variable = {
+				which = EDG_BOH_tarot_morale_var
+				value = 250
+			}
+		}
+		]
+		[[supply]
+		if = {
+			limit = {
+				NOT = {
+					check_variable = {
+						which = EDG_BOH_tarot_supply_var
+						value = 1
+					}
+				}
+			}
+			set_variable = {
+				which = EDG_BOH_tarot_supply_var
+				value = 0
+			}
+		}
+		if = {
+			limit = {
+				check_variable = {
+					which = EDG_BOH_tarot_supply_var
+					value = 251
+				}
+			}
+			set_variable = {
+				which = EDG_BOH_tarot_supply_var
+				value = 250
+			}
+		}
+		]
+		[[manpower]
+		if = {
+			limit = {
+				NOT = {
+					check_variable = {
+						which = EDG_BOH_tarot_manpower_var
+						value = 1
+					}
+				}
+			}
+			set_variable = {
+				which = EDG_BOH_tarot_manpower_var
+				value = 0
+			}
+		}
+		if = {
+			limit = {
+				check_variable = {
+					which = EDG_BOH_tarot_manpower_var
+					value = 251
+				}
+			}
+			set_variable = {
+				which = EDG_BOH_tarot_manpower_var
+				value = 250
+			}
+		}
+		]
+	}
+}
+
+# 塔罗牌灾难：战役弹出前的准备。把敌方三项数值记入变量，供选项提示显示与点击开战时的判定读取。
+# 须在事件 immediate 的 hidden_effect 内调用，否则写入变量的提示会显示在事件文本中。
+# 参数：morale、supply、manpower = 敌方三项数值
+EDG_BOH_tarot_battle_prepare_effect = {
+	set_variable = {
+		which = EDG_BOH_tarot_enemy_morale_var
+		value = $morale$
+	}
+	set_variable = {
+		which = EDG_BOH_tarot_enemy_supply_var
+		value = $supply$
+	}
+	set_variable = {
+		which = EDG_BOH_tarot_enemy_manpower_var
+		value = $manpower$
+	}
+}
+
+# 塔罗牌灾难：战役事件的「开战」选项。己方数值的提示与判定都在点击时才取值；敌方数值取自事件弹出时写入的变量。
+# 实际投入取调配值与存量中较小者；物资扣除投入量，人力固定扣 15（落败再扣 5），士气胜加 10、败扣 15。
+# 每项投入不低于敌方值即该项获胜（数值相等算玩家获胜）；赢两项及以上获胜；
+# 只赢一项时，若该项领先 20 以上、且落败两项中有一项落后在 10 以内，也判获胜。
+# 敌方三项数值不作为参数传入：由战役事件在 immediate 里先用 EDG_BOH_tarot_battle_prepare_effect 写入 EDG_BOH_tarot_enemy_*_var，本效果只读取。
+# 结果参数（按需选用）：grail_win / tabor_win = 圣杯派获胜、塔波尔派获胜时各自弹出的战报事件（可单独传入或成对传入）；win_event = 统一弹出的战果事件。
+# 可选参数：decisive = 任意值时，本场为决战，记录谁获得进攻权。
+# 可选参数：attacker = tabor 或 grail（终局战役的进攻方）；传入后换算出进攻方是否获胜。
+EDG_BOH_tarot_battle_effect = {
+	custom_tooltip = EDG_BOH_tarot_view_resource.tt
+	custom_tooltip = EDG_BOH_tarot_battle_enemy.tt
+	custom_tooltip = EDG_BOH_tarot_battle_start.tt
+	hidden_effect = {
+		clr_country_flag = EDG_BOH_tarot_battle_won_flag
+		clr_country_flag = EDG_BOH_tarot_w_morale_flag
+		clr_country_flag = EDG_BOH_tarot_big_morale_flag
+		clr_country_flag = EDG_BOH_tarot_narrow_morale_flag
+		clr_country_flag = EDG_BOH_tarot_w_supply_flag
+		clr_country_flag = EDG_BOH_tarot_big_supply_flag
+		clr_country_flag = EDG_BOH_tarot_narrow_supply_flag
+		clr_country_flag = EDG_BOH_tarot_w_manpower_flag
+		clr_country_flag = EDG_BOH_tarot_big_manpower_flag
+		clr_country_flag = EDG_BOH_tarot_narrow_manpower_flag
+		set_variable = {
+			which = EDG_BOH_tarot_tmp_var
+			value = 0
+		}
+		change_variable = {
+			which = EDG_BOH_tarot_tmp_var
+			which = EDG_BOH_tarot_alloc_morale_var
+		}
+		subtract_variable = {
+			which = EDG_BOH_tarot_tmp_var
+			which = EDG_BOH_tarot_morale_var
+		}
+		if = {
+			limit = {
+				NOT = {
+					check_variable = {
+						which = EDG_BOH_tarot_tmp_var
+						value = 0
+					}
+				}
+			}
+			set_variable = {
+				which = EDG_BOH_tarot_tmp_var
+				value = 0
+			}
+		}
+		set_variable = {
+			which = EDG_BOH_tarot_used_morale_var
+			value = 0
+		}
+		change_variable = {
+			which = EDG_BOH_tarot_used_morale_var
+			which = EDG_BOH_tarot_alloc_morale_var
+		}
+		subtract_variable = {
+			which = EDG_BOH_tarot_used_morale_var
+			which = EDG_BOH_tarot_tmp_var
+		}
+		set_variable = {
+			which = EDG_BOH_tarot_tmp_var
+			value = 0
+		}
+		change_variable = {
+			which = EDG_BOH_tarot_tmp_var
+			which = EDG_BOH_tarot_alloc_supply_var
+		}
+		subtract_variable = {
+			which = EDG_BOH_tarot_tmp_var
+			which = EDG_BOH_tarot_supply_var
+		}
+		if = {
+			limit = {
+				NOT = {
+					check_variable = {
+						which = EDG_BOH_tarot_tmp_var
+						value = 0
+					}
+				}
+			}
+			set_variable = {
+				which = EDG_BOH_tarot_tmp_var
+				value = 0
+			}
+		}
+		set_variable = {
+			which = EDG_BOH_tarot_used_supply_var
+			value = 0
+		}
+		change_variable = {
+			which = EDG_BOH_tarot_used_supply_var
+			which = EDG_BOH_tarot_alloc_supply_var
+		}
+		subtract_variable = {
+			which = EDG_BOH_tarot_used_supply_var
+			which = EDG_BOH_tarot_tmp_var
+		}
+		set_variable = {
+			which = EDG_BOH_tarot_tmp_var
+			value = 0
+		}
+		change_variable = {
+			which = EDG_BOH_tarot_tmp_var
+			which = EDG_BOH_tarot_alloc_manpower_var
+		}
+		subtract_variable = {
+			which = EDG_BOH_tarot_tmp_var
+			which = EDG_BOH_tarot_manpower_var
+		}
+		if = {
+			limit = {
+				NOT = {
+					check_variable = {
+						which = EDG_BOH_tarot_tmp_var
+						value = 0
+					}
+				}
+			}
+			set_variable = {
+				which = EDG_BOH_tarot_tmp_var
+				value = 0
+			}
+		}
+		set_variable = {
+			which = EDG_BOH_tarot_used_manpower_var
+			value = 0
+		}
+		change_variable = {
+			which = EDG_BOH_tarot_used_manpower_var
+			which = EDG_BOH_tarot_alloc_manpower_var
+		}
+		subtract_variable = {
+			which = EDG_BOH_tarot_used_manpower_var
+			which = EDG_BOH_tarot_tmp_var
+		}
+		subtract_variable = {
+			which = EDG_BOH_tarot_supply_var
+			which = EDG_BOH_tarot_used_supply_var
+		}
+		EDG_BOH_tarot_resource_effect = {
+			manpower = -15
+		}
+		set_variable = {
+			which = EDG_BOH_tarot_tmp_var
+			value = 20
+		}
+		change_variable = {
+			which = EDG_BOH_tarot_tmp_var
+			which = EDG_BOH_tarot_enemy_morale_var
+		}
+		if = {
+			limit = {
+				check_variable = {
+					which = EDG_BOH_tarot_used_morale_var
+					which = EDG_BOH_tarot_tmp_var
+				}
+			}
+			set_country_flag = EDG_BOH_tarot_big_morale_flag
+		}
+		if = {
+			limit = {
+				check_variable = {
+					which = EDG_BOH_tarot_used_morale_var
+					which = EDG_BOH_tarot_enemy_morale_var
+				}
+			}
+			set_country_flag = EDG_BOH_tarot_w_morale_flag
+		}
+		else = {
+			set_variable = {
+				which = EDG_BOH_tarot_tmp_var
+				value = 0
+			}
+			change_variable = {
+				which = EDG_BOH_tarot_tmp_var
+				which = EDG_BOH_tarot_enemy_morale_var
+			}
+			subtract_variable = {
+				which = EDG_BOH_tarot_tmp_var
+				which = EDG_BOH_tarot_used_morale_var
+			}
+			if = {
+				limit = {
+					NOT = {
+						check_variable = {
+							which = EDG_BOH_tarot_tmp_var
+							value = 11
+						}
+					}
+				}
+				set_country_flag = EDG_BOH_tarot_narrow_morale_flag
+			}
+		}
+		set_variable = {
+			which = EDG_BOH_tarot_tmp_var
+			value = 20
+		}
+		change_variable = {
+			which = EDG_BOH_tarot_tmp_var
+			which = EDG_BOH_tarot_enemy_supply_var
+		}
+		if = {
+			limit = {
+				check_variable = {
+					which = EDG_BOH_tarot_used_supply_var
+					which = EDG_BOH_tarot_tmp_var
+				}
+			}
+			set_country_flag = EDG_BOH_tarot_big_supply_flag
+		}
+		if = {
+			limit = {
+				check_variable = {
+					which = EDG_BOH_tarot_used_supply_var
+					which = EDG_BOH_tarot_enemy_supply_var
+				}
+			}
+			set_country_flag = EDG_BOH_tarot_w_supply_flag
+		}
+		else = {
+			set_variable = {
+				which = EDG_BOH_tarot_tmp_var
+				value = 0
+			}
+			change_variable = {
+				which = EDG_BOH_tarot_tmp_var
+				which = EDG_BOH_tarot_enemy_supply_var
+			}
+			subtract_variable = {
+				which = EDG_BOH_tarot_tmp_var
+				which = EDG_BOH_tarot_used_supply_var
+			}
+			if = {
+				limit = {
+					NOT = {
+						check_variable = {
+							which = EDG_BOH_tarot_tmp_var
+							value = 11
+						}
+					}
+				}
+				set_country_flag = EDG_BOH_tarot_narrow_supply_flag
+			}
+		}
+		set_variable = {
+			which = EDG_BOH_tarot_tmp_var
+			value = 20
+		}
+		change_variable = {
+			which = EDG_BOH_tarot_tmp_var
+			which = EDG_BOH_tarot_enemy_manpower_var
+		}
+		if = {
+			limit = {
+				check_variable = {
+					which = EDG_BOH_tarot_used_manpower_var
+					which = EDG_BOH_tarot_tmp_var
+				}
+			}
+			set_country_flag = EDG_BOH_tarot_big_manpower_flag
+		}
+		if = {
+			limit = {
+				check_variable = {
+					which = EDG_BOH_tarot_used_manpower_var
+					which = EDG_BOH_tarot_enemy_manpower_var
+				}
+			}
+			set_country_flag = EDG_BOH_tarot_w_manpower_flag
+		}
+		else = {
+			set_variable = {
+				which = EDG_BOH_tarot_tmp_var
+				value = 0
+			}
+			change_variable = {
+				which = EDG_BOH_tarot_tmp_var
+				which = EDG_BOH_tarot_enemy_manpower_var
+			}
+			subtract_variable = {
+				which = EDG_BOH_tarot_tmp_var
+				which = EDG_BOH_tarot_used_manpower_var
+			}
+			if = {
+				limit = {
+					NOT = {
+						check_variable = {
+							which = EDG_BOH_tarot_tmp_var
+							value = 11
+						}
+					}
+				}
+				set_country_flag = EDG_BOH_tarot_narrow_manpower_flag
+			}
+		}
+		# 赢两项及以上
+		if = {
+			limit = {
+				OR = {
+					AND = {
+						has_country_flag = EDG_BOH_tarot_w_morale_flag
+						has_country_flag = EDG_BOH_tarot_w_supply_flag
+					}
+					AND = {
+						has_country_flag = EDG_BOH_tarot_w_supply_flag
+						has_country_flag = EDG_BOH_tarot_w_manpower_flag
+					}
+					AND = {
+						has_country_flag = EDG_BOH_tarot_w_morale_flag
+						has_country_flag = EDG_BOH_tarot_w_manpower_flag
+					}
+				}
+			}
+			set_country_flag = EDG_BOH_tarot_battle_won_flag
+		}
+		# 只赢下士气一项，但为士气大胜，且另两项中有一项小败
+		else_if = {
+			limit = {
+				has_country_flag = EDG_BOH_tarot_w_morale_flag
+				has_country_flag = EDG_BOH_tarot_big_morale_flag
+				NOT = { has_country_flag = EDG_BOH_tarot_w_supply_flag }
+				NOT = { has_country_flag = EDG_BOH_tarot_w_manpower_flag }
+				OR = {
+					has_country_flag = EDG_BOH_tarot_narrow_supply_flag
+					has_country_flag = EDG_BOH_tarot_narrow_manpower_flag
+				}
+			}
+			set_country_flag = EDG_BOH_tarot_battle_won_flag
+		}
+		# 只赢下物资一项，但为物资大胜，且另两项中有一项小败
+		else_if = {
+			limit = {
+				has_country_flag = EDG_BOH_tarot_w_supply_flag
+				has_country_flag = EDG_BOH_tarot_big_supply_flag
+				NOT = { has_country_flag = EDG_BOH_tarot_w_morale_flag }
+				NOT = { has_country_flag = EDG_BOH_tarot_w_manpower_flag }
+				OR = {
+					has_country_flag = EDG_BOH_tarot_narrow_morale_flag
+					has_country_flag = EDG_BOH_tarot_narrow_manpower_flag
+				}
+			}
+			set_country_flag = EDG_BOH_tarot_battle_won_flag
+		}
+		# 只赢下人力一项，但为人力大胜，且另两项中有一项小败
+		else_if = {
+			limit = {
+				has_country_flag = EDG_BOH_tarot_w_manpower_flag
+				has_country_flag = EDG_BOH_tarot_big_manpower_flag
+				NOT = { has_country_flag = EDG_BOH_tarot_w_morale_flag }
+				NOT = { has_country_flag = EDG_BOH_tarot_w_supply_flag }
+				OR = {
+					has_country_flag = EDG_BOH_tarot_narrow_morale_flag
+					has_country_flag = EDG_BOH_tarot_narrow_supply_flag
+				}
+			}
+			set_country_flag = EDG_BOH_tarot_battle_won_flag
+		}
+		# 胜负对士气与人力的奖惩
+		if = {
+			limit = {
+				has_country_flag = EDG_BOH_tarot_battle_won_flag
+			}
+			EDG_BOH_tarot_resource_effect = {
+				morale = 10
+			}
+		}
+		else = {
+			EDG_BOH_tarot_resource_effect = {
+				morale = -15
+				manpower = -5
+			}
+		}
+		[[decisive]
+		clr_country_flag = EDG_BOH_tarot_attacker_grail_flag
+		clr_country_flag = EDG_BOH_tarot_attacker_tabor_flag
+		if = {
+			limit = {
+				has_country_flag = EDG_BOH_tarot_battle_won_flag
+			}
+			# 玩家所支持的一派获胜：该派获得进攻权
+			if = {
+				limit = {
+					has_country_flag = EDG_BOH_tarot_support_grail_flag
+				}
+				set_country_flag = EDG_BOH_tarot_attacker_grail_flag
+			}
+			else = {
+				set_country_flag = EDG_BOH_tarot_attacker_tabor_flag
+			}
+		}
+		else = {
+			# 玩家所支持的一派落败：对方获得进攻权
+			if = {
+				limit = {
+					has_country_flag = EDG_BOH_tarot_support_grail_flag
+				}
+				set_country_flag = EDG_BOH_tarot_attacker_tabor_flag
+			}
+			else = {
+				set_country_flag = EDG_BOH_tarot_attacker_grail_flag
+			}
+		}
+		]
+		[[attacker]
+		# 终局战役：把判定结果换算为进攻方是否获胜，供战果事件的正文与选项使用
+		EDG_BOH_tarot_attacker_result_effect = {
+			attacker = $attacker$
+		}
+		]
+		# 圣杯派获胜 = 玩家支持圣杯派且玩家获胜，或玩家支持塔波尔派且玩家落败
+		clr_country_flag = EDG_BOH_tarot_tmp_grail_win_flag
+		if = {
+			limit = {
+				OR = {
+					AND = {
+						has_country_flag = EDG_BOH_tarot_support_grail_flag
+						has_country_flag = EDG_BOH_tarot_battle_won_flag
+					}
+					AND = {
+						has_country_flag = EDG_BOH_tarot_support_tabor_flag
+						NOT = { has_country_flag = EDG_BOH_tarot_battle_won_flag }
+					}
+				}
+			}
+			set_country_flag = EDG_BOH_tarot_tmp_grail_win_flag
+		}
+		[[grail_win]
+		if = {
+			limit = {
+				has_country_flag = EDG_BOH_tarot_tmp_grail_win_flag
+			}
+			country_event = {
+				id = EDG_BOHDisasterEvents.$grail_win$
+				days = 7
+			}
+		}
+		]
+		[[tabor_win]
+		if = {
+			limit = {
+				NOT = { has_country_flag = EDG_BOH_tarot_tmp_grail_win_flag }
+			}
+			country_event = {
+				id = EDG_BOHDisasterEvents.$tabor_win$
+				days = 7
+			}
+		}
+		]
+		clr_country_flag = EDG_BOH_tarot_tmp_grail_win_flag
+		[[win_event]
+			country_event = {
+				id = EDG_BOHDisasterEvents.$win_event$
+				days = 7
+			}
+		]
+	}
+}
+
+# 塔罗牌灾难：终局战役判定后，换算出进攻方是否获胜。
+# 玩家所支持的一派就是进攻方时，玩家获胜即进攻方获胜；否则相反。
+# 参数：attacker = tabor 或 grail（进攻方的派系）
+EDG_BOH_tarot_attacker_result_effect = {
+	clr_country_flag = EDG_BOH_tarot_attacker_won_flag
+	clr_country_flag = EDG_BOH_tarot_attacker_lost_flag
+	if = {
+		limit = {
+			has_country_flag = EDG_BOH_tarot_support_$attacker$_flag
+		}
+		if = {
+			limit = {
+				has_country_flag = EDG_BOH_tarot_battle_won_flag
+			}
+			set_country_flag = EDG_BOH_tarot_attacker_won_flag
+		}
+		else = {
+			set_country_flag = EDG_BOH_tarot_attacker_lost_flag
+		}
+	}
+	else = {
+		if = {
+			limit = {
+				has_country_flag = EDG_BOH_tarot_battle_won_flag
+			}
+			set_country_flag = EDG_BOH_tarot_attacker_lost_flag
+		}
+		else = {
+			set_country_flag = EDG_BOH_tarot_attacker_won_flag
+		}
+	}
+}
+
+# 塔罗牌灾难：内战结束。获胜一派影响力 +60、落败一派 -60，记录最终胜负并结束灾难。
+# 参数：winner = tabor 或 grail
+EDG_BOH_tarot_war_end_effect = {
+	custom_tooltip = EDG_BOH_tarot_war_end_$winner$.tt
+	hidden_effect = {
+		set_country_flag = EDG_BOH_tarot_war_$winner$_win_flag
+		set_country_flag = EDG_BOH_tarot_resolved_flag
+		if = {
+			limit = {
+				has_country_flag = EDG_BOH_tarot_war_tabor_win_flag
+			}
+			EDG_BOH_tarot_influence_effect = {
+				grail = -60
+				tabor = 60
+			}
+		}
+		else = {
+			EDG_BOH_tarot_influence_effect = {
+				grail = 60
+				tabor = -60
+			}
+		}
+	}
+}
+
+EDG_BOH_double_development_effect = {
+	
+	hidden_effect = {
+		# === 基础税收 ===
+		set_variable = { which = EDG_BOH_dev_var value = 0 }
+		export_to_variable = { which = EDG_BOH_dev_var value = trigger_value:base_tax }
+		if = {
+			limit = { NOT = { base_tax = 25 } }
+			while = {
+				limit = {
+					check_variable = { which = EDG_BOH_dev_var value = 1 }
+					NOT = { base_tax = 25 }
+				}
+				subtract_variable = { which = EDG_BOH_dev_var value = 1 }
+				add_base_tax = 1
+			}
+		}
+		# === 基础生产 ===
+		set_variable = { which = EDG_BOH_dev_var value = 0 }
+		export_to_variable = { which = EDG_BOH_dev_var value = trigger_value:base_production }
+		if = {
+			limit = { NOT = { base_production = 25 } }
+			while = {
+				limit = {
+					check_variable = { which = EDG_BOH_dev_var value = 1 }
+					NOT = { base_production = 25 }
+				}
+				subtract_variable = { which = EDG_BOH_dev_var value = 1 }
+				add_base_production = 1
+			}
+		}
+		# === 基础人力 ===
+		set_variable = { which = EDG_BOH_dev_var value = 0 }
+		export_to_variable = { which = EDG_BOH_dev_var value = trigger_value:base_manpower }
+		if = {
+			limit = { NOT = { base_manpower = 25 } }
+			while = {
+				limit = {
+					check_variable = { which = EDG_BOH_dev_var value = 1 }
+					NOT = { base_manpower = 25 }
+				}
+				subtract_variable = { which = EDG_BOH_dev_var value = 1 }
+				add_base_manpower = 1
+			}
+		}
+	}
+}
+
+# 塔波尔/毕卡特公社：通用单桶安全造核 while 循环（双重 limit 确保必然退出）
+# 参数：bucket_trigger = 桶判定 trigger；cost / neg_cost = 字面整数单价及其负值
+EDG_BOH_commune_core_bucket_effect = {
+	while = {
+		limit = {
+			any_owned_province = {
+				EDG_BOH_can_commune_core_province = yes
+				$bucket_trigger$ = yes
+			}
+			has_government_power = {
+				mechanic_type = EDG_BOH_develpment_storage_tax_mechanic
+				power_type = EDG_BOH_develpment_storage_tax
+				value = $cost$
+			}
+			has_government_power = {
+				mechanic_type = EDG_BOH_develpment_storage_production_mechanic
+				power_type = EDG_BOH_develpment_storage_production
+				value = $cost$
+			}
+		}
+		random_owned_province = {
+			limit = {
+				EDG_BOH_can_commune_core_province = yes
+				$bucket_trigger$ = yes
+			}
+			add_core = ROOT
+			if = {
+				limit = {
+					ROOT = { mission_completed = EDG_BOH_mission_commune_5_21 }
+				}
+				add_local_autonomy = -15
+			}
+		}
+		add_government_power = {
+			mechanic_type = EDG_BOH_develpment_storage_tax_mechanic
+			power_type = EDG_BOH_develpment_storage_tax
+			value = $neg_cost$
+		}
+		add_government_power = {
+			mechanic_type = EDG_BOH_develpment_storage_production_mechanic
+			power_type = EDG_BOH_develpment_storage_production
+			value = $neg_cost$
+		}
+		if = {
+			limit = {
+				mission_completed = EDG_BOH_mission_commune_3_23
+			}
+			add_government_power = {
+				mechanic_type = EDG_BOH_develpment_storage_manpower_mechanic
+				power_type = EDG_BOH_develpment_storage_manpower
+				value = 1
+			}
+		}
+	}
+}
+
+# 塔波尔/毕卡特公社：按基础价档位映射单桶实付字面常数（c3/n3 ~ c6/n6）
+EDG_BOH_commune_dispatch_bucket_effect = {
+	if = {
+		limit = { EDG_BOH_commune_base_cost_3_trigger = yes }
+		EDG_BOH_commune_core_bucket_effect = { bucket_trigger = $bucket_trigger$ cost = $c3$ neg_cost = $n3$ }
+	}
+	else_if = {
+		limit = { EDG_BOH_commune_base_cost_4_trigger = yes }
+		EDG_BOH_commune_core_bucket_effect = { bucket_trigger = $bucket_trigger$ cost = $c4$ neg_cost = $n4$ }
+	}
+	else_if = {
+		limit = { EDG_BOH_commune_base_cost_5_trigger = yes }
+		EDG_BOH_commune_core_bucket_effect = { bucket_trigger = $bucket_trigger$ cost = $c5$ neg_cost = $n5$ }
+	}
+	else = {
+		EDG_BOH_commune_core_bucket_effect = { bucket_trigger = $bucket_trigger$ cost = $c6$ neg_cost = $n6$ }
+	}
+}
+
+# 塔波尔/毕卡特公社：一键公社造核 4 桶贪心主入口（严格由低到高）
+# 基础价 B：6 → 5(5_19) → 4(5_21) → 3(3_23)；同教 4_20 再 -2；可接受/本国文化 3_22 再 -1；保底 1
+EDG_BOH_commune_mass_core_effect = {
+	custom_tooltip = EDG_BOH_commune_mass_core_decision.effect.tt
+	hidden_effect = {
+		# 1. Bucket 1 (both)：永远是最便宜档（仅在同时存在 4_20 与 3_22 减免时与 rel/cul 拉开价差）
+		if = {
+			limit = {
+				mission_completed = EDG_BOH_mission_commune_4_20
+				mission_completed = EDG_BOH_mission_commune_3_22
+			}
+			EDG_BOH_commune_dispatch_bucket_effect = {
+				bucket_trigger = EDG_BOH_commune_bucket_both_trigger
+				c3 = 1 n3 = -1
+				c4 = 1 n4 = -1
+				c5 = 2 n5 = -2
+				c6 = 3 n6 = -3
+			}
+		}
+		else_if = {
+			limit = { mission_completed = EDG_BOH_mission_commune_4_20 }
+			EDG_BOH_commune_dispatch_bucket_effect = {
+				bucket_trigger = EDG_BOH_commune_bucket_both_trigger
+				c3 = 1 n3 = -1
+				c4 = 2 n4 = -2
+				c5 = 3 n5 = -3
+				c6 = 4 n6 = -4
+			}
+		}
+		else_if = {
+			limit = { mission_completed = EDG_BOH_mission_commune_3_22 }
+			EDG_BOH_commune_dispatch_bucket_effect = {
+				bucket_trigger = EDG_BOH_commune_bucket_both_trigger
+				c3 = 2 n3 = -2
+				c4 = 3 n4 = -3
+				c5 = 4 n5 = -4
+				c6 = 5 n6 = -5
+			}
+		}
+		else = {
+			EDG_BOH_commune_dispatch_bucket_effect = {
+				bucket_trigger = EDG_BOH_commune_bucket_both_trigger
+				c3 = 3 n3 = -3
+				c4 = 4 n4 = -4
+				c5 = 5 n5 = -5
+				c6 = 6 n6 = -6
+			}
+		}
+
+		# 2 & 3. 中间两桶：按同教(-2) >= 文化(-1) 的贪心次序派发
+		if = {
+			limit = { mission_completed = EDG_BOH_mission_commune_4_20 }
+			EDG_BOH_commune_dispatch_bucket_effect = {
+				bucket_trigger = EDG_BOH_commune_bucket_rel_trigger
+				c3 = 1 n3 = -1
+				c4 = 2 n4 = -2
+				c5 = 3 n5 = -3
+				c6 = 4 n6 = -4
+			}
+			if = {
+				limit = { mission_completed = EDG_BOH_mission_commune_3_22 }
+				EDG_BOH_commune_dispatch_bucket_effect = {
+					bucket_trigger = EDG_BOH_commune_bucket_cul_trigger
+					c3 = 2 n3 = -2
+					c4 = 3 n4 = -3
+					c5 = 4 n5 = -4
+					c6 = 5 n6 = -5
+				}
+			}
+		}
+		else_if = {
+			limit = { mission_completed = EDG_BOH_mission_commune_3_22 }
+			EDG_BOH_commune_dispatch_bucket_effect = {
+				bucket_trigger = EDG_BOH_commune_bucket_cul_trigger
+				c3 = 2 n3 = -2
+				c4 = 3 n4 = -3
+				c5 = 4 n5 = -4
+				c6 = 5 n6 = -5
+			}
+		}
+
+		# 4. Bucket 4 (any)：清扫剩余全部无整合 Buff 的非核心省
+		EDG_BOH_commune_dispatch_bucket_effect = {
+			bucket_trigger = EDG_BOH_commune_bucket_any_trigger
+			c3 = 3 n3 = -3
+			c4 = 4 n4 = -4
+			c5 = 5 n5 = -5
+			c6 = 6 n6 = -6
+		}
+	}
+}
+
+# 塔波尔/毕卡特公社：为已归属 ROOT 但尚未核心化的省份挂载当前档位「公社整合」缓冲修正（省份作用域）
+EDG_BOH_commune_apply_integration_effect = {
+	if = {
+		limit = {
+			owned_by = ROOT
+			NOT = { is_core = ROOT }
+		}
+		if = {
+			limit = { has_province_modifier = EDG_BOH_commune_integration_1 }
+			remove_province_modifier = EDG_BOH_commune_integration_1
+		}
+		if = {
+			limit = { has_province_modifier = EDG_BOH_commune_integration_2 }
+			remove_province_modifier = EDG_BOH_commune_integration_2
+		}
+		if = {
+			limit = { has_province_modifier = EDG_BOH_commune_integration_3 }
+			remove_province_modifier = EDG_BOH_commune_integration_3
+		}
+		if = {
+			limit = {
+				ROOT = { mission_completed = EDG_BOH_mission_commune_4_22 }
+			}
+			add_province_modifier = {
+				name = EDG_BOH_commune_integration_3
+				duration = 365
+			}
+			add_nationalism = -5
+		}
+		else_if = {
+			limit = {
+				ROOT = { mission_completed = EDG_BOH_mission_commune_4_18 }
+			}
+			add_province_modifier = {
+				name = EDG_BOH_commune_integration_2
+				duration = 1095
+			}
+		}
+		else = {
+			add_province_modifier = {
+				name = EDG_BOH_commune_integration_1
+				duration = 1825
+			}
+		}
+	}
+}
+
+# 塔波尔/毕卡特公社：通用§T公社接管§!封装（省份作用域，由征服任务对目标区域每个省份调用）
+EDG_BOH_commune_seize_province_effect = {
+	if = {
+		limit = {
+			NOT = { owned_by = ROOT }
+			controlled_by = ROOT
+		}
+		every_country = {
+			limit = {
+				NOT = { tag = ROOT }
+				NOT = { is_subject_of = ROOT }
+				has_discovered = PREV
+				OR = {
+					PREV = { owned_by = PREV }
+					NOT = {
+						border_distance = {
+							who = ROOT
+							distance = 300
+						}
+					}
+				}
+			}
+			if = {
+				limit = {
+					ROOT = { mission_completed = EDG_BOH_mission_commune_1_21 }
+				}
+				add_aggressive_expansion = {
+					who = ROOT
+					value = 2
+					apply_calc = yes
+				}
+			}
+			else_if = {
+				limit = {
+					ROOT = { mission_completed = EDG_BOH_mission_commune_1_19 }
+				}
+				add_aggressive_expansion = {
+					who = ROOT
+					value = 3
+					apply_calc = yes
+				}
+			}
+			else = {
+				add_aggressive_expansion = {
+					who = ROOT
+					value = 4
+					apply_calc = yes
+				}
+			}
+		}
+		cede_province = ROOT
+		ROOT = {
+			change_variable = {
+				which = EDG_BOH_commune_seized_provinces_var
+				value = 1
+			}
+			if = {
+				limit = {
+					mission_completed = EDG_BOH_mission_commune_1_21
+				}
+				add_government_power = {
+					mechanic_type = EDG_BOH_develpment_storage_tax_mechanic
+					power_type = EDG_BOH_develpment_storage_tax
+					value = 2
+				}
+				add_government_power = {
+					mechanic_type = EDG_BOH_develpment_storage_production_mechanic
+					power_type = EDG_BOH_develpment_storage_production
+					value = 2
+				}
+			}
+			else_if = {
+				limit = {
+					mission_completed = EDG_BOH_mission_commune_1_19
+				}
+				add_government_power = {
+					mechanic_type = EDG_BOH_develpment_storage_tax_mechanic
+					power_type = EDG_BOH_develpment_storage_tax
+					value = 1
+				}
+				add_government_power = {
+					mechanic_type = EDG_BOH_develpment_storage_production_mechanic
+					power_type = EDG_BOH_develpment_storage_production
+					value = 1
+				}
+			}
+		}
+	}
+	EDG_BOH_commune_apply_integration_effect = yes
+}
+
+# 辅助循环：按最低发展度门槛向至多 EDG_BOH_tmp_uni_count 个非捷克文化核心省赠建大学
+EDG_BOH_commune_uni_tier_effect = {
+	while = {
+		limit = {
+			check_variable = {
+				which = EDG_BOH_tmp_uni_count
+				value = 1
+			}
+			any_owned_province = {
+				is_core = ROOT
+				NOT = { culture = czech }
+				NOT = { has_building = university }
+				development = $min_dev$
+			}
+		}
+		subtract_variable = {
+			which = EDG_BOH_tmp_uni_count
+			value = 1
+		}
+		random_owned_province = {
+			limit = {
+				is_core = ROOT
+				NOT = { culture = czech }
+				NOT = { has_building = university }
+				development = $min_dev$
+			}
+			add_building = university
+		}
+	}
+}
+
+# 塔波尔/毕卡特公社：最多为 3 个尚无大学的非捷克文化核心省优先按高发展度赠建大学（国家作用域）
+EDG_BOH_commune_grant_non_czech_university_effect = {
+	custom_tooltip = EDG_BOH_commune_grant_non_czech_university.tt
+	hidden_effect = {
+		set_variable = {
+			which = EDG_BOH_tmp_uni_count
+			value = 3
+		}
+		EDG_BOH_commune_uni_tier_effect = { min_dev = 30 }
+		EDG_BOH_commune_uni_tier_effect = { min_dev = 20 }
+		EDG_BOH_commune_uni_tier_effect = { min_dev = 15 }
+		EDG_BOH_commune_uni_tier_effect = { min_dev = 10 }
+		EDG_BOH_commune_uni_tier_effect = { min_dev = 5 }
+		EDG_BOH_commune_uni_tier_effect = { min_dev = 1 }
+		set_variable = {
+			which = EDG_BOH_tmp_uni_count
+			value = 0
+		}
+	}
+}
+
+# 塔波尔/毕卡特公社：和谈专用零恶名公社接管封装（省份作用域，ROOT 为波西米亚）
+EDG_BOH_commune_peace_seize_province_effect = {
+	if = {
+		limit = {
+			NOT = { owned_by = ROOT }
+		}
+		cede_province = ROOT
+		ROOT = {
+			change_variable = {
+				which = EDG_BOH_commune_seized_provinces_var
+				value = 1
+			}
+			if = {
+				limit = {
+					mission_completed = EDG_BOH_mission_commune_1_21
+				}
+				add_government_power = {
+					mechanic_type = EDG_BOH_develpment_storage_tax_mechanic
+					power_type = EDG_BOH_develpment_storage_tax
+					value = 2
+				}
+				add_government_power = {
+					mechanic_type = EDG_BOH_develpment_storage_production_mechanic
+					power_type = EDG_BOH_develpment_storage_production
+					value = 2
+				}
+			}
+			else_if = {
+				limit = {
+					mission_completed = EDG_BOH_mission_commune_1_19
+				}
+				add_government_power = {
+					mechanic_type = EDG_BOH_develpment_storage_tax_mechanic
+					power_type = EDG_BOH_develpment_storage_tax
+					value = 1
+				}
+				add_government_power = {
+					mechanic_type = EDG_BOH_develpment_storage_production_mechanic
+					power_type = EDG_BOH_develpment_storage_production
+					value = 1
+				}
+			}
+		}
+	}
+	EDG_BOH_commune_apply_integration_effect = yes
+}
+
+# 塔波尔/毕卡特公社：切换圣杯远征战区并重新锁定其余战区枢纽（国家作用域，参数 theater = 2..5）
+EDG_BOH_set_tapol_theater_effect = {
+	clr_country_flag = EDG_BOH_tapol_theater_2_flag
+	clr_country_flag = EDG_BOH_tapol_theater_3_flag
+	clr_country_flag = EDG_BOH_tapol_theater_4_flag
+	clr_country_flag = EDG_BOH_tapol_theater_5_flag
+	set_country_flag = EDG_BOH_tapol_theater_$theater$_flag
+	set_country_flag = EDG_BOH_tapol_theater_locked_flag
+	swap_non_generic_missions = yes
+}
+

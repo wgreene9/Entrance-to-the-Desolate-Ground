@@ -63,6 +63,7 @@ country_event = {
 		ai = no
 		NOT = {
 			OR = {
+				tag = BOH
 				tag = KTP
 				tag = FDM
 				tag = LBV  

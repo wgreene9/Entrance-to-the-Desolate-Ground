@@ -856,6 +856,22 @@ guiTypes = {
 				}
 
 				guiButtonType = {
+					name = "EDG_BOH_province_add_batch_button"
+					position = { x= 450 y = 24 }
+					quadTextureSprite ="GFX_concentrate_development"
+					scripted = yes
+					clicksound = click
+				}
+
+				guiButtonType = {
+					name = "EDG_BOH_province_sub_batch_button"
+					position = { x= 450 y = 24 }
+					quadTextureSprite ="GFX_concentrate_development"
+					scripted = yes
+					clicksound = click
+				}
+
+				guiButtonType = {
 					name = "EDG_BOH_province_control_button"
 					position = { x= 450 y = 60 }
 					quadTextureSprite ="GFX_concentrate_development"
@@ -1889,6 +1905,21 @@ guiTypes = {
                 scripted = yes
                 clicksound = click
             }
+			#BOH
+			guiButtonType = {
+				name = "EDG_BOH_guerrilla_recapture_button"
+				position = { x = 193 y = 520 }
+				quadTextureSprite ="GFX_EDG_development_button_manpower"
+				scripted = yes
+				clicksound = click
+			}
+			guiButtonType = {
+				name = "EDG_BOH_guerrilla_siege_raid_button"
+				position = { x = 193 y = 520 }
+				quadTextureSprite ="GFX_EDG_development_button_manpower"
+				scripted = yes
+				clicksound = click
+			}
 			#TODO make a nice button
 			guiButtonType = {
 				name ="tradepost_button"
@@ -5009,13 +5040,13 @@ guiTypes = {
 				}
 				guiButtonType = {
 					name ="EDG_FRN_building_1_1"
-					quadTextureSprite = "GFX_temple"
+					quadTextureSprite = "GFX_cathedral"
 					position = { x = 25 y = 68 }
 					scripted = yes
 				}
 				guiButtonType = {
 					name ="EDG_FRN_building_1_2"
-					quadTextureSprite = "GFX_cathedral"
+					quadTextureSprite = "GFX_EDG_grand_church"
 					position = { x = 25 y = 68 }
 					scripted = yes
 				}
@@ -7301,6 +7332,20 @@ guiTypes = {
 			}
 			guiButtonType = {
 				name = "EDG_FOI_UCI_GUI_province_ability_9"
+				position = { x = 230 y = 530 }
+				quadTextureSprite ="GFX_EDG_development_button_manpower"
+				scripted = yes
+				clicksound = click
+			}
+			guiButtonType = {
+				name = "EDG_BOH_build_baseball"
+				position = { x = 230 y = 530 }
+				quadTextureSprite ="GFX_EDG_development_button_manpower"
+				scripted = yes
+				clicksound = click
+			}
+			guiButtonType = {
+				name = "EDG_BOH_remove_baseball"
 				position = { x = 230 y = 530 }
 				quadTextureSprite ="GFX_EDG_development_button_manpower"
 				scripted = yes

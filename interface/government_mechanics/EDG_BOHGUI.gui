@@ -23,7 +23,7 @@ guiTypes = {
 		}
 	}
 	windowType = { # Copied and adjusted from government_interaction_type, visible as the interaction specifies this, has cost_type specified to the power, and the power doesn't have a UI
-		name = "EDG_BOH_develpment_storage_prodcution_mech"
+		name = "EDG_BOH_develpment_storage_production_mech"
 		size = { x = 254 y = 25 }
 		backGround = ""
 		moveable = 1

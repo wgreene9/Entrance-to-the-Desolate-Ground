@@ -1,4 +1,4 @@
-version="1.254"
+version="1.314"
 tags={
 	"Alternative History"
 	"Map"
@@ -34,5 +34,4 @@ replace_path="gfx/loadingscreens"
 picture="thumbnail.png"
 name="归墟之门"
 supported_version="v1.37.5.0"
-path="C:/Users/17902/Documents/Paradox Interactive/Europa Universalis IV/mod/EDG2"
 remote_file_id="3047072888"

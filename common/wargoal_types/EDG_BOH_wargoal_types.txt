@@ -1,0 +1,264 @@
+take_province_EDG_BOH_prague = {
+	type = take_province
+
+	attacker = {
+		badboy_factor = 1
+		prestige_factor = 2
+		peace_cost_factor = 1
+
+		allowed_provinces = {
+			province_id = 266
+		}
+		allowed_provinces_are_eligible = yes
+
+		peace_options = {
+			po_gold
+			po_concede_defeat
+		}
+
+		deny_annex = yes
+		prov_desc = EDG_BOH_PRAGUE_PROVS
+	}
+
+	defender = {
+		badboy_factor = 1
+		prestige_factor = 1
+		peace_cost_factor = 1
+
+		peace_options = {
+			po_gold
+			po_concede_defeat
+		}
+
+		deny_annex = yes
+	}
+
+	war_name = EDG_BOH_SIXTH_CRUSADE_WAR_NAME
+}
+
+# 塔波尔/毕卡特公社：五大战区远征战争目标（基于 take_claim 范式，常规割地分数 +1000%）
+take_claim_EDG_BOH_expedition_1 = {
+	type = take_province
+
+	attacker = {
+		badboy_factor = 1.0
+		prestige_factor = 1
+		peace_cost_factor = 11.0
+
+		allowed_provinces = {
+			EDG_BOH_expedition_theater_1_province_trigger = yes
+			OR = {
+				is_claim = ROOT
+				is_permanent_claim = ROOT
+			}
+		}
+
+		peace_options = {
+			po_demand_provinces
+		}
+
+		prov_desc = ALL_CLAIMS
+	}
+
+	defender = {
+		badboy_factor = 1.0
+		prestige_factor = 1
+		peace_cost_factor = 1.0
+
+		allowed_provinces = {
+			OR = {
+				is_claim = FROM
+				is_core = FROM
+			}
+		}
+
+		peace_options = {
+			po_demand_provinces
+		}
+
+		prov_desc = ALL_CLAIMS
+	}
+
+	war_name = CLAIM_WAR_NAME
+}
+
+take_claim_EDG_BOH_expedition_2 = {
+	type = take_province
+
+	attacker = {
+		badboy_factor = 1.0
+		prestige_factor = 1
+		peace_cost_factor = 11.0
+
+		allowed_provinces = {
+			EDG_BOH_expedition_theater_2_province_trigger = yes
+			OR = {
+				is_claim = ROOT
+				is_permanent_claim = ROOT
+			}
+		}
+
+		peace_options = {
+			po_demand_provinces
+		}
+
+		prov_desc = ALL_CLAIMS
+	}
+
+	defender = {
+		badboy_factor = 1.0
+		prestige_factor = 1
+		peace_cost_factor = 1.0
+
+		allowed_provinces = {
+			OR = {
+				is_claim = FROM
+				is_core = FROM
+			}
+		}
+
+		peace_options = {
+			po_demand_provinces
+		}
+
+		prov_desc = ALL_CLAIMS
+	}
+
+	war_name = CLAIM_WAR_NAME
+}
+
+take_claim_EDG_BOH_expedition_3 = {
+	type = take_province
+
+	attacker = {
+		badboy_factor = 1.0
+		prestige_factor = 1
+		peace_cost_factor = 11.0
+
+		allowed_provinces = {
+			EDG_BOH_expedition_theater_3_province_trigger = yes
+			OR = {
+				is_claim = ROOT
+				is_permanent_claim = ROOT
+			}
+		}
+
+		peace_options = {
+			po_demand_provinces
+		}
+
+		prov_desc = ALL_CLAIMS
+	}
+
+	defender = {
+		badboy_factor = 1.0
+		prestige_factor = 1
+		peace_cost_factor = 1.0
+
+		allowed_provinces = {
+			OR = {
+				is_claim = FROM
+				is_core = FROM
+			}
+		}
+
+		peace_options = {
+			po_demand_provinces
+		}
+
+		prov_desc = ALL_CLAIMS
+	}
+
+	war_name = CLAIM_WAR_NAME
+}
+
+take_claim_EDG_BOH_expedition_4 = {
+	type = take_province
+
+	attacker = {
+		badboy_factor = 1.0
+		prestige_factor = 1
+		peace_cost_factor = 11.0
+
+		allowed_provinces = {
+			EDG_BOH_expedition_theater_4_province_trigger = yes
+			OR = {
+				is_claim = ROOT
+				is_permanent_claim = ROOT
+			}
+		}
+
+		peace_options = {
+			po_demand_provinces
+		}
+
+		prov_desc = ALL_CLAIMS
+	}
+
+	defender = {
+		badboy_factor = 1.0
+		prestige_factor = 1
+		peace_cost_factor = 1.0
+
+		allowed_provinces = {
+			OR = {
+				is_claim = FROM
+				is_core = FROM
+			}
+		}
+
+		peace_options = {
+			po_demand_provinces
+		}
+
+		prov_desc = ALL_CLAIMS
+	}
+
+	war_name = CLAIM_WAR_NAME
+}
+
+take_claim_EDG_BOH_expedition_5 = {
+	type = take_province
+
+	attacker = {
+		badboy_factor = 1.0
+		prestige_factor = 1
+		peace_cost_factor = 11.0
+
+		allowed_provinces = {
+			EDG_BOH_expedition_theater_5_province_trigger = yes
+			OR = {
+				is_claim = ROOT
+				is_permanent_claim = ROOT
+			}
+		}
+
+		peace_options = {
+			po_demand_provinces
+		}
+
+		prov_desc = ALL_CLAIMS
+	}
+
+	defender = {
+		badboy_factor = 1.0
+		prestige_factor = 1
+		peace_cost_factor = 1.0
+
+		allowed_provinces = {
+			OR = {
+				is_claim = FROM
+				is_core = FROM
+			}
+		}
+
+		peace_options = {
+			po_demand_provinces
+		}
+
+		prov_desc = ALL_CLAIMS
+	}
+
+	war_name = CLAIM_WAR_NAME
+}
+

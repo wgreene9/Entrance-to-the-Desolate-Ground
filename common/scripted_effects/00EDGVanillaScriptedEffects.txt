@@ -130,6 +130,26 @@ pick_random_estate_if_present = {
 			$estate_action$ = estate_eunuchs
 			]
 		}
+		1 = {
+			trigger = {
+				has_estate = estate_qizilbash
+				NOT = { has_country_flag = estate_qizilbash_$flag$ }
+			}
+			set_country_flag = estate_qizilbash_$flag$
+			[[estate_action]
+			$estate_action$ = estate_qizilbash
+			]
+		}
+		1 = {
+			trigger = {
+				has_estate = estate_ghulams
+				NOT = { has_country_flag = estate_ghulams_$flag$ }
+			}
+			set_country_flag = estate_ghulams_$flag$
+			[[estate_action]
+			$estate_action$ = estate_ghulams
+			]
+		}
 		1 = { #将自己的阶层加入随机列表
 			trigger = {
 				has_estate = estate_rig_knightage

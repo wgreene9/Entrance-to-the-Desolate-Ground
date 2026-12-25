@@ -68,20 +68,18 @@ country_event = {#西吉斯蒙德驾崩
       break_union = HUN
       if = {
         limit = { 
-          has_country_flag = EDG_BOH_mission_3_3_mei_keep
+          NOT = {
+            has_country_flag = EDG_BOH_mission_3_3_mei_keep
+          }
         }
-        clr_country_flag = EDG_BOH_mission_3_3_mei_keep
-      }
-      else = {
         MEI = { grant_independence = yes }
       }
       if = {
         limit = { 
-          has_country_flag = EDG_BOH_mission_3_3_h07_keep
+          NOT = {
+            has_country_flag = EDG_BOH_mission_3_3_h07_keep
+          }
         }
-        clr_country_flag = EDG_BOH_mission_3_3_h07_keep
-      }
-      else = {
         H07 = { grant_independence = yes }
       }
       HUN = {
@@ -174,6 +172,12 @@ country_event = {#西吉斯蒙德驾崩
           }
         }
       }
+    }
+  }
+  after = {
+    hidden_effect = {
+      clr_country_flag = EDG_BOH_mission_3_3_mei_keep
+      clr_country_flag = EDG_BOH_mission_3_3_h07_keep
     }
   }
 }

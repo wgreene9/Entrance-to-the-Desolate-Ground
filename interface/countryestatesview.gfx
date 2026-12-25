@@ -144,7 +144,7 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_estates_icons_colour-stroke"
 		texturefile = "gfx/interface/estates_icons_colour-stroke.dds"
-		noOfFrames = 27
+		noOfFrames = 28
 		loadType = "INGAME"
 	}
 

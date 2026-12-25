@@ -1,6 +1,5 @@
 EDG_BOH_inversion_of_tarot = {
 	potential = {
-		always = no
 		OR = {
 			was_tag = BOH
 			tag = BOH
@@ -8,24 +7,98 @@ EDG_BOH_inversion_of_tarot = {
 		religion = hussite
 		has_global_flag = EDG_BOH_rise_of_tapol_flag
 		is_subject = no
+		NOT = {
+			has_country_flag = EDG_BOH_inversion_of_tarot_end_flag
+		}
 	}
+	# 只发生在波希米亚：满足 potential 后灾难必然到来
 	can_start = {
-		religion = hussite
+		always = yes
 	}
+	# 只在决战分出胜负（战果事件落下 EDG_BOH_tarot_resolved_flag）、或国家不再是胡斯派时结束
 	can_stop = {
-		
-	}
-	can_end = {
+		# OR = {
+		# 	has_country_flag = EDG_BOH_tarot_resolved_flag
+		# 	NOT = { religion = hussite }
+		# }
 		always = no
 	}
+	can_end = {
+		if = {
+			limit = { 
+				religion = hussite
+			}
+			if = {
+				limit = { 
+					NOT = {
+						has_country_flag = EDG_BOH_tarot_resolved_flag
+					}
+				}
+				custom_trigger_tooltip = {
+					tooltip = EDG_BOH_inversion_of_tarot_can_end_tt
+					has_country_flag = EDG_BOH_tarot_resolved_flag
+				}
+			}
+		}
+		else = { #由于灾难是过月结算，因此此处仅作展示
+			NOT = {
+				religion = hussite
+			}
+		}
+	}
+	# events 固定每月触发；random_events 按权重随机，权重除以总权重即为当月概率
 	on_monthly = {
-		
+		events = {
+			EDG_BOHDisasterEvents.300
+		}
+		random_events = {
+			5740 = 0   # 随机事件合计 640，空触发 5740，每月十分之一概率
+			20 = EDG_BOHDisasterEvents.302
+			20 = EDG_BOHDisasterEvents.303
+			20 = EDG_BOHDisasterEvents.304
+			20 = EDG_BOHDisasterEvents.305
+			20 = EDG_BOHDisasterEvents.306
+			20 = EDG_BOHDisasterEvents.307
+			20 = EDG_BOHDisasterEvents.308
+			20 = EDG_BOHDisasterEvents.309
+			20 = EDG_BOHDisasterEvents.310
+			20 = EDG_BOHDisasterEvents.311
+			20 = EDG_BOHDisasterEvents.312
+			20 = EDG_BOHDisasterEvents.313
+			20 = EDG_BOHDisasterEvents.314
+			20 = EDG_BOHDisasterEvents.315
+			20 = EDG_BOHDisasterEvents.316
+			20 = EDG_BOHDisasterEvents.317
+			20 = EDG_BOHDisasterEvents.318
+			10 = EDG_BOHDisasterEvents.320
+			10 = EDG_BOHDisasterEvents.321
+			10 = EDG_BOHDisasterEvents.322
+			10 = EDG_BOHDisasterEvents.323
+			10 = EDG_BOHDisasterEvents.324
+			10 = EDG_BOHDisasterEvents.325
+			10 = EDG_BOHDisasterEvents.326
+			10 = EDG_BOHDisasterEvents.327
+			20 = EDG_BOHDisasterEvents.330
+			20 = EDG_BOHDisasterEvents.331
+			20 = EDG_BOHDisasterEvents.332
+			20 = EDG_BOHDisasterEvents.333
+			20 = EDG_BOHDisasterEvents.334
+			20 = EDG_BOHDisasterEvents.335
+			20 = EDG_BOHDisasterEvents.336
+			20 = EDG_BOHDisasterEvents.337
+			20 = EDG_BOHDisasterEvents.338
+			20 = EDG_BOHDisasterEvents.339
+			10 = EDG_BOHDisasterEvents.350
+			10 = EDG_BOHDisasterEvents.351
+			10 = EDG_BOHDisasterEvents.352
+			10 = EDG_BOHDisasterEvents.353
+		}
 	}
 	modifier = {
 		stability_cost_modifier = 1
 		land_forcelimit_modifier = -0.5
-		global_manpower_modifier = -0.5
-		global_unrest = 5
+		global_manpower_modifier = -1
+		manpower_recovery_speed = -1
 	}
 	progress = {
 		modifier = {
@@ -34,5 +107,53 @@ EDG_BOH_inversion_of_tarot = {
 		}
 	}
 	on_start = EDG_BOHDisasterEvents.0
-	on_end = ""
+	on_end = EDG_BOHDisasterEvents.400
+}
+
+EDG_BOH_sixth_crusade = {
+	potential = {
+		OR = {
+			tag = BOH
+			was_tag = BOH
+		}
+		has_country_flag = EDG_BOH_sixth_crusade_active_flag
+		NOT = {
+			has_country_flag = EDG_BOH_sixth_crusade_ended_flag
+		}
+	}
+	can_start = {
+		has_country_flag = EDG_BOH_sixth_crusade_active_flag
+	}
+	progress = {
+		modifier = {
+			factor = 100
+			always = yes
+		}
+	}
+	can_stop = {
+		always = no
+	}
+	can_end = {
+		OR = {
+			has_country_flag = EDG_BOH_sixth_crusade_victory_flag
+			has_country_flag = EDG_BOH_sixth_crusade_defeat_flag
+		}
+	}
+	modifier = {
+		defensiveness = -0.25
+		land_forcelimit_modifier = -10
+		mercenary_manpower = -10
+		land_maintenance_modifier = 10
+		fort_maintenance_modifier = -1
+		global_unrest = -10
+		hostile_attrition = 3
+		war_exhaustion = -0.5
+	}
+	on_start = EDG_BOHDisasterEvents.605
+	on_end = EDG_BOHDisasterEvents.610
+	on_monthly = {
+		events = {
+			EDG_BOHDisasterEvents.607
+		}
+	}
 }

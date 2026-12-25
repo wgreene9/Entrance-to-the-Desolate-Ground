@@ -541,15 +541,15 @@ on_yearly_pulse = {
 			share = -1
 		}
 	}
-	if = {
-		limit = {
-			ai = yes
-			adm_power = 800
-			has_country_modifier = EDG_flavor_Price_Revolution_0_a_modifier
-		}
-		add_adm_tech = 1
-		add_adm_power = -800
-	}
+	# if = {
+	# 	limit = {
+	# 		ai = yes
+	# 		adm_power = 800
+	# 		has_country_modifier = EDG_flavor_Price_Revolution_0_a_modifier
+	# 	}
+	# 	add_adm_tech = 1
+	# 	add_adm_power = -800
+	# }
 	events = {
 		EDG_DLC_check_event.4
 		EDG_DLC_check_event.5

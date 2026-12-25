@@ -55,11 +55,11 @@ custom_window = {
 			from = {
 				has_country_flag = EDG_enable_manpower_building_window_flag
 			}
-			OR = {
-				owner = {
+			owner = {
+				OR = {
 					is_subject_of = from
+					tag = from
 				}
-				province_id = 38
 			}
 		}
 	}
@@ -87,11 +87,13 @@ custom_button = {
 	trigger = {
 		EDG_FRN_building_trigger = {
 			manpower = 1
+			adm = 1
 		}
 	}
 	effect = {
 		EDG_FRN_build_building = {
 			manpower = 1
+			adm = 1
 			building = temple
 		}
 	}
@@ -105,11 +107,13 @@ custom_button = {
 	trigger = {
 		EDG_FRN_building_trigger = {
 			manpower = 3
+			adm = 3
 		}
 	}
 	effect = {
 		EDG_FRN_build_building = {
 			manpower = 3
+			adm = 3
 			building = cathedral
 		}
 	}
@@ -126,6 +130,7 @@ custom_button = {
 	trigger = {
 		EDG_FRN_building_trigger = {
 			manpower = 5
+			adm = 5
 		}
 		if = {
 			limit = { 
@@ -139,6 +144,7 @@ custom_button = {
 	effect = {
 		EDG_FRN_build_building = {
 			manpower = 5
+			adm = 5
 			building = EDG_grand_church
 		}
 	}
@@ -167,11 +173,13 @@ custom_button = {
 		}
 		EDG_FRN_building_trigger = {
 			manpower = 1
+			dip = 1
 		}
 	}
 	effect = {
 		EDG_FRN_build_building = {
 			manpower = 1
+			dip = 1
 			building = workshop
 		}
 	}
@@ -185,11 +193,13 @@ custom_button = {
 	trigger = {
 		EDG_FRN_building_trigger = {
 			manpower = 4
+			dip = 4
 		}
 	}
 	effect = {
 		EDG_FRN_build_building = {
 			manpower = 4
+			dip = 4
 			building = counting_house
 		}
 	}
@@ -206,6 +216,7 @@ custom_button = {
 	trigger = {
 		EDG_FRN_building_trigger = {
 			manpower = 7.5
+			dip = 7
 		}
 		if = {
 			limit = { 
@@ -219,6 +230,7 @@ custom_button = {
 	effect = {
 		EDG_FRN_build_building = {
 			manpower = 7.5
+			dip = 7
 			building = EDG_guild
 		}
 	}
@@ -238,11 +250,13 @@ custom_button = {
 	trigger = {
 		EDG_FRN_building_trigger = {
 			manpower = 1
+			mil = 1
 		}
 	}
 	effect = {
 		EDG_FRN_build_building = {
 			manpower = 1
+			mil = 1
 			building = barracks
 		}
 	}
@@ -256,11 +270,13 @@ custom_button = {
 	trigger = {
 		EDG_FRN_building_trigger = {
 			manpower = 3
+			mil = 3
 		}
 	}
 	effect = {
 		EDG_FRN_build_building = {
 			manpower = 3
+			mil = 3
 			building = training_fields
 		}
 	}
@@ -278,6 +294,7 @@ custom_button = {
 	trigger = {
 		EDG_FRN_building_trigger = {
 			manpower = 5
+			mil = 5
 		}
 		if = {
 			limit = { 
@@ -292,6 +309,7 @@ custom_button = {
 	effect = {
 		EDG_FRN_build_building = {
 			manpower = 5
+			mil = 5
 			building = EDG_station
 		}
 	}
@@ -311,11 +329,13 @@ custom_button = {
 	trigger = {
 		EDG_FRN_building_trigger = {
 			manpower = 2
+			mil = 2
 		}
 	}
 	effect = {
 		EDG_FRN_build_building = {
 			manpower = 2
+			mil = 2
 			building = regimental_camp
 		}
 	}
@@ -329,11 +349,13 @@ custom_button = {
 	trigger = {
 		EDG_FRN_building_trigger = {
 			manpower = 4
+			mil = 4
 		}
 	}
 	effect = {
 		EDG_FRN_build_building = {
 			manpower = 4
+			mil = 4
 			building = conscription_center
 		}
 	}
@@ -350,6 +372,7 @@ custom_button = {
 	trigger = {
 		EDG_FRN_building_trigger = {
 			manpower = 7.5
+			mil = 7
 		}
 		if = {
 			limit = { 
@@ -364,6 +387,7 @@ custom_button = {
 	effect = {
 		EDG_FRN_build_building = {
 			manpower = 7.5
+			mil = 7
 			building = EDG_arsenal
 		}
 	}
@@ -383,11 +407,13 @@ custom_button = {
 	trigger = {
 		EDG_FRN_building_trigger = {
 			manpower = 1
+			dip = 1
 		}
 	}
 	effect = {
 		EDG_FRN_build_building = {
 			manpower = 1
+			dip = 1
 			building = marketplace
 		}
 	}
@@ -401,11 +427,13 @@ custom_button = {
 	trigger = {
 		EDG_FRN_building_trigger = {
 			manpower = 3
+			dip = 3
 		}
 	}
 	effect = {
 		EDG_FRN_build_building = {
 			manpower = 3
+			dip = 3
 			building = trade_depot
 		}
 	}
@@ -422,6 +450,7 @@ custom_button = {
 	trigger = {
 		EDG_FRN_building_trigger = {
 			manpower = 4
+			dip = 4
 		}
 		if = {
 			limit = { 
@@ -436,6 +465,7 @@ custom_button = {
 	effect = {
 		EDG_FRN_build_building = {
 			manpower = 4
+			dip = 4
 			building = stock_exchange
 		}
 	}
@@ -468,11 +498,13 @@ custom_button = {  #GFX_fort0
 	trigger = {
 		EDG_FRN_building_trigger = {
 			manpower = 2
+			mil = 2
 		}
 	}
 	effect = {
 		EDG_FRN_build_building = {
 			manpower = 2
+			mil = 2
 			building = fort_15th
 		}
 	}
@@ -498,11 +530,13 @@ custom_button = {  #GFX_fort0
 	trigger = {
 		EDG_FRN_building_trigger = {
 			manpower = 4
+			mil = 4
 		}
 	}
 	effect = {
 		EDG_FRN_build_building = {
 			manpower = 4
+			mil = 4
 			building = fort_16th
 		}
 	}
@@ -528,11 +562,13 @@ custom_button = {  #GFX_fort0
 	trigger = {
 		EDG_FRN_building_trigger = {
 			manpower = 6
+			mil = 6
 		}
 	}
 	effect = {
 		EDG_FRN_build_building = {
 			manpower = 6
+			mil = 6
 			building = fort_17th
 		}
 	}
@@ -561,6 +597,7 @@ custom_button = {  #GFX_fort0
 	trigger = {
 		EDG_FRN_building_trigger = {
 			manpower = 8
+			mil = 8
 		}
 		if = {
 			limit = { 
@@ -574,6 +611,7 @@ custom_button = {  #GFX_fort0
 	effect = {
 		EDG_FRN_build_building = {
 			manpower = 8
+			mil = 8
 			building = fort_18th
 		}
 	}
@@ -612,6 +650,7 @@ custom_button = { #GFX_manufactory
 		}
 		EDG_FRN_building_trigger = {
 			manpower = 5
+			dip = 5
 		}
 		if = {
 			limit = { 
@@ -731,6 +770,7 @@ custom_button = { #GFX_manufactory
 			}
 			EDG_FRN_build_building = {
 				manpower = 5
+				dip = 5
 				building = wharf
 			}
 		}
@@ -743,6 +783,7 @@ custom_button = { #GFX_manufactory
 			}
 			EDG_FRN_build_building = {
 				manpower = 5
+				dip = 5
 				building = weapons
 			}
 		}
@@ -757,6 +798,7 @@ custom_button = { #GFX_manufactory
 			}
 			EDG_FRN_build_building = {
 				manpower = 5
+				dip = 5
 				building = textile
 			}
 		}
@@ -773,6 +815,7 @@ custom_button = { #GFX_manufactory
 			}
 			EDG_FRN_build_building = {
 				manpower = 5
+				dip = 5
 				building = plantations
 			}
 		}
@@ -789,6 +832,7 @@ custom_button = { #GFX_manufactory
 			}
 			EDG_FRN_build_building = {
 				manpower = 5
+				dip = 5
 				building = tradecompany
 			}
 		}
@@ -802,6 +846,7 @@ custom_button = { #GFX_manufactory
 			}
 			EDG_FRN_build_building = {
 				manpower = 5
+				dip = 5
 				building = farm_estate
 			}
 		}
@@ -817,6 +862,7 @@ custom_button = { #GFX_manufactory
 			}
 			EDG_FRN_build_building = {
 				manpower = 5
+				dip = 5
 				building = mills
 			}
 		}
@@ -856,11 +902,13 @@ custom_button = { #GFX_ramparts
 		}
 		EDG_FRN_building_trigger = {
 			manpower = 5
+			mil = 5
 		}
 	}
 	effect = {
 		EDG_FRN_build_building = {
 			manpower = 5
+			mil = 5
 			building = ramparts
 		}
 	}
@@ -892,7 +940,9 @@ custom_button = { #GFX_courthouse
 	trigger = {
 		if = {
 			limit = { 
-				has_government_mechanic = EDG_FRN_construction_attainments_mechanic
+				from = {
+					has_government_mechanic = EDG_FRN_construction_attainments_mechanic
+				}
 			}
 			from = {
 				has_government_power = {
@@ -902,15 +952,33 @@ custom_button = { #GFX_courthouse
 				}
 			}
 		}
-		EDG_FRN_can_build_trigger = yes
-		from = {
-			manpower = 2.5
+		if = {
+			limit = { 
+				from = {
+					has_government_mechanic = EDG_BOH_develpment_storage_tax_mechanic
+				}
+			}
+			from = {
+				has_government_power = {
+					mechanic_type = EDG_BOH_develpment_storage_tax_mechanic
+					power_type = EDG_BOH_develpment_storage_tax
+					value = 2
+				}
+			}
 		}
+		else = {
+			from = {
+				manpower = 2.5
+			}
+		}
+		EDG_FRN_can_build_trigger = yes
+		
 		development = 15
 	}
 	effect = {
 		EDG_FRN_build_building = {
 			manpower = 2.5
+			adm = 2
 			building = EDG_mini_square
 		}
 	}
@@ -938,14 +1006,31 @@ custom_button = { #GFX_courthouse
 	}
 	trigger = {
 		EDG_FRN_can_build_trigger = yes
-		from = {
-			manpower = 5
+		if = {
+			limit = { 
+				from = {
+					has_government_mechanic = EDG_BOH_develpment_storage_tax_mechanic
+				}
+			}
+			from = {
+				has_government_power = {
+					mechanic_type = EDG_BOH_develpment_storage_tax_mechanic
+					power_type = EDG_BOH_develpment_storage_tax
+					value = 5
+				}
+			}
+		}
+		else = {
+			from = {
+				manpower = 5
+			}
 		}
 		development = 20
 	}
 	effect = {
 		EDG_FRN_build_building = {
 			manpower = 5
+			adm = 5
 			building = EDG_center_square
 		}
 	}
@@ -973,8 +1058,24 @@ custom_button = { #GFX_courthouse
 	}
 	trigger = {
 		EDG_FRN_can_build_trigger = yes
-		from = {
-			manpower = 7.5
+		if = {
+			limit = { 
+				from = {
+					has_government_mechanic = EDG_BOH_develpment_storage_tax_mechanic
+				}
+			}
+			from = {
+				has_government_power = {
+					mechanic_type = EDG_BOH_develpment_storage_tax_mechanic
+					power_type = EDG_BOH_develpment_storage_tax
+					value = 7
+				}
+			}
+		}
+		else = {
+			from = {
+				manpower = 7.5
+			}
 		}
 		development = 25
 		if = {
@@ -989,6 +1090,7 @@ custom_button = { #GFX_courthouse
 	effect = {
 		EDG_FRN_build_building = {
 			manpower = 7.5
+			adm = 7
 			building = EDG_big_square
 		}
 	}
@@ -1021,8 +1123,24 @@ custom_button = { #
 			}
 			has_idea_group = infrastructure_ideas
 		}
-		from = {
-			manpower = 2.5
+		if = {
+			limit = { 
+				from = {
+					has_government_mechanic = EDG_BOH_develpment_storage_tax_mechanic
+				}
+			}
+			from = {
+				has_government_power = {
+					mechanic_type = EDG_BOH_develpment_storage_tax_mechanic
+					power_type = EDG_BOH_develpment_storage_tax
+					value = 2
+				}
+			}
+		}
+		else = {
+			from = {
+				manpower = 2.5
+			}
 		}
 		EDG_FRN_can_build_trigger = yes
 		any_neighbor_province = {
@@ -1038,8 +1156,24 @@ custom_button = { #
 		}
 	}
 	effect = {
-		from = {
-			add_manpower = -2.5
+		if = {
+			limit = { 
+				from = {
+					has_government_mechanic = EDG_BOH_develpment_storage_tax_mechanic
+				}
+			}
+			from = {
+				add_government_power = {
+					mechanic_type = EDG_BOH_develpment_storage_tax_mechanic
+					power_type = EDG_BOH_develpment_storage_tax
+					value = -2
+				}
+			}
+		}
+		else = {
+			from = {
+				add_manpower = -2.5
+			}
 		}
 		custom_tooltip = EDG_SPACE_TT
 		if = {
@@ -1080,10 +1214,27 @@ custom_button = { #
 	}
 	trigger = {
 		from = {
-			has_government_power = {
-				mechanic_type = EDG_FRN_construction_attainments_mechanic
-				power_type = EDG_FRN_construction_attainments
-				value = 20
+			if = {
+				limit = {
+					has_government_mechanic = EDG_FRN_construction_attainments_mechanic
+				}
+				has_government_power = {
+					mechanic_type = EDG_FRN_construction_attainments_mechanic
+					power_type = EDG_FRN_construction_attainments
+					value = 20
+				}
+			}
+			else_if = {
+				limit = {
+					has_country_flag = EDG_enable_expand_building_group_flag
+					NOT = {
+						has_country_flag = EDG_enable_expand_building_saw_mill_flag
+					}
+				}
+				custom_trigger_tooltip = {
+					tooltip = EDG_expand_building_locked_tooltiip
+					has_country_flag = EDG_enable_expand_building_saw_mill_flag
+				}
 			}
 		}
 		OR = {
@@ -1092,6 +1243,7 @@ custom_button = { #
 		}
 		EDG_FRN_building_trigger = {
 			manpower = 5
+			dip = 5
 		}
 		if = {
 			limit = {
@@ -1105,6 +1257,7 @@ custom_button = { #
 	effect = {
 		EDG_FRN_build_building = {
 			manpower = 5
+			dip = 5
 			building = EDG_saw_mill
 		}
 	}
@@ -1128,10 +1281,27 @@ custom_button = { #
 	}
 	trigger = {
 		from = {
-			has_government_power = {
-				mechanic_type = EDG_FRN_construction_attainments_mechanic
-				power_type = EDG_FRN_construction_attainments
-				value = 20
+			if = {
+				limit = {
+					has_government_mechanic = EDG_FRN_construction_attainments_mechanic
+				}
+				has_government_power = {
+					mechanic_type = EDG_FRN_construction_attainments_mechanic
+					power_type = EDG_FRN_construction_attainments
+					value = 20
+				}
+			}
+			else_if = {
+				limit = {
+					has_country_flag = EDG_enable_expand_building_group_flag
+					NOT = {
+						has_country_flag = EDG_enable_expand_building_mine_flag
+					}
+				}
+				custom_trigger_tooltip = {
+					tooltip = EDG_expand_building_locked_tooltiip
+					has_country_flag = EDG_enable_expand_building_mine_flag
+				}
 			}
 		}
 		OR = {
@@ -1142,6 +1312,7 @@ custom_button = { #
 		base_production = 6
 		EDG_FRN_building_trigger = {
 			manpower = 5
+			dip = 5
 		}
 		if = {
 			limit = {
@@ -1155,6 +1326,7 @@ custom_button = { #
 	effect = {
 		EDG_FRN_build_building = {
 			manpower = 5
+			dip = 5
 			building = EDG_mine
 		}
 	}
@@ -1178,10 +1350,27 @@ custom_button = { #
 	}
 	trigger = {
 		from = {
-			has_government_power = {
-				mechanic_type = EDG_FRN_construction_attainments_mechanic
-				power_type = EDG_FRN_construction_attainments
-				value = 20
+			if = {
+				limit = {
+					has_government_mechanic = EDG_FRN_construction_attainments_mechanic
+				}
+				has_government_power = {
+					mechanic_type = EDG_FRN_construction_attainments_mechanic
+					power_type = EDG_FRN_construction_attainments
+					value = 20
+				}
+			}
+			else_if = {
+				limit = {
+					has_country_flag = EDG_enable_expand_building_group_flag
+					NOT = {
+						has_country_flag = EDG_enable_expand_building_quarry_flag
+					}
+				}
+				custom_trigger_tooltip = {
+					tooltip = EDG_expand_building_locked_tooltiip
+					has_country_flag = EDG_enable_expand_building_quarry_flag
+				}
 			}
 		}
 		OR = {
@@ -1191,6 +1380,7 @@ custom_button = { #
 		base_production = 6
 		EDG_FRN_building_trigger = {
 			manpower = 5
+			dip = 5
 		}
 		if = {
 			limit = {
@@ -1204,6 +1394,7 @@ custom_button = { #
 	effect = {
 		EDG_FRN_build_building = {
 			manpower = 5
+			dip = 5
 			building = EDG_quarry
 		}
 	}
@@ -1227,16 +1418,34 @@ custom_button = { #
 	}
 	trigger = {
 		from = {
-			has_government_power = {
-				mechanic_type = EDG_FRN_construction_attainments_mechanic
-				power_type = EDG_FRN_construction_attainments
-				value = 20
+			if = {
+				limit = {
+					has_government_mechanic = EDG_FRN_construction_attainments_mechanic
+				}
+				has_government_power = {
+					mechanic_type = EDG_FRN_construction_attainments_mechanic
+					power_type = EDG_FRN_construction_attainments
+					value = 20
+				}
+			}
+			else_if = {
+				limit = {
+					has_country_flag = EDG_enable_expand_building_group_flag
+					NOT = {
+						has_country_flag = EDG_enable_expand_building_brewhouse_flag
+					}
+				}
+				custom_trigger_tooltip = {
+					tooltip = EDG_expand_building_locked_tooltiip
+					has_country_flag = EDG_enable_expand_building_brewhouse_flag
+				}
 			}
 		}
 		trade_goods = wine
 		has_building = farm_estate
 		EDG_FRN_building_trigger = {
 			manpower = 5
+			dip = 5
 		}
 		if = {
 			limit = {
@@ -1250,6 +1459,7 @@ custom_button = { #
 	effect = {
 		EDG_FRN_build_building = {
 			manpower = 5
+			dip = 5
 			building = EDG_brewhouse
 		}
 	}
@@ -1273,10 +1483,27 @@ custom_button = { #
 	}
 	trigger = {
 		from = {
-			has_government_power = {
-				mechanic_type = EDG_FRN_construction_attainments_mechanic
-				power_type = EDG_FRN_construction_attainments
-				value = 20
+			if = {
+				limit = { 
+					has_government_mechanic = EDG_FRN_construction_attainments_mechanic
+				}
+				has_government_power = {
+					mechanic_type = EDG_FRN_construction_attainments_mechanic
+					power_type = EDG_FRN_construction_attainments
+					value = 20
+				}
+			}
+			else_if = {
+				limit = {
+					has_country_flag = EDG_enable_expand_building_group_flag
+					NOT = {
+						has_country_flag = EDG_enable_expand_building_artillery_foundry_flag
+					}
+				}
+				custom_trigger_tooltip = {
+					tooltip = EDG_expand_building_locked_tooltiip
+					has_country_flag = EDG_enable_expand_building_artillery_foundry_flag
+				}
 			}
 		}
 		OR = {
@@ -1287,6 +1514,7 @@ custom_button = { #
 		has_building = weapons
 		EDG_FRN_building_trigger = {
 			manpower = 10
+			mil = 10
 		}
 		if = {
 			limit = {
@@ -1300,6 +1528,7 @@ custom_button = { #
 	effect = {
 		EDG_FRN_build_building = {
 			manpower = 10
+			mil = 10
 			building = EDG_artillery_foundry
 		}
 	}
@@ -1332,6 +1561,7 @@ custom_button = { #
 		trade_goods = paper
 		EDG_FRN_building_trigger = {
 			manpower = 5
+			dip = 5
 		}
 		if = {
 			limit = {
@@ -1345,6 +1575,7 @@ custom_button = { #
 	effect = {
 		EDG_FRN_build_building = {
 			manpower = 5
+			dip = 5
 			building = EDG_printing_house
 		}
 	}
@@ -1380,6 +1611,7 @@ custom_button = { #
 		has_building = EDG_fortifications
 		EDG_FRN_building_trigger = {
 			manpower = 10
+			mil = 10
 		}
 		NOT = {
 			area_for_scope_province = {
@@ -1407,6 +1639,7 @@ custom_button = { #
 	effect = {
 		EDG_FRN_build_building = {
 			manpower = 10
+			mil = 10
 			building = EDG_military_base
 		}
 	}
@@ -1430,29 +1663,48 @@ custom_button = { #
 	}
 	trigger = {
 		from = {
-			has_government_power = {
-				mechanic_type = EDG_FRN_construction_attainments_mechanic
-				power_type = EDG_FRN_construction_attainments
-				value = 20
+			if = {
+				limit = { 
+					has_government_mechanic = EDG_FRN_construction_attainments_mechanic
+				}
+				has_government_power = {
+					mechanic_type = EDG_FRN_construction_attainments_mechanic
+					power_type = EDG_FRN_construction_attainments
+					value = 20
+				}
+			}
+			if = {
+				limit = {
+					has_country_flag = EDG_enable_expand_building_group_flag
+					NOT = {
+						has_country_flag = EDG_enable_expand_building_fortress_flag
+					}
+				}
+				custom_trigger_tooltip = {
+					tooltip = EDG_expand_building_locked_tooltiip
+					has_country_flag = EDG_enable_expand_building_fortress_flag
+				}
 			}
 		}
 		has_fort_building_trigger = yes
 		has_building = ramparts
 		EDG_FRN_building_trigger = {
 			manpower = 5
+			mil = 5
 		}
 		if = {
 			limit = {
-				has_building = EDG_printing_house
+				has_building = EDG_fortress
 			}
 			NOT = {
-				has_building = EDG_printing_house
+				has_building = EDG_fortress
 			}
 		}
 	}
 	effect = {
 		EDG_FRN_build_building = {
 			manpower = 5
+			mil = 5
 			building = EDG_fortress
 		}
 	}
@@ -1485,6 +1737,7 @@ custom_button = { #
 		has_building = EDG_fortress
 		EDG_FRN_building_trigger = {
 			manpower = 5
+			mil = 5
 		}
 		if = {
 			limit = {
@@ -1498,6 +1751,7 @@ custom_button = { #
 	effect = {
 		EDG_FRN_build_building = {
 			manpower = 5
+			mil = 5
 			building = EDG_fortifications
 		}
 	}
@@ -1520,11 +1774,29 @@ custom_button = { #
 		}
 	}
 	trigger = {
+		
 		from = {
-			has_government_power = {
-				mechanic_type = EDG_FRN_construction_attainments_mechanic
-				power_type = EDG_FRN_construction_attainments
-				value = 20
+			if = {
+				limit = {
+					has_government_mechanic = EDG_FRN_construction_attainments_mechanic
+				}
+				has_government_power = {
+					mechanic_type = EDG_FRN_construction_attainments_mechanic
+					power_type = EDG_FRN_construction_attainments
+					value = 20
+				}
+			}
+			else_if = {
+				limit = {
+					has_country_flag = EDG_enable_expand_building_group_flag
+					NOT = {
+						has_country_flag = EDG_enable_expand_building_pasture_flag
+					}
+				}
+				custom_trigger_tooltip = {
+					tooltip = EDG_expand_building_locked_tooltiip
+					has_country_flag = EDG_enable_expand_building_pasture_flag
+				}
 			}
 		}
 		OR = {
@@ -1533,6 +1805,7 @@ custom_button = { #
 		}
 		EDG_FRN_building_trigger = {
 			manpower = 5
+			dip = 5
 		}
 		if = {
 			limit = {
@@ -1546,6 +1819,7 @@ custom_button = { #
 	effect = {
 		EDG_FRN_build_building = {
 			manpower = 5
+			dip = 5
 			building = EDG_pasture
 		}
 	}
@@ -1555,7 +1829,10 @@ custom_button = {
 	tooltip = EDG_RFN_next_page.tt
 	potential = { 
 		from = {
-			has_government_mechanic = EDG_FRN_construction_attainments_mechanic
+			OR = {
+				has_government_mechanic = EDG_FRN_construction_attainments_mechanic
+				has_country_flag = EDG_enable_expand_building_group_flag
+			}
 		}
 	}
 	trigger = {
@@ -1586,7 +1863,10 @@ custom_button = {
 	tooltip = EDG_RFN_last_page.tt
 	potential = { 
 		from = {
-			has_government_mechanic = EDG_FRN_construction_attainments_mechanic
+			OR = {
+				has_government_mechanic = EDG_FRN_construction_attainments_mechanic
+				has_country_flag = EDG_enable_expand_building_group_flag
+			}
 		}
 	}
 	trigger = {

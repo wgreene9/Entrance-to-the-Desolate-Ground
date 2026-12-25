@@ -1,0 +1,67 @@
+# 塔波尔/毕卡特公社：第3战区专属和平条约「划归公社」
+
+po_EDG_BOH_commune_annex_3 = {
+	category = 6
+	power_projection = no
+	power_cost_base = 0.0
+	prestige_base = 0.1
+	ae_base = 0.0
+	warscore_cost = {
+		all_provinces = 0.0
+		no_provinces = 90.0
+		owner_keeps = 0.0
+		conquered = 0.0
+		returned_core = 0.0
+		released_nation = 0.0
+		cancelled_subject = 0.0
+		concede_colonial_region = 0.0
+	}
+	warscore_cap = 90
+	requires_demand_independence = yes
+	is_make_subject = no
+	requires_is_allowed = no
+
+	is_visible = {
+		tag = BOH
+		has_country_flag = EDG_BOH_tapol_conquest_missions_flag
+		is_in_war = {
+			attacker_leader = ROOT
+			defenders = FROM
+			casus_belli = cb_EDG_BOH_expedition_3
+		}
+	}
+
+	is_allowed = {
+		FROM = {
+			any_owned_province = {
+				EDG_BOH_expedition_theater_3_province_trigger = yes
+				OR = {
+					is_claim = ROOT
+					is_permanent_claim = ROOT
+				}
+			}
+		}
+	}
+
+	effect = {
+		FROM = {
+			every_owned_province = {
+				limit = {
+					EDG_BOH_expedition_theater_3_province_trigger = yes
+					OR = {
+						is_claim = ROOT
+						is_permanent_claim = ROOT
+					}
+				}
+				EDG_BOH_commune_peace_seize_province_effect = yes
+			}
+		}
+	}
+
+	ai_weight = {
+		export_to_variable = {
+			variable_name = ai_value
+			value = 10000
+		}
+	}
+}
