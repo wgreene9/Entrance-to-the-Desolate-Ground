@@ -1145,6 +1145,9 @@ country_event = {
 	desc = EDGMP_events.7.d
 	picture = ADVISOR_eventPicture
 	is_triggered_only = yes
+	immediate = {
+		hidden_effect = { EDGMP_quote_advisor = { CAT = adm SKILL = 1 } }
+	}
 	option = {
 		name = EDGMP_events.7.00
 		custom_tooltip = EDGMP_events.7.00_tt
@@ -1164,10 +1167,7 @@ country_event = {
 			}
 		}
 		hidden_effect = {
-			hire_advisor = {
-				type = EDG_Grand_Vizier
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = adm TYPE = EDG_Grand_Vizier SKILL = 1 }
 		}
 	}
 	option = {
@@ -1176,160 +1176,112 @@ country_event = {
 		highlight = yes
 		trigger = { has_government_attribute = EDG_Secretary_General_ability }
 		hidden_effect = {
-			hire_advisor = {
-				type = EDG_Secretary_General
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = adm TYPE = EDG_Secretary_General SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.7.03
 		custom_tooltip = EDGMP_events.7.03_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = innovator
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = adm TYPE = innovator SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.7.04
 		custom_tooltip = EDGMP_events.7.04_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = administrative_experts
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = adm TYPE = administrative_experts SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.7.05
 		custom_tooltip = EDGMP_events.7.05_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = economist
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = adm TYPE = economist SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.7.06
 		custom_tooltip = EDGMP_events.7.06_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = architect
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = adm TYPE = architect SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.7.07
 		custom_tooltip = EDGMP_events.7.07_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = treasurer
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = adm TYPE = treasurer SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.7.08
 		custom_tooltip = EDGMP_events.7.08_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = natural_scientist
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = adm TYPE = natural_scientist SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.7.09
 		custom_tooltip = EDGMP_events.7.09_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = master_of_mint
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = adm TYPE = master_of_mint SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.7.10
 		custom_tooltip = EDGMP_events.7.10_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = chamberlain
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = adm TYPE = chamberlain SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.7.11
 		custom_tooltip = EDGMP_events.7.11_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = artist
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = adm TYPE = artist SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.7.12
 		custom_tooltip = EDGMP_events.7.12_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = theologian
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = adm TYPE = theologian SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.7.13
 		custom_tooltip = EDGMP_events.7.13_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = inquisitor
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = adm TYPE = inquisitor SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.7.14
 		custom_tooltip = EDGMP_events.7.14_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = bailiff
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = adm TYPE = bailiff SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.7.15
 		custom_tooltip = EDGMP_events.7.15_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = reformer
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = adm TYPE = reformer SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.7.16
 		custom_tooltip = EDGMP_events.7.16_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = procurator
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = adm TYPE = procurator SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.7.17
 		custom_tooltip = EDGMP_events.7.17_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = philosopher
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = adm TYPE = philosopher SKILL = 1 }
 		}
 	}
 }
@@ -1339,6 +1291,9 @@ country_event = {
 	desc = EDGMP_events.8.d
 	picture = ADVISOR_eventPicture
 	is_triggered_only = yes
+	immediate = {
+		hidden_effect = { EDGMP_quote_advisor = { CAT = dip SKILL = 1 } }
+	}
 	option = {
 		name = EDGMP_events.8.00
 		custom_tooltip = EDGMP_events.8.00_tt
@@ -1350,80 +1305,56 @@ country_event = {
 		name = EDGMP_events.8.01
 		custom_tooltip = EDGMP_events.8.01_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = statesman
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = dip TYPE = statesman SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.8.02
 		custom_tooltip = EDGMP_events.8.02_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = diplomat
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = dip TYPE = diplomat SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.8.03
 		custom_tooltip = EDGMP_events.8.03_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = historian
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = dip TYPE = historian SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.8.04
 		custom_tooltip = EDGMP_events.8.04_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = negotiator
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = dip TYPE = negotiator SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.8.05
 		custom_tooltip = EDGMP_events.8.05_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = spymaster
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = dip TYPE = spymaster SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.8.06
 		custom_tooltip = EDGMP_events.8.06_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = country_representative
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = dip TYPE = country_representative SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.8.07
 		custom_tooltip = EDGMP_events.8.07_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = feudal_tax_official
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = dip TYPE = feudal_tax_official SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.8.08
 		custom_tooltip = EDGMP_events.8.08_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = trader
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = dip TYPE = trader SKILL = 1 }
 		}
 	}
 	option = {
@@ -1434,10 +1365,7 @@ country_event = {
 			is_colonial_nation = no
 		}
 		hidden_effect = {
-			hire_advisor = {
-				type = colonial_governor
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = dip TYPE = colonial_governor SKILL = 1 }
 		}
 	}
 	option = {
@@ -1445,20 +1373,14 @@ country_event = {
 		custom_tooltip = EDGMP_events.8.10_tt
 		trigger = { num_of_colonists = 1 }
 		hidden_effect = {
-			hire_advisor = {
-				type = navigator
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = dip TYPE = navigator SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.8.11
 		custom_tooltip = EDGMP_events.8.11_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = admiral
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = dip TYPE = admiral SKILL = 1 }
 		}
 	}
 	option = {
@@ -1469,30 +1391,21 @@ country_event = {
 			primitives = no
 		}
 		hidden_effect = {
-			hire_advisor = {
-				type = naval_reformer
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = dip TYPE = naval_reformer SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.8.13
 		custom_tooltip = EDGMP_events.8.13_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = resettlement_specialist
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = dip TYPE = resettlement_specialist SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.8.14
 		custom_tooltip = EDGMP_events.8.14_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = educationist
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = dip TYPE = educationist SKILL = 1 }
 		}
 	}
 	option = {
@@ -1500,10 +1413,7 @@ country_event = {
 		custom_tooltip = EDGMP_events.8.15_tt
 		trigger = { religion = catholic }
 		hidden_effect = {
-			hire_advisor = {
-				type = cardinal
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = dip TYPE = cardinal SKILL = 1 }
 		}
 	}
 }
@@ -1513,6 +1423,9 @@ country_event = {
 	desc = EDGMP_events.9.d
 	picture = ADVISOR_eventPicture
 	is_triggered_only = yes
+	immediate = {
+		hidden_effect = { EDGMP_quote_advisor = { CAT = mil SKILL = 1 } }
+	}
 	option = {
 		name = EDGMP_events.9.00
 		custom_tooltip = EDGMP_events.9.00_tt
@@ -1531,110 +1444,77 @@ country_event = {
 			}
 		}
 		hidden_effect = {
-			hire_advisor = {
-				type = EDG_ghulam_chief
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = mil TYPE = EDG_ghulam_chief SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.9.02
 		custom_tooltip = EDGMP_events.9.02_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = army_reformer
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = mil TYPE = army_reformer SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.9.03
 		custom_tooltip = EDGMP_events.9.03_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = commandant
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = mil TYPE = commandant SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.9.04
 		custom_tooltip = EDGMP_events.9.04_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = infantry_commander
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = mil TYPE = infantry_commander SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.9.05
 		custom_tooltip = EDGMP_events.9.05_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = cavalry_commander
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = mil TYPE = cavalry_commander SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.9.06
 		custom_tooltip = EDGMP_events.9.06_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = artillery_commander
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = mil TYPE = artillery_commander SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.9.07
 		custom_tooltip = EDGMP_events.9.07_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = siege_engineer
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = mil TYPE = siege_engineer SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.9.08
 		custom_tooltip = EDGMP_events.9.08_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = fortification_expert
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = mil TYPE = fortification_expert SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.9.09
 		custom_tooltip = EDGMP_events.9.09_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = castle_master
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = mil TYPE = castle_master SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.9.10
 		custom_tooltip = EDGMP_events.9.10_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = recruitmaster
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = mil TYPE = recruitmaster SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.9.11
 		custom_tooltip = EDGMP_events.9.11_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = army_organiser
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = mil TYPE = army_organiser SKILL = 1 }
 		}
 	}
 	option = {
@@ -1643,60 +1523,42 @@ country_event = {
 		highlight = yes
 		trigger = { has_country_flag = EDG_Praetorian_Prefect_enable_flag }
 		hidden_effect = {
-			hire_advisor = {
-				type = EDG_Praetorian_Prefect
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = mil TYPE = EDG_Praetorian_Prefect SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.9.13
 		custom_tooltip = EDGMP_events.9.13_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = quartermaster
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = mil TYPE = quartermaster SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.9.14
 		custom_tooltip = EDGMP_events.9.14_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = logistics_specialist
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = mil TYPE = logistics_specialist SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.9.15
 		custom_tooltip = EDGMP_events.9.15_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = grand_captain
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = mil TYPE = grand_captain SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.9.16
 		custom_tooltip = EDGMP_events.9.16_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = mercenary_leader
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = mil TYPE = mercenary_leader SKILL = 1 }
 		}
 	}
 	option = {
 		name = EDGMP_events.9.17
 		custom_tooltip = EDGMP_events.9.17_tt
 		hidden_effect = {
-			hire_advisor = {
-				type = xungui
-				skill = 1
-			}
+			EDGMP_recruit_advisor = { CAT = mil TYPE = xungui SKILL = 1 }
 		}
 	}
 }

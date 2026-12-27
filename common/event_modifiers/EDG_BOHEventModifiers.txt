@@ -215,20 +215,20 @@ EDG_BOH_golden_city = { #黄金之城
 }
 EDG_BOH_silesian_industry_prov = { #西里西亚工业区（税收倾向）
 	local_tax_modifier = 0.5
-	local_development_cost = -0.2
+	#local_development_cost = -0.2
 	local_development_cost_modifier = -0.05
 	local_unrest = -2
 }
 EDG_BOH_czech_industry_prov = { #捷克工业区（生产倾向）
 	local_production_efficiency = 0.5
 	trade_goods_size = 1
-	local_development_cost = -0.2
+	#local_development_cost = -0.2
 	local_development_cost_modifier = -0.05
 }
 EDG_BOH_slovak_industry_prov = { #斯洛伐克工业区（人力倾向）
 	local_manpower_modifier = 0.5
 	local_manpower = 2
-	local_development_cost = -0.2
+	#local_development_cost = -0.2
 	local_unrest = -1
 }
 
@@ -1105,4 +1105,68 @@ EDG_BOH_tapol_m_golden_horn = { #海峡晨星
 	discipline = 0.05
 	global_missionary_strength = 0.03
 	province_warscore_cost = -0.15
+}
+
+# 资源储备政府互动
+EDG_BOH_storage_tax_plan_1 = { #开采基础物资I
+	monthly_EDG_BOH_develpment_storage_tax = 0.5
+	global_autonomy = -0.05
+	global_trade_goods_size_modifier = -0.25
+}
+EDG_BOH_storage_tax_plan_2 = { #开采基础物资II
+	monthly_EDG_BOH_develpment_storage_tax = 0.75
+	global_autonomy = -0.05
+	global_trade_goods_size_modifier = -0.25
+}
+EDG_BOH_storage_tax_plan_3 = { #开采基础物资III
+	monthly_EDG_BOH_develpment_storage_tax = 1.0
+	global_autonomy = -0.05
+	global_trade_goods_size_modifier = -0.25
+}
+EDG_BOH_storage_tax_plan_4 = { #开采基础物资IV
+	monthly_EDG_BOH_develpment_storage_tax = 1.25
+	global_autonomy = -0.05
+	global_trade_goods_size_modifier = -0.25
+}
+
+EDG_BOH_storage_prod_plan_1 = { #获取生产资料I
+	monthly_EDG_BOH_develpment_storage_production = 0.5
+	build_cost = -0.10
+	global_trade_goods_size_modifier = -0.25
+}
+EDG_BOH_storage_prod_plan_2 = { #获取生产资料II
+	monthly_EDG_BOH_develpment_storage_production = 0.75
+	build_cost = -0.10
+	global_trade_goods_size_modifier = -0.25
+}
+EDG_BOH_storage_prod_plan_3 = { #获取生产资料III
+	monthly_EDG_BOH_develpment_storage_production = 1.0
+	build_cost = -0.10
+	global_trade_goods_size_modifier = -0.25
+}
+EDG_BOH_storage_prod_plan_4 = { #获取生产资料IV
+	monthly_EDG_BOH_develpment_storage_production = 1.25
+	build_cost = -0.10
+	global_trade_goods_size_modifier = -0.25
+}
+
+EDG_BOH_storage_mil_plan_1 = { #制造军用物资I
+	monthly_EDG_BOH_develpment_storage_manpower = 0.5
+	reinforce_speed = 0.15
+	global_trade_goods_size_modifier = -0.25
+}
+EDG_BOH_storage_mil_plan_2 = { #制造军用物资II
+	monthly_EDG_BOH_develpment_storage_manpower = 0.75
+	reinforce_speed = 0.15
+	global_trade_goods_size_modifier = -0.25
+}
+EDG_BOH_storage_mil_plan_3 = { #制造军用物资III
+	monthly_EDG_BOH_develpment_storage_manpower = 1.0
+	reinforce_speed = 0.15
+	global_trade_goods_size_modifier = -0.25
+}
+EDG_BOH_storage_mil_plan_4 = { #制造军用物资IV
+	monthly_EDG_BOH_develpment_storage_manpower = 1.25
+	reinforce_speed = 0.15
+	global_trade_goods_size_modifier = -0.25
 }

@@ -162,7 +162,7 @@
 
 # 07  Ç–cOLˆ?eŒ˜î•
  EDGMP_events.7.t:0 "Ç–cOLˆ?eŒ˜î•"
- EDGMP_events.7.d:0 "	ébLwNTÿËzsSÇ–cONT 1 µuLˆ?eŒ˜î•0å‚òT	gLˆ?eŒ˜î•ÿ§R°sûNŒ˜î•S«ˆã‰Ç–§!0"
+ EDGMP_events.7.d:0 "	ébLwNTÿËzsSÇ–cONT 1 µuLˆ?eŒ˜î•0å‚òT	gLˆ?eŒ˜î•ÿ§R°sûNŒ˜î•S«ˆã‰Ç–§!0\n30 SŒ˜î•ÛbßR9(u §Y[Root.EDGMP_adm_fee.GetValue]§!¤"
  EDGMP_events.7.00:0 "ÔÞVŒ˜î•‰|+R"
  EDGMP_events.7.00_tt:0 "ÔÞVŒ˜î•‰|+RÜƒUSÿÝOYu°sûNŒ˜î•0"
  EDGMP_events.7.01:0 "Ç–cO'YôuPŸSÿÏkgLˆ?e¹ppe: +1	ÿ"
@@ -202,7 +202,7 @@
 
 # 08  Ç–cOY²NŒ˜î•
  EDGMP_events.8.t:0 "Ç–cOY²NŒ˜î•"
- EDGMP_events.8.d:0 "	ébLwNTÿËzsSÇ–cONT 1 µuY²NŒ˜î•0å‚òT	gY²NŒ˜î•ÿ§R°sûNŒ˜î•S«ˆã‰Ç–§!0"
+ EDGMP_events.8.d:0 "	ébLwNTÿËzsSÇ–cONT 1 µuY²NŒ˜î•0å‚òT	gY²NŒ˜î•ÿ§R°sûNŒ˜î•S«ˆã‰Ç–§!0\n30 SŒ˜î•ÛbßR9(u §Y[Root.EDGMP_dip_fee.GetValue]§!¤"
  EDGMP_events.8.00:0 "ÔÞVŒ˜î•‰|+R"
  EDGMP_events.8.00_tt:0 "ÔÞVŒ˜î•‰|+RÜƒUSÿÝOYu°sûNŒ˜î•0"
  EDGMP_events.8.01:0 "Ç–cO?e»l¶RÿY²NðX‰Š: +1	ÿ"
@@ -238,7 +238,7 @@
 
 # 09  Ç–cO›Q‹NŒ˜î•
  EDGMP_events.9.t:0 "Ç–cO›Q‹NŒ˜î•"
- EDGMP_events.9.d:0 "	ébLwNTÿËzsSÇ–cONT 1 µu›Q‹NŒ˜î•0å‚òT	g›Q‹NŒ˜î•ÿ§R°sûNŒ˜î•S«ˆã‰Ç–§!0"
+ EDGMP_events.9.d:0 "	ébLwNTÿËzsSÇ–cONT 1 µu›Q‹NŒ˜î•0å‚òT	g›Q‹NŒ˜î•ÿ§R°sûNŒ˜î•S«ˆã‰Ç–§!0\n30 SŒ˜î•ÛbßR9(u §Y[Root.EDGMP_mil_fee.GetValue]§!¤"
  EDGMP_events.9.00:0 "ÔÞVŒ˜î•‰|+R"
  EDGMP_events.9.00_tt:0 "ÔÞVŒ˜î•‰|+RÜƒUSÿÝOYu°sûNŒ˜î•0"
  EDGMP_events.9.01:0 "Ç–cOäSÉbÆY•˜RÿÏkg›Q‹N¹ppe: +1	ÿ"

@@ -211,6 +211,10 @@ country_event = {
 		}
 		custom_tooltip = EDG_SPACE_TT
 		add_reform_desire = 0.1
+		if = {
+			limit = { has_custom_ideas = no }
+			country_event = { id = ideagroups.1 }
+		}
 		hidden_effect = {
 			while = {
 				limit = { 
@@ -853,6 +857,10 @@ country_event = {
 			duration = -1
 		}
 		swap_non_generic_missions = yes
+		if = {
+			limit = { has_custom_ideas = no }
+			country_event = { id = ideagroups.1 }
+		}
 		hidden_effect = {
 			if = {
 				limit = {
@@ -910,6 +918,13 @@ country_event = {
 			duration = 7300
 		}
 		swap_non_generic_missions = yes
+		if = {
+			limit = {
+				has_custom_ideas = no
+				NOT = { has_idea_group = EDG_BOH_grail_ideas }
+			}
+			country_event = { id = ideagroups.1 }
+		}
 	}
 	option = { #向贵族与帝国秩序倾斜
 		name = EDG_BOHEvents.19.bb
@@ -936,6 +951,13 @@ country_event = {
 			duration = 7300
 		}
 		swap_non_generic_missions = yes
+		if = {
+			limit = {
+				has_custom_ideas = no
+				NOT = { has_idea_group = EDG_BOH_grail_ideas }
+			}
+			country_event = { id = ideagroups.1 }
+		}
 	}
 }
 country_event = {
@@ -986,6 +1008,10 @@ country_event = {
 			add_church_power = 100
 		}
 		swap_non_generic_missions = yes
+		if = {
+			limit = { has_custom_ideas = no }
+			country_event = { id = ideagroups.1 }
+		}
 		hidden_effect = {
 			if = {
 				limit = {
@@ -1294,7 +1320,7 @@ country_event = {
 		name = EDG_BOHEvents.27.aa
 		complete_mission = EDG_BOH_mission_tapol_hub_3_4
 		set_country_flag = EDG_BOH_tapol_theater_locked_flag
-		override_country_name = EDG_BOH_zion_commune
+		override_country_name = EDG_BOH_kalich_commune
 		custom_tooltip = EDG_BOHEvents.27.aa.tt
 		if = {
 			limit = { 
@@ -1424,6 +1450,25 @@ country_event = {
 		add_adm_power = 250
 		add_dip_power = 250
 		add_mil_power = 250
+	}
+}
+
+country_event = {
+	id = EDG_BOHEvents.35 #圣杯照耀之地（五大战区终局事件）
+	is_triggered_only = yes
+	title = EDG_BOHEvents.35.name
+	desc = EDG_BOHEvents.35.desc
+	picture = RELIGIOUS_CONVERSION_eventPicture
+	major = yes
+
+	option = {
+		name = EDG_BOHEvents.35.aa
+		add_prestige_or_monarch_power = { amount = 50 }
+		add_adm_power = 100
+		add_dip_power = 100
+		add_mil_power = 100
+		custom_tooltip = EDG_SPACE_TT
+		custom_tooltip = EDG_BOHEvents.35.aa.tt
 	}
 }
 

@@ -35,12 +35,13 @@ EDG_BOH_rhapsody_pastoral = { #狂想曲·田园乐章
 		always = yes
 	}
 	trigger = {
+		religion = hussite
 		owner = {
 			religion = hussite
 			is_at_war = no
 		}
 	}
-	local_development_cost = -0.15
+	local_development_cost = -0.1
 	trade_goods_size = 1
 	idea_cost = -0.1
 	advisor_cost = -0.15
@@ -51,6 +52,7 @@ EDG_BOH_rhapsody_march = { #狂想曲·胡斯进行曲
 		always = yes
 	}
 	trigger = {
+		religion = hussite
 		owner = {
 			religion = hussite
 			is_at_war = yes

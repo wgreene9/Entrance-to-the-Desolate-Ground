@@ -495,4 +495,21 @@ spriteTypes = {
 		effectFile = "gfx/FX/buttonstate.lua"
 		loadType = "INGAME"
 	}
+
+	spriteType = {
+		name = "GFX_monthly_EDG_BOH_develpment_storage_tax"
+		texturefile = "gfx/interface/ideas_EU4/monthly_EDG_BOH_develpment_storage_tax.dds"
+		loadType = "INGAME"
+	}
+	spriteType = {
+		name = "GFX_monthly_EDG_BOH_develpment_storage_manpower"
+		texturefile = "gfx/interface/ideas_EU4/monthly_EDG_BOH_develpment_storage_manpower.dds"
+		loadType = "INGAME"
+	}
+
+	spriteType = {
+		name = "GFX_monthly_EDG_BOH_develpment_storage_production"
+		texturefile = "gfx/interface/ideas_EU4/monthly_EDG_BOH_develpment_storage_production.dds"
+		loadType = "INGAME"
+	}
 }

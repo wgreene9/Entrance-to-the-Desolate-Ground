@@ -389,12 +389,25 @@
  EDG_BOH_develpment_storage_manpower_gain_modifier:0 "§R›Q(uDn§!Ðc›O„vîOck"
  monthly_EDG_BOH_develpment_storage_manpower:0 "g¦^§R›Q(uDn§!"
 
- EDG_BOH_develpment_storage_interactions_1:0 "6R.›Q(uirD"
+ EDG_BOH_develpment_storage_interactions_1:0 "VÇ‘úWNxirD"
  EDG_BOH_develpment_storage_interactions_1_desc:0 ""
  EDG_BOH_develpment_storage_interactions_2:0 "·ƒÖSuµND™e"
  EDG_BOH_develpment_storage_interactions_2_desc:0 ""
- EDG_BOH_develpment_storage_interactions_3:0 "VÇ‘úWNxirD"
+ EDG_BOH_develpment_storage_interactions_3:0 "6R.›Q(uirD"
  EDG_BOH_develpment_storage_interactions_3_desc:0 ""
+ EDG_BOH_develpment_storage_interactions_scale.tt:0 "ˆmw„v§YTIN¹ppe§!N§Gg¦^DnžXÏ‘§!S–åb	g„v§YwýNpeÏ‘§!(§G45§!/§T90§!/§O150§!)žX RwÐcØš"
+ EDG_BOH_storage_tax_plan_1:0 "VÇ‘úWNxirD§WI§!"
+ EDG_BOH_storage_tax_plan_2:0 "VÇ‘úWNxirD§GII§!"
+ EDG_BOH_storage_tax_plan_3:0 "VÇ‘úWNxirD§TIII§!"
+ EDG_BOH_storage_tax_plan_4:0 "VÇ‘úWNxirD§OIV§!"
+ EDG_BOH_storage_prod_plan_1:0 "·ƒÖSuµND™e§WI§!"
+ EDG_BOH_storage_prod_plan_2:0 "·ƒÖSuµND™e§GII§!"
+ EDG_BOH_storage_prod_plan_3:0 "·ƒÖSuµND™e§TIII§!"
+ EDG_BOH_storage_prod_plan_4:0 "·ƒÖSuµND™e§OIV§!"
+ EDG_BOH_storage_mil_plan_1:0 "6R.›Q(uirD§WI§!"
+ EDG_BOH_storage_mil_plan_2:0 "6R.›Q(uirD§GII§!"
+ EDG_BOH_storage_mil_plan_3:0 "6R.›Q(uirD§TIII§!"
+ EDG_BOH_storage_mil_plan_4:0 "6R.›Q(uirD§OIV§!"
 
  EDG_BOH_province_control_button.tt:0 "ôf9e’N¨RbVV"
  EDG_BOH_province_control_button.effect.tt:0 "ôf9e§OÆ–-N§!/§TRM‘§!!jV"
@@ -975,6 +988,40 @@
  desc_EDG_BOH_tapol_m_golden_horn:0 ""
  EDG_BOH_kalich_commune:0 "aS)RÀNlQ>y"
  EDG_BOH_kalich_commune_ADJ:0 "aS)RÀNlQ>y"
+ EDG_BOH_grail_ideas:0 "1Wog>mtõV"
+ EDG_BOH_grail_ideas_start:0 "1Wog>m.Oßu"
+ EDG_BOH_grail_ideas_bonus:0 "1Wog>mÎ‘ÃV"
+ EDG_BOH_grail_1:0 "^Éb<hÛVÆQR"
+ EDG_BOH_grail_1_desc:0 "1420t^ßbšR„v0^Éb<hÛVÆQR0nxËz†Nê1u±R²‹1WŠ0×OºNT†˜1W|™N1WR‘0eR:YYeëXN×O0µNåNÊSs^Iré`»llQVjLˆ„vŸSR0øvƒŽN‰V•^³QÂˆ„vÀoÛ>mÿ1Wog>mSÙýN²u†˜Æ‰jOôuû|âl‰s|šN—RYeŒTs^„vúWówÿONT>m+R„vúWcw’V—VåN(WTNGr†˜WNqQXR0"
+ EDG_BOH_grail_2:0 "	Nµu®‹O"
+ EDG_BOH_grail_2_desc:0 "âl‰s|šN®‹O1u'Y†˜IN0‘šëXN‹s¶Rê1uÎW^	N*NIrµuqQTÄubÿ(WýV‹s	>N0VzNùRYÓußvNýác	gžRCg0ÙWYÐlbŸq„vIrµuãN®‹.Oßuâe©‹^Éb<hýwYãNhˆT¹e)RÊvN»¦hTËeÿmN©‹'k2mø‹¯ON—VNŠbâl‰s|šNÆ‰jON*NáOˆRQY¦u„vbŸq:VýV0"
+ EDG_BOH_grail_3:0 "ÿwqSNåTJW"
+ EDG_BOH_grail_3_desc:0 "ÎN“^yr³u—ÉbúQµN<hW3uö”^„vñm•Nÿ0R„SSëXqS“žN‰Ì‘‰šN„vÁ”ÿw0»sƒt‘zŒTÛkbTjOJWÿÆRÆ–„vÿw¶QNKbåTNËYÈu=fâl‰s|šN„v0?e=eñg0–Nw‹s²RßuNîO¢‹ÿwNÕlv^D©RÎWG•åT:WÿnnN­e„v‹vö”NúWNxirD«ˆ³ueQ†N‹sýV„v8^Y¨PY0"
+ EDG_BOH_grail_4:0 "ågt'YfR"
+ EDG_BOH_grail_4_desc:0 "1uågtÛVNŽN1348t^RËz„v^Éb<hågt'YfR=f?–SQS¯eqSåNSgäSw„v'YfRÿmN=flb·áw¯eSVt^ûNYeNº‹©„v‚ðS0(WFd1†NYe÷^„vÏub–¡RågTÿÙNbfRœ^8TV†Negê-N'kT0W„vfRwNpSfNFUÿ©‹°e`noNžR(ufRÑyI`ýw‡sHQ(Wâl‰s|šNK„0Wu9h0"
+ EDG_BOH_grail_5:0 "kphVÍdxQ"
+ EDG_BOH_grail_5_desc:0 "ée(W'k2m‘šëXÍN÷áOÍ‘2u²Q•„vt^ãNÿâl‰s|šNëXuQ¿OòT(Wb:WNbú^6R0WO(u«ˆðy:N®vÀNTXÉb„vKb®pN‰‹WÇ†®p01Wog>mSáw¯eb‰NYuN„vžRbÏuŒš‚u:N8^Y›QÍdxQÿÇnjuÅˆkXNPŸSb=gÿ©‹kpoƒfkhVb:Nâl‰s|šNekuQ‹SPùRKb„v)RhV0"
+ EDG_BOH_grail_6:0 "0uK°e6R"
+ EDG_BOH_grail_6_desc:0 "áw¯eb‰N-N'YÏ‘YeµNNSú^†˜0WfKbÿ©‹âl‰s|šNäSw„vW0W‰v°‹?|N¦^w–eQ÷mqN0ÇùRhQýV0WµNÍ‘°eØRšRCg^S0någzM|v^Ÿ^d–H–çe„v†˜0WAŒMQÿ^Éb<h?eœ^'YE^M–NO†N¥c¡r°e†˜WN•bDÎWG•ú^¾‹„v6R¦^I–›R0"
+ EDG_BOH_grail_7:0 "‹s Qê»l"
+ EDG_BOH_grail_7_desc:0 "âl‰s|šN‹s Q†˜†Seg1uwcKQ,gè0idÉbôušN0‰Ì‘‰šNNbS(„‚„šNIrYGr†SòS¦ýVqQT„gbÿƒX…QBgESNwwcKQºN0·Va×VºN0âlpQºNN¯emOKQºN0b²‹Tw„v.OßuÕlxQN0W¹eí‹ŠÿOT0WESl?aa(W1Wog‹s QNÝOcŒTs^NàVÚ‹0"
+ EDG_BOH_commune_ideas:0 "áw¯elQ>ytõV"
+ EDG_BOH_commune_ideas_start:0 "áw¯elQ>y.Oßu"
+ EDG_BOH_commune_ideas_bonus:0 "áw¯elQ>yÎ‘ÃV"
+ EDG_BOH_commune_1:0 "'YvhlQ	g6R"
+ EDG_BOH_commune_1_desc:0 "lQ>ytQwKNRÿTXâlSNT0W^G•„v^:WN¿O=ew†N‰lÍ‘„vaj(g'YvhÿESlìNSYO®|0±”0N³RjONb—VKSpe•beQvQ-NÿQ1ugb‹N	c—RÑSÙubëXN+æ‚¶R­^0ÙÍy‰V•^Ÿ^d–ÁyµNN†˜INØveR„v’N©R6R¦^ÿg'Y0WÀoÑS†NœQ+YNÿwåT„vuµNípÅ`0"
+ EDG_BOH_commune_2:0 "'Yf’WÁ”ÁX"
+ EDG_BOH_commune_2_desc:0 "b—ùRpeÏ‘`SON«bZWgb•„vSú^‘šëXÿáw¯ebëX(uÁ”þ”SSÁ”lšf–™>SøvÞÿ„gQrwýw–›Qûy¨R„vÎ‘b‰^X0Le›Q‘šuQNæeždN^ánSûQTRN•©”„vf5–¿OO‰V•^'N1Y²Q¿Rÿ¦l:NfTþ”·gKbN•buQ…V°R„vsir0"
+ EDG_BOH_commune_3:0 "¹eŠ1WÏu"
+ EDG_BOH_commune_3_desc:0 "(WlQ>y<w-Nÿ(uff©mÉbNí‹„W­eÏu‡eã‰Ê‘Cg„vWlšYe6–ck=fP%NtYyV„v9hn0–NwwcKQí‹ÊST0WÍkí‹Ñ‹,g(W^SiWNpS7RJWô•^:NAm.OÿnfœQ+YNåT.SÈuŽNýw²N3w,TÂayó—„vWRåSÿv^åNàeÔkËpíp„vT†Ú‹åb±b1WogáOðN0"
+ EDG_BOH_commune_4:0 "åT.SOSjO"
+ EDG_BOH_commune_4_desc:0 "çeÎW^Ì‘îh%N„vLˆOÁX’WN†˜INÁy¾‹„vsQaSþf•g|bNgNw-N'k„våTFUNIm›R0lQ>ySb4x†NLˆO„W­eÿ©‹T0W„vI•Á”JW0ºuÇuåT:WNFU–—VåNèwOSjOv^ê1uAm'irÿnnN­e0W:NýV¶Rïy=tåTNNuµND™e0"
+ EDG_BOH_commune_5:0 "Î‘b®p5–"
+ EDG_BOH_commune_5_desc:0 "lQ>yåT.SS(rÍ‘„vIeÎW®p9eo‚:NïS¶g(W‰¿O®pfN„vjŒ+Y<SÇ‘´i9V®pÿOvQýwY't–ekuQµu–•beQÎ‘b0àeº‹=f(Wf’Wô•™–ÑÝ»y>Pûl0—9VÿØ=fÎNØš0WPŸSp®WLe›QekuQ¹e5–ÿâl‰s|šN®puQ„vÈpkpýäNte*N'k2mÆwÒR0"
+ EDG_BOH_commune_6:0 "yó—ÜV"
+ EDG_BOH_commune_6_desc:0 "TXâlSNT0WlQ>y„vëXuQv^^—:N›Qw™wb„vÇ–cOuQÿw=fØš1U0klIrN^KNbëX0ŽNV„váO’VNê1ul0sS¿OmG+c˜bÿZWšR„váOõVmNýw©‹ÖNìNÅÍ‘te×eŸÿw¿lÍT”^÷SìS„vlOôfON­e:NMR¿ueˆEQfkhVN›Q—0"
+ EDG_BOH_commune_7:0 "NlDQVO"
+ EDG_BOH_commune_7_desc:0 "SVlQ>y„v×e^ŠÇâl‰s|šN²qSÛeQ·Va×V0âlpQNYYt³lAmßWÿçeåeåNNˆßuŒT†uLuRRLeb„vOPÁ‰òT6qÇöe0lQ>yb²‹NRí‹Š„vs^Ir0WMOÿŽ÷‹NTlÏe„vœQ+YNKbåTNw ReQqQT„vVDQOÿ©‹°eã‰>e„vW0WÅ‡eQ°e„véy^0"
 
 
 

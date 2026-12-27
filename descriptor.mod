@@ -1,5 +1,6 @@
-version="1.314"
-tags={
+version = "1.314.1"
+
+tags = {
 	"Alternative History"
 	"Map"
 	"Military"
@@ -11,27 +12,21 @@ tags={
 	"Loading Screen"
 	"Events"
 }
-dependencies={
-	"Chinese Language Mod"
-	"Chinese Language Mod for 1.35"
-	"Chinese Language Supplementary Mod for 1.35"
-	"Chinese Language Supplementary Mod for 1.35.3"
-	"Chinese Language Supplementary Mod for 1.35.4"
-	"Chinese Language Supplementary Mod for 1.35.5"
-	"Chinese Language Supplementary Mod for 1.35.6"
-	"Chinese Language Mod for 1.36"
-	"Chinese Language Supplementary Mod for 1.36"
-	"Chinese Language Supplementary Mod for 1.36.1"
-	"Chinese Language Supplementary Mod for 1.36.2"
+
+dependencies = {
 	"Chinese Language Mod for 1.37"
 	"Chinese Language Supplementary Mod for 1.37"
-	"Chinese Language Supplementary Mod for 1.37.1"
-	"Chinese Language Supplementary Mod for 1.37.2"
+
+	"[UTF8] Chinese Language Mod for 1.37"
+	"[UTF8] Chinese Language Supplementary Mod for 1.37"
+
 	"修正分类排序染色1.37-已整合汉化基础包-不用开汉化基础包"
 }
-replace_path="common/bookmarks"
-replace_path="gfx/loadingscreens"
-picture="thumbnail.png"
-name="归墟之门"
-supported_version="v1.37.5.0"
-remote_file_id="3047072888"
+
+replace_path = "common/bookmarks"
+replace_path = "gfx/loadingscreens"
+
+picture = "thumbnail.png"
+name = "归墟之门"
+supported_version = "v1.37.5.0"
+remote_file_id = "3047072888"

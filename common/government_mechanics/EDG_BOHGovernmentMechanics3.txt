@@ -150,71 +150,10 @@ EDG_BOH_develpment_storage_manpower_mechanic = {
 	interactions = {
 		EDG_BOH_develpment_storage_interactions_1 = {
 			icon = GFX_EDG_BOH_develpment_storage_interactions_1
-			cooldown_years = 1
-			cooldown_token = 1
+			cooldown_years = 10
 			trigger = {
 				if = {
-					limit ={
-						NOT = {
-							has_country_flag = EDG_BOH_mission_hussites_4_12_flag
-						}
-					}
-					mission_completed = EDG_BOH_mission_hussites_4_12
-				}
-				else = {
-					hidden_trigger = {
-						has_country_flag = EDG_BOH_mission_hussites_4_12_flag
-					}	
-				}
-			}
-			effect = {
-				add_treasury = -100
-				add_years_of_income = -1
-				custom_tooltip = EDG_SPACE_TT
-				add_government_power = {
-					mechanic_type = EDG_BOH_develpment_storage_manpower_mechanic
-					power_type = EDG_BOH_develpment_storage_manpower
-					value = 25
-				}
-			}
-		}
-		EDG_BOH_develpment_storage_interactions_2 = {
-			icon = GFX_EDG_BOH_develpment_storage_interactions_2
-			cooldown_years = 1
-			cooldown_token = 1
-			trigger = {
-				if = {
-					limit ={
-						NOT = {
-							has_country_flag = EDG_BOH_mission_hussites_3_12_flag
-						}
-					}
-					mission_completed = EDG_BOH_mission_hussites_3_12
-				}
-				else = {
-					hidden_trigger = {
-						has_country_flag = EDG_BOH_mission_hussites_3_12_flag
-					}	
-				}
-			}
-			effect = {
-				add_treasury = -100
-				add_years_of_income = -1
-				custom_tooltip = EDG_SPACE_TT
-				add_government_power = {
-					mechanic_type = EDG_BOH_develpment_storage_production_mechanic
-					power_type = EDG_BOH_develpment_storage_production
-					value = 25
-				}
-			}
-		}
-		EDG_BOH_develpment_storage_interactions_3 = {
-			icon = GFX_EDG_BOH_develpment_storage_interactions_3
-			cooldown_years = 1
-			cooldown_token = 1
-			trigger = {
-				if = {
-					limit ={
+					limit = {
 						NOT = {
 							has_country_flag = EDG_BOH_mission_hussites_2_12_flag
 						}
@@ -224,18 +163,270 @@ EDG_BOH_develpment_storage_manpower_mechanic = {
 				else = {
 					hidden_trigger = {
 						has_country_flag = EDG_BOH_mission_hussites_2_12_flag
-					}	
+					}
+				}
+				hidden_trigger = {
+					NOT = { has_country_modifier = EDG_BOH_storage_tax_plan_1 }
+					NOT = { has_country_modifier = EDG_BOH_storage_tax_plan_2 }
+					NOT = { has_country_modifier = EDG_BOH_storage_tax_plan_3 }
+					NOT = { has_country_modifier = EDG_BOH_storage_tax_plan_4 }
+				}
+				if = {
+					limit = { num_of_cities = 150 }
+					adm_power = 250
+				}
+				else_if = {
+					limit = { num_of_cities = 90 }
+					adm_power = 200
+				}
+				else_if = {
+					limit = { num_of_cities = 45 }
+					adm_power = 150
+				}
+				else = {
+					adm_power = 100
 				}
 			}
 			effect = {
-				add_treasury = -100
-				add_years_of_income = -1
-				custom_tooltip = EDG_SPACE_TT
-				
-				add_government_power = {
-					mechanic_type = EDG_BOH_develpment_storage_tax_mechanic
-					power_type = EDG_BOH_develpment_storage_tax
-					value = 25
+				if = {
+					limit = { num_of_cities = 150 }
+					add_adm_power = -250
+					add_country_modifier = {
+						name = EDG_BOH_storage_tax_plan_4
+						duration = 3650
+					}
+				}
+				else_if = {
+					limit = { num_of_cities = 90 }
+					add_adm_power = -200
+					add_country_modifier = {
+						name = EDG_BOH_storage_tax_plan_3
+						duration = 3650
+					}
+					custom_tooltip = EDG_SPACE_TT
+					custom_tooltip = EDG_BOH_develpment_storage_interactions_scale.tt
+				}
+				else_if = {
+					limit = { num_of_cities = 45 }
+					add_adm_power = -150
+					add_country_modifier = {
+						name = EDG_BOH_storage_tax_plan_2
+						duration = 3650
+					}
+					custom_tooltip = EDG_SPACE_TT
+					custom_tooltip = EDG_BOH_develpment_storage_interactions_scale.tt
+				}
+				else = {
+					add_adm_power = -100
+					add_country_modifier = {
+						name = EDG_BOH_storage_tax_plan_1
+						duration = 3650
+					}
+					custom_tooltip = EDG_SPACE_TT
+					custom_tooltip = EDG_BOH_develpment_storage_interactions_scale.tt
+				}
+			}
+			ai_chance = {
+				factor = 10
+				modifier = {
+					factor = 0
+					has_government_power = {
+						mechanic_type = EDG_BOH_develpment_storage_tax_mechanic
+						power_type = EDG_BOH_develpment_storage_tax
+						value = 4500
+					}
+				}
+				modifier = {
+					factor = 0
+					is_bankrupt = yes
+				}
+			}
+		}
+		EDG_BOH_develpment_storage_interactions_2 = {
+			icon = GFX_EDG_BOH_develpment_storage_interactions_2
+			cooldown_years = 10
+			trigger = {
+				if = {
+					limit = {
+						NOT = {
+							has_country_flag = EDG_BOH_mission_hussites_3_12_flag
+						}
+					}
+					mission_completed = EDG_BOH_mission_hussites_3_12
+				}
+				else = {
+					hidden_trigger = {
+						has_country_flag = EDG_BOH_mission_hussites_3_12_flag
+					}
+				}
+				hidden_trigger = {
+					NOT = { has_country_modifier = EDG_BOH_storage_prod_plan_1 }
+					NOT = { has_country_modifier = EDG_BOH_storage_prod_plan_2 }
+					NOT = { has_country_modifier = EDG_BOH_storage_prod_plan_3 }
+					NOT = { has_country_modifier = EDG_BOH_storage_prod_plan_4 }
+				}
+				if = {
+					limit = { num_of_cities = 150 }
+					dip_power = 250
+				}
+				else_if = {
+					limit = { num_of_cities = 90 }
+					dip_power = 200
+				}
+				else_if = {
+					limit = { num_of_cities = 45 }
+					dip_power = 150
+				}
+				else = {
+					dip_power = 100
+				}
+			}
+			effect = {
+				if = {
+					limit = { num_of_cities = 150 }
+					add_dip_power = -250
+					add_country_modifier = {
+						name = EDG_BOH_storage_prod_plan_4
+						duration = 3650
+					}
+				}
+				else_if = {
+					limit = { num_of_cities = 90 }
+					add_dip_power = -200
+					add_country_modifier = {
+						name = EDG_BOH_storage_prod_plan_3
+						duration = 3650
+					}
+					custom_tooltip = EDG_SPACE_TT
+					custom_tooltip = EDG_BOH_develpment_storage_interactions_scale.tt
+				}
+				else_if = {
+					limit = { num_of_cities = 45 }
+					add_dip_power = -150
+					add_country_modifier = {
+						name = EDG_BOH_storage_prod_plan_2
+						duration = 3650
+					}
+					custom_tooltip = EDG_SPACE_TT
+					custom_tooltip = EDG_BOH_develpment_storage_interactions_scale.tt
+				}
+				else = {
+					add_dip_power = -100
+					add_country_modifier = {
+						name = EDG_BOH_storage_prod_plan_1
+						duration = 3650
+					}
+					custom_tooltip = EDG_SPACE_TT
+					custom_tooltip = EDG_BOH_develpment_storage_interactions_scale.tt
+				}
+			}
+			ai_chance = {
+				factor = 10
+				modifier = {
+					factor = 0
+					has_government_power = {
+						mechanic_type = EDG_BOH_develpment_storage_production_mechanic
+						power_type = EDG_BOH_develpment_storage_production
+						value = 4500
+					}
+				}
+				modifier = {
+					factor = 0
+					is_bankrupt = yes
+				}
+			}
+		}
+		EDG_BOH_develpment_storage_interactions_3 = {
+			icon = GFX_EDG_BOH_develpment_storage_interactions_3
+			cooldown_years = 10
+			trigger = {
+				if = {
+					limit = {
+						NOT = {
+							has_country_flag = EDG_BOH_mission_hussites_4_12_flag
+						}
+					}
+					mission_completed = EDG_BOH_mission_hussites_4_12
+				}
+				else = {
+					hidden_trigger = {
+						has_country_flag = EDG_BOH_mission_hussites_4_12_flag
+					}
+				}
+				hidden_trigger = {
+					NOT = { has_country_modifier = EDG_BOH_storage_mil_plan_1 }
+					NOT = { has_country_modifier = EDG_BOH_storage_mil_plan_2 }
+					NOT = { has_country_modifier = EDG_BOH_storage_mil_plan_3 }
+					NOT = { has_country_modifier = EDG_BOH_storage_mil_plan_4 }
+				}
+				if = {
+					limit = { num_of_cities = 150 }
+					mil_power = 250
+				}
+				else_if = {
+					limit = { num_of_cities = 90 }
+					mil_power = 200
+				}
+				else_if = {
+					limit = { num_of_cities = 45 }
+					mil_power = 150
+				}
+				else = {
+					mil_power = 100
+				}
+			}
+			effect = {
+				if = {
+					limit = { num_of_cities = 150 }
+					add_mil_power = -250
+					add_country_modifier = {
+						name = EDG_BOH_storage_mil_plan_4
+						duration = 3650
+					}
+				}
+				else_if = {
+					limit = { num_of_cities = 90 }
+					add_mil_power = -200
+					add_country_modifier = {
+						name = EDG_BOH_storage_mil_plan_3
+						duration = 3650
+					}
+					custom_tooltip = EDG_SPACE_TT
+					custom_tooltip = EDG_BOH_develpment_storage_interactions_scale.tt
+				}
+				else_if = {
+					limit = { num_of_cities = 45 }
+					add_mil_power = -150
+					add_country_modifier = {
+						name = EDG_BOH_storage_mil_plan_2
+						duration = 3650
+					}
+					custom_tooltip = EDG_SPACE_TT
+					custom_tooltip = EDG_BOH_develpment_storage_interactions_scale.tt
+				}
+				else = {
+					add_mil_power = -100
+					add_country_modifier = {
+						name = EDG_BOH_storage_mil_plan_1
+						duration = 3650
+					}
+					custom_tooltip = EDG_SPACE_TT
+					custom_tooltip = EDG_BOH_develpment_storage_interactions_scale.tt
+				}
+			}
+			ai_chance = {
+				factor = 10
+				modifier = {
+					factor = 0
+					has_government_power = {
+						mechanic_type = EDG_BOH_develpment_storage_manpower_mechanic
+						power_type = EDG_BOH_develpment_storage_manpower
+						value = 4500
+					}
+				}
+				modifier = {
+					factor = 0
+					is_bankrupt = yes
 				}
 			}
 		}

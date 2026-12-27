@@ -2004,3 +2004,56 @@ EDG_BOH_set_tapol_theater_effect = {
 	swap_non_generic_missions = yes
 }
 
+# 塔波尔/毕卡特公社：单个战区双终点汇合收官（参数 theater = 1..5，统计战区完成数并在五大战区全清时触发终局事件）
+EDG_BOH_tapol_complete_theater_effect = {
+	clr_country_flag = EDG_BOH_tapol_theater_locked_flag
+	if = {
+		limit = {
+			NOT = { has_country_flag = EDG_BOH_tapol_theater_$theater$_done_flag }
+		}
+		set_country_flag = EDG_BOH_tapol_theater_$theater$_done_flag
+		change_variable = {
+			which = EDG_BOH_tapol_completed_theaters_var
+			value = 1
+		}
+	}
+	if = {
+		limit = {
+			NOT = { has_country_flag = EDG_BOH_tapol_finale_fired_flag }
+			OR = {
+				check_variable = {
+					which = EDG_BOH_tapol_completed_theaters_var
+					value = 5
+				}
+				AND = {
+					OR = {
+						has_country_flag = EDG_BOH_tapol_theater_3_done_flag
+						AND = {
+							mission_completed = EDG_BOH_mission_tapol_t3_2_4
+							mission_completed = EDG_BOH_mission_tapol_t3_4_4
+						}
+					}
+					OR = {
+						has_country_flag = EDG_BOH_tapol_theater_4_done_flag
+						AND = {
+							mission_completed = EDG_BOH_mission_tapol_t4_2_4
+							mission_completed = EDG_BOH_mission_tapol_t4_4_4
+						}
+					}
+					OR = {
+						has_country_flag = EDG_BOH_tapol_theater_5_done_flag
+						AND = {
+							mission_completed = EDG_BOH_mission_tapol_t5_2_4
+							mission_completed = EDG_BOH_mission_tapol_t5_4_4
+						}
+					}
+				}
+			}
+		}
+		set_country_flag = EDG_BOH_tapol_finale_fired_flag
+		country_event = {
+			id = EDG_BOHEvents.35
+		}
+	}
+}
+

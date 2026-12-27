@@ -3217,7 +3217,7 @@ EDG_BOH_mission_tapol_t1_2 = {
 				}
 				custom_tooltip = EDG_BOH_tapol_theater_complete_unlock.tt
 				hidden_effect = {
-					clr_country_flag = EDG_BOH_tapol_theater_locked_flag
+					EDG_BOH_tapol_complete_theater_effect = { theater = 1 }
 				}
 			}
 			else = {
@@ -3501,7 +3501,7 @@ EDG_BOH_mission_tapol_t1_4 = {
 				}
 				custom_tooltip = EDG_BOH_tapol_theater_complete_unlock.tt
 				hidden_effect = {
-					clr_country_flag = EDG_BOH_tapol_theater_locked_flag
+					EDG_BOH_tapol_complete_theater_effect = { theater = 1 }
 				}
 			}
 			else = {
@@ -4164,7 +4164,7 @@ EDG_BOH_mission_tapol_t2_2 = {
 				}
 				custom_tooltip = EDG_BOH_tapol_theater_complete_unlock.tt
 				hidden_effect = {
-					clr_country_flag = EDG_BOH_tapol_theater_locked_flag
+					EDG_BOH_tapol_complete_theater_effect = { theater = 2 }
 				}
 			}
 			else = {
@@ -4515,7 +4515,7 @@ EDG_BOH_mission_tapol_t2_4 = {
 				}
 				custom_tooltip = EDG_BOH_tapol_theater_complete_unlock.tt
 				hidden_effect = {
-					clr_country_flag = EDG_BOH_tapol_theater_locked_flag
+					EDG_BOH_tapol_complete_theater_effect = { theater = 2 }
 				}
 			}
 			else = {
@@ -5177,7 +5177,7 @@ EDG_BOH_mission_tapol_t3_2 = {
 				}
 				custom_tooltip = EDG_BOH_tapol_theater_complete_unlock.tt
 				hidden_effect = {
-					clr_country_flag = EDG_BOH_tapol_theater_locked_flag
+					EDG_BOH_tapol_complete_theater_effect = { theater = 3 }
 				}
 			}
 			else = {
@@ -5383,7 +5383,7 @@ EDG_BOH_mission_tapol_t3_4 = {
 				}
 				custom_tooltip = EDG_BOH_tapol_theater_complete_unlock.tt
 				hidden_effect = {
-					clr_country_flag = EDG_BOH_tapol_theater_locked_flag
+					EDG_BOH_tapol_complete_theater_effect = { theater = 3 }
 				}
 			}
 			else = {
@@ -5912,7 +5912,7 @@ EDG_BOH_mission_tapol_t4_2 = {
 				}
 				custom_tooltip = EDG_BOH_tapol_theater_complete_unlock.tt
 				hidden_effect = {
-					clr_country_flag = EDG_BOH_tapol_theater_locked_flag
+					EDG_BOH_tapol_complete_theater_effect = { theater = 4 }
 				}
 			}
 			else = {
@@ -6072,7 +6072,7 @@ EDG_BOH_mission_tapol_t4_4 = {
 				}
 				custom_tooltip = EDG_BOH_tapol_theater_complete_unlock.tt
 				hidden_effect = {
-					clr_country_flag = EDG_BOH_tapol_theater_locked_flag
+					EDG_BOH_tapol_complete_theater_effect = { theater = 4 }
 				}
 			}
 			else = {
@@ -6565,7 +6565,7 @@ EDG_BOH_mission_tapol_t5_2 = {
 				}
 				custom_tooltip = EDG_BOH_tapol_theater_complete_unlock.tt
 				hidden_effect = {
-					clr_country_flag = EDG_BOH_tapol_theater_locked_flag
+					EDG_BOH_tapol_complete_theater_effect = { theater = 5 }
 				}
 			}
 			else = {
@@ -6746,7 +6746,7 @@ EDG_BOH_mission_tapol_t5_4 = {
 				}
 				custom_tooltip = EDG_BOH_tapol_theater_complete_unlock.tt
 				hidden_effect = {
-					clr_country_flag = EDG_BOH_tapol_theater_locked_flag
+					EDG_BOH_tapol_complete_theater_effect = { theater = 5 }
 				}
 			}
 			else = {
@@ -9165,7 +9165,10 @@ EDG_BOH_mission_commune_gov_3 = {
 					value = 20
 					has_building = university
 				}
-				
+				num_of_owned_provinces_with = {
+					num_of_buildings_in_province = 10
+					value = 100
+				}
 			}
 			num_accepted_cultures = 6
 		}

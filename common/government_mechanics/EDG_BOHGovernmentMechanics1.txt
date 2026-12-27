@@ -4,6 +4,7 @@ EDG_BOH_develpment_storage_tax_mechanic = {
 	available = {
 		has_dlc = "Rights of Man"
 	}
+	
 	powers = {
 		EDG_BOH_develpment_storage_tax = {
 			min = 0
