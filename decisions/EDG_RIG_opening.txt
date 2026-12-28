@@ -1,0 +1,21 @@
+country_decisions = {
+	# 里加专属，其他国家及 AI 不显示。
+	EDG_RIG_opening_easter_egg = {
+		major = no
+		potential = {
+			ai = no
+			tag = RIG
+			has_global_flag = EDG_open_game_rule_flag
+			NOT = { has_country_flag = EDG_welcome_visible }
+			NOT = { has_country_modifier = EDG_flavorDEBUG_MODE_0_e_modifier }
+		}
+		allow = { always = yes }
+		effect = {
+			add_country_modifier = {
+				name = EDG_flavorDEBUG_MODE_0_e_modifier
+				duration = -1
+			}
+		}
+		ai_will_do = { factor = 0 }
+	}
+}

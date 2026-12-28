@@ -1,0 +1,11 @@
+bookmark = {
+	name = "EDG_BOOKMARK_MAGHREB"
+	desc = "EDG_BOOKMARK_MAGHREB_DESC"
+	date = 1444.11.11
+	center = 344	# MRK
+
+	country = MRK	# 1.074
+	country = CDC	# 1.080
+	country = FDM	# 1.300
+	country = KTP	# 1.314
+}

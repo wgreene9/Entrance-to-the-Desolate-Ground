@@ -14,6 +14,7 @@ country_event = {#伊斯玛仪的崛起
 	}
 	OR = {
 		AND = {
+			OR = { ai = no NOT = { has_global_flag = EDG_game_rule_2_4_close_flag } }
 			is_year = 1502
 			NOT = { is_year = 1520 }
 			NOT = {

@@ -532,6 +532,22 @@ interaction = {
 			}
 			custom_tooltip = ESTATES_SEIZE_LAND_EXCEPTION_DESC
 			re_add_loyalty_from_seized_land = yes
+			hidden_effect = {
+				if = {
+					limit = { has_estate_privilege = estate_rig_knightage_land_rights }
+					if = {
+						limit = { has_country_flag = ned_lands_generality_flag }
+						add_estate_loyalty = { estate = estate_rig_knightage loyalty = 10 }
+					}
+					else_if = {
+						limit = { has_government_attribute = seizing_land_loyalty }
+						add_estate_loyalty = { estate = estate_rig_knightage loyalty = 15 }
+					}
+					else = {
+						add_estate_loyalty = { estate = estate_rig_knightage loyalty = 20 }
+					}
+				}
+			}
 			if = {
 				limit = {
 					NOT = {

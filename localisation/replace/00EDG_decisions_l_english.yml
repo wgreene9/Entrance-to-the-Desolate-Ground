@@ -1,12 +1,5 @@
 ﻿l_english:
 
-    EDG_DEBUG_decision_zhuyishixiang_title:0 "ågw§Y!jÄulQJT§!"
-    EDG_DEBUG_decision_zhuyishixiang_desc:0 "åN2–`OowN‰0"
-    EDG_DEBUG_decision_zhuyishixiang_tt:0 "æ‰ÑS‹NöN §YRVŸXKNè•!jÄulQJT§!"
-
-EDG_DEBUG_decision_price_revolution_title:0 "y(u§Y÷N<hi—‹T§!"
-EDG_DEBUG_decision_price_revolution_desc:0 "÷N<hi—‹T‹NöNÄu„vaIN(WŽNØŸS'k2m†SòSN„vÏuNmØSSÿ(W,g!jÄu-NÿØw0RžX RÍy0Wb,g0ö^•8nbhTg„vjO(u0"
-EDG_DEBUG_decision_price_revolution_ban_flag_tt:0 "bìNSy(u§Y÷N<hi—‹T§!‹NöNÄu0\nå‹‹NöNÄuS(WåNNagöNán³vQNTÿ(Wåb	góSN––kl–b–™ýMOŽN'Y‰m¿l¸S„výV¶R-N—V0R=T(uÿ\n-Nb	g‰'kýV¶R(W°e'YF–NqQåb	g25*NwýN\n-òTÏu¾0R§G1521t^§!\n\nå‹‹NöNÄuSO&^egåNNqVÍTÿ\n-'k2m§YÑSUS¦^§!¨R`ØSSÿ§GúWNxz6e§!S«ˆlS:N§GúWNxuµN§!\n-'k2mýV¶R§R'¨Àw§!%`gRžX Rÿ÷‹èlaÿ50%uó100%„v'¨ÀwSO=f8^Á‰„v	ÿ\n-°etQÎW^„vÑSUSŒTÑSUSb,g„v¨R`ØSS\n-vQƒR'YÏ‘±sT‹NöN"
 
 
     EDG_TUR_nation_title:0 "@TUR Í‘ú^eY¯eüf^ýV"
@@ -617,6 +610,7 @@ EDG_MISSION_BUL_4_2_decision_desc:0 "XbS1gƒX…Q	g'YÏ‘„vÝO R
 
 
 EDG_BUL_decision_form_BU1_title:0 "@BU1 bËz'YÝO R)RšN"
+EDG_BUL_decision_form_BU1_desc:0 "ôTSr^ø‹ýVþfbìNpˆ1VKNE–ÜtRbìN„vW0Wÿ‚YÊNÝO R)RšNºNòTÍ‘RVNßu0©‹bìN R•Q™l‡vÿ±RJT'YÝO R)RšN„vbËzÿ"
 EDG_BUL_form_carpathia_province_decision_title:0 "@BU1 ú^ËzaS^ÐcšNI`cw:S"
 EDG_BUL_form_Ruthenian_province_decision_title:0 "@BU1 ú^Ëzœ^X<SšNI`cw:S"
 EDG_BUL_form_poland_province_decision_title:0 "@BU1 ú^ËzâlpQI`cw:S"
@@ -1622,8 +1616,6 @@ EDG_HRE_decision_duonaoxuehui_title:0 "£icon_EDG_icon_hre_emperor£ YYtfR
 EDG_HRE_decision_duonaoxuehui_desc:0 "bìNSD©RYYtfRO0"
 EDG_HRE_decision_duonaoxuehui_modifier:0 "D©RYYtfRO"
 
-EDG_DEBUG_decision_city_picture_title:0 "§GV=T§!/§My(u§!wýNÎW^þVGr"
-EDG_DEBUG_decision_city_picture_desc:0 "ÍT”^©s¶R‰Blÿ,g!jÄusT¸‹YW„TÎW^žX R†NN^S„vÎW^4þVÿTöe:N†NM–NO'`ýwmcwÿêS=f4†N.VþVwv^¡l	gôv¥cZPN*N°e0WbVÿÙüRôS.Ÿh>e(W0WbV4þVNöe=fàeÕlwÁ‰0WbVîOck„vÿFO`OïSåNSbV00WbV0WþV0bS.Ÿh>en(WÑSUS¦^ÐcGS±‚9Någw,g0W„v0WbVÿbwÇO(u,g³Q®‹.R»SþVGr0÷‹N‰Qâ‹î•:NÀNHNwN†N0WbVîOck0"
 
 EDG_disable_city_picture_flag_tt:0 "bìN°s(WòTÏu§My(u§!†NwýNÎW^þVGrÿïSåNS.Ÿh>e0RwýNþVGrNågw0WbVîOck0\n\n¹pûQT§G=T(u§!wýNÎW^þVGr"
 EDG_disable_city_picture_flag_clr_tt:0 "bìN°s(WòTÏu§G=T(u§!†NwýNÎW^þVGrÿNïSåNS.Ÿh>e0RwýNþVGrNågw0WbVîOckÿFOïSåNSbV00WbV0WþV0bS.Ÿh>en(WÑSUS¦^ÐcGS±‚9Någw,g0W„v0WbV0\n\n¹pûQT§My(u§!wýNÎW^þVGr"

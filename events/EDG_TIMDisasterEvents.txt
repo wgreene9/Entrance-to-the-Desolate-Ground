@@ -1185,6 +1185,7 @@ country_event = {
       }
     }
     release_all_possible_countries = yes
+    EDG_return_cores_to_existing_countries = yes
     EDG_lost_all_core_effect = yes
   }
 }

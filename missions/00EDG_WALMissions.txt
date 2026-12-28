@@ -862,6 +862,16 @@ EDG_WAL_mission_2 = {
 			mil_power_cost = 100
 			hidden_effect = {
 				set_country_flag = EDG_WAL_mission_2_13_flag
+				every_owned_province = {
+					limit = {
+						has_province_modifier = EDG_WAL_crucifixion_modifier
+					}
+					remove_province_modifier = EDG_WAL_crucifixion_modifier
+					add_province_modifier = {
+						name = EDG_WAL_crucifixion_modifier
+						duration = 1825
+					}
+				}
 			}
 		} 
 	}

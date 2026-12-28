@@ -693,6 +693,14 @@ country_event = {#教宗的提议
 		name = EDG_flavor_LIT.34.aa
 		ai_chance = {
 		  factor = 100
+			modifier = {
+				factor = 0
+				ai = yes
+				OR = {
+					has_global_flag = EDG_route_LIT_orthodox
+					has_global_flag = EDG_route_LIT_catholic
+				}
+			}
 		}
 		highlight = yes
 		set_country_flag = EDG_flavor_LIT_34_a_flag
@@ -707,6 +715,14 @@ country_event = {#教宗的提议
 		name = EDG_flavor_LIT.34.bb
 		ai_chance = {
 		  factor = 1
+			modifier = {
+				factor = 0
+				ai = yes
+				OR = {
+					has_global_flag = EDG_route_LIT_tolerance
+					has_global_flag = EDG_route_LIT_catholic
+				}
+			}
 		}
 		change_religion = orthodox
 		hidden_effect = { add_prestige = 100 }
@@ -719,6 +735,14 @@ country_event = {#教宗的提议
 		name = EDG_flavor_LIT.34.cc
 		ai_chance = {
 		  factor = 100
+			modifier = {
+				factor = 0
+				ai = yes
+				OR = {
+					has_global_flag = EDG_route_LIT_tolerance
+					has_global_flag = EDG_route_LIT_orthodox
+				}
+			}
 		}
 		add_country_modifier = {
 			name = EDG_flavor_LIT_34_c_modifier

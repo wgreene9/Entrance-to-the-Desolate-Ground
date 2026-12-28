@@ -1,0 +1,45 @@
+# Country scope. Keep each grant and its displayed reward together.
+EDG_grant_legal_rome = {
+	set_country_flag = EDG_Legally_holding_Rome_flag
+	custom_tooltip = EDG_Legally_holding_Rome_tt
+}
+
+EDG_grant_papal_subjugation_exemption = {
+	set_country_flag = EDG_papal_subjugation_free_flag
+	custom_tooltip = EDG_papal_subjugation_free_flag_tt
+}
+
+# Legacy rewards. Only the original dual-reward missions qualify for the
+# former subjugation benefit. A standalone legal Rome grant stays independent.
+EDG_migrate_rome_rewards = {
+	if = {
+		limit = {
+			has_country_flag = EDG_Legally_holding_Rome_flag
+			NOT = { has_country_flag = EDG_papal_subjugation_free_flag }
+			OR = {
+				mission_completed = EDG_MISSION_BUL_roma_5_12
+				mission_completed = EDG_MISSION_MLO_2_7
+				mission_completed = EDG_VEN_mission_5_6
+				mission_completed = EDG_mission_STY_3_9
+				mission_completed = EDG_TTS_mission_3_8
+				mission_completed = EDG_HAB_mission_4_22
+				mission_completed = EDG_mission_FRA_2_7
+			}
+		}
+		EDG_grant_papal_subjugation_exemption = yes
+	}
+	if = {
+		limit = { has_country_flag = general_flag_Rome_flag }
+		EDG_grant_legal_rome = yes
+		clr_country_flag = general_flag_Rome_flag
+	}
+	if = {
+		limit = { has_country_flag = general_flag_for_FU_Rome_flag }
+		EDG_grant_papal_subjugation_exemption = yes
+		if = {
+			limit = { mission_completed = fra_city_lights }
+			EDG_grant_legal_rome = yes
+		}
+		clr_country_flag = general_flag_for_FU_Rome_flag
+	}
+}

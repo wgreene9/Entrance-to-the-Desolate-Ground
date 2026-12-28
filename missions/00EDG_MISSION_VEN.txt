@@ -1842,7 +1842,9 @@ EDG_VEN_mission_slot_5 = {
             118 = {
                 add_core = root
             }
-            set_country_flag = EDG_Legally_holding_Rome_flag
+            EDG_grant_legal_rome = yes
+            EDG_grant_papal_subjugation_exemption = yes
+            custom_tooltip = EDG_SPACE_TT
             if = {
 				limit = { NOT = { religion = catholic } }
 				custom_tooltip = EDG_VEN_mission_5_6_a_tt_yes #√如果我们国教不是天主教
@@ -1880,16 +1882,12 @@ EDG_VEN_mission_slot_5 = {
 				limit = { religion = catholic }
 				custom_tooltip = EDG_VEN_mission_5_6_b_tt_yes #√如果我们国教是天主教
 				add_adm_power = 50
-				custom_tooltip = EDG_SPACE_TT
-				custom_tooltip = EDG_Legally_holding_Rome_tt #我们将可以合法地持有罗马
 			}
 			else = {
 				custom_tooltip = EDG_VEN_mission_5_6_b_tt_no #×如果我们国教是天主教
 				tooltip = {
 					add_adm_power = 50
 				}
-				custom_tooltip = EDG_SPACE_TT
-                custom_tooltip = EDG_Legally_holding_Rome_tt #我们将可以合法地持有罗马
 			}
             add_country_modifier = {
                 name = EDG_VEN_mission_5_6_modifier_2 #凌驾于教宗之上

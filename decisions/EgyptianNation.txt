@@ -81,6 +81,7 @@ country_decisions = {
 		ai_will_do = {
 			factor = 100000
 			modifier = {
+				EDG_MAM_AI_caliph = no
 				factor = 0
 				OR = {
 					AND = {
@@ -94,18 +95,22 @@ country_decisions = {
 				}
 			}
 			modifier = {
+				EDG_MAM_AI_caliph = no
 				factor = 0
 				is_great_power = yes
 			}
 			modifier = {
+				EDG_MAM_AI_caliph = no
 				factor = 0
 				NOT = { is_year = 1500 }
 			}
 			modifier = {
+				EDG_MAM_AI_caliph = no
 				factor = 0
 				army_size_percentage = 0.25
 			}
 			modifier = {
+				EDG_MAM_AI_caliph = no
 				factor = 0
 				NOT = {
 					calc_true_if = {
@@ -115,6 +120,16 @@ country_decisions = {
 						owns_core_province = 358 # Alexandria
 						owns_core_province = 359 # Faiyum
 					}
+				}
+			}
+			modifier = {
+				factor = 0
+				ai = yes
+				tag = MAM
+				OR = {
+					has_global_flag = EDG_game_rule_3_2_disable_flag
+					has_global_flag = EDG_route_MAM_NOM
+					has_global_flag = EDG_route_MAM_COP
 				}
 			}
 		}
@@ -239,6 +254,12 @@ country_decisions = {
 			modifier = {
 				factor = 0
 				NOT = { adm_tech = 20 }
+			}
+			modifier = {
+				factor = 0
+				ai = yes
+				tag = MAM
+				EDG_MAM_has_opening_route = yes
 			}
 		}
 	}
@@ -457,4 +478,153 @@ country_decisions = {
 		}
 	}
 
+	# Egyptian culture reforms
+	EDG_form_COP = {
+		major = yes
+		potential = {
+			has_country_flag = EDG_EGY_REFORM_BEGIN_flag
+			NOT = { has_country_flag = EDG_EGY_REFORM_OVER_flag }
+			NOT = { exists = COP }
+			NOT = { tag = COP }
+			NOT = { tag = FYM }
+		}
+		provinces_to_highlight = {
+
+		}
+		allow = {
+			is_free_or_tributary_trigger = yes
+			EDG_EGY_reform_COP_trigger = yes
+			is_at_war = no
+			NOT = { exists = COP }
+			NOT = { tag = COP }
+		}
+		effect = {
+			custom_tooltip = EDG_MAM_not_competed_tag_tt
+			custom_tooltip = EDG_SPACE_TT
+
+			set_country_flag = formed_EDG_COP_flag
+			set_country_flag = EDG_EGY_REFORM_OVER_flag
+			change_tag = COP
+			change_religion = coptic
+			change_technology_group = EDG_Maghreb_groups
+			change_unit_type = EDG_Maghreb_groups
+			#swap_non_generic_missions = yes
+			remove_non_electors_emperors_from_empire_effect = yes
+			capital_scope = {
+				change_religion = coptic
+			}
+			if = {
+				limit = {
+					NOT = { government = monarchy }
+					is_revolutionary = no
+				}
+				change_government_to_monarchy = yes
+			}
+			if = {
+				limit = {
+					NOT = { government_rank = 2 }
+				}
+				set_government_rank = 2
+			}
+			add_country_modifier = {
+				name = "centralization_modifier"
+				duration = 7300
+			}
+			if = {
+				limit = { has_custom_ideas = no }
+				country_event = { id = ideagroups.1 } #Swap Ideas
+			}
+			define_ruler = {
+				culture = ROOT
+				religion = ROOT
+				claim = 95
+			}
+		}
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 0
+				ai = yes
+				tag = MAM
+				EDG_MAM_has_opening_route = yes
+				NOT = { has_global_flag = EDG_route_MAM_COP }
+			}
+		}
+	}
+
+	EDG_form_NOM = {
+		major = yes
+		potential = {
+			has_country_flag = EDG_EGY_REFORM_BEGIN_flag
+			NOT = { has_country_flag = EDG_EGY_REFORM_OVER_flag }
+			NOT = { exists = NOM }
+			NOT = { tag = NOM }
+			NOT = { tag = FYM }
+		}
+		provinces_to_highlight = {
+
+		}
+		allow = {
+			is_free_or_tributary_trigger = yes
+			EDG_EGY_reform_NOM_trigger = yes
+			is_at_war = no
+			NOT = { exists = NOM }
+			NOT = { tag = NOM }
+		}
+		effect = {
+			custom_tooltip = EDG_MAM_not_competed_tag_tt
+			custom_tooltip = EDG_SPACE_TT
+
+			set_country_flag = formed_EDG_NOM_flag
+			set_country_flag = EDG_EGY_REFORM_OVER_flag
+			change_tag = NOM
+			change_primary_culture = greek
+			change_religion = orthodox
+			change_technology_group = EDG_Maghreb_groups
+			change_unit_type = EDG_Maghreb_groups
+			add_government_reform = EDG_EGY_junta
+			#swap_non_generic_missions = yes
+			remove_non_electors_emperors_from_empire_effect = yes
+			capital_scope = {
+				change_religion = orthodox
+			}
+
+			if = {
+				limit = {
+					NOT = { government = monarchy }
+					is_revolutionary = no
+				}
+				change_government_to_monarchy = yes
+			}
+			if = {
+				limit = {
+					NOT = { government_rank = 2 }
+				}
+				set_government_rank = 2
+			}
+			add_country_modifier = {
+				name = "centralization_modifier"
+				duration = 7300
+			}
+			if = {
+				limit = { has_custom_ideas = no }
+				country_event = { id = ideagroups.1 } #Swap Ideas
+			}
+			define_ruler = {
+				culture = ROOT
+				religion = ROOT
+				claim = 95
+			}
+		}
+		ai_will_do = {
+			factor = 100
+			modifier = {
+				factor = 0
+				ai = yes
+				tag = MAM
+				EDG_MAM_has_opening_route = yes
+				NOT = { has_global_flag = EDG_route_MAM_NOM }
+			}
+		}
+	}
 }

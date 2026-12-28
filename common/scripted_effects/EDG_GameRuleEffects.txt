@@ -1,0 +1,337 @@
+# Global rules and AI routes. Page, focus, confirmation and pending regions belong to the player.
+
+EDG_opening_toggle_lucky = {
+	if = { limit = { has_global_flag = EDG_lucky_tag_ban_flag } clr_global_flag = EDG_lucky_tag_ban_flag }
+	else = { set_global_flag = EDG_lucky_tag_ban_flag }
+}
+
+EDG_opening_conquer_right = {
+	if = {
+		limit = { has_global_flag = EDG_mythical_conquer_enable_flag }
+		clr_global_flag = EDG_great_conquer_enable_flag
+		clr_global_flag = EDG_mythical_conquer_enable_flag
+	}
+	else_if = {
+		limit = { has_global_flag = EDG_great_conquer_enable_flag }
+		set_global_flag = EDG_great_conquer_enable_flag
+		set_global_flag = EDG_mythical_conquer_enable_flag
+	}
+	else = {
+		set_global_flag = EDG_great_conquer_enable_flag
+		clr_global_flag = EDG_mythical_conquer_enable_flag
+	}
+}
+
+EDG_opening_conquer_left = {
+	if = {
+		limit = { has_global_flag = EDG_mythical_conquer_enable_flag }
+		set_global_flag = EDG_great_conquer_enable_flag
+		clr_global_flag = EDG_mythical_conquer_enable_flag
+	}
+	else_if = {
+		limit = { has_global_flag = EDG_great_conquer_enable_flag }
+		clr_global_flag = EDG_great_conquer_enable_flag
+		clr_global_flag = EDG_mythical_conquer_enable_flag
+	}
+	else = {
+		set_global_flag = EDG_great_conquer_enable_flag
+		set_global_flag = EDG_mythical_conquer_enable_flag
+	}
+}
+
+EDG_opening_toggle_price = {
+	if = { limit = { has_global_flag = EDG_DEBUG_decision_price_revolution_ban_flag } clr_global_flag = EDG_DEBUG_decision_price_revolution_ban_flag }
+	else = { set_global_flag = EDG_DEBUG_decision_price_revolution_ban_flag }
+}
+
+EDG_opening_toggle_easter = {
+	if = { limit = { has_global_flag = EDG_game_rule_1_4_close_flag } clr_global_flag = EDG_game_rule_1_4_close_flag }
+	else = { set_global_flag = EDG_game_rule_1_4_close_flag }
+}
+
+EDG_opening_toggle_dutch = {
+	if = { limit = { has_global_flag = EDG_game_rule_1_5_close_flag } clr_global_flag = EDG_game_rule_1_5_close_flag }
+	else = { set_global_flag = EDG_game_rule_1_5_close_flag }
+}
+
+EDG_opening_toggle_cities = {
+	if = { limit = { has_global_flag = EDG_disable_city_picture_flag } clr_global_flag = EDG_disable_city_picture_flag }
+	else = { set_global_flag = EDG_disable_city_picture_flag }
+}
+
+EDG_opening_disable_subject_color = {
+	clr_country_flag = EDG_subject_color_enabled
+	every_subject_country = {
+		every_subject_country = { restore_country_color = yes }
+		restore_country_color = yes
+	}
+}
+
+EDG_opening_toggle_subject_color = {
+	if = {
+		limit = { has_country_flag = EDG_subject_color_enabled }
+		EDG_opening_disable_subject_color = yes
+	}
+	else = {
+		set_country_flag = EDG_subject_color_enabled
+		every_subject_country = {
+			every_subject_country = { change_country_color = { country = ROOT } }
+			change_country_color = { country = ROOT }
+		}
+	}
+}
+
+EDG_opening_clear_regions = {
+	clr_country_flag = EDG_purge_china
+	clr_country_flag = EDG_purge_india
+	clr_country_flag = EDG_purge_east_indies
+	clr_country_flag = EDG_purge_europe
+	clr_country_flag = EDG_purge_tartary
+	clr_country_flag = EDG_purge_far_east
+	clr_country_flag = EDG_purge_africa
+	clr_country_flag = EDG_purge_southern_africa
+	clr_country_flag = EDG_purge_near_east
+	clr_country_flag = EDG_purge_persia
+	clr_country_flag = EDG_purge_south_america
+	clr_country_flag = EDG_purge_north_america
+	clr_country_flag = EDG_purge_central_america
+	clr_country_flag = EDG_purge_andes
+	clr_country_flag = EDG_purge_oceania
+}
+
+EDG_opening_purge_regions = {
+	# The separate confirmation button is the only caller. Europe comprises two map superregions.
+	if = {
+		limit = { has_country_flag = EDG_purge_china }
+		china_superregion = { decolonize = yes }
+	}
+	if = {
+		limit = { has_country_flag = EDG_purge_india }
+		india_superregion = { decolonize = yes }
+	}
+	if = {
+		limit = { has_country_flag = EDG_purge_east_indies }
+		east_indies_superregion = { decolonize = yes }
+	}
+	if = {
+		limit = { has_country_flag = EDG_purge_europe }
+		europe_superregion = { decolonize = yes }
+		eastern_europe_superregion = { decolonize = yes }
+	}
+	if = {
+		limit = { has_country_flag = EDG_purge_tartary }
+		tartary_superregion = { decolonize = yes }
+	}
+	if = {
+		limit = { has_country_flag = EDG_purge_far_east }
+		far_east_superregion = { decolonize = yes }
+	}
+	if = {
+		limit = { has_country_flag = EDG_purge_africa }
+		africa_superregion = { decolonize = yes }
+	}
+	if = {
+		limit = { has_country_flag = EDG_purge_southern_africa }
+		southern_africa_superregion = { decolonize = yes }
+	}
+	if = {
+		limit = { has_country_flag = EDG_purge_near_east }
+		near_east_superregion = { decolonize = yes }
+	}
+	if = {
+		limit = { has_country_flag = EDG_purge_persia }
+		persia_superregion = { decolonize = yes }
+	}
+	if = {
+		limit = { has_country_flag = EDG_purge_south_america }
+		south_america_superregion = { decolonize = yes }
+	}
+	if = {
+		limit = { has_country_flag = EDG_purge_north_america }
+		north_america_superregion = { decolonize = yes }
+	}
+	if = {
+		limit = { has_country_flag = EDG_purge_central_america }
+		central_america_superregion = { decolonize = yes }
+	}
+	if = {
+		limit = { has_country_flag = EDG_purge_andes }
+		andes_superregion = { decolonize = yes }
+	}
+	if = {
+		limit = { has_country_flag = EDG_purge_oceania }
+		oceania_superregion = { decolonize = yes }
+	}
+	EDG_opening_clear_regions = yes
+	set_variable = { which = EDG_opening_prompt value = 0 }
+}
+
+EDG_opening_reset_routes = {
+	clr_global_flag = EDG_game_rule_LOT_must_break
+	clr_global_flag = EDG_game_rule_LOT_must_continue
+	clr_global_flag = EDG_route_ENG_war
+	clr_global_flag = EDG_route_ENG_john
+	clr_global_flag = EDG_route_FRA_league
+	clr_global_flag = EDG_route_FRA_refuse
+	clr_global_flag = EDG_route_SCO_convert
+	clr_global_flag = EDG_route_SCO_reform
+	clr_global_flag = EDG_route_SCO_stay
+	clr_global_flag = EDG_game_rule_3_3_catholicism_flag
+	clr_global_flag = EDG_game_rule_3_3_sunni_flag
+	clr_global_flag = EDG_game_rule_3_1_confirm_flag
+	clr_global_flag = EDG_route_BOH_hussite
+	clr_global_flag = EDG_route_BOH_compromise
+	clr_global_flag = EDG_route_BOH_catholic
+	clr_global_flag = EDG_route_BOH_habsburg
+	clr_global_flag = EDG_route_HUN_accept
+	clr_global_flag = EDG_route_HUN_refuse
+	clr_global_flag = EDG_route_H02_accept
+	clr_global_flag = EDG_route_H02_refuse
+	clr_global_flag = EDG_route_FKN_accept
+	clr_global_flag = EDG_route_FKN_refuse
+	clr_global_flag = EDG_route_MAZ_unite
+	clr_global_flag = EDG_route_MAZ_divide
+	clr_global_flag = EDG_route_LIT_tolerance
+	clr_global_flag = EDG_route_LIT_orthodox
+	clr_global_flag = EDG_route_LIT_catholic
+	clr_global_flag = EDG_route_GOT_pirate
+	clr_global_flag = EDG_route_GOT_eric
+	clr_global_flag = EDG_route_BUL_war
+	clr_global_flag = EDG_route_BUL_peace
+	clr_global_flag = EDG_route_VEN_queen
+	clr_global_flag = EDG_route_VEN_heir
+	clr_global_flag = EDG_route_VEN_refuse
+	clr_global_flag = EDG_game_rule_2_5_close_flag
+	clr_global_flag = EDG_game_rule_2_6_common_flag
+	clr_global_flag = EDG_game_rule_2_6_epic_flag
+	clr_global_flag = EDG_game_rule_2_7_ban_flag
+	set_global_flag = EDG_game_rule_2_5_open_flag
+	set_global_flag = EDG_game_rule_2_6_great_flag
+	set_global_flag = EDG_game_rule_2_7_common_flag
+	clr_global_flag = EDG_game_rule_2_4_close_flag
+	clr_global_flag = EDG_game_rule_3_2_disable_flag
+	clr_global_flag = EDG_route_MAM_NOM
+	clr_global_flag = EDG_route_MAM_COP
+	clr_global_flag = EDG_route_MAM_return
+	clr_global_flag = EDG_route_MAM_refuse
+	clr_global_flag = EDG_route_TIM_babur
+	clr_global_flag = EDG_route_TIM_stay
+	clr_global_flag = EDG_route_AKK_baghdad
+	clr_global_flag = EDG_route_AKK_stay
+}
+
+EDG_opening_defaults = {
+	if = {
+		limit = { has_country_flag = EDG_subject_color_enabled }
+		EDG_opening_disable_subject_color = yes
+	}
+	clr_global_flag = EDG_lucky_tag_ban_flag
+	clr_global_flag = EDG_great_conquer_enable_flag
+	clr_global_flag = EDG_DEBUG_decision_price_revolution_ban_flag
+	clr_global_flag = EDG_game_rule_1_4_close_flag
+	set_global_flag = EDG_game_rule_1_5_close_flag
+	clr_global_flag = EDG_disable_city_picture_flag
+	clr_global_flag = EDG_mythical_conquer_enable_flag
+	EDG_opening_reset_routes = yes
+	EDG_opening_clear_regions = yes
+}
+
+EDG_opening_begin = {
+	set_variable = { which = EDG_opening_page value = 1 }
+	set_variable = { which = EDG_opening_route value = 1 }
+	set_variable = { which = EDG_opening_route_page value = 1 }
+	set_variable = { which = EDG_opening_prompt value = 0 }
+	EDG_opening_clear_regions = yes
+	set_country_flag = EDG_opening_visible
+}
+
+EDG_opening_finish = {
+	if = {
+		limit = { has_global_flag = EDG_DEBUG_decision_price_revolution_ban_flag }
+		every_country = {
+			remove_country_modifier = EDG_flavor_Price_Revolution_0_a_modifier
+			remove_country_modifier = EDG_flavor_Grand_Exchange_5_a_modifier
+			remove_country_modifier = EDG_flavor_Price_Revolution_3_a_modifier
+			remove_country_modifier = EDG_flavor_Price_Revolution_3_B_modifier
+			remove_country_modifier = EDG_flavor_Price_Revolution_5_a_modifier
+			remove_country_modifier = EDG_flavor_Price_Revolution_8_a_modifier
+			remove_country_modifier = EDG_flavor_Price_Revolution_8_b_modifier
+			remove_country_modifier = EDG_flavor_Price_Revolution_9_a_modifier
+			remove_country_modifier = EDG_flavor_Price_Revolution_9_b_modifier
+			remove_country_modifier = EDG_flavor_Price_Revolution_10_a_modifier
+			remove_country_modifier = EDG_flavor_Price_Revolution_10_b_modifier
+			remove_country_modifier = EDG_flavor_Price_Revolution_11_a_modifier
+			remove_country_modifier = EDG_flavor_Price_Revolution_14_aa_modifier
+			remove_country_modifier = EDG_flavor_Price_Revolution_15_aa_modifier
+			remove_country_modifier = EDG_flavor_Price_Revolution_15_cc_modifier
+			remove_country_modifier = EDG_flavor_Price_Revolution_16_aa_modifier
+			remove_country_modifier = EDG_flavor_Price_Revolution_17_aa_modifier
+			remove_country_modifier = EDG_flavor_Price_Revolution_17_bb_modifier
+		}
+	}
+	# Keep the normal one-time reward from the old welcome sequence.
+	if = {
+		limit = { NOT = { has_global_flag = EDG_open_game_rule_flag } }
+		add_splendor = 5
+		EDG_welcome_begin = yes
+	}
+	set_global_flag = EDG_open_game_rule_flag
+	clr_country_flag = EDG_opening_visible
+	EDG_opening_clear_regions = yes
+}
+
+# Resolve the shields on demand, including countries that changed tag since the last visit.
+EDG_opening_prepare_shields = {
+	LOT = { save_global_event_target_as = EDG_opening_target_LOT }
+	ENG = { save_global_event_target_as = EDG_opening_target_ENG }
+	FRA = { save_global_event_target_as = EDG_opening_target_FRA }
+	SCO = { save_global_event_target_as = EDG_opening_target_SCO }
+	BDH = { save_global_event_target_as = EDG_opening_target_BDH }
+	BOH = { save_global_event_target_as = EDG_opening_target_BOH }
+	HUN = { save_global_event_target_as = EDG_opening_target_HUN }
+	H02 = { save_global_event_target_as = EDG_opening_target_H02 }
+	FKN = { save_global_event_target_as = EDG_opening_target_FKN }
+	MAZ = { save_global_event_target_as = EDG_opening_target_MAZ }
+	LIT = { save_global_event_target_as = EDG_opening_target_LIT }
+	GOT = { save_global_event_target_as = EDG_opening_target_GOT }
+	BUL = { save_global_event_target_as = EDG_opening_target_BUL }
+	VEN = { save_global_event_target_as = EDG_opening_target_VEN }
+	SHY = { save_global_event_target_as = EDG_opening_target_SHY }
+	ARL = { save_global_event_target_as = EDG_opening_target_ARL }
+	MAM = { save_global_event_target_as = EDG_opening_target_MAM }
+	TIM = { save_global_event_target_as = EDG_opening_target_TIM }
+	AKK = { save_global_event_target_as = EDG_opening_target_AKK }
+	EDG_opening_sync_rows = yes
+}
+
+EDG_opening_sync_rows = {
+	# Eight rows per page. Rows 5-8 are hidden on the last page.
+	if = {
+		limit = { is_variable_equal = { which = EDG_opening_route_page value = 3 } }
+		set_variable = { which = EDG_opening_offset value = 16 }
+	}
+	else_if = {
+		limit = { is_variable_equal = { which = EDG_opening_route_page value = 2 } }
+		set_variable = { which = EDG_opening_offset value = 8 }
+	}
+	else = {
+		set_variable = { which = EDG_opening_route_page value = 1 }
+		set_variable = { which = EDG_opening_offset value = 0 }
+	}
+	set_variable = { which = EDG_opening_slot_1 which = EDG_opening_offset }
+	change_variable = { which = EDG_opening_slot_1 value = 1 }
+	set_variable = { which = EDG_opening_slot_2 which = EDG_opening_offset }
+	change_variable = { which = EDG_opening_slot_2 value = 2 }
+	set_variable = { which = EDG_opening_slot_3 which = EDG_opening_offset }
+	change_variable = { which = EDG_opening_slot_3 value = 3 }
+	set_variable = { which = EDG_opening_slot_4 which = EDG_opening_offset }
+	change_variable = { which = EDG_opening_slot_4 value = 4 }
+	set_variable = { which = EDG_opening_slot_5 which = EDG_opening_offset }
+	change_variable = { which = EDG_opening_slot_5 value = 5 }
+	set_variable = { which = EDG_opening_slot_6 which = EDG_opening_offset }
+	change_variable = { which = EDG_opening_slot_6 value = 6 }
+	set_variable = { which = EDG_opening_slot_7 which = EDG_opening_offset }
+	change_variable = { which = EDG_opening_slot_7 value = 7 }
+	set_variable = { which = EDG_opening_slot_8 which = EDG_opening_offset }
+	change_variable = { which = EDG_opening_slot_8 value = 8 }
+}

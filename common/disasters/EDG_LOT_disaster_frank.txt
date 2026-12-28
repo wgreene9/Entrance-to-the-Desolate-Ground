@@ -15,6 +15,7 @@ EDG_LOT_disaster_frank = {#大殇歌
 	
 	can_start = {
 		has_any_disaster = no
+		EDG_LOT_religious_crisis_pending = no
 		not = { ruler_has_personality = EDG_personality_beiernadaite  }
 		num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 			value = 100
@@ -30,8 +31,9 @@ EDG_LOT_disaster_frank = {#大殇歌
 	}
 	
 	can_stop = {
-		has_any_disaster = yes
 		or = {
+			has_any_disaster = yes
+			EDG_LOT_religious_crisis_pending = yes
 			not = {
 				num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
 					value = 100

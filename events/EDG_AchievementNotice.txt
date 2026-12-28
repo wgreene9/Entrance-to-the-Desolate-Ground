@@ -1,0 +1,24 @@
+namespace = EDG_achievement_notice
+
+# Dismissing one card early leaves its timer in the save. Never let that
+# timer close a newer card until the newer card has had its full 45 days.
+country_event = {
+	id = EDG_achievement_notice.1
+	title = EDG_achievement_notice_caption
+	desc = EDG_opening_achievements_name
+	picture = FEAST_eventPicture
+	hidden = yes
+	is_triggered_only = yes
+
+	immediate = {
+		if = {
+			limit = {
+				has_country_flag = EDG_achievement_notice_active
+				had_country_flag = { flag = EDG_achievement_notice_active days = 45 }
+			}
+			EDG_next_achievement_notice = yes
+		}
+	}
+
+	option = { name = OK }
+}

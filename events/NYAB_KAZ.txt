@@ -338,7 +338,7 @@ country_event = {
 	id = NYAB_KAZ.8
 	title = NYAB_KAZ_8_t
 	desc = NYAB_KAZ_8_d
-	picture = AB_YUAN_eventPicture
+	picture = MONGOL_BANNERS_eventPicture
 	is_triggered_only = yes
 
 	immediate = {

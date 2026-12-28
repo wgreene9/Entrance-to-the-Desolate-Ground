@@ -161,7 +161,7 @@ spriteTypes = {
 
 	spriteType = {
 		name = "GFX_tab_missions"
-		texturefile = "gfx//interface//tab_domestic_missions.dds"
+		texturefile = "gfx//interface//tab_domestic_mission.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		noOfFrames = 2
 		loadType = "INGAME"

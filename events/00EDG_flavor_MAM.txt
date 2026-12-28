@@ -14,6 +14,12 @@ country_event = {
     name = "EDG_flavorMAM.0.a"
     ai_chance = {
       factor = 100
+      modifier = {
+        factor = 0
+        ai = yes
+        tag = MAM
+        has_global_flag = EDG_route_MAM_refuse
+      }
     }
     change_tag = ABS
 	restore_country_name = yes
@@ -42,6 +48,12 @@ country_event = {
     name = "EDG_flavorMAM.0.b"
     ai_chance = {
       factor = 2
+      modifier = {
+        factor = 0
+        ai = yes
+        tag = MAM
+        has_global_flag = EDG_route_MAM_return
+      }
     }
 	kill_ruler = yes
     add_stability = -1
@@ -189,6 +201,11 @@ country_event = {#?????
     name = "EDG_flavorMAM.5.a"
     ai_chance = {
       factor = 100
+      modifier = {
+        factor = 0
+        ai = yes
+        EDG_MAM_has_opening_route = yes
+      }
     }
     change_tag = RSD
     capital_scope = {
@@ -256,7 +273,8 @@ country_event = {#?????
   option = {#???????
     name = "EDG_flavorMAM.5.b"
     ai_chance = {
-      factor = 0
+      factor = 1
+      modifier = { factor = 0 ai = yes EDG_MAM_has_opening_route = no }
     }
 	  add_adm_power = -100
   }

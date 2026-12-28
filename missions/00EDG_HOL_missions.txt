@@ -4240,12 +4240,9 @@ EDG_HOL_5 = {
 		}
 		trigger = {
 			has_country_flag = EDG_HOL_SELECTION_2_FLAG
-			calc_true_if = {
-				all_province = {
-					region = france_region
-				}
-				country_or_non_sovereign_subject_holds = ROOT
-				amount = 10
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				region = france_region
+				value = 10
 			}
 		}
 		effect = {

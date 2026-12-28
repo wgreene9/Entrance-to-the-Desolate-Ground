@@ -317,7 +317,7 @@ country_event = {
 	title = "purple_phoenix.11.t"
 	desc = "purple_phoenix.11.d"
 	
-	picture = BYZANTINE_EAGLE_eventPicture
+	picture = BYZ_BYZANTINE_EAGLE_eventPicture
 		
 	trigger = {
 		tag = BYZ
@@ -351,7 +351,7 @@ country_event = {
 	title = "purple_phoenix.12.t"
 	desc = "purple_phoenix.12.d"
 	
-	picture = BYZANTINE_EAGLE_eventPicture
+	picture = BYZ_BYZANTINE_EAGLE_eventPicture
 	
 	trigger = {
 		tag = BYZ

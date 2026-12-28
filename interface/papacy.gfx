@@ -185,19 +185,19 @@ spriteTypes = {
 	
 	spriteType = {
 		name = "GFX_hegemon_icon_economy"
-		texturefile = "gfx/interface/hegemon_icon_economy.dds"
+		texturefile = "gfx/interface/hegemony/economic_hegemon.dds"
 		loadType = "INGAME"
 	}
 
 	spriteType = {
 		name = "GFX_hegemon_icon_naval"
-		texturefile = "gfx/interface/hegemon_icon_naval.dds"
+		texturefile = "gfx/interface/hegemony/naval_hegemon.dds"
 		loadType = "INGAME"
 	}
 
 	spriteType = {
 		name = "GFX_hegemon_icon_military"
-		texturefile = "gfx/interface/hegemon_icon_military.dds"
+		texturefile = "gfx/interface/hegemony/military_hegemon.dds"
 		loadType = "INGAME"
 	}
 

@@ -1,20 +1,20 @@
 ﻿l_english:
 #波斯统一战争
 EDG_WG_superiority_PER_unification:0 "âl¯eßuNb‰N"
-EDG_WG_superiority_PER_unification_desc:0 "bìN„vîvh/fUS°s8—CgÿžR°sâl¯e0W:S„vßuN0"
+EDG_WG_superiority_PER_unification_desc:0 "bìN„vîvh=fUS°s8—CgÿžR°sâl¯e0W:S„vßuN0"
 EDG_WG_PER_unification_prov_desc:0 "Nb	g^SŽN§Yâl¯e§!ŒT§Y|TWÊs§!0W:Sb^SŽN§YOg§!‡eSÄu„vwýN"
 
 cb_EDG_WG_superiority_PER_unification:0 "§Yâl¯eßuNb‰N§!"
-cb_EDG_WG_superiority_PER_unification_desc:0 "bìN/f«ˆˆcˆNßuNâl¯eO‹T„výV¶R0"
+cb_EDG_WG_superiority_PER_unification_desc:0 "bìN=f«ˆˆcˆNßuNâl¯eO‹T„výV¶R0"
 
 #波斯争霸战争
 EDG_WG_superiority_PER_war:0 "âl¯e‰N8—b‰N"
-EDG_WG_superiority_PER_war_desc:0 "bìN„vîvh/fUS°s8—Cgÿ|Qv^vQÖN„vâl¯eýV¶R0"
+EDG_WG_superiority_PER_war_desc:0 "bìN„vîvh=fUS°s8—Cgÿ|Qv^vQÖN„vâl¯eýV¶R0"
 
 cb_EDG_WG_superiority_PER_war:0 "§Yâl¯e‰N8—b‰N§!"
 cb_EDG_WG_superiority_PER_war_desc:0 "bìNS	gCgùRvQÖNâl¯eýV¶RÑS¨R‰N8—b‰N0"
 
-cb_EDG_WG_superiority_PER_war_enable_flag_tt:0 "bìNS/T(ub‰NPãS§Yâl¯e‰N8—b‰N§!\n-å‹b‰NPãSAQ¸‹bìN0tÖSNb	g^SŽN§Yâl¯e§!ŒT§Y|TWÊs§!0W:Sb^SŽN§YOg§!‡eSÄu„vwýN\n-å‹b‰NPãSÅN(W§YOgQßuNb‰N§!òTÏuV/TNS*gÓumg„vÅ`µQNýwYO(u"
+cb_EDG_WG_superiority_PER_war_enable_flag_tt:0 "bìNS=T(ub‰NPãS§Yâl¯e‰N8—b‰N§!\n-å‹b‰NPãSAQ¸‹bìN0tÖSNb	g^SŽN§Yâl¯e§!ŒT§Y|TWÊs§!0W:Sb^SŽN§YOg§!‡eSÄu„vwýN\n-å‹b‰NPãSÅN(W§YOgQßuNb‰N§!òTÏuV=TNS*gÓumg„vÅ`µQNýwYO(u"
 
 #游牧入侵伊朗
 EDG_horde_to_iranian:0 "eQµOOg"
@@ -26,7 +26,7 @@ cb_EDG_horde_to_iranian_desc:0 "bìNSïSåNùROgýV¶RÑS¨RµO
 #伊玛目吉哈德
 
 EDG_WG_superiority_ARL_Imam_Jihad:0 "§YO›sîv	TÈT·V§!"
-EDG_WG_superiority_ARL_Imam_Jihad_desc:0 "bìN/f?–Ì‘„vçubwÿbìNSjO:NO›sîvÑS¨RO'Y„v	TÈT·V0"
+EDG_WG_superiority_ARL_Imam_Jihad_desc:0 "bìN=f?–Ì‘„vçubwÿbìNSjO:NO›sîvÑS¨RO'Y„v	TÈT·V0"
 
 
 cb_EDG_WG_superiority_ARL_Imam_Jihad:0 "§YO›sîv	TÈT·V§!"
@@ -44,7 +44,7 @@ EDG_Imperial_edict_desc:0 "O«ˆÏ‹¨‹ýV¶RNXR(W"
 #统一伊比利亚
 
 EDG_WG_superiority_IBR_unification_outside:0 "OÔk)RšN—RYeb‰N"
-EDG_WG_superiority_IBR_unification_outside_desc:0 "bìN„vîvh/fUS°s8—CgÿžR°sOÔk)RšN„vßuN0"
+EDG_WG_superiority_IBR_unification_outside_desc:0 "bìN„vîvh=fUS°s8—CgÿžR°sOÔk)RšN„vßuN0"
 EDG_WG_superiority_IBR_unification_outside_prov_desc:0 "Nb	g^SŽN§YOÔk)RšN§!0W:Sb^SŽN§YOÔk)RšN§!‡eSÄu„vwýN"
 
 cb_EDG_WG_superiority_IBR_unification_outside:0 "§YOÔk)RšN—RYeb‰N§!"
@@ -52,7 +52,7 @@ cb_EDG_WG_superiority_IBR_unification_outside_desc:0 "SV§Y0OÔk)RšN·
 
 
 EDG_WG_superiority_IBR_unification:0 "OÔk)RšN—RYeb‰N"
-EDG_WG_superiority_IBR_unification_desc:0 "bìN„vîvh/fUS°s8—CgÿžR°sOÔk)RšN„vßuN0"
+EDG_WG_superiority_IBR_unification_desc:0 "bìN„vîvh=fUS°s8—CgÿžR°sOÔk)RšN„vßuN0"
 EDG_WG_superiority_IBR_unification_prov_desc:0 "Nb	g^SŽN§YOÔk)RšN§!0W:Sb^SŽN§YOÔk)RšN§!‡eSÄu„vwýN"
 
 cb_EDG_WG_superiority_IBR_unification:0 "§YOÔk)RšN—RYeb‰N§!"
@@ -63,17 +63,17 @@ EDG_WG_Liberation_SMO:0 "œQlã‰>eb‰N"
 EDG_WG_Liberation_SMO_desc:0 "bìNSOSbìN„vTÞwÎNSú^‹SëKNNã‰>eúQeg0"
 
 cb_EDG_WG_Liberation_SMO:0 "œQlã‰>eb‰N"
-cb_EDG_WG_Liberation_SMO_desc:0 "bìN„vîvh/fUS°s8—Cgÿ“úQœQli—‹T0"
+cb_EDG_WG_Liberation_SMO_desc:0 "bìN„vîvh=fUS°s8—Cgÿ“úQœQli—‹T0"
 
 #统一罗斯民族
 EDG_russian_Unification_War_tooltip:0 "ã‰•§YßuNW¯elÏe§!±RbPãSÿïSåN0tÖSNb	g^SŽN§Yœ^X<SšN§!ÿ§YÄOW¯e§!ŒT§YLNÉbS§!0W:Sb^SŽN§YN¯eÉb+Y§!‡eSÄu„vwýN"
 
 EDG_WG_superiority_RUS_unification:0 "§YW¯elÏeßuNb‰N§!"
-EDG_WG_superiority_RUS_unification_desc:0 "bìN„vîvh/fUS°s8—CgÿŒRbßuNW¯elÏe„vîX>N0"
+EDG_WG_superiority_RUS_unification_desc:0 "bìN„vîvh=fUS°s8—CgÿŒRbßuNW¯elÏe„vîX>N0"
 EDG_WG_superiority_RUS_unification_prov_desc:0 "Nb	g^SŽN§Yœ^X<SšN§!ÿ§YÄOW¯e§!ŒT§YLNÉbS§!0W:Sb^SŽN§YN¯eÉb+Y§!‡eSÄu„vwýN"
 
 cb_EDG_WG_superiority_RUS_unification:0 "§YW¯elÏeßuNb‰N§!"
-cb_EDG_WG_superiority_RUS_unification_desc:0 "bìN/f«ˆˆcˆNßuNW¯elÏeO‹T„výV¶R0"
+cb_EDG_WG_superiority_RUS_unification_desc:0 "bìN=f«ˆˆcˆNßuNW¯elÏeO‹T„výV¶R0"
 
 
 #意大利战争
@@ -88,48 +88,48 @@ cb_EDG_WG_superiority_ITA_war_desc:0 "bìNSÈuÓua'Y)Rb‰N0"
 
 #神圣罗马入侵
 
-EDG_WG_superiority_Holy_Roman_Invasion:0 "§Y^y#WWlšeQµO§!"
-EDG_WG_superiority_Holy_Roman_Invasion_desc:0 "bìNSïSåNùR^—^ýVbXTVUSeQµOÿ¢wã‰ÖNìNv^SÕ‹SÊ‘>eúQ„výV¶RŽ÷‹eQ^y#WWlš^ýV0"
+EDG_WG_superiority_Holy_Roman_Invasion:0 "§Y^y1WWlšeQµO§!"
+EDG_WG_superiority_Holy_Roman_Invasion_desc:0 "bìNSïSåNùR^—^ýVbXTVUSeQµOÿ¢wã‰ÖNìNv^SÕ‹SÊ‘>eúQ„výV¶RŽ÷‹eQ^y1WWlš^ýV0"
 
-cb_EDG_WG_superiority_Holy_Roman_Invasion:0 "§Y^y#WWlšeQµO§!"
-cb_EDG_WG_superiority_Holy_Roman_Invasion_desc:0 "bìNSïSåNùR^—^ýVbXTVUSeQµOÿ¢wã‰ÖNìNv^SÕ‹SÊ‘>eúQ„výV¶RŽ÷‹eQ^y#WWlš^ýV0"
+cb_EDG_WG_superiority_Holy_Roman_Invasion:0 "§Y^y1WWlšeQµO§!"
+cb_EDG_WG_superiority_Holy_Roman_Invasion_desc:0 "bìNSïSåNùR^—^ýVbXTVUSeQµOÿ¢wã‰ÖNìNv^SÕ‹SÊ‘>eúQ„výV¶RŽ÷‹eQ^y1WWlš^ýV0"
 
-EDG_WG_superiority_Holy_Roman_Invasion_france_flag_tt:0 "ã‰•ˆ”ùR§YÕlpQ‰§!0W:SwýN„v§Y^y#WWlšeQµO§!±Rbt1uÿbìNSïSåNùR^—^ýVbXTVUSeQµOÿ¢wã‰ÖNìNv^SÕ‹SÊ‘>eúQ„výV¶RŽ÷‹eQ^y#WWlš^ýV0"
-EDG_WG_superiority_Holy_Roman_Invasion_iberia_flag_tt:0 "ã‰•ˆ”ùR§YOÔk)RšN§!0W:SwýN„v§Y^y#WWlšeQµO§!±Rbt1uÿbìNSïSåNùR^—^ýVbXTVUSeQµOÿ¢wã‰ÖNìNv^SÕ‹SÊ‘>eúQ„výV¶RŽ÷‹eQ^y#WWlš^ýV0"
-EDG_WG_superiority_Holy_Roman_Invasion_poland_flag_tt:0 "ã‰•ˆ”ùR§YâlpQ§!0W:SwýN„v§Y^y#WWlšeQµO§!±Rbt1uÿbìNSïSåNùR^—^ýVbXTVUSeQµOÿ¢wã‰ÖNìNv^SÕ‹SÊ‘>eúQ„výV¶RŽ÷‹eQ^y#WWlš^ýV0"
-EDG_WG_superiority_Holy_Roman_Invasion_Balkan_flag_tt:0 "ã‰•ˆ”ùR§YôTSr^§!0W:SwýN„v§Y^y#WWlšeQµO§!±Rbt1uÿbìNSïSåNùR^—^ýVbXTVUSeQµOÿ¢wã‰ÖNìNv^SÕ‹SÊ‘>eúQ„výV¶RŽ÷‹eQ^y#WWlš^ýV0"
-EDG_WG_superiority_Holy_Roman_Invasion_Ruthenian_flag_tt:0 "ã‰•ˆ”ùR§Yœ^X<SšN§!0W:SwýN„v§Y^y#WWlšeQµO§!±Rbt1uÿbìNSïSåNùR^—^ýVbXTVUSeQµOÿ¢wã‰ÖNìNv^SÕ‹SÊ‘>eúQ„výV¶RŽ÷‹eQ^y#WWlš^ýV0"
-EDG_WG_superiority_Holy_Roman_Invasion_Baltica_flag_tt:0 "ã‰•ˆ”ùR§YâlW„v§!0W:SwýN„v§Y^y#WWlšeQµO§!±Rbt1uÿbìNSïSåNùR^—^ýVbXTVUSeQµOÿ¢wã‰ÖNìNv^SÕ‹SÊ‘>eúQ„výV¶RŽ÷‹eQ^y#WWlš^ýV0"
-EDG_WG_superiority_Holy_Roman_Invasion_Britain_flag_tt:0 "ã‰•ˆ”ùR§YNR ˜§!0W:SwýN„v§Y^y#WWlšeQµO§!±Rbt1uÿbìNSïSåNùR^—^ýVbXTVUSeQµOÿ¢wã‰ÖNìNv^SÕ‹SÊ‘>eúQ„výV¶RŽ÷‹eQ^y#WWlš^ýV0"
-EDG_WG_superiority_Holy_Roman_Invasion_Scandinavia_flag_tt:0 "ã‰•ˆ”ùR§Y¯e*X„v³uôušN§!0W:SwýN„v§Y^y#WWlšeQµO§!±Rbt1uÿbìNSïSåNùR^—^ýVbXTVUSeQµOÿ¢wã‰ÖNìNv^SÕ‹SÊ‘>eúQ„výV¶RŽ÷‹eQ^y#WWlš^ýV0"
-EDG_WG_superiority_Holy_Roman_Invasion_Russia_flag_tt:0 "ã‰•ˆ”ùR§YÄOW¯e§!0W:SwýN„v§Y^y#WWlšeQµO§!±Rbt1uÿbìNSïSåNùR^—^ýVbXTVUSeQµOÿ¢wã‰ÖNìNv^SÕ‹SÊ‘>eúQ„výV¶RŽ÷‹eQ^y#WWlš^ýV0"
-EDG_WG_superiority_Holy_Roman_Invasion_Italy_flag_tt:0 "ã‰•ˆ”ùR§Ya'Y)R§!0W:SwýN„v§Y^y#WWlšeQµO§!±Rbt1uÿbìNSïSåNùR^—^ýVbXTVUSeQµOÿ¢wã‰ÖNìNv^SÕ‹SÊ‘>eúQ„výV¶RŽ÷‹eQ^y#WWlš^ýV0"
-EDG_WG_superiority_Holy_Roman_Invasion_Netherlands_flag_tt:0 "ã‰•ˆ”ùR§Y<S·VpQ§!0W:SwýN„v§Y^y#WWlšeQµO§!±Rbt1uÿbìNSïSåNùR^—^ýVbXTVUSeQµOÿ¢wã‰ÖNìNv^SÕ‹SÊ‘>eúQ„výV¶RŽ÷‹eQ^y#WWlš^ýV0"
-EDG_WG_superiority_Holy_Roman_Invasion_Anatolia_flag_tt:0 "ã‰•ˆ”ùR§Y‰R³uXb)RšN§!0W:SwýN„v§Y^y#WWlšeQµO§!±Rbt1uÿbìNSïSåNùR^—^ýVbXTVUSeQµOÿ¢wã‰ÖNìNv^SÕ‹SÊ‘>eúQ„výV¶RŽ÷‹eQ^y#WWlš^ýV0"
+EDG_WG_superiority_Holy_Roman_Invasion_france_flag_tt:0 "ã‰•ˆ”ùR§YÕlpQ‰§!0W:SwýN„v§Y^y1WWlšeQµO§!±Rbt1uÿbìNSïSåNùR^—^ýVbXTVUSeQµOÿ¢wã‰ÖNìNv^SÕ‹SÊ‘>eúQ„výV¶RŽ÷‹eQ^y1WWlš^ýV0"
+EDG_WG_superiority_Holy_Roman_Invasion_iberia_flag_tt:0 "ã‰•ˆ”ùR§YOÔk)RšN§!0W:SwýN„v§Y^y1WWlšeQµO§!±Rbt1uÿbìNSïSåNùR^—^ýVbXTVUSeQµOÿ¢wã‰ÖNìNv^SÕ‹SÊ‘>eúQ„výV¶RŽ÷‹eQ^y1WWlš^ýV0"
+EDG_WG_superiority_Holy_Roman_Invasion_poland_flag_tt:0 "ã‰•ˆ”ùR§YâlpQ§!0W:SwýN„v§Y^y1WWlšeQµO§!±Rbt1uÿbìNSïSåNùR^—^ýVbXTVUSeQµOÿ¢wã‰ÖNìNv^SÕ‹SÊ‘>eúQ„výV¶RŽ÷‹eQ^y1WWlš^ýV0"
+EDG_WG_superiority_Holy_Roman_Invasion_Balkan_flag_tt:0 "ã‰•ˆ”ùR§YôTSr^§!0W:SwýN„v§Y^y1WWlšeQµO§!±Rbt1uÿbìNSïSåNùR^—^ýVbXTVUSeQµOÿ¢wã‰ÖNìNv^SÕ‹SÊ‘>eúQ„výV¶RŽ÷‹eQ^y1WWlš^ýV0"
+EDG_WG_superiority_Holy_Roman_Invasion_Ruthenian_flag_tt:0 "ã‰•ˆ”ùR§Yœ^X<SšN§!0W:SwýN„v§Y^y1WWlšeQµO§!±Rbt1uÿbìNSïSåNùR^—^ýVbXTVUSeQµOÿ¢wã‰ÖNìNv^SÕ‹SÊ‘>eúQ„výV¶RŽ÷‹eQ^y1WWlš^ýV0"
+EDG_WG_superiority_Holy_Roman_Invasion_Baltica_flag_tt:0 "ã‰•ˆ”ùR§YâlW„v§!0W:SwýN„v§Y^y1WWlšeQµO§!±Rbt1uÿbìNSïSåNùR^—^ýVbXTVUSeQµOÿ¢wã‰ÖNìNv^SÕ‹SÊ‘>eúQ„výV¶RŽ÷‹eQ^y1WWlš^ýV0"
+EDG_WG_superiority_Holy_Roman_Invasion_Britain_flag_tt:0 "ã‰•ˆ”ùR§YNR ˜§!0W:SwýN„v§Y^y1WWlšeQµO§!±Rbt1uÿbìNSïSåNùR^—^ýVbXTVUSeQµOÿ¢wã‰ÖNìNv^SÕ‹SÊ‘>eúQ„výV¶RŽ÷‹eQ^y1WWlš^ýV0"
+EDG_WG_superiority_Holy_Roman_Invasion_Scandinavia_flag_tt:0 "ã‰•ˆ”ùR§Y¯e*X„v³uôušN§!0W:SwýN„v§Y^y1WWlšeQµO§!±Rbt1uÿbìNSïSåNùR^—^ýVbXTVUSeQµOÿ¢wã‰ÖNìNv^SÕ‹SÊ‘>eúQ„výV¶RŽ÷‹eQ^y1WWlš^ýV0"
+EDG_WG_superiority_Holy_Roman_Invasion_Russia_flag_tt:0 "ã‰•ˆ”ùR§YÄOW¯e§!0W:SwýN„v§Y^y1WWlšeQµO§!±Rbt1uÿbìNSïSåNùR^—^ýVbXTVUSeQµOÿ¢wã‰ÖNìNv^SÕ‹SÊ‘>eúQ„výV¶RŽ÷‹eQ^y1WWlš^ýV0"
+EDG_WG_superiority_Holy_Roman_Invasion_Italy_flag_tt:0 "ã‰•ˆ”ùR§Ya'Y)R§!0W:SwýN„v§Y^y1WWlšeQµO§!±Rbt1uÿbìNSïSåNùR^—^ýVbXTVUSeQµOÿ¢wã‰ÖNìNv^SÕ‹SÊ‘>eúQ„výV¶RŽ÷‹eQ^y1WWlš^ýV0"
+EDG_WG_superiority_Holy_Roman_Invasion_Netherlands_flag_tt:0 "ã‰•ˆ”ùR§Y<S·VpQ§!0W:SwýN„v§Y^y1WWlšeQµO§!±Rbt1uÿbìNSïSåNùR^—^ýVbXTVUSeQµOÿ¢wã‰ÖNìNv^SÕ‹SÊ‘>eúQ„výV¶RŽ÷‹eQ^y1WWlš^ýV0"
+EDG_WG_superiority_Holy_Roman_Invasion_Anatolia_flag_tt:0 "ã‰•ˆ”ùR§Y‰R³uXb)RšN§!0W:SwýN„v§Y^y1WWlšeQµO§!±Rbt1uÿbìNSïSåNùR^—^ýVbXTVUSeQµOÿ¢wã‰ÖNìNv^SÕ‹SÊ‘>eúQ„výV¶RŽ÷‹eQ^y1WWlš^ýV0"
 
 
 
 #帝国禁令
 
 EDG_WG_superiority_Holy_Roman_Imperial_Prohibition_war:0 "§Y^ýVyäN§!"
-EDG_WG_superiority_Holy_Roman_Imperial_Prohibition_war_desc:0 "ÖNìN«ˆ‡v^Ëe R†N^ýVyäNÿjO:N^y#WWlš^ýVø‹¯OÿbìNïSåNTÕl0WeQµOÖNìNÿ:YÖSÖNìN„vwýNb¢wã‰ÖNìN0"
+EDG_WG_superiority_Holy_Roman_Imperial_Prohibition_war_desc:0 "ÖNìN«ˆ‡v^Ëe R†N^ýVyäNÿjO:N^y1WWlš^ýVø‹¯OÿbìNïSåNTÕl0WeQµOÖNìNÿ:YÖSÖNìN„vwýNb¢wã‰ÖNìN0"
 
 
 cb_EDG_WG_superiority_Holy_Roman_Imperial_Prohibition_war:0 "§Y^ýVyäN§!"
-cb_EDG_WG_superiority_Holy_Roman_Imperial_Prohibition_war_desc:0 "ÖNìN«ˆ‡v^Ëe R†N^ýVyäNÿjO:N^y#WWlš^ýVø‹¯OÿbìNïSåNTÕl0WeQµOÖNìNÿ:YÖSÖNìN„vwýNb¢wã‰ÖNìN0"
+cb_EDG_WG_superiority_Holy_Roman_Imperial_Prohibition_war_desc:0 "ÖNìN«ˆ‡v^Ëe R†N^ýVyäNÿjO:N^y1WWlš^ýVø‹¯OÿbìNïSåNTÕl0WeQµOÖNìNÿ:YÖSÖNìN„vwýNb¢wã‰ÖNìN0"
 
 
 
 #马赫迪救世
 
 EDG_WG_superiority_Mahdi_invasion:0 "§YlškêQeN§!"
-EDG_WG_superiority_Mahdi_invasion_desc:0 "bìN/f‰RÉbìrNwÿ/fFzæt^·Vÿ/f‰RÉb(WºNô•„v)RRÿbìNS(Wlškê„v†˜üRNïbQete*NN×ONLu0"
+EDG_WG_superiority_Mahdi_invasion_desc:0 "bìN=f‰RÉbìrNwÿ=fFzæt^·Vÿ=f‰RÉb(WºNô•„v)RRÿbìNS(Wlškê„v†˜üRNïbQete*NN×ONLu0"
 
 cb_EDG_WG_superiority_Mahdi_invasion:0 "§YlškêQeN§!"
 cb_EDG_WG_superiority_Mahdi_invasion_desc:0 "d–‰RÉbYÿ+Ràe^yupÿwlškêSïbQeOu0"
 
 #驱逐突厥人
-EDG_allow_Expel_Turks_cb_enable_flag_tt:0 "/T(ub‰Nt1u 0§Yqšz¥SºN§!0"
+EDG_allow_Expel_Turks_cb_enable_flag_tt:0 "=T(ub‰Nt1u 0§Yqšz¥SºN§!0"
 EDG_WG_superiority_Expel_Turks_war:0 "§Yqšz¥SºN§!"
 EDG_WG_superiority_Expel_Turks_war_desc:0 "z¥SºN:N^ýVŒTúWcw’V&^eg†N÷mqNNŒp¾–ÿwbìNSÈuÓuz¥SºNÛlånbŒp„v°s¶r0"
 
@@ -145,7 +145,7 @@ cb_EDG_MISSION_BUL_Slavic_invasion_desc:0 "bìNSïSåNùRÖNìNžRL�
 
 #帝国再征服
 EDG_empire_reconquer_war:0 "§Y^ýVQVg§!"
-EDG_empire_reconquer_war_desc:0 "bìN/fWlš^ýVàeïS‰N®‹„vçubwÿKS¡rî†ÏeòTÏu`S†˜†N^ýVþfÏu„v†˜W•¾pe*NNªuÿbìNO6q	gCg‰BlIQY^ýV„vHrþV0"
+EDG_empire_reconquer_war_desc:0 "bìN=fWlš^ýVàeïS‰N®‹„vçubwÿKS¡rî†ÏeòTÏu`S†˜†N^ýVþfÏu„v†˜W•¾pe*NNªuÿbìNO6q	gCg‰BlIQY^ýV„vHrþV0"
 
 cb_EDG_empire_reconquer_war:0 "§Y^ýVQVg§!"
 cb_EDG_empire_reconquer_war_desc:0 "bìNSïSåNùRÖNìNÑS¨R^ýVQVgb‰Nÿ:YÖSÖNìN„vNb	gW0W0"
@@ -161,10 +161,10 @@ cb_EDG_WG_superiority_FRA_to_AEL_Crusades_desc:0 "bìNSïSåNùR?–S
 
 #强迫皇帝退位
 EDG_WG_superiority_Forcing_HRE_Emperor_to_abdicate:0 "§Y:Vë‡v^MO§!"
-EDG_WG_superiority_Forcing_HRE_Emperor_to_abdicate_desc:0 "bìNÔkSVÊN„v^y#WWlš‡v^ôfwQ	gTÕl'`ŒTckßu'`ÿàVwbìN	gD<h‰BlSVMR„v‡v^MO0"
+EDG_WG_superiority_Forcing_HRE_Emperor_to_abdicate_desc:0 "bìNÔkSVÊN„v^y1WWlš‡v^ôfwQ	gTÕl'`ŒTckßu'`ÿàVwbìN	gD<h‰BlSVMR„v‡v^MO0"
 
 cb_EDG_WG_superiority_Forcing_HRE_Emperor_to_abdicate:0 "§Y:Vë‡v^MO§!"
-cb_EDG_WG_superiority_Forcing_HRE_Emperor_to_abdicate_desc:0 "bìN	g:Vë^y#WWlš‡v^MO„vCg›Rÿ"
+cb_EDG_WG_superiority_Forcing_HRE_Emperor_to_abdicate_desc:0 "bìN	g:Vë^y1WWlš‡v^MO„vCg›Rÿ"
 
 #解散施马尔卡尔登联盟
 
@@ -234,7 +234,7 @@ cb_EDG_TUR_empire_conquer_war_2_desc:0 "bìNSïSåNùRÖNìNÑS¨R�
 
 #洛塔林吉亚 法兰克继任者战争
 EDG_LOT_to_FRA_war:0 "§YÕlpQKQçuûNwb‰N§!"
-EDG_LOT_to_FRA_war_desc:0 "bìNMb/fÕlpQKQ/UN„vTÕlßu»lwÿ"
+EDG_LOT_to_FRA_war_desc:0 "bìNMb=fÕlpQKQ=UN„vTÕlßu»lwÿ"
 
 cb_EDG_LOT_to_FRA_war:0 "§YÕlpQKQçuûNwb‰N§!"
 cb_EDG_LOT_to_FRA_war_desc:0 "ÕlpQKQêSýw	gN*Nßu»lwÿ*O‹sÅV‰˜«ˆŸ^Üžÿ"
@@ -242,10 +242,10 @@ cb_EDG_LOT_to_FRA_war_desc:0 "ÕlpQKQêSýw	gN*Nßu»lwÿ*O‹s
 #洛塔林吉亚 惩戒不信者
 cb_EDG_LOT_Catholic_holy_war_enable_flag_tt:0 "bìNSã‰•b‰Nt1u §Yé`bNáOw§! 0\nå‹b‰Nt1uAQ¸‹bìNùRNb	g§M«ˆÝuZ§!b§M«ˆ˜^yYeäN§!„v)YINYeýV¶RÛLˆ‰V•^„vVg0å‹±Rbt1u„vHeœg‚YNÿ\n-SVbìNYŽN§RŒp¾–§!bNáOðN§Y)YINYe§!öeÿå‹b‰Nt1uS§RNïS(u§!\n-§YµOeuib.VîOck§!ÿ§M90%§!\n-§Y·ƒÖSZgîOck§!ÿ§M125%§!\n-§YwýNRpeîOck§!ÿ§M90%§!"
 EDG_LOT_Catholic_holy_war:0 "§Yé`bNáOw§!"
-EDG_LOT_Catholic_holy_war_desc:0 "ÖNìN/fNSIYwáO„vNáOw0"
+EDG_LOT_Catholic_holy_war_desc:0 "ÖNìN=fNSIYwáO„vNáOw0"
 
 cb_EDG_LOT_Catholic_holy_war:0 "§Yé`bNáOw§!"
-cb_EDG_LOT_Catholic_holy_war_desc:0 "bìN/f)YINYe„vˆR²bwÿ	gCg›Ré`bNT†Ú‹„váO’V0"
+cb_EDG_LOT_Catholic_holy_war_desc:0 "bìN=f)YINYe„vˆR²bwÿ	gCg›Ré`bNT†Ú‹„váO’V0"
 
 #大殇歌战争
 EDG_LOT_drank_war:0 "§Y'Y‡kLkb‰N§!"
@@ -257,10 +257,10 @@ EDG_LOT_drank_war_war_name:0 "$ORDER$$FIRST$-$SECOND$§Y'Y‡kLkb‰N§!"
 
 #合约
 po_Holy_Roman_Invasion_opinion:0 "(W^ýVeQµO-NÊ‘>ebìN"
- PEACE_po_Holy_Roman_Invasion:0 "§Y^y#WWlšeQµO§!"
- CB_ALLOWED_po_Holy_Roman_Invasion:0 "§Y^y#WWlšeQµO§!"
- po_Holy_Roman_Invasion:0 "§Y^y#WWlšeQµO§!"
- po_Holy_Roman_Invasion_desc:0 "ÖNìNSO«ˆ§M¢wã‰§!:N¸‹YýV¶RÿÖNìNåNÊSag¦u…QÊ‘>e„výV¶RSO«ˆlØS:NbìN„v§Y—RYe§!ÿ(W§M'k2m/k'YF–§!„vwýNSO«ˆteTeQ§Y^y#WWlš^ýV§!ÿÏk*N ReQ§Y^y#WWlš^ýV§!„výV¶RSÙuˆNbìN§M3§!¹p§Y^ýVCgZ§!0"
+ PEACE_po_Holy_Roman_Invasion:0 "§Y^y1WWlšeQµO§!"
+ CB_ALLOWED_po_Holy_Roman_Invasion:0 "§Y^y1WWlšeQµO§!"
+ po_Holy_Roman_Invasion:0 "§Y^y1WWlšeQµO§!"
+ po_Holy_Roman_Invasion_desc:0 "ÖNìNSO«ˆ§M¢wã‰§!:N¸‹YýV¶RÿÖNìNåNÊSag¦u…QÊ‘>e„výV¶RSO«ˆlØS:NbìN„v§Y—RYe§!ÿ(W§M'k2m/k'YF–§!„vwýNSO«ˆteTeQ§Y^y1WWlš^ýV§!ÿÏk*N ReQ§Y^y1WWlš^ýV§!„výV¶RSÙuˆNbìN§M3§!¹p§Y^ýVCgZ§!0"
 
 po_FRA_to_AEL_Crusades_opinion:0 "(W^ýVeQµO-NÊ‘>ebìN"
  PEACE_po_FRA_to_AEL_Crusades:0 "§Y?–SÒRASWR›Q§!"
@@ -277,7 +277,7 @@ po_FRA_to_AEL_Crusades_opinion:0 "(W^ýVeQµO-NÊ‘>ebìN"
  PEACE_po_Forcing_HRE_Emperor_to_abdicate:0 "§Y:Vë‡v^MO§!"
  CB_ALLOWED_po_Forcing_HRE_Emperor_to_abdicate:0 "§Y:Vë‡v^MO§!"
  po_Forcing_HRE_Emperor_to_abdicate:0 "§Y:Vë‡v^MO§!"
- po_Forcing_HRE_Emperor_to_abdicate_desc:0 "ÙMO§Y^y#WWlš‡v^§!SO«ˆëMO0"
+ po_Forcing_HRE_Emperor_to_abdicate_desc:0 "ÙMO§Y^y1WWlš‡v^§!SO«ˆëMO0"
 
  PEACE_po_schmalkaldic_league_emp_war:0 "§Yã‰ceËelšSaSS‰vTwßv§!"
  CB_ALLOWED_po_schmalkaldic_league_emp_war:0 "§Yã‰ceËelšSaSS‰vTwßv§!"
@@ -287,7 +287,7 @@ po_FRA_to_AEL_Crusades_opinion:0 "(W^ýVeQµO-NÊ‘>ebìN"
  PEACE_po_subjugate_HRE_vassal:0 "§G:Vëb:Nj–býV§!"
  CB_ALLOWED_po_subjugate_HRE_vassal:0 "§G:Vëb:Nj–býV§!"
  po_subjugate_HRE_vassal:0 "§G:Vëb:Nj–býV§!"
- po_subjugate_HRE_vassal_desc:0 "ÖNìNSb:NbìN„v§Y^y#WWlšj–býV§!ÿå‹‰|‹W„v^SýVN`S(uY²NsQû|ÿïSåNO(uºNÅ`‰Bl ReQb‰NÿïSåNTv^ÿmNïSåNlØS:ND–¸^ýV0"
+ po_subjugate_HRE_vassal_desc:0 "ÖNìNSb:NbìN„v§Y^y1WWlšj–býV§!ÿå‹‰|‹W„v^SýVN`S(uY²NsQû|ÿïSåNO(uºNÅ`‰Bl ReQb‰NÿïSåNTv^ÿmNïSåNlØS:ND–¸^ýV0"
 
 
  PEACE_po_FRA_to_alliance_war:0 "§Y:Vëb:N'YF–Tßv§!"

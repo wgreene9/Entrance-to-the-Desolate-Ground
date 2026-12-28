@@ -23,12 +23,12 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "hellas_idea_eventPicture"
-		texturefile = "gfx/event_pictures/hellas_idea_eventPicture.dds"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/STREET_SPEECH_eventPicture.dds"
 		alwaystransparent = yes
 	}
 	spriteType = {
 		name = "occitania_independence_eventPicture"
-		texturefile = "gfx/event_pictures/occitania_independence_eventPicture.dds"
+		texturefile = "gfx/event_pictures/event_pictures_EUROPEAN/CULTURE_eventPicture.dds"
 		alwaystransparent = yes
 	}
 	spriteType = {

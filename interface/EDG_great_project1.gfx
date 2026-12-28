@@ -64,24 +64,4 @@ spriteTypes = {
 		name = "GFX_great_project_EDG_Tabriz_Holy_Fire_Temple"	
 		texturefile = "gfx//interface//great_projects//EDG_Tabriz_Holy_Fire_Temple.dds"
 	}
-	spriteType = {
-		name = "GFX_great_project_EDG_Silent_Tower"	
-		texturefile = "gfx//interface//great_projects//EDG_Silent_Tower.dds"
-	}
-	spriteType = {
-		name = "GFX_great_project_EDG_ERS_Tucker_Kisla"	
-		texturefile = "gfx//interface//great_projects//EDG_ERS_Tucker_Kisla.dds"
-	}
-	spriteType = {
-		name = "GFX_great_project_EDG_ERS_persepolis"	
-		texturefile = "gfx//interface//great_projects//EDG_ERS_persepolis.dds"
-	}
-	spriteType = {
-		name = "GFX_great_project_EDG_ERS_Academy_of_Gundishapur"	
-		texturefile = "gfx//interface//great_projects//EDG_ERS_Academy_of_Gundishapur.dds"
-	}
-	spriteType = {
-		name = "GFX_great_project_EDG_Tabriz_Holy_Fire_Temple"	
-		texturefile = "gfx//interface//great_projects//EDG_Tabriz_Holy_Fire_Temple.dds"
-	}
 }

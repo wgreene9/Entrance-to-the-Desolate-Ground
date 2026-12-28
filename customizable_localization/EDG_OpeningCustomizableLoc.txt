@@ -1,0 +1,32 @@
+# 仅在第一项悬停时，向有中国或远东相关任务的开局国家追加提醒。
+defined_text = {
+	name = GetEDGOpeningChinaWarning
+	random = no
+	text = {
+		trigger = {
+			OR = {
+				tag = KAZ
+				tag = GOL
+				tag = SHY
+				tag = TIM
+				tag = HZB
+				tag = AK2
+				tag = BAH
+				tag = FDM
+				tag = MHM
+				tag = FEO
+				tag = MOS
+				tag = VOL
+				tag = ZAZ
+				tag = WOL
+				tag = TEU
+				tag = TAB
+				tag = CAT
+				tag = SMO
+				tag = H04
+			}
+		}
+		localisation_key = EDG_opening_china_warning
+	}
+	text = { localisation_key = string_empty }
+}

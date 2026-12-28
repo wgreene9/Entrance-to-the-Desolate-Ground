@@ -1,141 +1,210 @@
 ﻿l_english:
- EDG_game_rule_1_title:0 "§YúWNxÄ‰R§!"
- EDG_game_rule_select_button_1_title:0 "§YúWNxÄ‰R§!"
-
-
- EDG_game_rule_1_1_tooltip:0 "x^ÐýV"
- EDG_game_rule_1_1_title:0 "[From.GetGameRuleTitle11]"
- EDG_game_rule_1_1_desc:0 "[From.GetGameRuleDesc11]"
- EDG_game_rule_1_1_open_title:0 "§GV=T§!"
- EDG_game_rule_1_1_open_desc:0 "V=T§Yx^ÐýV§!ÿán³agöN„vAIýV¶RS·ƒ—Vx^ÐýV Rb0"
- EDG_game_rule_1_1_close_title:0 "§RsQí•§!"
- EDG_game_rule_1_1_close_desc:0 "AISNO·ƒ—VûNUO§Yx^ÐýV Rb§!0"
-
- EDG_game_rule_1_2_tooltip:0 "Vgwcb"
- EDG_game_rule_1_2_title:0 "[From.GetGameRuleTitle12]"
- EDG_game_rule_1_2_desc:0 "[From.GetGameRuleDesc12]"
- EDG_game_rule_1_2_common_title:0 "sQí•"
- EDG_game_rule_1_2_common_desc:0 "§YAI§!SNO·ƒ—V R:VÿFO1u‹NöNÙuˆN„v§YVgw§!OçeuHe0"
- EDG_game_rule_1_2_great_title:0 "§YO'YVgw§!"
- EDG_game_rule_1_2_great_desc:0 "§YAI§!ßu»lwSýwY·ƒ—V§YO'YVgw§!yr(v^·ƒ—V§G'YÏ‘ Rb§!0"
- EDG_game_rule_1_2_epic_title:0 "§O^yÝ‹Vgw§!"
- EDG_game_rule_1_2_epic_desc:0 "§YAI§!ßu»lwSýwY·ƒ—V§O^yÝ‹Vgw§!yr(v^·ƒ—V§TèT˜ Rb§!0"
- EDG_game_rule_1_2_right.tt:0 "žX R¾–¦^"
- EDG_game_rule_1_2_left.tt:0 "M–NO¾–¦^"
-
- EDG_game_rule_1_3_tooltip:0 "÷N<hi—‹T"
- EDG_game_rule_1_3_title:0 "[From.GetGameRuleTitle13]"
- EDG_game_rule_1_3_desc:0 "[From.GetGameRuleDesc13]"
- EDG_game_rule_1_3_open_title:0 "§GV=T§!"
- EDG_game_rule_1_3_open_desc:0 "V=T§Y÷N<hi—‹T§!øvsQ‹NöNÄu0"
- EDG_game_rule_1_3_close_title:0 "§RsQí•§!"
- EDG_game_rule_1_3_close_desc:0 "sQí•§Y÷N<hi—‹T§!øvsQ‹NöNÄuÿv^ûyd–òTuHe„vøvsQîOck0"
-
- EDG_game_rule_1_4_tooltip:0 "iVË†‹NöN"
- EDG_game_rule_1_4_title:0 "[From.GetGameRuleTitle14]"
- EDG_game_rule_1_4_desc:0 "[From.GetGameRuleDesc14]"
- EDG_game_rule_1_4_open_title:0 "§GV=T§!"
- EDG_game_rule_1_4_open_desc:0 "AQ¸‹pe*NiVË†‹NöN„væ‰ÑS0"
- EDG_game_rule_1_4_close_title:0 "§RsQí•§!"
- EDG_game_rule_1_4_close_desc:0 "sQí•Nb	giVË†‹NöN0"
-
- EDG_game_rule_1_5_tooltip:0 "<S·VpQwIN"
- EDG_game_rule_1_5_title:0 "[From.GetGameRuleTitle15]"
- EDG_game_rule_1_5_desc:0 "[From.GetGameRuleDesc15]"
- EDG_game_rule_1_5_open_title:0 "§GV=T§!"
- EDG_game_rule_1_5_open_desc:0 "§Y<S·VpQwIN§!SýwYåNck8^¹eV«ˆæ‰ÑS0"
- EDG_game_rule_1_5_close_title:0 "§RsQí•§!"
- EDG_game_rule_1_5_close_desc:0 "y(uŒp¾–§Y<S·VpQwIN§!0"
-
- EDG_game_rule_2_title:0 "§YAIÄ‰R§!"
- EDG_game_rule_select_button_2_title:0 "§YAIÄ‰R§!"
-
- EDG_game_rule_2_1_tooltip:0 "@BUL/@BU1§YÝO R)RšN§!"
- EDG_game_rule_2_1_title:0 "[From.GetGameRuleTitle21]"
- EDG_game_rule_2_1_desc:0 "[From.GetGameRuleDesc21]"
- EDG_game_rule_2_1_open_title:0 "§TÐcØšAIµOeu'`§!"
- EDG_game_rule_2_1_open_desc:0 "@BUL/@BU1§YÝO R)RšN§!S§YhTg'`±Rb§!hT¹ýV¶RÿÐcØš8n©scb'`0"
- EDG_game_rule_2_1_close_title:0 "àeŒte"
- EDG_game_rule_2_1_close_desc:0 "@BUL/@BU1§YÝO R)RšN§!S§YNO	g˜Y‹NöN§!ŒtevQµOeu'`0"
-
- EDG_game_rule_2_2_tooltip:0 "@MHM/@TUR§YeY¯eüf§!"
- EDG_game_rule_2_2_title:0 "[From.GetGameRuleTitle22]"
- EDG_game_rule_2_2_desc:0 "[From.GetGameRuleDesc22]"
- EDG_game_rule_2_2_open_title:0 "§TÐcØšAIµOeu'`§!"
- EDG_game_rule_2_2_open_desc:0 "@MHM/@TUR§YeY¯eüf§!S§YhTg'`±RbhT¹ýV¶R§!ÿÐcØš8n©scb'`0"
- EDG_game_rule_2_2_close_title:0 "àeŒte"
- EDG_game_rule_2_2_close_desc:0 "@MHM/@TUR§YeY¯eüf§!S§YNO	g˜Y‹NöN§!ŒtevQµOeu'`0"
-
- EDG_game_rule_2_3_tooltip:0 "@SWE§Y^txQ§!"
- EDG_game_rule_2_3_title:0 "[From.GetGameRuleTitle23]"
- EDG_game_rule_2_3_desc:0 "[From.GetGameRuleDesc23]"
- EDG_game_rule_2_3_open_title:0 "§TSƒXÄ–îr§!"
- EDG_game_rule_2_3_open_desc:0 "§YäS¯eTX+YŒNN§!S(W§Y1580§!t^æTóSjO:N§YO'YVgw§!úQ°s0"
- EDG_game_rule_2_3_close_title:0 "àeŒte"
- EDG_game_rule_2_3_close_desc:0 "§YäS¯eTX+YŒNN§!NQ˜Y·ƒ—V§YO'YVgw§!0"
-
- EDG_game_rule_2_4_tooltip:0 "@ARL§Y(„Õlôu§!"
- EDG_game_rule_2_4_title:0 "[From.GetGameRuleTitle24]"
- EDG_game_rule_2_4_desc:0 "[From.GetGameRuleDesc24]"
- EDG_game_rule_2_4_open_title:0 "§T‹TÐKNPR§!"
- EDG_game_rule_2_4_open_desc:0 "§YO¯e›sêNNN§!S(W§Y1500§!t^æTóSjO:N§YO'YVgw§!úQ°s0"
- EDG_game_rule_2_4_close_title:0 "àeŒte"
- EDG_game_rule_2_4_close_desc:0 "§YO¯e›sêNNN§!NQ˜Y·ƒ—V§YO'YVgw§!0"
-
- EDG_game_rule_2_5_tooltip:0 "@SHY§YgsS+R§!„vRÂˆ"
- EDG_game_rule_2_5_title:0 "[From.GetGameRuleTitle25]"
- EDG_game_rule_2_5_desc:0 "[From.GetGameRuleDesc25]"
- EDG_game_rule_2_5_open_title:0 "§TÂršS§!"
- EDG_game_rule_2_5_open_desc:0 "@SHY§YgsS+R§!„v‹TÐS1uŒp¾–§TÂršS§!³QšR0"
- EDG_game_rule_2_5_close_title:0 "§Yã‰SO§!"
- EDG_game_rule_2_5_close_desc:0 "§Y?–^wmS§!‰kT@SHY§YgsS+R§!S‰V•^RÂˆ0"
-
- EDG_game_rule_2_6_tooltip:0 "@SHY§YgsS+R§!"
- EDG_game_rule_2_6_title:0 "[From.GetGameRuleTitle26]"
- EDG_game_rule_2_6_desc:0 "[From.GetGameRuleDesc26]"
- EDG_game_rule_2_6_common_title:0 "àeŒte"
- EDG_game_rule_2_6_common_desc:0 "@SHY§YgsS+R§!SàeÕlV=T§Y'YÜV§!0"
- EDG_game_rule_2_6_great_title:0 "§Y'YÜV§!"
- EDG_game_rule_2_6_great_desc:0 "@SHY§YgsS+R§!SýwYV=T§Y'YÜV§!v^«N§Y˜Y„v±Rb:g6R§!0"
- EDG_game_rule_2_6_epic_title:0 "§ON^KN­—§!"
- EDG_game_rule_2_6_epic_desc:0 "§Yfís<S§!SúVšR·ƒ—V§YO'YVgw§!ÿ:N@SHY§YgsS+R§!y(uã‰SOŒp¾–0"
- EDG_game_rule_2_7_tooltip:0 "@SHY§Y±RbÄ‰R§!"
- EDG_game_rule_2_7_title:0 "[From.GetGameRuleTitle27]"
- EDG_game_rule_2_7_desc:0 "[From.GetGameRuleDesc27]"
- EDG_game_rule_2_7_common_title:0 "§GAQ¸‹±Rb§!"
- EDG_game_rule_2_7_common_desc:0 "@SHY§YgsS+R§!AISýwYck8^„vÛLˆ±Rb0"
- EDG_game_rule_2_7_ban_title:0 "§Rybk±Rb§!"
- EDG_game_rule_2_7_ban_desc:0 "@SHY§YgsS+R§!AIS§RàeÕl±Rb§!"
-
- EDG_game_rule_3_title:0 "§YAmzÄ‰R§!"
- EDG_game_rule_select_button_3_title:0 "§YAmzÄ‰R§!"
-
- EDG_game_rule_3_1_tooltip:0 "§Y‰	T¯e™„·V§!KN‰k"
- EDG_game_rule_3_1_title:0 "[From.GetGameRuleTitle31]"
- EDG_game_rule_3_1_desc:0 "[From.GetGameRuleDesc31]"
- EDG_game_rule_3_1_common_title:0 "‹T1u)YšR"
- EDG_game_rule_3_1_common_desc:0 "§Y‰	T¯e™„·V§!S§Yê6q‰k¡N§!"
- EDG_game_rule_3_1_confirm_title:0 "§R‹TšRKN‰k§!"
- EDG_game_rule_3_1_confirm_desc:0 "§Y‰	T¯e™„·V§!gßS(W§Y1448§!t^§R‰k¡N§!"
-
- EDG_game_rule_3_2_tooltip:0 "@MAM§YlšFzœKQ§!9ei—"
- EDG_game_rule_3_2_title:0 "[From.GetGameRuleTitle32]"
- EDG_game_rule_3_2_desc:0 "[From.GetGameRuleDesc32]"
- EDG_game_rule_3_2_common_title:0 "YèqVÍT"
- EDG_game_rule_3_2_common_desc:0 "@MAM§YlšFzœKQ§!§TïSýw–:gbËz§!pe*NýV¶R-N„vvQ-NN*N"
- EDG_game_rule_3_2_disable_title:0 "3zúVCgZ"
- EDG_game_rule_3_2_disable_desc:0 "@MAM§YlšFzœKQ§!S§RNObËz§!vQÖNûNUOýV¶R"
-
- EDG_game_rule_3_3_tooltip:0 "@BDH§YôTTXS'S¯e§!"
- EDG_game_rule_3_3_title:0 "[From.GetGameRuleTitle33]"
- EDG_game_rule_3_3_desc:0 "[From.GetGameRuleDesc33]"
- EDG_game_rule_3_3_common_title:0 "§T‹T1u)YšR§!"
- EDG_game_rule_3_3_common_desc:0 "@BDH§YôTTXS'S¯e§!S§T–:g	éb§!ƒR„vSï"
- EDG_game_rule_3_3_catholicism_title:0 "§OˆvOlQYe§!"
- EDG_game_rule_3_3_catholicism_desc:0 "@BDH§YôTTXS'S¯e§!SˆvO§O)YINYe§!v^SÕ‹bËz@ADC§YidS¯eÑy§!"
- EDG_game_rule_3_3_sunni_title:0 "§GÝOc.Oßu§!"
- EDG_game_rule_3_3_sunni_desc:0 "@BDH§YôTTXS'S¯e§!SÝOc§O<S>m§!v^SÕ‹bËz@ADU§Y‰R¾bS‰šN§!"
-
- EDG_game_rule_main_open_button.tt:0 "	c§YCtrl+G§!.•ïSåNQ!k2UúQå‹ÜƒUS0\n\n÷‹KSÏ‘(W§Y8nbVNS§!1S§Gnx²‹¾‹n§!ÿ§Y-NîO9e§!¾‹nïSýwüRô§RNïS„˜åw„v•ï‹§!ÿv^N6RjOÄuS§RNOùR-NîO9e8nbÄ‰RNb.b„vî•˜˜ÛLˆûNUOîOYÿ§!"
-
+ EDG_opening_about_selected:0 "§Y!jÄuÌwof§!"
+ EDG_opening_about_name:0 "!jÄuÌwof"
+ EDG_opening_tab_about_label:0 "[From.EDGOpeningTabAbout]"
+ EDG_opening_rules_selected:0 "§Y8nbÄ‰R§!"
+ EDG_opening_rules_name:0 "8nbÄ‰R"
+ EDG_opening_tab_rules_label:0 "[From.EDGOpeningTabRules]"
+ EDG_opening_routes_selected:0 "§Y†SòSpT§!"
+ EDG_opening_routes_name:0 "†SòSpT"
+ EDG_opening_tab_routes_label:0 "[From.EDGOpeningTabRoutes]"
+ EDG_opening_purge_selected:0 "§Y-NPRmpNg§!"
+ EDG_opening_purge_name:0 "-NPRmpNg"
+ EDG_opening_tab_purge_label:0 "[From.EDGOpeningTabPurge]"
+ EDG_opening_actions_selected:0 "§YN.•ÍdjO§!"
+ EDG_opening_actions_name:0 "N.•ÍdjO"
+ EDG_opening_tab_actions_label:0 "[From.EDGOpeningTabActions]"
+ EDG_opening_settings_selected:0 "§Y8nb¾‹n§!"
+ EDG_opening_settings_name:0 "8nb¾‹n"
+ EDG_opening_tab_settings_label:0 "[From.EDGOpeningTabSettings]"
+ EDG_opening_caption_text:0 "§Y†SòS*mAmÚnÚnTMRÿŒvÝTNAm†veQRVŸX0§!"
+ EDG_opening_story_text_1:0 "(W9SWSY	NN»SNTÿúWcwø‹ýVÈuvzàeÕlßuNÿ6eY1Y0WÐ¨RjPÞnNMRÿOÔk)RšNóÊNÍNÛVR”NÂˆ0Ñ‘^WlýVR)T»ygÿÑžwmIƒŸS«ˆür²NbÜtRÿNckYe’VÍ‘°e`S†˜†N'YIƒŸS„vW0WÿTöeúW…W¯eÎN™„äSºN„vKb-N·ƒ—Vê1uÿFOýV…QÛwþvS•ÿúW…W¯e…QbNæ‰sSÑSÿÙGrW0WNÅVSürßpÛVw0"
+ EDG_opening_story_text_2:0 "¯eyráQ'Y^.b„vYO—ÍN*g(WSšNÆušNˆmÿž^'Y„vASWR›QÈSN!k«ˆz¥SºNætã‰ÿÃWêS…Q„vßu»lw‚Y1&VKN­rÿ“Š‰Í‘ø”eY¯eüf^ýV„vcƒIQ0^XSôušN^ýV‚YŒv³KNk†‰kwNõPÿ(WÌwÛS†NASWR›QTmN¡lýwbcÖS•EN„vŒTs^ÿ‚YÊNôTSr^Q!kÃqwbkp0"
+ EDG_opening_story_text_3:0 "?–SÔkASWR›QŸR%‚Wbÿnm>mú^Ëzw?–SÒR‹sýVÿNS¹e„vmTX—g	TšN‹sýVåNÊS¸„¸„åeN„vñ‚<hpQ‹sýVqQTnÕlpQ‰„vaSiO‹sgŽNÛVb—ZiLk„v4lñmkpípKN-N0(„ÈT¾‹sg*jèšN^—ÿÌQŒšŽN?–Ôb¯eÈTÌ‘ÑSNÈT^ÆYKNNÿQ¦^ú^ËzN*NßuN	N1W0W„vž^'Y^ýVÿFO^ýV„v)TƒnòT6qNïSI–!c0"
+ EDG_opening_closing_text:0 "§Y†SòS„vèTnÚnÚnTMRÿ>TIrÈuŽeQRVŸXKNè•&&§!"
+ EDG_opening_about_title:0 "!jÄuÌwofËNÍu"
+ EDG_opening_yes:0 "§lV=T§!"
+ EDG_opening_no:0 "§OsQí•§!"
+ EDG_opening_great:0 "§YO'YVgw§!"
+ EDG_opening_epic:0 "§O^yÝ‹Vgw§!"
+ EDG_opening_rule_lucky_value:0 "[From.EDGOpeningValueLucky]"
+ EDG_opening_rule_lucky_label:0 "x^ÐýV"
+ EDG_opening_rule_conquer_value:0 "[From.EDGOpeningValueConquer]"
+ EDG_opening_rule_conquer_label:0 "Vgwcb"
+ EDG_opening_rule_price_value:0 "[From.EDGOpeningValuePrice]"
+ EDG_opening_rule_price_label:0 "÷N<hi—‹T"
+ EDG_opening_rule_easter_value:0 "[From.EDGOpeningValueEaster]"
+ EDG_opening_rule_easter_label:0 "iVË†‹NöN"
+ EDG_opening_rule_dutch_value:0 "[From.EDGOpeningValueDutch]"
+ EDG_opening_rule_dutch_label:0 "<S·VpQwIN"
+ EDG_opening_rule_cities_value:0 "[From.EDGOpeningValueCities]"
+ EDG_opening_rule_cities_label:0 "wýNÎW^þVGr"
+ EDG_opening_rule_subject_color_value:0 "[From.EDGOpeningValueSubjectColor]"
+ EDG_opening_rule_subject_color_label:0 "^SýVÓgr‚"
+ EDG_opening_subject_color_tt:0 "V=TöeÿSSVMRôv^S^SýVÊSvQ^SýVÓgbbýV„v0WþVœ˜r‚0sQí•öeÿb`YSVMR2NBS^SýV„vŸS	gýVr‚0"
+ EDG_opening_reset_routes:0 "b`YØž²‹pT"
+ EDG_opening_country_LOT:0 "mTX—g	TšN"
+ EDG_opening_country_ENG:0 "ñ‚<hpQ"
+ EDG_opening_country_FRA:0 "ÕlpQ‰"
+ EDG_opening_country_SCO:0 "Ï‚<hpQ"
+ EDG_opening_country_BDH:0 "ôTTXS'S¯e"
+ EDG_opening_country_BOH:0 "âl^s|šN"
+ EDG_opening_country_HUN:0 "SYr)R"
+ EDG_opening_country_H02:0 "eY0W)R"
+ EDG_opening_country_FKN:0 "ÕlpQKQ<SšN"
+ EDG_opening_country_MAZ:0 "lšPO+Y‚"
+ EDG_opening_country_LIT:0 "Ëzv–›R"
+ EDG_opening_country_GOT:0 "åT—VpQ"
+ EDG_opening_route_range:0 "[From.EDG_opening_route_page.GetValue] / 3"
+ EDG_opening_row_1_country:0 "[From.EDGOpeningCountry1]"
+ EDG_opening_country_BUL:0 "ÝO R)RšN"
+ EDG_opening_row_2_country:0 "[From.EDGOpeningCountry2]"
+ EDG_opening_country_VEN:0 "Z<S¯e"
+ EDG_opening_row_3_country:0 "[From.EDGOpeningCountry3]"
+ EDG_opening_country_SHY:0 "gsS+R"
+ EDG_opening_row_4_country:0 "[From.EDGOpeningCountry4]"
+ EDG_opening_country_ARL:0 "(„Õlôu"
+ EDG_opening_row_5_country:0 "[From.EDGOpeningCountry5]"
+ EDG_opening_country_MAM:0 "lšFzœKQ"
+ EDG_opening_row_6_country:0 "[From.EDGOpeningCountry6]"
+ EDG_opening_country_TIM:0 "^(g?Q"
+ EDG_opening_row_7_country:0 "[From.EDGOpeningCountry7]"
+ EDG_opening_country_AKK:0 "‹vŠ"
+ EDG_opening_row_8_country:0 "[From.EDGOpeningCountry8]"
+ EDG_opening_random:0 "–:g"
+ EDG_opening_random_tt:0 "1u AI 	c‹NöNŸS	gCgÍ‘	éb0"
+ EDG_opening_heading_LOT:0 "§YmTX—g	TšN · çubqS:g§!"
+ EDG_opening_route_LOT_1_tt:0 ">eVNO0WÿÊ‘>eD–¸^ÿˆRm—g0"
+ EDG_opening_route_LOT_2_tt:0 "—bÒb‡v^r^„˜ÿÝOhQ‹sýV0"
+ EDG_opening_heading_ENG:0 "§Yñ‚<hpQ · DQV–™X§!"
+ EDG_opening_route_ENG_1_tt:0 "úQuQ¨‹O`Sncú‹üf•^„v¦uð0"
+ EDG_opening_route_ENG_2_tt:0 "9eËz¦uð:NçubºN0"
+ EDG_opening_heading_FRA:0 "§YÕlpQ‰ · lQÊvTßv§!"
+ EDG_opening_route_FRA_1_tt:0 "¥YOSv^¥c×SlQÊvTßv9ei—0"
+ EDG_opening_route_FRA_2_tt:0 "ÒbÝu©‹ekÿèRS‘ìrËz0"
+ EDG_opening_heading_SCO:0 "§YÏ‚<hpQ · 'YïQS—R§!"
+ EDG_opening_route_SCO_1_tt:0 "ˆvO'YïQS—R0"
+ EDG_opening_route_SCO_2_tt:0 "ˆvO'YïQS—RÿúQD¨c¨R—RYe9ei—0"
+ EDG_opening_route_SCO_3_tt:0 "ôucŸS	gáOðN0"
+ EDG_opening_heading_BDH:0 "§YôTTXS'S¯e · ÂRY—KNY§!"
+ EDG_opening_route_BDH_1_tt:0 "ˆvO)YINYeÿpTidS¯eÑy0"
+ EDG_opening_route_BDH_2_tt:0 "ÝOYu<S>mÿpT‰R¾bS‰šN0"
+ EDG_opening_heading_BOH_death:0 "§Yâl^s|šN · ‡v^Œš)Tÿ§!"
+ EDG_opening_route_BOH_death_0_text:0 "‹T1u)YšR"
+ EDG_opening_route_BOH_death_0_tt:0 "‰	T¯e™„·Vê6q‰k¡N0"
+ EDG_opening_route_BOH_death_1_text:0 "‹TšRKN‰k"
+ EDG_opening_route_BOH_death_1_tt:0 "‰	T¯e™„·VgßŽN 1448 t^Œš)T0"
+ EDG_opening_heading_BOH_hussites:0 "§Yâl^s|šN · áw¯e>máO’VwSWÍ‘egÿ§!"
+ EDG_opening_route_BOH_hussites_1_tt:0 "åbËzOåeÿ9e—Ráw¯e>m0"
+ EDG_opening_route_BOH_hussites_2_text:0 "©‹ýV‹sáOðNáw¯e>mÿ©‹ýV¶RáOðN)YINYe0"
+ EDG_opening_route_BOH_hussites_2_tt:0 "åbËzOåeÿÝOYu)YINYeýVYe0"
+ EDG_opening_route_BOH_hussites_3_tt:0 "ÒbÝuOåeÿG•‹S‹sMOÊ‰Î‰w0"
+ EDG_opening_route_BOH_hussites_4_tt:0 "¥c×SÈT^¯e!X¶RÏe„vTwTßu»l0"
+ EDG_opening_heading_HUN:0 "§YSYr)R · ÈT^¯e!X„vçubCg§!"
+ EDG_opening_route_HUN_1_tt:0 "b²‹ÈT^¯e!X„vTwTßu»l0"
+ EDG_opening_route_HUN_2_tt:0 "ÒbÝuTwßuÿÈT^¯e!X·ƒ—V±Rbt1u0"
+ EDG_opening_heading_H02:0 "§YeY0W)R · RV^S§!"
+ EDG_opening_route_H02_1_tt:0 "Ž÷‹ÈT^¯e!X¶RÏeçubeY0W)R0"
+ EDG_opening_route_H02_2_tt:0 "ÒbÝuÈT^¯e!XÿæSébçubºN0"
+ EDG_opening_heading_FKN:0 "§YÕlpQKQ<SšN · çub§!"
+ EDG_opening_route_FKN_1_tt:0 "RS†˜0WÿYOè1uÈT^¯e!Xçub0"
+ EDG_opening_route_FKN_2_tt:0 "æSËzTINÿÝOYuìrËz0WMO0"
+ EDG_opening_heading_MAZ:0 "§YlšPO+Y‚ · TNoRžR§!"
+ EDG_opening_route_MAZ_1_tt:0 "lšPO+Y‚NKQÉbÑy+YTv^0"
+ EDG_opening_route_MAZ_2_tt:0 "2NýVçuíuRËz0"
+ EDG_opening_heading_LIT:0 "§YËzv–›R · Ye—R„vÐc®‹§!"
+ EDG_opening_route_LIT_1_tt:0 "V=TËzv–›R„v—RYeËR¹R:g6R0"
+ EDG_opening_route_LIT_2_tt:0 "9e—RNckYe0"
+ EDG_opening_route_LIT_3_tt:0 "¥c×SYe—R„v=ecÿIYLˆlQYe0"
+ EDG_opening_heading_GOT:0 "§YåT—VpQ · ‹TÐ§!"
+ EDG_opening_route_GOT_1_tt:0 "ú^Ëzwm×vqQŒTýV0"
+ EDG_opening_route_GOT_2_tt:0 "ÃWÌ‘KQçuíußu»låT—VpQ0"
+ EDG_opening_heading_BUL:0 "§YÝO R)RšN · Tw§!"
+ EDG_opening_route_BUL_1_tt:0 "Æ–Óu›Q–ÿÛIeœs|)RšN0"
+ EDG_opening_route_BUL_2_tt:0 ">eVÙ!k±Rb0"
+ EDG_opening_heading_VEN:0 "§YZ<S¯e · TëXfWN!X'YZZ§!"
+ EDG_opening_route_VEN_1_tt:0 "lQINsSMOÿZ<S¯eTwßuÜb`S­^0"
+ EDG_opening_route_VEN_2_tt:0 "ËzlQIN:NçubºNÿTwßuÜb`S­^0"
+ EDG_opening_route_VEN_3_tt:0 "ÒbÝulQINçuMOÿ>eVTwßu0"
+ EDG_opening_heading_SHY:0 "§YgsS+R · ¨Raƒ§!"
+ EDG_opening_route_SHY_0_text:0 "sQí•"
+ EDG_opening_route_SHY_0_tt:0 "ybk±RbNÜVÿ?–^wmS‰kTã‰SO0"
+ EDG_opening_route_SHY_1_text:0 "ã‰SO"
+ EDG_opening_route_SHY_1_tt:0 "AQ¸‹±Rbÿ?–^wmS‰kTWlýVã‰SO0"
+ EDG_opening_route_SHY_2_text:0 "ÂršS"
+ EDG_opening_route_SHY_2_tt:0 "AQ¸‹'YÜVÿWlýVXR¡N1uŒp¾–³QšR0"
+ EDG_opening_route_SHY_3_text:0 "N^KN­—"
+ EDG_opening_route_SHY_3_tt:0 "fís<Sb:NO'YVgwÿWlýVMQŽNã‰SO0"
+ EDG_opening_heading_ARL:0 "§Y(„Õlôu · ‹TÐKNPRO¯e›sêN§!"
+ EDG_opening_route_ARL_0_text:0 "‹TÐKNPR"
+ EDG_opening_route_ARL_0_tt:0 "AQ¸‹O¯e›sêN(WbyV-N–:g‰v:W0"
+ EDG_opening_route_ARL_1_text:0 "sQí•"
+ EDG_opening_route_ARL_1_tt:0 "O¯e›sêN„v‰v:W‹NöNNQ–:gæ‰ÑS0"
+ EDG_opening_heading_MAM:0 "§YlšFzœKQ · Ø?e?–Ôb¯eÈTÌ‘ÑSÿ§!"
+ EDG_opening_route_MAM_1_text:0 "3zúVCgZ"
+ EDG_opening_route_MAM_1_tt:0 "ôuclšFzœKQßu»l0"
+ EDG_opening_route_MAM_2_tt:0 "ú‹ÆY›Q˜RŒcCgÿ9e—RNckYe0"
+ EDG_opening_route_MAM_3_tt:0 "ÑynfyrCg5ŒcCgÿ9e—RÑynfyr>m0"
+ EDG_opening_route_MAM_4_tt:0 "Ø?e?–Ôb¯e‹sg0"
+ EDG_opening_route_MAM_5_tt:0 "ÒbÝuØ?eÿßu»lw«Ž¡N0"
+ EDG_opening_heading_TIM:0 "§Y^(g?Q · sN†Tw§!"
+ EDG_opening_route_TIM_1_tt:0 "ôT^S‰vúWÿ²Nêßu›Q0"
+ EDG_opening_route_TIM_2_tt:0 "ÝOYu°sûNTIN0"
+ EDG_opening_heading_AKK:0 "§Y‹vŠ · ÁýôT<h¾„vÐc®‹§!"
+ EDG_opening_route_AKK_1_tt:0 "ÁýôT<h¾ÿÍ‘ú^FU8-NÃV0"
+ EDG_opening_route_AKK_2_tt:0 "ÝOYuŸS–™ý0"
+ EDG_opening_purge_note_text:0 ":NOS'`ýwÿïSSNb	0W:SØS:N*g–kl0W0øvsQûN¡RŒT‹NöNïSýw×SqVÍT0"
+ EDG_opening_unselected_region:0 ""
+ EDG_opening_region_text_china:0 "-NýV"
+ EDG_opening_region_china_target:0 "-NýV0"
+ EDG_opening_region_text_india:0 "pS¦^"
+ EDG_opening_region_india_target:0 "pS¦^0"
+ EDG_opening_region_text_east_indies:0 "NpS¦^"
+ EDG_opening_region_east_indies_target:0 "NpS¦^0"
+ EDG_opening_region_text_europe:0 "'k2m"
+ EDG_opening_region_europe_target:0 "'k2m0"
+ EDG_opening_region_text_tartary:0 "‘—|—"
+ EDG_opening_region_tartary_target:0 "‘—|—0"
+ EDG_opening_region_text_far_east:0 "ÜN"
+ EDG_opening_region_far_east_target:0 "ÜN0"
+ EDG_opening_region_text_africa:0 "S^—"
+ EDG_opening_region_africa_target:0 "S^—0"
+ EDG_opening_region_text_southern_africa:0 "WS^—"
+ EDG_opening_region_southern_africa_target:0 "WS^—0"
+ EDG_opening_region_text_near_east:0 "ÑN"
+ EDG_opening_region_near_east_target:0 "ÑN0"
+ EDG_opening_region_text_persia:0 "âl¯e"
+ EDG_opening_region_persia_target:0 "âl¯e0"
+ EDG_opening_region_text_south_america:0 "šNlš"
+ EDG_opening_region_south_america_target:0 "šNlš0"
+ EDG_opening_region_text_north_america:0 "SŽ2m"
+ EDG_opening_region_north_america_target:0 "SŽ2m0"
+ EDG_opening_region_text_central_america:0 "-NŽ2m"
+ EDG_opening_region_central_america_target:0 "-NŽ2m0"
+ EDG_opening_region_text_andes:0 "‰R,r¯e"
+ EDG_opening_region_andes_target:0 "‰R,r¯e0"
+ EDG_opening_region_text_oceania:0 "'Ym2m"
+ EDG_opening_region_oceania_target:0 "'Ym2m0"
+ EDG_opening_deselect:0 "nzz	éb"
+ EDG_opening_purge_action:0 "-NPRmpNg"
+ EDG_opening_cancel:0 "ÖSˆm"
+ EDG_opening_prompt_1_title:0 "b`YØž²‹¾‹n"
+ EDG_opening_prompt_1_desc:0 "b`Y8nbÄ‰R0†SòSpTN8nb¾‹n0òTgbLˆ„v-NPRmpNgNO²d•0"
+ EDG_opening_prompt_1_button:0 "b`YØž²‹"
+ EDG_opening_prompt_2_title:0 "b`YØž²‹pT"
+ EDG_opening_prompt_2_desc:0 "nd–Nb	gòTcšR„v†SòSpTÿÝOYuvQÖN¾‹n0"
+ EDG_opening_prompt_2_button:0 "nx²‹b`Y"
+ EDG_opening_prompt_3_title:0 "nx²‹-NPRmpNg"
+ EDG_opening_prompt_3_desc:0 "Nb	0W:SSØS:N*g–kl0WÿàeÕl²d•0"
+ EDG_opening_prompt_3_button:0 "nx²‹mpNg"
+ EDG_opening_prompt_3_selection:0 "§Y[From.EDGOpeningRegionChina][From.EDGOpeningRegionIndia][From.EDGOpeningRegionEastIndies][From.EDGOpeningRegionEurope][From.EDGOpeningRegionTartary][From.EDGOpeningRegionFarEast][From.EDGOpeningRegionAfrica][From.EDGOpeningRegionSouthernAfrica][From.EDGOpeningRegionNearEast][From.EDGOpeningRegionPersia][From.EDGOpeningRegionSouthAmerica][From.EDGOpeningRegionNorthAmerica][From.EDGOpeningRegionCentralAmerica][From.EDGOpeningRegionAndes][From.EDGOpeningRegionOceania]§!"
+ EDG_opening_prompt_3_capital:0 "§RNb	0W:SSìb,gýV–™ý0§!"
+ EDG_dlc_notice_heading:0 "èR DLC *g=T(u"
+ EDG_dlc_notice_desc:0 "àV*g=T(uhQè DLC µNu„vûNUOî•˜˜ÿGWN(W6RjOÄu1„vƒôV…Q0"
+ EDG_opening_show_announcement:0 ">f:y!jÄulQJT"
+ EDG_opening_open_tt:0 "SbV!jÄu¾‹n"
+ EDG_opening_finish_tt:0 "ú^®‹êS=T(uRVŸXKNè•0IlSŒTIlSÓbUS0\n¹pûQæTNÒ‰„vŸnSbV!jÄu¾‹n0"
+ EDG_opening_qq:0 "QQ ² §M618293497§!"
+ EDG_opening_begin:0 "ÛeQ8nb"
+ EDG_opening_reset:0 "b`YØž²‹"
  EDG_GAME_RULE_DISABLE_DECLARE_WAR:0 "Ä‰Rybk"

@@ -235,6 +235,20 @@ EDG_Sword_of_Hussites = {#胡斯之剑
 		manpower_in_true_faith_provinces = 0.1
 		cav_to_inf_ratio = 0.1
 	}
+	effect = {
+		hidden_effect = {
+			if = {
+				limit = { is_defender_of_faith = yes }
+				add_country_modifier = {
+					name = gov_improved_defender_of_faith_mod
+					duration = -1
+				}
+			}
+		}
+	}
+	post_removed_effect = {
+		remove_country_modifier = gov_improved_defender_of_faith_mod
+	}
 	custom_attributes = { 
 		improved_defender_of_faith = yes	#Being Defender of Faith increases Dip Rep, Tolerance and Morale
 		EDG_Sword_of_religion_ability = yes 	#真信之剑

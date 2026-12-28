@@ -1,3 +1,20 @@
+# Vanilla MUG_viceroyalty_of_deccan completes this mission for DEC on release.
+# Keep its ID registered without assigning the old Bahmani tree to any country.
+EDG_BAH_deccan_compatibility = {
+	slot = 1
+	generic = no
+	ai = no
+	potential = { always = no }
+
+	city_of_victory = {
+		icon = mission_city_of_victory_bah
+		position = 1
+		required_missions = { }
+		trigger = { always = no }
+		effect = { }
+	}
+}
+
 00EDG_BAH_A1 = {
 	slot = 1
 	generic = no

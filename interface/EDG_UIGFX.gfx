@@ -10,8 +10,24 @@ spriteTypes = {
 		legacy_lazy_load = no
 	}
 	spriteType = {
-		name = "GFX_EDG_button_missions"
-		texturefile = "gfx/interface/bookmarks/EDG_button_missions.dds"
+		name = "GFX_EDG_status_frame"
+		texturefile = "gfx/interface/lobby_right_bg.dds"
+		effectFile = "gfx/FX/EDG_country_status.lua"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EDG_status_recommended"
+		texturefile = "gfx/interface/bookmarks/EDG_status_recommended.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EDG_status_beta"
+		texturefile = "gfx/interface/bookmarks/EDG_status_beta.dds"
+		legacy_lazy_load = no
+	}
+	spriteType = {
+		name = "GFX_EDG_status_unsupported"
+		texturefile = "gfx/interface/bookmarks/EDG_status_unsupported.dds"
 		legacy_lazy_load = no
 	}
 	

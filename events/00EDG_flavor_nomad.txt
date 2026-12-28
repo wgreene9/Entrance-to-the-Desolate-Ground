@@ -142,6 +142,7 @@ country_event = {
 			clr_province_flag = EDG_flavor_nomad_1_province_flag
 		}
 		release_all_subjects = yes
+		EDG_return_cores_to_existing_countries = yes
 		EDG_lost_all_core_effect = yes
 	}
 	

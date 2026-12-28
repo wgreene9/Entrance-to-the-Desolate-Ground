@@ -35,7 +35,14 @@ country_event = { #君士坦丁堡大婚
 	fire_only_once = yes
     option = {
         name = EDG_flavorVEN_mission.1.aa
-        ai_chance = { factor = 0 }
+        ai_chance = {
+          factor = 1
+          modifier = {
+            factor = 0
+            ai = yes
+            NOT = { has_global_flag = EDG_route_VEN_queen }
+          }
+        }
         custom_tooltip = EDG_flavorVEN_mission.1.aa.tt
         add_stability = -1
         define_ruler = {
@@ -58,7 +65,14 @@ country_event = { #君士坦丁堡大婚
     }
     option = {
         name = EDG_flavorVEN_mission.1.cc
-        ai_chance = { factor = 0 }
+        ai_chance = {
+          factor = 1
+          modifier = {
+            factor = 0
+            ai = yes
+            NOT = { has_global_flag = EDG_route_VEN_heir }
+          }
+        }
         custom_tooltip = EDG_flavorVEN_mission.1.cc.tt
         define_heir = {
             name = Veronia
@@ -80,7 +94,16 @@ country_event = { #君士坦丁堡大婚
     }
     option = {
         name = EDG_flavorVEN_mission.1.bb
-        ai_chance = { factor = 100 }
+        ai_chance = { factor = 100
+          modifier = {
+            factor = 0
+            ai = yes
+            OR = {
+              has_global_flag = EDG_route_VEN_queen
+              has_global_flag = EDG_route_VEN_heir
+            }
+          }
+        }
         custom_tooltip = EDG_flavorVEN_mission.1.bb.tt
         add_stability = 1
         add_ruler_modifier = {

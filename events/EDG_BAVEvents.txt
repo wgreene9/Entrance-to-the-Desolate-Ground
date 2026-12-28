@@ -898,6 +898,7 @@ country_event = {
 				}
 				clr_province_flag = EDG_BAV_event_31_province_flag
 			}
+			event_target:EDG_BAV_event_31_country_target = { EDG_return_cores_to_existing_countries = yes }
 		}
 	}
 }
@@ -5248,7 +5249,14 @@ country_event = {
 	id = EDG_BAV_event.155
 	title = EDG_BAV_event.155.t
 	desc = EDG_BAV_event.155.d
-	picture = DIET_eventPicture+
+	picture = {
+		trigger = { has_dlc = "The Cossacks" }
+		picture = DIET_eventPicture
+	}
+	picture = {
+		trigger = { NOT = { has_dlc = "The Cossacks" } }
+		picture = DEBATE_REPUBLICAN_eventPicture
+	}
 	major = yes
 	mean_time_to_happen = {
 		years = 8

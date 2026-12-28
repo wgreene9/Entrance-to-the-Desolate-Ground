@@ -1,0 +1,24 @@
+spriteTypes = {
+	spriteType = {
+		name = "GFX_EDG_opening_advice"
+		texturefile = "gfx/interface/EDG_opening/advice.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_EDG_opening_main"
+		texturefile = "gfx/interface/EDG_opening/main.dds"
+		alwaystransparent = yes
+	}
+	spriteType = {
+		name = "GFX_EDG_opening_year"
+		texturefile = "gfx/interface/EDG_opening/year.dds"
+		alwaystransparent = yes
+	}
+	corneredTileSpriteType = {
+		name = "GFX_EDG_opening_notice_bg"
+		size = { x = 470 y = 94 }
+		borderSize = { x = 32 y = 32 }
+		texturefile = "gfx/interface/tiles_dialog_red.dds"
+		alwaystransparent = yes
+	}
+}

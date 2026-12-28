@@ -603,6 +603,14 @@ country_event = {#大凯尔宗
     name = "EDG_flavorSCO_mission.14.a"
     ai_chance = {
       factor = 100
+      modifier = {
+        factor = 0
+        ai = yes
+        OR = {
+          has_global_flag = EDG_route_SCO_reform
+          has_global_flag = EDG_route_SCO_stay
+        }
+      }
     }
     add_patriarch_authority = 0.1
     add_adm_power = 25
@@ -634,6 +642,14 @@ country_event = {#大凯尔宗
     name = "EDG_flavorSCO_mission.14.b"
     ai_chance = {
       factor = 1
+      modifier = {
+        factor = 0
+        ai = yes
+        OR = {
+          has_global_flag = EDG_route_SCO_convert
+          has_global_flag = EDG_route_SCO_stay
+        }
+      }
     }
     add_years_of_income = -0.5
     tooltip = {
@@ -677,6 +693,14 @@ country_event = {#大凯尔宗
     name = "EDG_flavorSCO_mission.14.c"
     ai_chance = {
       factor = 1
+      modifier = {
+        factor = 0
+        ai = yes
+        OR = {
+          has_global_flag = EDG_route_SCO_convert
+          has_global_flag = EDG_route_SCO_reform
+        }
+      }
     }
     add_stability_or_adm_power = yes
     add_prestige_or_monarch_power = { amount = 10 }

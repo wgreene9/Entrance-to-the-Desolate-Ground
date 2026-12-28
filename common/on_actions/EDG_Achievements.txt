@@ -1,0 +1,23 @@
+# Keep recording progress while the settings window is closed.
+on_monthly_pulse = {
+	if = {
+		limit = { ai = no EDG_has_achievements = yes }
+		EDG_refresh_achievements = yes
+	}
+}
+
+on_battle_won_country = { EDG_check_wartime_achievements = yes }
+on_siege_won_country = { EDG_check_wartime_achievements = yes }
+
+on_core = {
+	if = {
+		limit = {
+			OR = { province_id = 186 province_id = 1829 }
+			FROM = { ai = no EDG_achievements_TAB = yes }
+		}
+		FROM = {
+			EDG_record_achievement = { id = EDG_TAB_achievement_hi_this_is_me }
+			EDG_record_achievement = { id = EDG_TAB_achievement_the_long_road_home }
+		}
+	}
+}

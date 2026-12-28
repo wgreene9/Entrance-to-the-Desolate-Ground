@@ -1,0 +1,14 @@
+bookmark = {
+	name = "EDG_BOOKMARK_ITALY"
+	desc = "EDG_BOOKMARK_ITALY_DESC"
+	date = 1444.11.11
+	center = 104	# MLO
+
+	country = PUA	# 1.063
+	country = CBI	# 1.063
+	country = APU	# 1.063
+	country = MLO	# 1.084
+	country = PIT	# 1.098
+	country = VEN	# 1.100
+	country = GEN	# 1.140
+}

@@ -1,3 +1,21 @@
+EDG_FRN_mark_external_construction = {
+	if = {
+		limit = {
+			NOT = {
+				owned_by = from
+			}
+			from = {
+				NOT = {
+					has_country_flag = EDG_enable_manpower_building_window_flag
+				}
+			}
+		}
+		custom_tooltip = EDG_FRN_building_complete_tt
+		hidden_effect = {
+			set_province_flag = EDG_FRN_on_building_flag
+		}
+	}
+}
 EDG_FRN_build_building = {
 	from = {
 		if = {
@@ -34,22 +52,7 @@ EDG_FRN_build_building = {
 	}
 	
 	custom_tooltip = EDG_SPACE_TT
-	if = {
-		limit = { 
-			NOT = {
-				owned_by = from
-			}
-			from = {
-				NOT = {
-					has_country_flag = EDG_enable_manpower_building_window_flag
-				}
-			}
-		}
-		custom_tooltip = EDG_FRN_building_complete_tt
-		hidden_effect = {
-			set_province_flag = EDG_FRN_on_building_flag
-		}
-	}
+	EDG_FRN_mark_external_construction = yes
 	if = {
 		limit = { 
 			from = {
@@ -196,6 +199,13 @@ EDG_FRN_create_delegation_effect = {
 		save_event_target_as = agenda_province
 	}
 }
+EDG_FRN_clear_commission_flags = {
+	clr_province_flag = EDG_FRN_I_level_gp_flag
+	clr_province_flag = EDG_FRN_II_level_gp_flag
+	clr_province_flag = EDG_FRN_III_level_gp_flag
+	clr_province_flag = EDG_FRN_IV_level_gp_flag
+	clr_province_flag = EDG_FRN_already_complete_gp_flag
+}
 EDG_FRN_begin_build_great_project = {
 	custom_tooltip = EDG_FRN_begin_build_great_project.tt
 	custom_tooltip = EDG_SPACE_TT
@@ -258,6 +268,7 @@ EDG_FRN_begin_build_great_project = {
 		}
 		custom_tooltip = EDG_SPACE_TT
 		hidden_effect = {
+			EDG_FRN_clear_commission_flags = yes
 			set_province_flag = EDG_FRN_$level$_level_gp_flag
 			set_province_flag = EDG_FRN_delegation_$province$_$great_project$_flag
 		}
@@ -392,9 +403,6 @@ EDG_FRN_get_reward_use = {
 				custom_tooltip = EDG_SPACE_TT
 				change_innovativeness = 2
 			}
-			hidden_effect = {
-				clr_province_flag = EDG_FRN_I_level_gp_flag
-			}
 		}
 		else_if = {
 			limit = { 
@@ -417,9 +425,6 @@ EDG_FRN_get_reward_use = {
 				}
 				custom_tooltip = EDG_SPACE_TT
 				change_innovativeness = 4
-			}
-			hidden_effect = {
-				clr_province_flag = EDG_FRN_II_level_gp_flag
 			}
 		}
 		else_if = {
@@ -444,9 +449,6 @@ EDG_FRN_get_reward_use = {
 				custom_tooltip = EDG_SPACE_TT
 				change_innovativeness = 6
 			}
-			hidden_effect = {
-				clr_province_flag = EDG_FRN_III_level_gp_flag
-			}
 		}
 		else_if = {
 			limit = { 
@@ -470,12 +472,6 @@ EDG_FRN_get_reward_use = {
 				custom_tooltip = EDG_SPACE_TT
 				change_innovativeness = 8
 			}
-			hidden_effect = {
-				clr_province_flag = EDG_FRN_IV_level_gp_flag
-			}
-		}
-		hidden_effect = {
-			clr_province_flag = EDG_FRN_already_complete_gp_flag
 		}
 	}
 	else = {
@@ -518,6 +514,11 @@ EDG_FRN_get_reward_use = {
 			EDG_FRN_get_reward = {
 				treasury = 250
 			}
+		}
+	}
+	hidden_effect = {
+		from = {
+			EDG_FRN_clear_commission_flags = yes
 		}
 	}
 }
@@ -582,6 +583,7 @@ EDG_FRN_add_great_project_tier_use = {
 	EDG_FRN_add_great_project_tier = { province = 183 great_project = notre_dame_cathedral }
 	EDG_FRN_add_great_project_tier = { province = 1760 great_project = EDG_Max_Castle }
 	EDG_FRN_add_great_project_tier = { province = 80 great_project = EDG_Eltz_Castle }
+	EDG_FRN_add_great_project_tier = { province = 4385 great_project = EDG_Mont_Saint_Michel }
 	EDG_FRN_add_great_project_tier = { province = 4713 great_project = EDG_Lichtenstein_Castle }
 	EDG_FRN_add_great_project_tier = { province = 186 great_project = EDG_Fontainebleau }
 	EDG_FRN_add_great_project_tier = { province = 183 great_project = notre_dame_cathedral }

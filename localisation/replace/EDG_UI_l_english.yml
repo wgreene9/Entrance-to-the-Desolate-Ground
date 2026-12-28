@@ -1,8 +1,10 @@
 ﻿l_english:
-  EDG_test_mission_desc:0 "å‹ýV¶Råb	g§YRVŸXKNè•§!„vKmÕ‹…Q¹RÿvQŒRte'`åNÊSAmzNýYŽNKmÕ‹gô•ÿàVdk8n©sNïSýwúQ°s'YÏ‘î•˜˜ÿ—‰ÐcMRZP‹YG0RTVT7h„vNNP–ŽNOWch„vBUGÿTó`‰ÐcMRSOŒš…Q¹R„v©s¶R0"
- EDG_new_mission_desc:0 "å‹ýV¶Råb	g§YRVŸXKNè•§!g°eHr,gôf°e„v…Q¹Rÿ"
- EDG_mission_desc:0 "å‹ýV¶R:N§YRVŸXKNè•§!IN‰ïS8n©s„v¨cPƒýV¶Rÿåb	g0NÌR„vûN¡RåNÊSìryr„v:g6R0"
+  EDG_test_mission_desc:0 "å‹ýV„vN^S…Q¹Rck(W§YlQVKmÕ‹§!0ûN¡RŒT‹NöNïSýwàeÕlck8^¨cÛÿôf°eTçeXRchmNïSýwàeÕlçuíuO(u0"
+ EDG_unsupported_mission_desc:0 "å‹ýVN(W§YRVŸXKNè•§!„v¨cPƒTUS-N0ÍNïS8n©sÿFOèRûN¡Rb:g6RïSýwàeÕlck8^ÐjO0"
+ EDG_mission_desc:0 "å‹ýVåb	g§YRVŸXKNè•§!„vN^SûN¡Rbyrr‚:g6R0"
 
- DLC_EDG_test_mission_TOOLTIP_INSTANT:0 "KmÕ‹…Q¹R"
- DLC_EDG_new_mission_TOOLTIP_INSTANT:0 "g°e…Q¹R"
- DLC_EDG_mission_TOOLTIP_INSTANT:0 "ìryr…Q¹R"
+ DLC_EDG_test_mission_TOOLTIP_INSTANT:0 "lQVKmÕ‹"
+ DLC_EDG_unsupported_mission_TOOLTIP_INSTANT:0 "^—¨cPƒýV"
+ DLC_EDG_mission_TOOLTIP_INSTANT:0 "¨cPƒýV"
+ EDG_opening_notice_heading:0 "¨`ck(W8n©s^—¨cPƒýV"
+ EDG_opening_notice_desc:0 "àV8n©sdkýV¶RµNu„vûNUOî•˜˜ÿGWN(W6RjOÄu1„vƒôV…Q0"

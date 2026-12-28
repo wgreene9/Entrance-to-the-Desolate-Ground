@@ -567,7 +567,8 @@ EDG_BOH_mission_hussites_1 = {
 					add_government_reform = EDG_POL_sword_of_hus
 				}
 				create_subject = {
-					subject_type = rig_knightage_vissal
+					#subject_type = rig_knightage_vissal
+					subject_type = vassal
 					subject = POL
 				}
 			}
@@ -601,7 +602,8 @@ EDG_BOH_mission_hussites_1 = {
 						add_government_reform = EDG_POL_sword_of_hus
 					}
 					create_subject = {
-						subject_type = rig_knightage_vissal
+						#subject_type = rig_knightage_vissal
+						subject_type = vassal
 						subject = POL
 					}
 					hidden_effect = {

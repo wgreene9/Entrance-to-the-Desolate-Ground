@@ -1,12 +1,6 @@
 spriteTypes = {
 	spriteType = {
 		name = "GFX_mechanic_EDG_HER_government"
-		texturefile = "gfx//interface//EDG_GUI//GFX_mechanic_EDG_HER_government.dds"
-		loadType = "INGAME"
-		transparencecheck = yes
-	}
-	spriteType = {
-		name = "GFX_mechanic_EDG_HER_government"
 		texturefile = "gfx/interface/government_mechanics/GFX_mechanic_EDG_HER_government.dds"
 	}
 	spriteType = {
@@ -44,7 +38,7 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_icon_diplomacy_lead_EDG_CWN_2_subject_type"
-		texturefile = "gfx/interface/subject_types/EDG_CWN_seadog_trade.dds"
+		texturefile = "gfx/interface/subject_types/EDG_CWN_trade_lead.dds"
 	}
 	spriteType = {
 		name = "GFX_icon_EDG_CWN_2_subject_type"

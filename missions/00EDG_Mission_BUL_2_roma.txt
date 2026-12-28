@@ -964,7 +964,8 @@ EDG_MISSION_BUL_roma_slot_5 = {
 		}  
 
 		effect = {
-			set_country_flag = EDG_Legally_holding_Rome_flag
+			EDG_grant_legal_rome = yes
+			EDG_grant_papal_subjugation_exemption = yes
 			custom_tooltip = EDG_SPACE_TT
 			if = {
 				limit = { NOT = { religion = catholic } }
@@ -1009,8 +1010,6 @@ EDG_MISSION_BUL_roma_slot_5 = {
 				custom_tooltip = EDG_TTS_mission_3_8_2_tt_yes
 				add_adm_power = 50
 				custom_tooltip = EDG_SPACE_TT
-				custom_tooltip = EDG_Legally_holding_Rome_tt
-				custom_tooltip = EDG_SPACE_TT
 				add_country_modifier = {
 					name = "EDG_TTS_mission_3_8_modifier_2"
 					duration = 7300
@@ -1019,8 +1018,6 @@ EDG_MISSION_BUL_roma_slot_5 = {
 			else = {
 				custom_tooltip = EDG_TTS_mission_3_8_2_tt_no
 				add_adm_power = 50
-				custom_tooltip = EDG_SPACE_TT
-				custom_tooltip = EDG_Legally_holding_Rome_tt
 				custom_tooltip = EDG_SPACE_TT
 				tooltip = {
 					add_country_modifier = {

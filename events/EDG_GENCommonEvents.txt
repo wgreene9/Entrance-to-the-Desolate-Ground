@@ -72,6 +72,7 @@ country_event = {
 	desc = EDG_GENCommonEvents.1.desc
 	picture = ADVISOR_eventPicture
 
+	trigger = { EDG_GEN_george_house_available_trigger = yes }
 	immediate = {
 		hidden_effect = {
 			set_country_flag = EDG_GENCommonEvents_1_flag
@@ -381,6 +382,7 @@ country_event = {
 	desc = EDG_GENCommonEvents.2.desc
 	picture = ADVISOR_eventPicture
 
+	trigger = { EDG_GEN_george_house_available_trigger = yes }
 	immediate = {
 		hidden_effect = {
 			set_country_flag = EDG_GENCommonEvents_2_flag
@@ -660,6 +662,7 @@ country_event = {
 	desc = EDG_GENCommonEvents.3.desc
 	picture = ADVISOR_eventPicture
 
+	trigger = { EDG_GEN_george_house_available_trigger = yes }
 	immediate = {
 		hidden_effect = {
 			set_country_flag = EDG_GENCommonEvents_3_flag
@@ -1243,26 +1246,7 @@ country_event = {
 		}
 	}
 
-	trigger = {
-		event_target:EDG_St_George_House_Target = {
-			has_government_mechanic = EDG_GEN_george_house_mechanic
-		}
-		# if = {
-		# 	limit = { 
-		# 		exists = ITA
-		# 	}
-		# 	exists = ITA
-		# 	ITA = {
-		# 		has_government_mechanic = EDG_GEN_george_house_mechanic
-		# 	}
-		# }
-		# else = {
-		# 	exists = GEN
-		# 	GEN = {
-		# 		has_government_mechanic = EDG_GEN_george_house_mechanic
-		# 	}
-		# }
-	}
+	trigger = { EDG_GEN_george_house_available_trigger = yes }
 
 	option = {
 		name = EDG_GENCommonEvents.4.aa

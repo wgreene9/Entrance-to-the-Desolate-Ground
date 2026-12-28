@@ -4601,8 +4601,8 @@ EDG_mission_HAB_slot_4_2 = {
 			country_event = { id = EDG_flavorHAB_mission.34 }
 
 			custom_tooltip = EDG_SPACE_TT
-			set_country_flag = EDG_Legally_holding_Rome_flag
-			custom_tooltip = EDG_Legally_holding_Rome_tt
+			EDG_grant_legal_rome = yes
+			EDG_grant_papal_subjugation_exemption = yes
 
 			custom_tooltip = EDG_SPACE_TT
 			custom_tooltip = EDG_Depose_pope_decision_enable_tt

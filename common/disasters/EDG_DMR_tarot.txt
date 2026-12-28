@@ -10,7 +10,7 @@ EDG_DMR_tarot = {
         has_any_disaster = no
     }
     can_stop = {
-        always = no
+        has_any_disaster = yes
     }
     can_end = {
         has_country_flag = EDG_DMR_tarot_end_flag

@@ -5,7 +5,7 @@ country_event = {#「沙中帝国」
   id = EDG_flavor_FYM_mission.0
   title = "EDG_flavor_FYM_mission.0.title"
   desc = "EDG_flavor_FYM_mission.0.desc"
-	picture = EDG_EVENT_PICTURE_HSN_1
+	picture = CITY_VIEW_eventPicture
 	is_triggered_only = yes
   trigger = {
     
@@ -31,7 +31,7 @@ country_event = {#「摇摇欲坠」
   id = EDG_flavor_FYM_mission.1
   title = "EDG_flavor_FYM_mission.1.title"
   desc = "EDG_flavor_FYM_mission.1.desc"
-	picture = EDG_EVENT_PICTURE_HSN_1
+	picture = COURT_eventPicture
 	is_triggered_only = yes
   trigger = {
     
@@ -54,7 +54,7 @@ country_event = {#「大厦将倾」
   id = EDG_flavor_FYM_mission.2
   title = "EDG_flavor_FYM_mission.2.title"
   desc = "EDG_flavor_FYM_mission.2.desc"
-	picture = EDG_EVENT_PICTURE_HSN_1
+	picture = COUNTRY_COLLAPSE_eventPicture
 	is_triggered_only = yes
   trigger = {
     

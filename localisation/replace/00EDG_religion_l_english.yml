@@ -417,6 +417,8 @@ EDG_confusion_school_events_0_10:0 "bìNÅV6q	ébteµ^fR>m0"
 #Fzæt^·V>m
 muslim_school_events.20.i:0 "bìNSV6q‰SIYFzæt^·V>m0"
 muwashid_school:0 "Fzæt^·V>m"
+ allows_every_time_invite_of_muwashid_school:0 "$muwashid_school$"
+ muwashid_school_bonus_tt:0 "$MODIFIER_WARSCORE_COST_VS_OTHER_RELIGION$ §G-10%§!"
 muwashid_school_desc:0 "Fzæt^·V>mnêO,g·þVlšyrÑSw„vN!k—RYe9ei—Ð¨R0vQYe>mIN.Vgïz„v²‹INìrN`ó`ÿ:VŒ1W­‹ŒT1WLˆÿÍSùRFzÉbÔkyr‹sgöeg`SINAm„vlšËzKQ>mÕlfRŒTvQÖNN&rTvQYeIN„v`N×O0O,g·þVlšyrêÆ‰:Ni—‹T'`„v—RYe†˜–ˆÿêðy:N*XðyQeNIN„vlškê0vQTçuwmNêðyÈTÌ‘ÑSÿa(W±R:yvQ(WO¯epQYe…Qèìryr„v—RYeCgZ0"
 muwashid_school_modifier:0 "Fzæt^·V>m"
 

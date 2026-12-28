@@ -1420,12 +1420,17 @@ country_event = {
             add_government_reform = feudalism_reform
           }
         }
-        else_if = {
+      }
+      BUR = { EDG_return_cores_to_existing_countries = { limit = "has_province_flag = lowland_demanded_province" } }
+      every_province = {
+        limit = {
+          has_province_flag = lowland_demanded_province
+          owned_by = BUR
+          is_capital = no
+        }
+        if = {
           limit = {
-            owned_by = BUR
-            NOT = {
-              region = france_region
-            }
+            NOT = { region = france_region }
           }
           cede_province = emperor
           add_core = emperor

@@ -1,0 +1,13 @@
+bookmark = {
+	name = "EDG_BOOKMARK_NORTH_GERMANY"
+	desc = "EDG_BOOKMARK_NORTH_GERMANY_DESC"
+	date = 1444.11.11
+	center = 53	# SAX
+
+	country = SAX	# 1.105
+	country = HSA	# 1.108
+	country = BRA	# 1.112
+	country = H07	# 1.140
+	country = WOL	# 1.150
+	country = BOH	# 1.314 (open beta)
+}

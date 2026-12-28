@@ -3,7 +3,14 @@ country_event = {#1德干宗教动荡
 	id = EDG_BAH_exploison_1_event.1
 	title = EDG_BAH_exploison_1_event.1.t
 	desc = EDG_BAH_exploison_1_event.1.d #德干爆发了严重的宗教动荡，我们需要准备清理叛军，还要安抚各地总督，南方被我们征服的地区还有分裂势力暗流涌动。
-	picture = janissaries_in_formation
+	picture = {
+		trigger = { has_dlc = "Cradle of Civilization" }
+		picture = JANISSARIES_IN_FORMATION_eventPicture
+	}
+	picture = {
+		trigger = { NOT = { has_dlc = "Cradle of Civilization" } }
+		picture = RELIGIOUS_TURMOIL_eventPicture
+	}
 	is_triggered_only = yes 
 	fire_only_once = yes 
 	option = {#德干爆发了严重的宗教动荡，她能否撑过这次危机呢？

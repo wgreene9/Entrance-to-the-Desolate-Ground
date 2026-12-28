@@ -1364,7 +1364,7 @@ country_event = {
 	is_triggered_only = yes
 	title = EDG_BYZEvents.24.name
 	desc = EDG_BYZEvents.24.desc
-	picture = RELIGION_eventPicture0
+	picture = RELIGION_eventPicture
 
 	option = {
 		name = EDG_BYZEvents.24.aa

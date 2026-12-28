@@ -1,0 +1,10 @@
+bookmark = {
+	name = "EDG_BOOKMARK_EGYPT_LEVANT"
+	desc = "EDG_BOOKMARK_EGYPT_LEVANT_DESC"
+	date = 1444.11.11
+	center = 359	# FYM
+
+	country = ETH	# 1.108
+	country = FYM	# 1.185
+	country = LEB	# 1.200
+}

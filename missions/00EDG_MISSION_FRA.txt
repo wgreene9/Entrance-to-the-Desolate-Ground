@@ -1639,6 +1639,7 @@ EDG_mission_FRA_slot_2 = {
 				custom_tooltip = EDG_mission_FRA_2_7_tt_yes
 				tooltip = { PAP = {  country_event = { id = flavor_fra.120 }  } }
 				custom_tooltip = fra_event_insight_120_tt
+				custom_tooltip = EDG_fra_papal_acceptance_tt
 				custom_tooltip = EDG_SPACE_TT
 				custom_tooltip = EDG_Depose_pope_decision_enable_tt
 				set_country_flag = EDG_Depose_pope_decision_enable_tt_falg
@@ -1649,13 +1650,16 @@ EDG_mission_FRA_slot_2 = {
 
 				custom_tooltip = EDG_SPACE_TT
 				custom_tooltip = fra_alternatively_modify_golden_march_and_tt_no
-				#set_country_flag = EDG_Legally_holding_Rome_flag
-				custom_tooltip = EDG_Legally_holding_Rome_tt
+				tooltip = {
+					EDG_grant_legal_rome = yes
+					EDG_grant_papal_subjugation_exemption = yes
+				}
 			}
 			else = {
 				custom_tooltip = EDG_mission_FRA_2_7_tt_no
 				tooltip = { PAP = {  country_event = { id = flavor_fra.120 }  } }
 				custom_tooltip = fra_event_insight_120_tt
+				custom_tooltip = EDG_fra_papal_acceptance_tt
 				custom_tooltip = EDG_SPACE_TT
 				custom_tooltip = EDG_Depose_pope_decision_enable_tt
 				#set_country_flag = EDG_Depose_pope_decision_enable_tt_falg
@@ -1668,8 +1672,8 @@ EDG_mission_FRA_slot_2 = {
 
 				custom_tooltip = EDG_SPACE_TT
 				custom_tooltip = fra_alternatively_modify_golden_march_and_tt_yes
-				set_country_flag = EDG_Legally_holding_Rome_flag
-				custom_tooltip = EDG_Legally_holding_Rome_tt
+				EDG_grant_legal_rome = yes
+				EDG_grant_papal_subjugation_exemption = yes
 			}
 			
 			hidden_effect = { 
@@ -3291,7 +3295,8 @@ EDG_mission_FRA_slot_3 = {
 					}
 					invested_papal_influence = 50 
 				}
-				set_country_flag = fra_papal_lap_dop_flag 
+				set_country_flag = fra_papal_lap_dop_flag
+				set_country_flag = fu_gain_25_random_pp_and_10_pi_per_bull_flag
 				custom_tooltip = EDG_fra_if_align_with_pope_tt_yes
 				
 				custom_tooltip = EDG_SPACE_TT

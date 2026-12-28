@@ -1,0 +1,79 @@
+# 首次开局与设置页公告共用窗口，选择后清除可见标记并返回原界面。
+custom_window = {
+	name = EDG_opening_window
+	potential = {
+		from = { has_country_flag = EDG_welcome_visible }
+	}
+}
+
+custom_button = {
+	name = EDG_opening_clear_all
+	tooltip = EDG_opening_clear_all_tt
+	potential = { }
+	trigger = { hidden_trigger = { has_country_flag = EDG_welcome_visible } }
+	effect = {
+		hidden_effect = {
+			if = {
+				limit = { has_country_flag = EDG_welcome_visible }
+				clr_country_flag = EDG_welcome_visible
+				china_superregion = {
+					limit = { is_empty = no }
+					decolonize = yes
+				}
+				far_east_superregion = {
+					limit = { is_empty = no }
+					decolonize = yes
+				}
+				EDG_welcome_clear_shared_regions = yes
+			}
+		}
+	}
+}
+
+custom_button = {
+	name = EDG_opening_keep_china
+	tooltip = EDG_opening_keep_china_tt
+	potential = { }
+	trigger = { hidden_trigger = { has_country_flag = EDG_welcome_visible } }
+	effect = {
+		hidden_effect = {
+			if = {
+				limit = { has_country_flag = EDG_welcome_visible }
+				clr_country_flag = EDG_welcome_visible
+				EDG_welcome_clear_shared_regions = yes
+			}
+		}
+	}
+}
+
+custom_button = {
+	name = EDG_opening_keep_all
+	tooltip = EDG_opening_keep_all_tt
+	potential = { }
+	trigger = { hidden_trigger = { has_country_flag = EDG_welcome_visible } }
+	effect = {
+		hidden_effect = {
+			clr_country_flag = EDG_welcome_visible
+		}
+	}
+}
+
+custom_window = {
+	name = EDG_opening_notice
+	potential = {
+		from = {
+			has_global_flag = EDG_open_game_rule_flag
+			EDG_is_or_was_recommended_country = no
+		}
+	}
+}
+
+custom_window = {
+	name = EDG_dlc_notice
+	potential = {
+		from = {
+			has_global_flag = EDG_open_game_rule_flag
+			EDG_opening_has_dlc = no
+		}
+	}
+}

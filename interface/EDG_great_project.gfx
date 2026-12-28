@@ -81,10 +81,6 @@ spriteTypes = {
 		texturefile = "gfx//interface//great_projects//great_project_EDG_Tabriz_Bazaar.dds"
 	}
 	spriteType = {
-		name = "GFX_great_project_EDG_Sivas_Palace"	
-		texturefile = "gfx//interface//great_projects//great_project_holy_city_kairouan.dds"
-	}
-	spriteType = {
 		name = "GFX_great_project_EDG_St_Mary_Syrian_Orthodox_Church"	
 		texturefile = "gfx//interface//great_projects//great_project_rila_monasteries.dds"
 	}
@@ -502,10 +498,6 @@ spriteTypes = {
 		texturefile = "gfx//interface//great_projects//great_project_buda_castle.dds"
 	}
 	spriteType = {
-		name = "GFX_great_project_EDG_Palais_du_Grabatoire"	
-		texturefile = "gfx//interface//great_projects//EDG_Bryansk_Monastery.dds"
-	}
-	spriteType = {
 		name = "GFX_great_project_EDG_Tour_Tanguy"	
 		texturefile = "gfx//interface//great_projects//EDG_Tour_Tanguy.dds"
 	}
@@ -840,7 +832,7 @@ spriteTypes = {
 	}
 	spriteType = {
 		name = "GFX_great_project_EDG_Cosenza_castle"	
-		texturefile = "gfx//interface//great_projects//great_project_EDG_Granada_University.dds"
+		texturefile = "gfx//interface//great_projects//EDG_Cosenza_castle.dds"
 	}
 	spriteType = {
 		name = "GFX_great_project_EDG_Roger_Palace"	

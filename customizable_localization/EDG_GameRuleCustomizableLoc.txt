@@ -1,526 +1,256 @@
 defined_text = {
-	name = GetGameRuleTitle11
+	name = EDGOpeningTabAbout
 	random = no
-	text = { 
-		localisation_key = EDG_game_rule_1_1_open_title
-		trigger = {
-			has_global_flag = EDG_game_rule_1_1_open_flag
-		}
-	}
-	text = { 
-		trigger = {
-			has_global_flag = EDG_game_rule_1_1_close_flag
-		}
-		localisation_key = EDG_game_rule_1_1_close_title
-	}
-}
-defined_text = {
-	name = GetGameRuleDesc11
-	random = no
-	text = { 
-		localisation_key = EDG_game_rule_1_1_open_desc
-		trigger = {
-			has_global_flag = EDG_game_rule_1_1_open_flag
-		}
-	}
-	text = { 
-		trigger = {
-			has_global_flag = EDG_game_rule_1_1_close_flag
-		}
-		localisation_key = EDG_game_rule_1_1_close_desc
-	}
+	text = { trigger = { is_variable_equal = { which = EDG_opening_page value = 1 } } localisation_key = EDG_opening_about_selected }
+	text = { localisation_key = EDG_opening_about_name }
 }
 
 defined_text = {
-	name = GetGameRuleTitle12
+	name = EDGOpeningTabRules
 	random = no
-	text = { 
-		localisation_key = EDG_game_rule_1_2_common_title
-		trigger = {
-			has_global_flag = EDG_game_rule_1_2_common_flag
-		}
-	}
-	text = { 
-		trigger = {
-			has_global_flag = EDG_game_rule_1_2_great_flag
-		}
-		localisation_key = EDG_game_rule_1_2_great_title
-	}
-	text = { 
-		trigger = {
-			has_global_flag = EDG_game_rule_1_2_epic_flag
-		}
-		localisation_key = EDG_game_rule_1_2_epic_title
-	}
-}
-defined_text = {
-	name = GetGameRuleDesc12
-	random = no
-	text = { 
-		localisation_key = EDG_game_rule_1_2_common_desc
-		trigger = {
-			has_global_flag = EDG_game_rule_1_2_common_flag
-		}
-	}
-	text = { 
-		trigger = {
-			has_global_flag = EDG_game_rule_1_2_great_flag
-		}
-		localisation_key = EDG_game_rule_1_2_great_desc
-	}
-	text = { 
-		trigger = {
-			has_global_flag = EDG_game_rule_1_2_epic_flag
-		}
-		localisation_key = EDG_game_rule_1_2_epic_desc
-	}
+	text = { trigger = { is_variable_equal = { which = EDG_opening_page value = 2 } } localisation_key = EDG_opening_rules_selected }
+	text = { localisation_key = EDG_opening_rules_name }
 }
 
 defined_text = {
-	name = GetGameRuleTitle13
+	name = EDGOpeningTabRoutes
 	random = no
-	text = { 
-		localisation_key = EDG_game_rule_1_3_open_title
-		trigger = {
-			has_global_flag = EDG_game_rule_1_3_open_flag
-		}
-	}
-	text = { 
-		trigger = {
-			has_global_flag = EDG_game_rule_1_3_close_flag
-		}
-		localisation_key = EDG_game_rule_1_3_close_title
-	}
-}
-defined_text = {
-	name = GetGameRuleDesc13
-	random = no
-	text = { 
-		localisation_key = EDG_game_rule_1_3_open_desc
-		trigger = {
-			has_global_flag = EDG_game_rule_1_3_open_flag
-		}
-	}
-	text = { 
-		trigger = {
-			has_global_flag = EDG_game_rule_1_3_close_flag
-		}
-		localisation_key = EDG_game_rule_1_3_close_desc
-	}
-}
-defined_text = {
-	name = GetGameRuleTitle14
-	random = no
-	text = { 
-		localisation_key = EDG_game_rule_1_4_open_title
-		trigger = {
-			has_global_flag = EDG_game_rule_1_4_open_flag
-		}
-	}
-	text = { 
-		trigger = {
-			has_global_flag = EDG_game_rule_1_4_close_flag
-		}
-		localisation_key = EDG_game_rule_1_4_close_title
-	}
-}
-defined_text = {
-	name = GetGameRuleDesc14
-	random = no
-	text = { 
-		localisation_key = EDG_game_rule_1_4_open_desc
-		trigger = {
-			has_global_flag = EDG_game_rule_1_4_open_flag
-		}
-	}
-	text = { 
-		trigger = {
-			has_global_flag = EDG_game_rule_1_4_close_flag
-		}
-		localisation_key = EDG_game_rule_1_4_close_desc
-	}
-}
-defined_text = {
-	name = GetGameRuleTitle15
-	random = no
-	text = { 
-		localisation_key = EDG_game_rule_1_5_open_title
-		trigger = {
-			has_global_flag = EDG_game_rule_1_5_open_flag
-		}
-	}
-	text = { 
-		trigger = {
-			has_global_flag = EDG_game_rule_1_5_close_flag
-		}
-		localisation_key = EDG_game_rule_1_5_close_title
-	}
-}
-defined_text = {
-	name = GetGameRuleDesc15
-	random = no
-	text = { 
-		localisation_key = EDG_game_rule_1_5_open_desc
-		trigger = {
-			has_global_flag = EDG_game_rule_1_5_open_flag
-		}
-	}
-	text = { 
-		trigger = {
-			has_global_flag = EDG_game_rule_1_5_close_flag
-		}
-		localisation_key = EDG_game_rule_1_5_close_desc
-	}
+	text = { trigger = { is_variable_equal = { which = EDG_opening_page value = 3 } } localisation_key = EDG_opening_routes_selected }
+	text = { localisation_key = EDG_opening_routes_name }
 }
 
 defined_text = {
-	name = GetGameRuleTitle21
+	name = EDGOpeningTabPurge
 	random = no
-	text = { 
-		localisation_key = EDG_game_rule_2_1_open_title
-		trigger = {
-			has_global_flag = EDG_game_rule_2_1_open_flag
-		}
-	}
-	text = { 
-		trigger = {
-			has_global_flag = EDG_game_rule_2_1_close_flag
-		}
-		localisation_key = EDG_game_rule_2_1_close_title
-	}
-}
-defined_text = {
-	name = GetGameRuleDesc21
-	random = no
-	text = { 
-		localisation_key = EDG_game_rule_2_1_open_desc
-		trigger = {
-			has_global_flag = EDG_game_rule_2_1_open_flag
-		}
-	}
-	text = { 
-		trigger = {
-			has_global_flag = EDG_game_rule_2_1_close_flag
-		}
-		localisation_key = EDG_game_rule_2_1_close_desc
-	}
+	text = { trigger = { is_variable_equal = { which = EDG_opening_page value = 4 } } localisation_key = EDG_opening_purge_selected }
+	text = { localisation_key = EDG_opening_purge_name }
 }
 
 defined_text = {
-	name = GetGameRuleTitle22
+	name = EDGOpeningTabActions
 	random = no
-	text = { 
-		localisation_key = EDG_game_rule_2_2_open_title
-		trigger = {
-			has_global_flag = EDG_game_rule_2_2_open_flag
-		}
-	}
-	text = { 
-		trigger = {
-			has_global_flag = EDG_game_rule_2_2_close_flag
-		}
-		localisation_key = EDG_game_rule_2_2_close_title
-	}
-}
-defined_text = {
-	name = GetGameRuleDesc22
-	random = no
-	text = { 
-		localisation_key = EDG_game_rule_2_2_open_desc
-		trigger = {
-			has_global_flag = EDG_game_rule_2_2_open_flag
-		}
-	}
-	text = { 
-		trigger = {
-			has_global_flag = EDG_game_rule_2_2_close_flag
-		}
-		localisation_key = EDG_game_rule_2_2_close_desc
-	}
+	text = { trigger = { is_variable_equal = { which = EDG_opening_page value = 7 } } localisation_key = EDG_opening_actions_selected }
+	text = { localisation_key = EDG_opening_actions_name }
 }
 
 defined_text = {
-	name = GetGameRuleTitle23
+	name = EDGOpeningTabSettings
 	random = no
-	text = { 
-		localisation_key = EDG_game_rule_2_3_open_title
-		trigger = {
-			has_global_flag = EDG_game_rule_2_3_open_flag
-		}
-	}
-	text = { 
-		trigger = {
-			has_global_flag = EDG_game_rule_2_3_close_flag
-		}
-		localisation_key = EDG_game_rule_2_3_close_title
-	}
-}
-defined_text = {
-	name = GetGameRuleDesc23
-	random = no
-	text = { 
-		localisation_key = EDG_game_rule_2_3_open_desc
-		trigger = {
-			has_global_flag = EDG_game_rule_2_3_open_flag
-		}
-	}
-	text = { 
-		trigger = {
-			has_global_flag = EDG_game_rule_2_3_close_flag
-		}
-		localisation_key = EDG_game_rule_2_3_close_desc
-	}
+	text = { trigger = { is_variable_equal = { which = EDG_opening_page value = 5 } } localisation_key = EDG_opening_settings_selected }
+	text = { localisation_key = EDG_opening_settings_name }
 }
 
 defined_text = {
-	name = GetGameRuleTitle24
+	name = EDGOpeningValueLucky
 	random = no
-	text = { 
-		localisation_key = EDG_game_rule_2_4_open_title
-		trigger = {
-			has_global_flag = EDG_game_rule_2_4_open_flag
-		}
-	}
-	text = { 
-		trigger = {
-			has_global_flag = EDG_game_rule_2_4_close_flag
-		}
-		localisation_key = EDG_game_rule_2_4_close_title
-	}
-}
-defined_text = {
-	name = GetGameRuleDesc24
-	random = no
-	text = { 
-		localisation_key = EDG_game_rule_2_4_open_desc
-		trigger = {
-			has_global_flag = EDG_game_rule_2_4_open_flag
-		}
-	}
-	text = { 
-		trigger = {
-			has_global_flag = EDG_game_rule_2_4_close_flag
-		}
-		localisation_key = EDG_game_rule_2_4_close_desc
-	}
+	text = { trigger = { has_global_flag = EDG_lucky_tag_ban_flag } localisation_key = EDG_opening_no }
+	text = { localisation_key = EDG_opening_yes }
 }
 
 defined_text = {
-	name = GetGameRuleTitle25
+	name = EDGOpeningValueConquer
 	random = no
-	text = { 
-		localisation_key = EDG_game_rule_2_5_open_title
-		trigger = {
-			has_global_flag = EDG_game_rule_2_5_open_flag
-		}
-	}
-	text = { 
-		trigger = {
-			has_global_flag = EDG_game_rule_2_5_close_flag
-		}
-		localisation_key = EDG_game_rule_2_5_close_title
-	}
-}
-defined_text = {
-	name = GetGameRuleDesc25
-	random = no
-	text = { 
-		localisation_key = EDG_game_rule_2_5_open_desc
-		trigger = {
-			has_global_flag = EDG_game_rule_2_5_open_flag
-		}
-	}
-	text = { 
-		trigger = {
-			has_global_flag = EDG_game_rule_2_5_close_flag
-		}
-		localisation_key = EDG_game_rule_2_5_close_desc
-	}
+	text = { trigger = { has_global_flag = EDG_mythical_conquer_enable_flag } localisation_key = EDG_opening_epic }
+	text = { trigger = { has_global_flag = EDG_great_conquer_enable_flag } localisation_key = EDG_opening_great }
+	text = { localisation_key = EDG_opening_no }
 }
 
 defined_text = {
-	name = GetGameRuleTitle26
+	name = EDGOpeningValuePrice
 	random = no
-	text = { 
-		localisation_key = EDG_game_rule_2_6_common_title
-		trigger = {
-			has_global_flag = EDG_game_rule_2_6_common_flag
-		}
-	}
-	text = { 
-		trigger = {
-			has_global_flag = EDG_game_rule_2_6_great_flag
-		}
-		localisation_key = EDG_game_rule_2_6_great_title
-	}
-	text = { 
-		trigger = {
-			has_global_flag = EDG_game_rule_2_6_epic_flag
-		}
-		localisation_key = EDG_game_rule_2_6_epic_title
-	}
-}
-defined_text = {
-	name = GetGameRuleDesc26
-	random = no
-	text = { 
-		localisation_key = EDG_game_rule_2_6_common_desc
-		trigger = {
-			has_global_flag = EDG_game_rule_2_6_common_flag
-		}
-	}
-	text = { 
-		trigger = {
-			has_global_flag = EDG_game_rule_2_6_great_flag
-		}
-		localisation_key = EDG_game_rule_2_6_great_desc
-	}
-	text = { 
-		trigger = {
-			has_global_flag = EDG_game_rule_2_6_epic_flag
-		}
-		localisation_key = EDG_game_rule_2_6_epic_desc
-	}
-}
-defined_text = {
-	name = GetGameRuleTitle27
-	random = no
-	text = { 
-		localisation_key = EDG_game_rule_2_7_common_title
-		trigger = {
-			has_global_flag = EDG_game_rule_2_7_common_flag
-		}
-	}
-	text = { 
-		trigger = {
-			has_global_flag = EDG_game_rule_2_7_ban_flag
-		}
-		localisation_key = EDG_game_rule_2_7_ban_title
-	}
-}
-defined_text = {
-	name = GetGameRuleDesc27
-	random = no
-	text = { 
-		localisation_key = EDG_game_rule_2_7_common_desc
-		trigger = {
-			has_global_flag = EDG_game_rule_2_7_common_flag
-		}
-	}
-	text = { 
-		trigger = {
-			has_global_flag = EDG_game_rule_2_7_ban_flag
-		}
-		localisation_key = EDG_game_rule_2_7_ban_desc
-	}
-}
-defined_text = {
-	name = GetGameRuleTitle31
-	random = no
-	text = { 
-		localisation_key = EDG_game_rule_3_1_common_title
-		trigger = {
-			has_global_flag = EDG_game_rule_3_1_common_flag
-		}
-	}
-	text = { 
-		trigger = {
-			has_global_flag = EDG_game_rule_3_1_confirm_flag
-		}
-		localisation_key = EDG_game_rule_3_1_confirm_title
-	}
-}
-defined_text = {
-	name = GetGameRuleDesc31
-	random = no
-	text = { 
-		localisation_key = EDG_game_rule_3_1_common_desc
-		trigger = {
-			has_global_flag = EDG_game_rule_3_1_common_flag
-		}
-	}
-	text = { 
-		trigger = {
-			has_global_flag = EDG_game_rule_3_1_confirm_flag
-		}
-		localisation_key = EDG_game_rule_3_1_confirm_desc
-	}
+	text = { trigger = { has_global_flag = EDG_DEBUG_decision_price_revolution_ban_flag } localisation_key = EDG_opening_no }
+	text = { localisation_key = EDG_opening_yes }
 }
 
 defined_text = {
-	name = GetGameRuleTitle32
+	name = EDGOpeningValueEaster
 	random = no
-	text = { 
-		localisation_key = EDG_game_rule_3_2_common_title
-		trigger = {
-			has_global_flag = EDG_game_rule_3_2_common_flag
-		}
-	}
-	text = { 
-		trigger = {
-			has_global_flag = EDG_game_rule_3_2_disable_flag
-		}
-		localisation_key = EDG_game_rule_3_2_disable_title
-	}
-}
-defined_text = {
-	name = GetGameRuleDesc32
-	random = no
-	text = { 
-		localisation_key = EDG_game_rule_3_2_common_desc
-		trigger = {
-			has_global_flag = EDG_game_rule_3_2_common_flag
-		}
-	}
-	text = { 
-		trigger = {
-			has_global_flag = EDG_game_rule_3_2_disable_flag
-		}
-		localisation_key = EDG_game_rule_3_2_disable_desc
-	}
+	text = { trigger = { has_global_flag = EDG_game_rule_1_4_close_flag } localisation_key = EDG_opening_no }
+	text = { localisation_key = EDG_opening_yes }
 }
 
 defined_text = {
-	name = GetGameRuleTitle33
+	name = EDGOpeningValueDutch
 	random = no
-	text = { 
-		localisation_key = EDG_game_rule_3_3_common_title
-		trigger = {
-			has_global_flag = EDG_game_rule_3_3_common_flag
-		}
-	}
-	text = { 
-		trigger = {
-			has_global_flag = EDG_game_rule_3_3_catholicism_flag
-		}
-		localisation_key = EDG_game_rule_3_3_catholicism_title
-	}
-	text = { 
-		trigger = {
-			has_global_flag = EDG_game_rule_3_3_sunni_flag
-		}
-		localisation_key = EDG_game_rule_3_3_sunni_title
-	}
+	text = { trigger = { has_global_flag = EDG_game_rule_1_5_close_flag } localisation_key = EDG_opening_no }
+	text = { localisation_key = EDG_opening_yes }
 }
+
 defined_text = {
-	name = GetGameRuleDesc33
+	name = EDGOpeningValueCities
 	random = no
-	text = { 
-		localisation_key = EDG_game_rule_3_3_common_desc
-		trigger = {
-			has_global_flag = EDG_game_rule_3_3_common_flag
-		}
-	}
-	text = { 
-		trigger = {
-			has_global_flag = EDG_game_rule_3_3_catholicism_flag
-		}
-		localisation_key = EDG_game_rule_3_3_catholicism_desc
-	}
-	text = { 
-		trigger = {
-			has_global_flag = EDG_game_rule_3_3_sunni_flag
-		}
-		localisation_key = EDG_game_rule_3_3_sunni_desc
-	}
+	text = { trigger = { has_global_flag = EDG_disable_city_picture_flag } localisation_key = EDG_opening_no }
+	text = { localisation_key = EDG_opening_yes }
+}
+
+defined_text = {
+	name = EDGOpeningValueSubjectColor
+	random = no
+	text = { trigger = { has_country_flag = EDG_subject_color_enabled } localisation_key = EDG_opening_yes }
+	text = { localisation_key = EDG_opening_no }
+}
+
+defined_text = {
+	name = EDGOpeningCountry1
+	random = no
+	text = { trigger = { is_variable_equal = { which = EDG_opening_slot_1 value = 1 } } localisation_key = EDG_opening_country_LOT }
+	text = { trigger = { is_variable_equal = { which = EDG_opening_slot_1 value = 9 } } localisation_key = EDG_opening_country_H02 }
+	text = { trigger = { is_variable_equal = { which = EDG_opening_slot_1 value = 17 } } localisation_key = EDG_opening_country_ARL }
+}
+
+defined_text = {
+	name = EDGOpeningCountry2
+	random = no
+	text = { trigger = { is_variable_equal = { which = EDG_opening_slot_2 value = 2 } } localisation_key = EDG_opening_country_ENG }
+	text = { trigger = { is_variable_equal = { which = EDG_opening_slot_2 value = 10 } } localisation_key = EDG_opening_country_FKN }
+	text = { trigger = { is_variable_equal = { which = EDG_opening_slot_2 value = 18 } } localisation_key = EDG_opening_country_MAM }
+}
+
+defined_text = {
+	name = EDGOpeningCountry3
+	random = no
+	text = { trigger = { is_variable_equal = { which = EDG_opening_slot_3 value = 3 } } localisation_key = EDG_opening_country_FRA }
+	text = { trigger = { is_variable_equal = { which = EDG_opening_slot_3 value = 11 } } localisation_key = EDG_opening_country_MAZ }
+	text = { trigger = { is_variable_equal = { which = EDG_opening_slot_3 value = 19 } } localisation_key = EDG_opening_country_TIM }
+}
+
+defined_text = {
+	name = EDGOpeningCountry4
+	random = no
+	text = { trigger = { is_variable_equal = { which = EDG_opening_slot_4 value = 4 } } localisation_key = EDG_opening_country_SCO }
+	text = { trigger = { is_variable_equal = { which = EDG_opening_slot_4 value = 12 } } localisation_key = EDG_opening_country_LIT }
+	text = { trigger = { is_variable_equal = { which = EDG_opening_slot_4 value = 20 } } localisation_key = EDG_opening_country_AKK }
+}
+
+defined_text = {
+	name = EDGOpeningCountry5
+	random = no
+	text = { trigger = { is_variable_equal = { which = EDG_opening_slot_5 value = 5 } } localisation_key = EDG_opening_country_BDH }
+	text = { trigger = { is_variable_equal = { which = EDG_opening_slot_5 value = 13 } } localisation_key = EDG_opening_country_GOT }
+}
+
+defined_text = {
+	name = EDGOpeningCountry6
+	random = no
+	text = { trigger = { is_variable_equal = { which = EDG_opening_slot_6 value = 6 } } localisation_key = EDG_opening_country_BOH }
+	text = { trigger = { is_variable_equal = { which = EDG_opening_slot_6 value = 14 } } localisation_key = EDG_opening_country_BUL }
+}
+
+defined_text = {
+	name = EDGOpeningCountry7
+	random = no
+	text = { trigger = { is_variable_equal = { which = EDG_opening_slot_7 value = 7 } } localisation_key = EDG_opening_country_BOH }
+	text = { trigger = { is_variable_equal = { which = EDG_opening_slot_7 value = 15 } } localisation_key = EDG_opening_country_VEN }
+}
+
+defined_text = {
+	name = EDGOpeningCountry8
+	random = no
+	text = { trigger = { is_variable_equal = { which = EDG_opening_slot_8 value = 8 } } localisation_key = EDG_opening_country_HUN }
+	text = { trigger = { is_variable_equal = { which = EDG_opening_slot_8 value = 16 } } localisation_key = EDG_opening_country_SHY }
+}
+
+defined_text = {
+	name = EDGOpeningRegionChina
+	random = no
+	text = { trigger = { has_country_flag = EDG_purge_china } localisation_key = EDG_opening_region_china_target }
+	text = { localisation_key = EDG_opening_unselected_region }
+}
+
+defined_text = {
+	name = EDGOpeningRegionIndia
+	random = no
+	text = { trigger = { has_country_flag = EDG_purge_india } localisation_key = EDG_opening_region_india_target }
+	text = { localisation_key = EDG_opening_unselected_region }
+}
+
+defined_text = {
+	name = EDGOpeningRegionEastIndies
+	random = no
+	text = { trigger = { has_country_flag = EDG_purge_east_indies } localisation_key = EDG_opening_region_east_indies_target }
+	text = { localisation_key = EDG_opening_unselected_region }
+}
+
+defined_text = {
+	name = EDGOpeningRegionEurope
+	random = no
+	text = { trigger = { has_country_flag = EDG_purge_europe } localisation_key = EDG_opening_region_europe_target }
+	text = { localisation_key = EDG_opening_unselected_region }
+}
+
+defined_text = {
+	name = EDGOpeningRegionTartary
+	random = no
+	text = { trigger = { has_country_flag = EDG_purge_tartary } localisation_key = EDG_opening_region_tartary_target }
+	text = { localisation_key = EDG_opening_unselected_region }
+}
+
+defined_text = {
+	name = EDGOpeningRegionFarEast
+	random = no
+	text = { trigger = { has_country_flag = EDG_purge_far_east } localisation_key = EDG_opening_region_far_east_target }
+	text = { localisation_key = EDG_opening_unselected_region }
+}
+
+defined_text = {
+	name = EDGOpeningRegionAfrica
+	random = no
+	text = { trigger = { has_country_flag = EDG_purge_africa } localisation_key = EDG_opening_region_africa_target }
+	text = { localisation_key = EDG_opening_unselected_region }
+}
+
+defined_text = {
+	name = EDGOpeningRegionSouthernAfrica
+	random = no
+	text = { trigger = { has_country_flag = EDG_purge_southern_africa } localisation_key = EDG_opening_region_southern_africa_target }
+	text = { localisation_key = EDG_opening_unselected_region }
+}
+
+defined_text = {
+	name = EDGOpeningRegionNearEast
+	random = no
+	text = { trigger = { has_country_flag = EDG_purge_near_east } localisation_key = EDG_opening_region_near_east_target }
+	text = { localisation_key = EDG_opening_unselected_region }
+}
+
+defined_text = {
+	name = EDGOpeningRegionPersia
+	random = no
+	text = { trigger = { has_country_flag = EDG_purge_persia } localisation_key = EDG_opening_region_persia_target }
+	text = { localisation_key = EDG_opening_unselected_region }
+}
+
+defined_text = {
+	name = EDGOpeningRegionSouthAmerica
+	random = no
+	text = { trigger = { has_country_flag = EDG_purge_south_america } localisation_key = EDG_opening_region_south_america_target }
+	text = { localisation_key = EDG_opening_unselected_region }
+}
+
+defined_text = {
+	name = EDGOpeningRegionNorthAmerica
+	random = no
+	text = { trigger = { has_country_flag = EDG_purge_north_america } localisation_key = EDG_opening_region_north_america_target }
+	text = { localisation_key = EDG_opening_unselected_region }
+}
+
+defined_text = {
+	name = EDGOpeningRegionCentralAmerica
+	random = no
+	text = { trigger = { has_country_flag = EDG_purge_central_america } localisation_key = EDG_opening_region_central_america_target }
+	text = { localisation_key = EDG_opening_unselected_region }
+}
+
+defined_text = {
+	name = EDGOpeningRegionAndes
+	random = no
+	text = { trigger = { has_country_flag = EDG_purge_andes } localisation_key = EDG_opening_region_andes_target }
+	text = { localisation_key = EDG_opening_unselected_region }
+}
+
+defined_text = {
+	name = EDGOpeningRegionOceania
+	random = no
+	text = { trigger = { has_country_flag = EDG_purge_oceania } localisation_key = EDG_opening_region_oceania_target }
+	text = { localisation_key = EDG_opening_unselected_region }
 }

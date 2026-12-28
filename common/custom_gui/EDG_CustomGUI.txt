@@ -1,1107 +1,1752 @@
+# Opening screen
+custom_button = {
+	name = EDG_opening_tab_about tooltip = ""
+	potential = {  } trigger = { hidden_trigger = { is_variable_equal = { which = EDG_opening_prompt value = 0 } } }
+	frame = { number = 2 trigger = { from = { is_variable_equal = { which = EDG_opening_page value = 1 } } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = EDG_opening_page value = 1 } } }
+}
+custom_text_box = { name = EDG_opening_tab_about_label potential = {  } }
+custom_button = {
+	name = EDG_opening_tab_rules tooltip = ""
+	potential = {  } trigger = { hidden_trigger = { is_variable_equal = { which = EDG_opening_prompt value = 0 } } }
+	frame = { number = 2 trigger = { from = { is_variable_equal = { which = EDG_opening_page value = 2 } } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = EDG_opening_page value = 2 } } }
+}
+custom_text_box = { name = EDG_opening_tab_rules_label potential = {  } }
+custom_button = {
+	name = EDG_opening_tab_routes tooltip = ""
+	potential = {  } trigger = { hidden_trigger = { is_variable_equal = { which = EDG_opening_prompt value = 0 } } }
+	frame = { number = 2 trigger = { from = { is_variable_equal = { which = EDG_opening_page value = 3 } } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = {
+		set_variable = { which = EDG_opening_page value = 3 }
+		EDG_opening_prepare_shields = yes
+	} }
+}
+custom_text_box = { name = EDG_opening_tab_routes_label potential = {  } }
+custom_button = {
+	name = EDG_opening_tab_purge tooltip = ""
+	potential = {  } trigger = { hidden_trigger = { is_variable_equal = { which = EDG_opening_prompt value = 0 } } }
+	frame = { number = 2 trigger = { from = { is_variable_equal = { which = EDG_opening_page value = 4 } } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = EDG_opening_page value = 4 } } }
+}
+custom_text_box = { name = EDG_opening_tab_purge_label potential = {  } }
+custom_button = {
+	name = EDG_opening_tab_settings tooltip = ""
+	potential = {  } trigger = { hidden_trigger = { is_variable_equal = { which = EDG_opening_prompt value = 0 } } }
+	frame = { number = 2 trigger = { from = { is_variable_equal = { which = EDG_opening_page value = 5 } } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = EDG_opening_page value = 5 } } }
+}
+custom_text_box = { name = EDG_opening_tab_settings_label potential = {  } }
+
+custom_button = {
+	name = EDG_opening_tab_actions tooltip = ""
+	potential = {  } trigger = { hidden_trigger = { is_variable_equal = { which = EDG_opening_prompt value = 0 } } }
+	frame = { number = 2 trigger = { from = { is_variable_equal = { which = EDG_opening_page value = 7 } } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = { set_variable = { which = EDG_opening_page value = 7 } } }
+}
+custom_text_box = { name = EDG_opening_tab_actions_label potential = {  } }
+
+# Background
+custom_window = { name = EDG_opening_about_page potential = { from = { is_variable_equal = { which = EDG_opening_page value = 1 } is_variable_equal = { which = EDG_opening_prompt value = 0 } } } }
+
+# Game rules
+custom_text_box = { name = EDG_opening_rule_lucky_value potential = {  } }
+custom_button = {
+	name = EDG_opening_rule_lucky_left tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = { EDG_opening_toggle_lucky = yes } }
+}
+custom_button = {
+	name = EDG_opening_rule_lucky_right tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = { EDG_opening_toggle_lucky = yes } }
+}
+custom_text_box = { name = EDG_opening_rule_conquer_value potential = {  } }
+custom_button = {
+	name = EDG_opening_rule_conquer_left tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = { EDG_opening_conquer_left = yes } }
+}
+custom_button = {
+	name = EDG_opening_rule_conquer_right tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = { EDG_opening_conquer_right = yes } }
+}
+custom_text_box = { name = EDG_opening_rule_price_value potential = {  } }
+custom_button = {
+	name = EDG_opening_rule_price_left tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = { EDG_opening_toggle_price = yes } }
+}
+custom_button = {
+	name = EDG_opening_rule_price_right tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = { EDG_opening_toggle_price = yes } }
+}
+custom_text_box = { name = EDG_opening_rule_easter_value potential = {  } }
+custom_button = {
+	name = EDG_opening_rule_easter_left tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = { EDG_opening_toggle_easter = yes } }
+}
+custom_button = {
+	name = EDG_opening_rule_easter_right tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = { EDG_opening_toggle_easter = yes } }
+}
+custom_text_box = { name = EDG_opening_rule_dutch_value potential = {  } }
+custom_button = {
+	name = EDG_opening_rule_dutch_left tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = { EDG_opening_toggle_dutch = yes } }
+}
+custom_button = {
+	name = EDG_opening_rule_dutch_right tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = { EDG_opening_toggle_dutch = yes } }
+}
+custom_window = { name = EDG_opening_rules_page potential = { from = { is_variable_equal = { which = EDG_opening_page value = 2 } is_variable_equal = { which = EDG_opening_prompt value = 0 } } } }
+
+# Game settings
+# One-click actions use the same menus and confirmation options as the original decisions.
+custom_window = {
+	name = EDG_opening_actions_page
+	potential = {
+		from = {
+			is_variable_equal = { which = EDG_opening_page value = 7 }
+			is_variable_equal = { which = EDG_opening_prompt value = 0 }
+		}
+	}
+}
+custom_button = {
+	name = EDG_Automation_action_core_provinces tooltip = EDG_Automation_action_core_provinces_tt
+	potential = { }
+	trigger = {  }
+	effect = { hidden_effect = { country_event = { id = EDG_AutomationEvents.1 } } }
+}
+custom_button = {
+	name = EDG_Automation_action_lower_autonomy tooltip = EDG_Automation_action_lower_autonomy_tt
+	potential = { }
+	trigger = {  }
+	effect = { hidden_effect = { country_event = { id = EDG_AutomationEvents.2 } } }
+}
+custom_button = {
+	name = EDG_Automation_action_raise_autonomy tooltip = EDG_Automation_action_raise_autonomy_tt
+	potential = { }
+	trigger = {  }
+	effect = { hidden_effect = { country_event = { id = EDG_AutomationEvents.3 } } }
+}
+custom_button = {
+	name = EDG_Automation_action_state_edict tooltip = EDG_Automation_action_state_edict_tt
+	potential = { }
+	trigger = {  }
+	effect = { hidden_effect = { country_event = { id = EDG_AutomationEvents.4 } } }
+}
+custom_button = {
+	name = EDG_Automation_action_exploit_tax tooltip = EDG_Automation_action_exploit_tax_tt
+	potential = { }
+	trigger = {  }
+	effect = { hidden_effect = { country_event = { id = EDG_AutomationEvents.10 } } }
+}
+custom_button = {
+	name = EDG_Automation_action_build_buildings tooltip = EDG_Automation_action_build_buildings_tt
+	potential = { }
+	trigger = {  }
+	effect = { hidden_effect = { country_event = { id = EDG_AutomationEvents.11 } } }
+}
+custom_button = {
+	name = EDG_Automation_action_subject_buildings tooltip = EDG_Automation_action_subject_buildings_tt
+	potential = { }
+	trigger = { any_subject_country = { always = yes } }
+	effect = { hidden_effect = { country_event = { id = EDG_AutomationEvents.12 } } }
+}
+custom_button = {
+	name = EDG_Automation_action_remove_buildings tooltip = EDG_Automation_action_remove_buildings_tt
+	potential = { }
+	trigger = {  }
+	effect = { hidden_effect = { country_event = { id = EDG_AutomationEvents.13 } } }
+}
+custom_button = {
+	name = EDG_Automation_action_parliament_seats tooltip = EDG_Automation_action_parliament_seats_tt
+	potential = { }
+	trigger = {  }
+	effect = { hidden_effect = { country_event = { id = EDG_AutomationEvents.5 } } }
+}
+custom_button = {
+	name = EDG_Automation_action_find_advisors tooltip = EDG_Automation_action_find_advisors_tt
+	potential = { }
+	trigger = {  }
+	effect = { hidden_effect = { country_event = { id = EDG_AutomationEvents.6 } } }
+}
+
+custom_text_box = { name = EDG_opening_rule_cities_value potential = {  } }
+custom_button = {
+	name = EDG_opening_rule_cities_left tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = { EDG_opening_toggle_cities = yes } }
+}
+custom_button = {
+	name = EDG_opening_rule_cities_right tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = { EDG_opening_toggle_cities = yes } }
+}
+custom_text_box = { name = EDG_opening_rule_subject_color_value potential = {  } }
+custom_button = {
+	name = EDG_opening_rule_subject_color_left tooltip = EDG_opening_subject_color_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = { EDG_opening_toggle_subject_color = yes } }
+}
+custom_button = {
+	name = EDG_opening_rule_subject_color_right tooltip = EDG_opening_subject_color_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = { EDG_opening_toggle_subject_color = yes } }
+}
+custom_button = {
+	name = EDG_opening_announcement tooltip = ""
+	potential = { } trigger = { }
+	effect = { hidden_effect = { set_country_flag = EDG_welcome_visible } }
+}
+custom_window = { name = EDG_opening_settings_page potential = { from = { is_variable_equal = { which = EDG_opening_page value = 5 } is_variable_equal = { which = EDG_opening_prompt value = 0 } } } }
+
+# Historical routes
+custom_button = {
+	name = EDG_opening_reset_routes_prompt tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = { set_variable = { which = EDG_opening_prompt value = 2 } } }
+}
+custom_button = {
+	name = EDG_opening_row_1 tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = { set_variable = { which = EDG_opening_route which = EDG_opening_slot_1 } } }
+}
+custom_icon = { name = EDG_opening_row_1_selection potential = { from = { is_variable_equal = { which = EDG_opening_route which = EDG_opening_slot_1 } } } }
+custom_shield = {
+	name = EDG_opening_row_1_LOT global_event_target = EDG_opening_target_LOT open_country = no
+	potential = { from = { is_variable_equal = { which = EDG_opening_slot_1 value = 1 } } } trigger = { } tooltip = ""
+	effect = { hidden_effect = { set_variable = { which = EDG_opening_route which = EDG_opening_slot_1 } } }
+}
+custom_shield = {
+	name = EDG_opening_row_1_H02 global_event_target = EDG_opening_target_H02 open_country = no
+	potential = { from = { is_variable_equal = { which = EDG_opening_slot_1 value = 9 } } } trigger = { } tooltip = ""
+	effect = { hidden_effect = { set_variable = { which = EDG_opening_route which = EDG_opening_slot_1 } } }
+}
+custom_shield = {
+	name = EDG_opening_row_1_ARL global_event_target = EDG_opening_target_ARL open_country = no
+	potential = { from = { is_variable_equal = { which = EDG_opening_slot_1 value = 17 } } } trigger = { } tooltip = ""
+	effect = { hidden_effect = { set_variable = { which = EDG_opening_route which = EDG_opening_slot_1 } } }
+}
+custom_text_box = { name = EDG_opening_row_1_country potential = {  } }
+custom_button = {
+	name = EDG_opening_row_2 tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = { set_variable = { which = EDG_opening_route which = EDG_opening_slot_2 } } }
+}
+custom_icon = { name = EDG_opening_row_2_selection potential = { from = { is_variable_equal = { which = EDG_opening_route which = EDG_opening_slot_2 } } } }
+custom_shield = {
+	name = EDG_opening_row_2_ENG global_event_target = EDG_opening_target_ENG open_country = no
+	potential = { from = { is_variable_equal = { which = EDG_opening_slot_2 value = 2 } } } trigger = { } tooltip = ""
+	effect = { hidden_effect = { set_variable = { which = EDG_opening_route which = EDG_opening_slot_2 } } }
+}
+custom_shield = {
+	name = EDG_opening_row_2_FKN global_event_target = EDG_opening_target_FKN open_country = no
+	potential = { from = { is_variable_equal = { which = EDG_opening_slot_2 value = 10 } } } trigger = { } tooltip = ""
+	effect = { hidden_effect = { set_variable = { which = EDG_opening_route which = EDG_opening_slot_2 } } }
+}
+custom_shield = {
+	name = EDG_opening_row_2_MAM global_event_target = EDG_opening_target_MAM open_country = no
+	potential = { from = { is_variable_equal = { which = EDG_opening_slot_2 value = 18 } } } trigger = { } tooltip = ""
+	effect = { hidden_effect = { set_variable = { which = EDG_opening_route which = EDG_opening_slot_2 } } }
+}
+custom_text_box = { name = EDG_opening_row_2_country potential = {  } }
+custom_button = {
+	name = EDG_opening_row_3 tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = { set_variable = { which = EDG_opening_route which = EDG_opening_slot_3 } } }
+}
+custom_icon = { name = EDG_opening_row_3_selection potential = { from = { is_variable_equal = { which = EDG_opening_route which = EDG_opening_slot_3 } } } }
+custom_shield = {
+	name = EDG_opening_row_3_FRA global_event_target = EDG_opening_target_FRA open_country = no
+	potential = { from = { is_variable_equal = { which = EDG_opening_slot_3 value = 3 } } } trigger = { } tooltip = ""
+	effect = { hidden_effect = { set_variable = { which = EDG_opening_route which = EDG_opening_slot_3 } } }
+}
+custom_shield = {
+	name = EDG_opening_row_3_MAZ global_event_target = EDG_opening_target_MAZ open_country = no
+	potential = { from = { is_variable_equal = { which = EDG_opening_slot_3 value = 11 } } } trigger = { } tooltip = ""
+	effect = { hidden_effect = { set_variable = { which = EDG_opening_route which = EDG_opening_slot_3 } } }
+}
+custom_shield = {
+	name = EDG_opening_row_3_TIM global_event_target = EDG_opening_target_TIM open_country = no
+	potential = { from = { is_variable_equal = { which = EDG_opening_slot_3 value = 19 } } } trigger = { } tooltip = ""
+	effect = { hidden_effect = { set_variable = { which = EDG_opening_route which = EDG_opening_slot_3 } } }
+}
+custom_text_box = { name = EDG_opening_row_3_country potential = {  } }
+custom_button = {
+	name = EDG_opening_row_4 tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = { set_variable = { which = EDG_opening_route which = EDG_opening_slot_4 } } }
+}
+custom_icon = { name = EDG_opening_row_4_selection potential = { from = { is_variable_equal = { which = EDG_opening_route which = EDG_opening_slot_4 } } } }
+custom_shield = {
+	name = EDG_opening_row_4_SCO global_event_target = EDG_opening_target_SCO open_country = no
+	potential = { from = { is_variable_equal = { which = EDG_opening_slot_4 value = 4 } } } trigger = { } tooltip = ""
+	effect = { hidden_effect = { set_variable = { which = EDG_opening_route which = EDG_opening_slot_4 } } }
+}
+custom_shield = {
+	name = EDG_opening_row_4_LIT global_event_target = EDG_opening_target_LIT open_country = no
+	potential = { from = { is_variable_equal = { which = EDG_opening_slot_4 value = 12 } } } trigger = { } tooltip = ""
+	effect = { hidden_effect = { set_variable = { which = EDG_opening_route which = EDG_opening_slot_4 } } }
+}
+custom_shield = {
+	name = EDG_opening_row_4_AKK global_event_target = EDG_opening_target_AKK open_country = no
+	potential = { from = { is_variable_equal = { which = EDG_opening_slot_4 value = 20 } } } trigger = { } tooltip = ""
+	effect = { hidden_effect = { set_variable = { which = EDG_opening_route which = EDG_opening_slot_4 } } }
+}
+custom_text_box = { name = EDG_opening_row_4_country potential = {  } }
+custom_window = { name = EDG_opening_row_5_entry potential = { from = { NOT = { is_variable_equal = { which = EDG_opening_route_page value = 3 } } } } }
+custom_button = {
+	name = EDG_opening_row_5 tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = { set_variable = { which = EDG_opening_route which = EDG_opening_slot_5 } } }
+}
+custom_icon = { name = EDG_opening_row_5_selection potential = { from = { is_variable_equal = { which = EDG_opening_route which = EDG_opening_slot_5 } } } }
+custom_shield = {
+	name = EDG_opening_row_5_BDH global_event_target = EDG_opening_target_BDH open_country = no
+	potential = { from = { is_variable_equal = { which = EDG_opening_slot_5 value = 5 } } } trigger = { } tooltip = ""
+	effect = { hidden_effect = { set_variable = { which = EDG_opening_route which = EDG_opening_slot_5 } } }
+}
+custom_shield = {
+	name = EDG_opening_row_5_GOT global_event_target = EDG_opening_target_GOT open_country = no
+	potential = { from = { is_variable_equal = { which = EDG_opening_slot_5 value = 13 } } } trigger = { } tooltip = ""
+	effect = { hidden_effect = { set_variable = { which = EDG_opening_route which = EDG_opening_slot_5 } } }
+}
+custom_text_box = { name = EDG_opening_row_5_country potential = {  } }
+custom_window = { name = EDG_opening_row_6_entry potential = { from = { NOT = { is_variable_equal = { which = EDG_opening_route_page value = 3 } } } } }
+custom_button = {
+	name = EDG_opening_row_6 tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = { set_variable = { which = EDG_opening_route which = EDG_opening_slot_6 } } }
+}
+custom_icon = { name = EDG_opening_row_6_selection potential = { from = { is_variable_equal = { which = EDG_opening_route which = EDG_opening_slot_6 } } } }
+custom_shield = {
+	name = EDG_opening_row_6_BOH_death global_event_target = EDG_opening_target_BOH open_country = no
+	potential = { from = { is_variable_equal = { which = EDG_opening_slot_6 value = 6 } } } trigger = { } tooltip = ""
+	effect = { hidden_effect = { set_variable = { which = EDG_opening_route which = EDG_opening_slot_6 } } }
+}
+custom_shield = {
+	name = EDG_opening_row_6_BUL global_event_target = EDG_opening_target_BUL open_country = no
+	potential = { from = { is_variable_equal = { which = EDG_opening_slot_6 value = 14 } } } trigger = { } tooltip = ""
+	effect = { hidden_effect = { set_variable = { which = EDG_opening_route which = EDG_opening_slot_6 } } }
+}
+custom_text_box = { name = EDG_opening_row_6_country potential = {  } }
+custom_window = { name = EDG_opening_row_7_entry potential = { from = { NOT = { is_variable_equal = { which = EDG_opening_route_page value = 3 } } } } }
+custom_button = {
+	name = EDG_opening_row_7 tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = { set_variable = { which = EDG_opening_route which = EDG_opening_slot_7 } } }
+}
+custom_icon = { name = EDG_opening_row_7_selection potential = { from = { is_variable_equal = { which = EDG_opening_route which = EDG_opening_slot_7 } } } }
+custom_shield = {
+	name = EDG_opening_row_7_BOH_hussites global_event_target = EDG_opening_target_BOH open_country = no
+	potential = { from = { is_variable_equal = { which = EDG_opening_slot_7 value = 7 } } } trigger = { } tooltip = ""
+	effect = { hidden_effect = { set_variable = { which = EDG_opening_route which = EDG_opening_slot_7 } } }
+}
+custom_shield = {
+	name = EDG_opening_row_7_VEN global_event_target = EDG_opening_target_VEN open_country = no
+	potential = { from = { is_variable_equal = { which = EDG_opening_slot_7 value = 15 } } } trigger = { } tooltip = ""
+	effect = { hidden_effect = { set_variable = { which = EDG_opening_route which = EDG_opening_slot_7 } } }
+}
+custom_text_box = { name = EDG_opening_row_7_country potential = {  } }
+custom_window = { name = EDG_opening_row_8_entry potential = { from = { NOT = { is_variable_equal = { which = EDG_opening_route_page value = 3 } } } } }
+custom_button = {
+	name = EDG_opening_row_8 tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = { set_variable = { which = EDG_opening_route which = EDG_opening_slot_8 } } }
+}
+custom_icon = { name = EDG_opening_row_8_selection potential = { from = { is_variable_equal = { which = EDG_opening_route which = EDG_opening_slot_8 } } } }
+custom_shield = {
+	name = EDG_opening_row_8_HUN global_event_target = EDG_opening_target_HUN open_country = no
+	potential = { from = { is_variable_equal = { which = EDG_opening_slot_8 value = 8 } } } trigger = { } tooltip = ""
+	effect = { hidden_effect = { set_variable = { which = EDG_opening_route which = EDG_opening_slot_8 } } }
+}
+custom_shield = {
+	name = EDG_opening_row_8_SHY global_event_target = EDG_opening_target_SHY open_country = no
+	potential = { from = { is_variable_equal = { which = EDG_opening_slot_8 value = 16 } } } trigger = { } tooltip = ""
+	effect = { hidden_effect = { set_variable = { which = EDG_opening_route which = EDG_opening_slot_8 } } }
+}
+custom_text_box = { name = EDG_opening_row_8_country potential = {  } }
+custom_text_box = { name = EDG_opening_route_range potential = { } }
+custom_button = {
+	name = EDG_opening_page_up tooltip = ""
+	potential = { }
+	trigger = { hidden_trigger = { NOT = { is_variable_equal = { which = EDG_opening_route_page value = 1 } } } }
+	effect = { hidden_effect = {
+		change_variable = { which = EDG_opening_route_page value = -1 }
+		EDG_opening_sync_rows = yes
+		set_variable = { which = EDG_opening_route which = EDG_opening_slot_1 }
+	} }
+}
+custom_button = {
+	name = EDG_opening_page_down tooltip = ""
+	potential = { }
+	trigger = { hidden_trigger = { NOT = { is_variable_equal = { which = EDG_opening_route_page value = 3 } } } }
+	effect = { hidden_effect = {
+		change_variable = { which = EDG_opening_route_page value = 1 }
+		EDG_opening_sync_rows = yes
+		set_variable = { which = EDG_opening_route which = EDG_opening_slot_1 }
+	} }
+}
+
+# EDG_LOT_inheritance.301
+custom_button = {
+	name = EDG_opening_route_LOT_0 tooltip = EDG_opening_random_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_game_rule_LOT_must_break
+		clr_global_flag = EDG_game_rule_LOT_must_continue
+	} }
+}
+custom_icon = { name = EDG_opening_route_LOT_0_active potential = { from = { NOT = { OR = { has_global_flag = EDG_game_rule_LOT_must_break has_global_flag = EDG_game_rule_LOT_must_continue } } } } }
+custom_icon = { name = EDG_opening_route_LOT_0_state potential = {  }
+	frame = { number = 2 trigger = { from = { NOT = { OR = { has_global_flag = EDG_game_rule_LOT_must_break has_global_flag = EDG_game_rule_LOT_must_continue } } } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_LOT_1 tooltip = EDG_opening_route_LOT_1_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		set_global_flag = EDG_game_rule_LOT_must_break
+		clr_global_flag = EDG_game_rule_LOT_must_continue
+	} }
+}
+custom_icon = { name = EDG_opening_route_LOT_1_active potential = { from = { has_global_flag = EDG_game_rule_LOT_must_break } } }
+custom_icon = { name = EDG_opening_route_LOT_1_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_game_rule_LOT_must_break } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_LOT_2 tooltip = EDG_opening_route_LOT_2_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_game_rule_LOT_must_break
+		set_global_flag = EDG_game_rule_LOT_must_continue
+	} }
+}
+custom_icon = { name = EDG_opening_route_LOT_2_active potential = { from = { has_global_flag = EDG_game_rule_LOT_must_continue } } }
+custom_icon = { name = EDG_opening_route_LOT_2_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_game_rule_LOT_must_continue } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_window = { name = EDG_opening_route_LOT_details potential = { from = { is_variable_equal = { which = EDG_opening_route value = 1 } } } }
+
+# EDG_flavorFRA.2
+custom_button = {
+	name = EDG_opening_route_ENG_0 tooltip = EDG_opening_random_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_route_ENG_war
+		clr_global_flag = EDG_route_ENG_john
+	} }
+}
+custom_icon = { name = EDG_opening_route_ENG_0_active potential = { from = { NOT = { OR = { has_global_flag = EDG_route_ENG_war has_global_flag = EDG_route_ENG_john } } } } }
+custom_icon = { name = EDG_opening_route_ENG_0_state potential = {  }
+	frame = { number = 2 trigger = { from = { NOT = { OR = { has_global_flag = EDG_route_ENG_war has_global_flag = EDG_route_ENG_john } } } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_ENG_1 tooltip = EDG_opening_route_ENG_1_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		set_global_flag = EDG_route_ENG_war
+		clr_global_flag = EDG_route_ENG_john
+	} }
+}
+custom_icon = { name = EDG_opening_route_ENG_1_active potential = { from = { has_global_flag = EDG_route_ENG_war } } }
+custom_icon = { name = EDG_opening_route_ENG_1_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_route_ENG_war } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_ENG_2 tooltip = EDG_opening_route_ENG_2_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_route_ENG_war
+		set_global_flag = EDG_route_ENG_john
+	} }
+}
+custom_icon = { name = EDG_opening_route_ENG_2_active potential = { from = { has_global_flag = EDG_route_ENG_john } } }
+custom_icon = { name = EDG_opening_route_ENG_2_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_route_ENG_john } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_window = { name = EDG_opening_route_ENG_details potential = { from = { is_variable_equal = { which = EDG_opening_route value = 2 } } } }
+
+# EDG_flavorFRA.9
+custom_button = {
+	name = EDG_opening_route_FRA_0 tooltip = EDG_opening_random_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_route_FRA_league
+		clr_global_flag = EDG_route_FRA_refuse
+	} }
+}
+custom_icon = { name = EDG_opening_route_FRA_0_active potential = { from = { NOT = { OR = { has_global_flag = EDG_route_FRA_league has_global_flag = EDG_route_FRA_refuse } } } } }
+custom_icon = { name = EDG_opening_route_FRA_0_state potential = {  }
+	frame = { number = 2 trigger = { from = { NOT = { OR = { has_global_flag = EDG_route_FRA_league has_global_flag = EDG_route_FRA_refuse } } } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_FRA_1 tooltip = EDG_opening_route_FRA_1_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		set_global_flag = EDG_route_FRA_league
+		clr_global_flag = EDG_route_FRA_refuse
+	} }
+}
+custom_icon = { name = EDG_opening_route_FRA_1_active potential = { from = { has_global_flag = EDG_route_FRA_league } } }
+custom_icon = { name = EDG_opening_route_FRA_1_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_route_FRA_league } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_FRA_2 tooltip = EDG_opening_route_FRA_2_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_route_FRA_league
+		set_global_flag = EDG_route_FRA_refuse
+	} }
+}
+custom_icon = { name = EDG_opening_route_FRA_2_active potential = { from = { has_global_flag = EDG_route_FRA_refuse } } }
+custom_icon = { name = EDG_opening_route_FRA_2_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_route_FRA_refuse } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_window = { name = EDG_opening_route_FRA_details potential = { from = { is_variable_equal = { which = EDG_opening_route value = 3 } } } }
+
+# EDG_flavorSCO_mission.14
+custom_button = {
+	name = EDG_opening_route_SCO_0 tooltip = EDG_opening_random_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_route_SCO_convert
+		clr_global_flag = EDG_route_SCO_reform
+		clr_global_flag = EDG_route_SCO_stay
+	} }
+}
+custom_icon = { name = EDG_opening_route_SCO_0_active potential = { from = { NOT = { OR = { has_global_flag = EDG_route_SCO_convert has_global_flag = EDG_route_SCO_reform has_global_flag = EDG_route_SCO_stay } } } } }
+custom_icon = { name = EDG_opening_route_SCO_0_state potential = {  }
+	frame = { number = 2 trigger = { from = { NOT = { OR = { has_global_flag = EDG_route_SCO_convert has_global_flag = EDG_route_SCO_reform has_global_flag = EDG_route_SCO_stay } } } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_SCO_1 tooltip = EDG_opening_route_SCO_1_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		set_global_flag = EDG_route_SCO_convert
+		clr_global_flag = EDG_route_SCO_reform
+		clr_global_flag = EDG_route_SCO_stay
+	} }
+}
+custom_icon = { name = EDG_opening_route_SCO_1_active potential = { from = { has_global_flag = EDG_route_SCO_convert } } }
+custom_icon = { name = EDG_opening_route_SCO_1_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_route_SCO_convert } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_SCO_2 tooltip = EDG_opening_route_SCO_2_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_route_SCO_convert
+		set_global_flag = EDG_route_SCO_reform
+		clr_global_flag = EDG_route_SCO_stay
+	} }
+}
+custom_icon = { name = EDG_opening_route_SCO_2_active potential = { from = { has_global_flag = EDG_route_SCO_reform } } }
+custom_icon = { name = EDG_opening_route_SCO_2_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_route_SCO_reform } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_SCO_3 tooltip = EDG_opening_route_SCO_3_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_route_SCO_convert
+		clr_global_flag = EDG_route_SCO_reform
+		set_global_flag = EDG_route_SCO_stay
+	} }
+}
+custom_icon = { name = EDG_opening_route_SCO_3_active potential = { from = { has_global_flag = EDG_route_SCO_stay } } }
+custom_icon = { name = EDG_opening_route_SCO_3_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_route_SCO_stay } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_window = { name = EDG_opening_route_SCO_details potential = { from = { is_variable_equal = { which = EDG_opening_route value = 4 } } } }
+
+# EDG_ADCEvents.0
+custom_button = {
+	name = EDG_opening_route_BDH_0 tooltip = EDG_opening_random_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_game_rule_3_3_catholicism_flag
+		clr_global_flag = EDG_game_rule_3_3_sunni_flag
+	} }
+}
+custom_icon = { name = EDG_opening_route_BDH_0_active potential = { from = { NOT = { OR = { has_global_flag = EDG_game_rule_3_3_catholicism_flag has_global_flag = EDG_game_rule_3_3_sunni_flag } } } } }
+custom_icon = { name = EDG_opening_route_BDH_0_state potential = {  }
+	frame = { number = 2 trigger = { from = { NOT = { OR = { has_global_flag = EDG_game_rule_3_3_catholicism_flag has_global_flag = EDG_game_rule_3_3_sunni_flag } } } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_BDH_1 tooltip = EDG_opening_route_BDH_1_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		set_global_flag = EDG_game_rule_3_3_catholicism_flag
+		clr_global_flag = EDG_game_rule_3_3_sunni_flag
+	} }
+}
+custom_icon = { name = EDG_opening_route_BDH_1_active potential = { from = { has_global_flag = EDG_game_rule_3_3_catholicism_flag } } }
+custom_icon = { name = EDG_opening_route_BDH_1_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_game_rule_3_3_catholicism_flag } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_BDH_2 tooltip = EDG_opening_route_BDH_2_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_game_rule_3_3_catholicism_flag
+		set_global_flag = EDG_game_rule_3_3_sunni_flag
+	} }
+}
+custom_icon = { name = EDG_opening_route_BDH_2_active potential = { from = { has_global_flag = EDG_game_rule_3_3_sunni_flag } } }
+custom_icon = { name = EDG_opening_route_BDH_2_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_game_rule_3_3_sunni_flag } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_window = { name = EDG_opening_route_BDH_details potential = { from = { is_variable_equal = { which = EDG_opening_route value = 5 } } } }
+
+# EDG_flavor_BOH.1
+custom_button = {
+	name = EDG_opening_route_BOH_death_0 tooltip = EDG_opening_route_BOH_death_0_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = { clr_global_flag = EDG_game_rule_3_1_confirm_flag } }
+}
+custom_icon = { name = EDG_opening_route_BOH_death_0_active potential = { from = { NOT = { has_global_flag = EDG_game_rule_3_1_confirm_flag } } } }
+custom_icon = { name = EDG_opening_route_BOH_death_0_state potential = {  }
+	frame = { number = 2 trigger = { from = { NOT = { has_global_flag = EDG_game_rule_3_1_confirm_flag } } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_BOH_death_1 tooltip = EDG_opening_route_BOH_death_1_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = { set_global_flag = EDG_game_rule_3_1_confirm_flag } }
+}
+custom_icon = { name = EDG_opening_route_BOH_death_1_active potential = { from = { has_global_flag = EDG_game_rule_3_1_confirm_flag } } }
+custom_icon = { name = EDG_opening_route_BOH_death_1_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_game_rule_3_1_confirm_flag } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_window = { name = EDG_opening_route_BOH_death_details potential = { from = { is_variable_equal = { which = EDG_opening_route value = 6 } } } }
+
+# flavor_boh.1
+custom_icon = { name = EDG_opening_route_BOH_hussites_picture potential = { from = { has_dlc = "Emperor" } } }
+custom_icon = { name = EDG_opening_route_BOH_hussites_fallback potential = { from = { NOT = { has_dlc = "Emperor" } } } }
+custom_button = {
+	name = EDG_opening_route_BOH_hussites_0 tooltip = EDG_opening_random_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_route_BOH_hussite
+		clr_global_flag = EDG_route_BOH_compromise
+		clr_global_flag = EDG_route_BOH_catholic
+		clr_global_flag = EDG_route_BOH_habsburg
+	} }
+}
+custom_icon = { name = EDG_opening_route_BOH_hussites_0_active potential = { from = { NOT = { OR = { has_global_flag = EDG_route_BOH_hussite has_global_flag = EDG_route_BOH_compromise has_global_flag = EDG_route_BOH_catholic has_global_flag = EDG_route_BOH_habsburg } } } } }
+custom_icon = { name = EDG_opening_route_BOH_hussites_0_state potential = {  }
+	frame = { number = 2 trigger = { from = { NOT = { OR = { has_global_flag = EDG_route_BOH_hussite has_global_flag = EDG_route_BOH_compromise has_global_flag = EDG_route_BOH_catholic has_global_flag = EDG_route_BOH_habsburg } } } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_BOH_hussites_1 tooltip = EDG_opening_route_BOH_hussites_1_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		set_global_flag = EDG_route_BOH_hussite
+		clr_global_flag = EDG_route_BOH_compromise
+		clr_global_flag = EDG_route_BOH_catholic
+		clr_global_flag = EDG_route_BOH_habsburg
+	} }
+}
+custom_icon = { name = EDG_opening_route_BOH_hussites_1_active potential = { from = { has_global_flag = EDG_route_BOH_hussite } } }
+custom_icon = { name = EDG_opening_route_BOH_hussites_1_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_route_BOH_hussite } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_BOH_hussites_2 tooltip = EDG_opening_route_BOH_hussites_2_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_route_BOH_hussite
+		set_global_flag = EDG_route_BOH_compromise
+		clr_global_flag = EDG_route_BOH_catholic
+		clr_global_flag = EDG_route_BOH_habsburg
+	} }
+}
+custom_icon = { name = EDG_opening_route_BOH_hussites_2_active potential = { from = { has_global_flag = EDG_route_BOH_compromise } } }
+custom_icon = { name = EDG_opening_route_BOH_hussites_2_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_route_BOH_compromise } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_BOH_hussites_3 tooltip = EDG_opening_route_BOH_hussites_3_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_route_BOH_hussite
+		clr_global_flag = EDG_route_BOH_compromise
+		set_global_flag = EDG_route_BOH_catholic
+		clr_global_flag = EDG_route_BOH_habsburg
+	} }
+}
+custom_icon = { name = EDG_opening_route_BOH_hussites_3_active potential = { from = { has_global_flag = EDG_route_BOH_catholic } } }
+custom_icon = { name = EDG_opening_route_BOH_hussites_3_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_route_BOH_catholic } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_BOH_hussites_4 tooltip = EDG_opening_route_BOH_hussites_4_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_route_BOH_hussite
+		clr_global_flag = EDG_route_BOH_compromise
+		clr_global_flag = EDG_route_BOH_catholic
+		set_global_flag = EDG_route_BOH_habsburg
+	} }
+}
+custom_icon = { name = EDG_opening_route_BOH_hussites_4_active potential = { from = { has_global_flag = EDG_route_BOH_habsburg } } }
+custom_icon = { name = EDG_opening_route_BOH_hussites_4_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_route_BOH_habsburg } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_window = { name = EDG_opening_route_BOH_hussites_details potential = { from = { is_variable_equal = { which = EDG_opening_route value = 7 } } } }
+
+# EDG_flavorHAB.25
+custom_button = {
+	name = EDG_opening_route_HUN_0 tooltip = EDG_opening_random_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_route_HUN_accept
+		clr_global_flag = EDG_route_HUN_refuse
+	} }
+}
+custom_icon = { name = EDG_opening_route_HUN_0_active potential = { from = { NOT = { OR = { has_global_flag = EDG_route_HUN_accept has_global_flag = EDG_route_HUN_refuse } } } } }
+custom_icon = { name = EDG_opening_route_HUN_0_state potential = {  }
+	frame = { number = 2 trigger = { from = { NOT = { OR = { has_global_flag = EDG_route_HUN_accept has_global_flag = EDG_route_HUN_refuse } } } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_HUN_1 tooltip = EDG_opening_route_HUN_1_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		set_global_flag = EDG_route_HUN_accept
+		clr_global_flag = EDG_route_HUN_refuse
+	} }
+}
+custom_icon = { name = EDG_opening_route_HUN_1_active potential = { from = { has_global_flag = EDG_route_HUN_accept } } }
+custom_icon = { name = EDG_opening_route_HUN_1_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_route_HUN_accept } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_HUN_2 tooltip = EDG_opening_route_HUN_2_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_route_HUN_accept
+		set_global_flag = EDG_route_HUN_refuse
+	} }
+}
+custom_icon = { name = EDG_opening_route_HUN_2_active potential = { from = { has_global_flag = EDG_route_HUN_refuse } } }
+custom_icon = { name = EDG_opening_route_HUN_2_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_route_HUN_refuse } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_window = { name = EDG_opening_route_HUN_details potential = { from = { is_variable_equal = { which = EDG_opening_route value = 8 } } } }
+
+# EDG_flavorHAB.2
+custom_button = {
+	name = EDG_opening_route_H02_0 tooltip = EDG_opening_random_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_route_H02_accept
+		clr_global_flag = EDG_route_H02_refuse
+	} }
+}
+custom_icon = { name = EDG_opening_route_H02_0_active potential = { from = { NOT = { OR = { has_global_flag = EDG_route_H02_accept has_global_flag = EDG_route_H02_refuse } } } } }
+custom_icon = { name = EDG_opening_route_H02_0_state potential = {  }
+	frame = { number = 2 trigger = { from = { NOT = { OR = { has_global_flag = EDG_route_H02_accept has_global_flag = EDG_route_H02_refuse } } } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_H02_1 tooltip = EDG_opening_route_H02_1_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		set_global_flag = EDG_route_H02_accept
+		clr_global_flag = EDG_route_H02_refuse
+	} }
+}
+custom_icon = { name = EDG_opening_route_H02_1_active potential = { from = { has_global_flag = EDG_route_H02_accept } } }
+custom_icon = { name = EDG_opening_route_H02_1_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_route_H02_accept } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_H02_2 tooltip = EDG_opening_route_H02_2_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_route_H02_accept
+		set_global_flag = EDG_route_H02_refuse
+	} }
+}
+custom_icon = { name = EDG_opening_route_H02_2_active potential = { from = { has_global_flag = EDG_route_H02_refuse } } }
+custom_icon = { name = EDG_opening_route_H02_2_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_route_H02_refuse } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_window = { name = EDG_opening_route_H02_details potential = { from = { is_variable_equal = { which = EDG_opening_route value = 9 } } } }
+
+# EDG_flavorFKN.1
+custom_button = {
+	name = EDG_opening_route_FKN_0 tooltip = EDG_opening_random_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_route_FKN_accept
+		clr_global_flag = EDG_route_FKN_refuse
+	} }
+}
+custom_icon = { name = EDG_opening_route_FKN_0_active potential = { from = { NOT = { OR = { has_global_flag = EDG_route_FKN_accept has_global_flag = EDG_route_FKN_refuse } } } } }
+custom_icon = { name = EDG_opening_route_FKN_0_state potential = {  }
+	frame = { number = 2 trigger = { from = { NOT = { OR = { has_global_flag = EDG_route_FKN_accept has_global_flag = EDG_route_FKN_refuse } } } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_FKN_1 tooltip = EDG_opening_route_FKN_1_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		set_global_flag = EDG_route_FKN_accept
+		clr_global_flag = EDG_route_FKN_refuse
+	} }
+}
+custom_icon = { name = EDG_opening_route_FKN_1_active potential = { from = { has_global_flag = EDG_route_FKN_accept } } }
+custom_icon = { name = EDG_opening_route_FKN_1_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_route_FKN_accept } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_FKN_2 tooltip = EDG_opening_route_FKN_2_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_route_FKN_accept
+		set_global_flag = EDG_route_FKN_refuse
+	} }
+}
+custom_icon = { name = EDG_opening_route_FKN_2_active potential = { from = { has_global_flag = EDG_route_FKN_refuse } } }
+custom_icon = { name = EDG_opening_route_FKN_2_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_route_FKN_refuse } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_window = { name = EDG_opening_route_FKN_details potential = { from = { is_variable_equal = { which = EDG_opening_route value = 10 } } } }
+
+# EDG_flavor_KRA.1
+custom_button = {
+	name = EDG_opening_route_MAZ_0 tooltip = EDG_opening_random_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_route_MAZ_unite
+		clr_global_flag = EDG_route_MAZ_divide
+	} }
+}
+custom_icon = { name = EDG_opening_route_MAZ_0_active potential = { from = { NOT = { OR = { has_global_flag = EDG_route_MAZ_unite has_global_flag = EDG_route_MAZ_divide } } } } }
+custom_icon = { name = EDG_opening_route_MAZ_0_state potential = {  }
+	frame = { number = 2 trigger = { from = { NOT = { OR = { has_global_flag = EDG_route_MAZ_unite has_global_flag = EDG_route_MAZ_divide } } } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_MAZ_1 tooltip = EDG_opening_route_MAZ_1_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		set_global_flag = EDG_route_MAZ_unite
+		clr_global_flag = EDG_route_MAZ_divide
+	} }
+}
+custom_icon = { name = EDG_opening_route_MAZ_1_active potential = { from = { has_global_flag = EDG_route_MAZ_unite } } }
+custom_icon = { name = EDG_opening_route_MAZ_1_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_route_MAZ_unite } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_MAZ_2 tooltip = EDG_opening_route_MAZ_2_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_route_MAZ_unite
+		set_global_flag = EDG_route_MAZ_divide
+	} }
+}
+custom_icon = { name = EDG_opening_route_MAZ_2_active potential = { from = { has_global_flag = EDG_route_MAZ_divide } } }
+custom_icon = { name = EDG_opening_route_MAZ_2_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_route_MAZ_divide } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_window = { name = EDG_opening_route_MAZ_details potential = { from = { is_variable_equal = { which = EDG_opening_route value = 11 } } } }
+
+# EDG_flavor_LIT.34
+custom_button = {
+	name = EDG_opening_route_LIT_0 tooltip = EDG_opening_random_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_route_LIT_tolerance
+		clr_global_flag = EDG_route_LIT_orthodox
+		clr_global_flag = EDG_route_LIT_catholic
+	} }
+}
+custom_icon = { name = EDG_opening_route_LIT_0_active potential = { from = { NOT = { OR = { has_global_flag = EDG_route_LIT_tolerance has_global_flag = EDG_route_LIT_orthodox has_global_flag = EDG_route_LIT_catholic } } } } }
+custom_icon = { name = EDG_opening_route_LIT_0_state potential = {  }
+	frame = { number = 2 trigger = { from = { NOT = { OR = { has_global_flag = EDG_route_LIT_tolerance has_global_flag = EDG_route_LIT_orthodox has_global_flag = EDG_route_LIT_catholic } } } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_LIT_1 tooltip = EDG_opening_route_LIT_1_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		set_global_flag = EDG_route_LIT_tolerance
+		clr_global_flag = EDG_route_LIT_orthodox
+		clr_global_flag = EDG_route_LIT_catholic
+	} }
+}
+custom_icon = { name = EDG_opening_route_LIT_1_active potential = { from = { has_global_flag = EDG_route_LIT_tolerance } } }
+custom_icon = { name = EDG_opening_route_LIT_1_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_route_LIT_tolerance } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_LIT_2 tooltip = EDG_opening_route_LIT_2_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_route_LIT_tolerance
+		set_global_flag = EDG_route_LIT_orthodox
+		clr_global_flag = EDG_route_LIT_catholic
+	} }
+}
+custom_icon = { name = EDG_opening_route_LIT_2_active potential = { from = { has_global_flag = EDG_route_LIT_orthodox } } }
+custom_icon = { name = EDG_opening_route_LIT_2_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_route_LIT_orthodox } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_LIT_3 tooltip = EDG_opening_route_LIT_3_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_route_LIT_tolerance
+		clr_global_flag = EDG_route_LIT_orthodox
+		set_global_flag = EDG_route_LIT_catholic
+	} }
+}
+custom_icon = { name = EDG_opening_route_LIT_3_active potential = { from = { has_global_flag = EDG_route_LIT_catholic } } }
+custom_icon = { name = EDG_opening_route_LIT_3_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_route_LIT_catholic } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_window = { name = EDG_opening_route_LIT_details potential = { from = { is_variable_equal = { which = EDG_opening_route value = 12 } } } }
+
+# EDG_GOTEvents.2
+custom_button = {
+	name = EDG_opening_route_GOT_0 tooltip = EDG_opening_random_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_route_GOT_pirate
+		clr_global_flag = EDG_route_GOT_eric
+	} }
+}
+custom_icon = { name = EDG_opening_route_GOT_0_active potential = { from = { NOT = { OR = { has_global_flag = EDG_route_GOT_pirate has_global_flag = EDG_route_GOT_eric } } } } }
+custom_icon = { name = EDG_opening_route_GOT_0_state potential = {  }
+	frame = { number = 2 trigger = { from = { NOT = { OR = { has_global_flag = EDG_route_GOT_pirate has_global_flag = EDG_route_GOT_eric } } } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_GOT_1 tooltip = EDG_opening_route_GOT_1_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		set_global_flag = EDG_route_GOT_pirate
+		clr_global_flag = EDG_route_GOT_eric
+	} }
+}
+custom_icon = { name = EDG_opening_route_GOT_1_active potential = { from = { has_global_flag = EDG_route_GOT_pirate } } }
+custom_icon = { name = EDG_opening_route_GOT_1_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_route_GOT_pirate } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_GOT_2 tooltip = EDG_opening_route_GOT_2_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_route_GOT_pirate
+		set_global_flag = EDG_route_GOT_eric
+	} }
+}
+custom_icon = { name = EDG_opening_route_GOT_2_active potential = { from = { has_global_flag = EDG_route_GOT_eric } } }
+custom_icon = { name = EDG_opening_route_GOT_2_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_route_GOT_eric } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_window = { name = EDG_opening_route_GOT_details potential = { from = { is_variable_equal = { which = EDG_opening_route value = 13 } } } }
+
+# EDG_flavorBUL.2
+custom_button = {
+	name = EDG_opening_route_BUL_0 tooltip = EDG_opening_random_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_route_BUL_war
+		clr_global_flag = EDG_route_BUL_peace
+	} }
+}
+custom_icon = { name = EDG_opening_route_BUL_0_active potential = { from = { NOT = { OR = { has_global_flag = EDG_route_BUL_war has_global_flag = EDG_route_BUL_peace } } } } }
+custom_icon = { name = EDG_opening_route_BUL_0_state potential = {  }
+	frame = { number = 2 trigger = { from = { NOT = { OR = { has_global_flag = EDG_route_BUL_war has_global_flag = EDG_route_BUL_peace } } } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_BUL_1 tooltip = EDG_opening_route_BUL_1_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		set_global_flag = EDG_route_BUL_war
+		clr_global_flag = EDG_route_BUL_peace
+	} }
+}
+custom_icon = { name = EDG_opening_route_BUL_1_active potential = { from = { has_global_flag = EDG_route_BUL_war } } }
+custom_icon = { name = EDG_opening_route_BUL_1_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_route_BUL_war } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_BUL_2 tooltip = EDG_opening_route_BUL_2_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_route_BUL_war
+		set_global_flag = EDG_route_BUL_peace
+	} }
+}
+custom_icon = { name = EDG_opening_route_BUL_2_active potential = { from = { has_global_flag = EDG_route_BUL_peace } } }
+custom_icon = { name = EDG_opening_route_BUL_2_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_route_BUL_peace } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_window = { name = EDG_opening_route_BUL_details potential = { from = { is_variable_equal = { which = EDG_opening_route value = 14 } } } }
+
+# EDG_flavorVEN_mission.1
+custom_button = {
+	name = EDG_opening_route_VEN_0 tooltip = EDG_opening_random_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_route_VEN_queen
+		clr_global_flag = EDG_route_VEN_heir
+		clr_global_flag = EDG_route_VEN_refuse
+	} }
+}
+custom_icon = { name = EDG_opening_route_VEN_0_active potential = { from = { NOT = { OR = { has_global_flag = EDG_route_VEN_queen has_global_flag = EDG_route_VEN_heir has_global_flag = EDG_route_VEN_refuse } } } } }
+custom_icon = { name = EDG_opening_route_VEN_0_state potential = {  }
+	frame = { number = 2 trigger = { from = { NOT = { OR = { has_global_flag = EDG_route_VEN_queen has_global_flag = EDG_route_VEN_heir has_global_flag = EDG_route_VEN_refuse } } } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_VEN_1 tooltip = EDG_opening_route_VEN_1_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		set_global_flag = EDG_route_VEN_queen
+		clr_global_flag = EDG_route_VEN_heir
+		clr_global_flag = EDG_route_VEN_refuse
+	} }
+}
+custom_icon = { name = EDG_opening_route_VEN_1_active potential = { from = { has_global_flag = EDG_route_VEN_queen } } }
+custom_icon = { name = EDG_opening_route_VEN_1_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_route_VEN_queen } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_VEN_2 tooltip = EDG_opening_route_VEN_2_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_route_VEN_queen
+		set_global_flag = EDG_route_VEN_heir
+		clr_global_flag = EDG_route_VEN_refuse
+	} }
+}
+custom_icon = { name = EDG_opening_route_VEN_2_active potential = { from = { has_global_flag = EDG_route_VEN_heir } } }
+custom_icon = { name = EDG_opening_route_VEN_2_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_route_VEN_heir } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_VEN_3 tooltip = EDG_opening_route_VEN_3_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_route_VEN_queen
+		clr_global_flag = EDG_route_VEN_heir
+		set_global_flag = EDG_route_VEN_refuse
+	} }
+}
+custom_icon = { name = EDG_opening_route_VEN_3_active potential = { from = { has_global_flag = EDG_route_VEN_refuse } } }
+custom_icon = { name = EDG_opening_route_VEN_3_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_route_VEN_refuse } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_window = { name = EDG_opening_route_VEN_details potential = { from = { is_variable_equal = { which = EDG_opening_route value = 15 } } } }
+
+# EDG_SHYEvents.5
+custom_button = {
+	name = EDG_opening_route_SHY_0 tooltip = EDG_opening_route_SHY_0_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_game_rule_2_5_open_flag
+		clr_global_flag = EDG_game_rule_2_6_epic_flag
+		clr_global_flag = EDG_game_rule_2_6_great_flag
+		clr_global_flag = EDG_game_rule_2_7_common_flag
+		set_global_flag = EDG_game_rule_2_5_close_flag
+		set_global_flag = EDG_game_rule_2_6_common_flag
+		set_global_flag = EDG_game_rule_2_7_ban_flag
+	} }
+}
+custom_icon = { name = EDG_opening_route_SHY_0_active potential = { from = { has_global_flag = EDG_game_rule_2_7_ban_flag } } }
+custom_icon = { name = EDG_opening_route_SHY_0_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_game_rule_2_7_ban_flag } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_SHY_1 tooltip = EDG_opening_route_SHY_1_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_game_rule_2_5_open_flag
+		clr_global_flag = EDG_game_rule_2_6_epic_flag
+		clr_global_flag = EDG_game_rule_2_6_great_flag
+		clr_global_flag = EDG_game_rule_2_7_ban_flag
+		set_global_flag = EDG_game_rule_2_5_close_flag
+		set_global_flag = EDG_game_rule_2_6_common_flag
+		set_global_flag = EDG_game_rule_2_7_common_flag
+	} }
+}
+custom_icon = { name = EDG_opening_route_SHY_1_active potential = { from = { AND = { has_global_flag = EDG_game_rule_2_5_close_flag NOT = { has_global_flag = EDG_game_rule_2_7_ban_flag } } } } }
+custom_icon = { name = EDG_opening_route_SHY_1_state potential = {  }
+	frame = { number = 2 trigger = { from = { AND = { has_global_flag = EDG_game_rule_2_5_close_flag NOT = { has_global_flag = EDG_game_rule_2_7_ban_flag } } } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_SHY_2 tooltip = EDG_opening_route_SHY_2_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_game_rule_2_5_close_flag
+		clr_global_flag = EDG_game_rule_2_6_common_flag
+		clr_global_flag = EDG_game_rule_2_6_epic_flag
+		clr_global_flag = EDG_game_rule_2_7_ban_flag
+		set_global_flag = EDG_game_rule_2_5_open_flag
+		set_global_flag = EDG_game_rule_2_6_great_flag
+		set_global_flag = EDG_game_rule_2_7_common_flag
+	} }
+}
+custom_icon = { name = EDG_opening_route_SHY_2_active potential = { from = { AND = { NOT = { has_global_flag = EDG_game_rule_2_5_close_flag } NOT = { has_global_flag = EDG_game_rule_2_6_epic_flag } } } } }
+custom_icon = { name = EDG_opening_route_SHY_2_state potential = {  }
+	frame = { number = 2 trigger = { from = { AND = { NOT = { has_global_flag = EDG_game_rule_2_5_close_flag } NOT = { has_global_flag = EDG_game_rule_2_6_epic_flag } } } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_SHY_3 tooltip = EDG_opening_route_SHY_3_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_game_rule_2_5_close_flag
+		clr_global_flag = EDG_game_rule_2_6_common_flag
+		clr_global_flag = EDG_game_rule_2_6_great_flag
+		clr_global_flag = EDG_game_rule_2_7_ban_flag
+		set_global_flag = EDG_game_rule_2_5_open_flag
+		set_global_flag = EDG_game_rule_2_6_epic_flag
+		set_global_flag = EDG_game_rule_2_7_common_flag
+	} }
+}
+custom_icon = { name = EDG_opening_route_SHY_3_active potential = { from = { has_global_flag = EDG_game_rule_2_6_epic_flag } } }
+custom_icon = { name = EDG_opening_route_SHY_3_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_game_rule_2_6_epic_flag } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_window = { name = EDG_opening_route_SHY_details potential = { from = { is_variable_equal = { which = EDG_opening_route value = 16 } } } }
+
+# EDG_flavorARL.1
+custom_button = {
+	name = EDG_opening_route_ARL_0 tooltip = EDG_opening_route_ARL_0_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = { clr_global_flag = EDG_game_rule_2_4_close_flag } }
+}
+custom_icon = { name = EDG_opening_route_ARL_0_active potential = { from = { NOT = { has_global_flag = EDG_game_rule_2_4_close_flag } } } }
+custom_icon = { name = EDG_opening_route_ARL_0_state potential = {  }
+	frame = { number = 2 trigger = { from = { NOT = { has_global_flag = EDG_game_rule_2_4_close_flag } } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_ARL_1 tooltip = EDG_opening_route_ARL_1_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = { set_global_flag = EDG_game_rule_2_4_close_flag } }
+}
+custom_icon = { name = EDG_opening_route_ARL_1_active potential = { from = { has_global_flag = EDG_game_rule_2_4_close_flag } } }
+custom_icon = { name = EDG_opening_route_ARL_1_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_game_rule_2_4_close_flag } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_window = { name = EDG_opening_route_ARL_details potential = { from = { is_variable_equal = { which = EDG_opening_route value = 17 } } } }
+
+# EDG_flavorMAM.0
+custom_button = {
+	name = EDG_opening_route_MAM_0 tooltip = EDG_opening_random_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_game_rule_3_2_disable_flag
+		clr_global_flag = EDG_route_MAM_NOM
+		clr_global_flag = EDG_route_MAM_COP
+		clr_global_flag = EDG_route_MAM_return
+		clr_global_flag = EDG_route_MAM_refuse
+	} }
+}
+custom_icon = { name = EDG_opening_route_MAM_0_active potential = { from = { NOT = { OR = { has_global_flag = EDG_game_rule_3_2_disable_flag has_global_flag = EDG_route_MAM_NOM has_global_flag = EDG_route_MAM_COP has_global_flag = EDG_route_MAM_return has_global_flag = EDG_route_MAM_refuse } } } } }
+custom_icon = { name = EDG_opening_route_MAM_0_state potential = {  }
+	frame = { number = 2 trigger = { from = { NOT = { OR = { has_global_flag = EDG_game_rule_3_2_disable_flag has_global_flag = EDG_route_MAM_NOM has_global_flag = EDG_route_MAM_COP has_global_flag = EDG_route_MAM_return has_global_flag = EDG_route_MAM_refuse } } } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_MAM_1 tooltip = EDG_opening_route_MAM_1_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		set_global_flag = EDG_game_rule_3_2_disable_flag
+		clr_global_flag = EDG_route_MAM_NOM
+		clr_global_flag = EDG_route_MAM_COP
+		clr_global_flag = EDG_route_MAM_return
+		clr_global_flag = EDG_route_MAM_refuse
+	} }
+}
+custom_icon = { name = EDG_opening_route_MAM_1_active potential = { from = { has_global_flag = EDG_game_rule_3_2_disable_flag } } }
+custom_icon = { name = EDG_opening_route_MAM_1_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_game_rule_3_2_disable_flag } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_MAM_2 tooltip = EDG_opening_route_MAM_2_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_game_rule_3_2_disable_flag
+		set_global_flag = EDG_route_MAM_NOM
+		clr_global_flag = EDG_route_MAM_COP
+		clr_global_flag = EDG_route_MAM_return
+		clr_global_flag = EDG_route_MAM_refuse
+	} }
+}
+custom_icon = { name = EDG_opening_route_MAM_2_active potential = { from = { has_global_flag = EDG_route_MAM_NOM } } }
+custom_icon = { name = EDG_opening_route_MAM_2_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_route_MAM_NOM } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_MAM_3 tooltip = EDG_opening_route_MAM_3_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_game_rule_3_2_disable_flag
+		clr_global_flag = EDG_route_MAM_NOM
+		set_global_flag = EDG_route_MAM_COP
+		clr_global_flag = EDG_route_MAM_return
+		clr_global_flag = EDG_route_MAM_refuse
+	} }
+}
+custom_icon = { name = EDG_opening_route_MAM_3_active potential = { from = { has_global_flag = EDG_route_MAM_COP } } }
+custom_icon = { name = EDG_opening_route_MAM_3_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_route_MAM_COP } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_MAM_4 tooltip = EDG_opening_route_MAM_4_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_game_rule_3_2_disable_flag
+		clr_global_flag = EDG_route_MAM_NOM
+		clr_global_flag = EDG_route_MAM_COP
+		set_global_flag = EDG_route_MAM_return
+		clr_global_flag = EDG_route_MAM_refuse
+	} }
+}
+custom_icon = { name = EDG_opening_route_MAM_4_active potential = { from = { has_global_flag = EDG_route_MAM_return } } }
+custom_icon = { name = EDG_opening_route_MAM_4_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_route_MAM_return } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_MAM_5 tooltip = EDG_opening_route_MAM_5_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_game_rule_3_2_disable_flag
+		clr_global_flag = EDG_route_MAM_NOM
+		clr_global_flag = EDG_route_MAM_COP
+		clr_global_flag = EDG_route_MAM_return
+		set_global_flag = EDG_route_MAM_refuse
+	} }
+}
+custom_icon = { name = EDG_opening_route_MAM_5_active potential = { from = { has_global_flag = EDG_route_MAM_refuse } } }
+custom_icon = { name = EDG_opening_route_MAM_5_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_route_MAM_refuse } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_window = { name = EDG_opening_route_MAM_details potential = { from = { is_variable_equal = { which = EDG_opening_route value = 18 } } } }
+
+# EDG_TIM_events.43
+custom_icon = { name = EDG_opening_route_TIM_picture potential = { from = { has_dlc = "Wealth of Nations" } } }
+custom_icon = { name = EDG_opening_route_TIM_fallback potential = { from = { NOT = { has_dlc = "Wealth of Nations" } } } }
+custom_button = {
+	name = EDG_opening_route_TIM_0 tooltip = EDG_opening_random_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_route_TIM_babur
+		clr_global_flag = EDG_route_TIM_stay
+	} }
+}
+custom_icon = { name = EDG_opening_route_TIM_0_active potential = { from = { NOT = { OR = { has_global_flag = EDG_route_TIM_babur has_global_flag = EDG_route_TIM_stay } } } } }
+custom_icon = { name = EDG_opening_route_TIM_0_state potential = {  }
+	frame = { number = 2 trigger = { from = { NOT = { OR = { has_global_flag = EDG_route_TIM_babur has_global_flag = EDG_route_TIM_stay } } } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_TIM_1 tooltip = EDG_opening_route_TIM_1_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		set_global_flag = EDG_route_TIM_babur
+		clr_global_flag = EDG_route_TIM_stay
+	} }
+}
+custom_icon = { name = EDG_opening_route_TIM_1_active potential = { from = { has_global_flag = EDG_route_TIM_babur } } }
+custom_icon = { name = EDG_opening_route_TIM_1_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_route_TIM_babur } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_TIM_2 tooltip = EDG_opening_route_TIM_2_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_route_TIM_babur
+		set_global_flag = EDG_route_TIM_stay
+	} }
+}
+custom_icon = { name = EDG_opening_route_TIM_2_active potential = { from = { has_global_flag = EDG_route_TIM_stay } } }
+custom_icon = { name = EDG_opening_route_TIM_2_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_route_TIM_stay } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_window = { name = EDG_opening_route_TIM_details potential = { from = { is_variable_equal = { which = EDG_opening_route value = 19 } } } }
+
+# EDG_flavorAKK.6
+custom_button = {
+	name = EDG_opening_route_AKK_0 tooltip = EDG_opening_random_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_route_AKK_baghdad
+		clr_global_flag = EDG_route_AKK_stay
+	} }
+}
+custom_icon = { name = EDG_opening_route_AKK_0_active potential = { from = { NOT = { OR = { has_global_flag = EDG_route_AKK_baghdad has_global_flag = EDG_route_AKK_stay } } } } }
+custom_icon = { name = EDG_opening_route_AKK_0_state potential = {  }
+	frame = { number = 2 trigger = { from = { NOT = { OR = { has_global_flag = EDG_route_AKK_baghdad has_global_flag = EDG_route_AKK_stay } } } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_AKK_1 tooltip = EDG_opening_route_AKK_1_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		set_global_flag = EDG_route_AKK_baghdad
+		clr_global_flag = EDG_route_AKK_stay
+	} }
+}
+custom_icon = { name = EDG_opening_route_AKK_1_active potential = { from = { has_global_flag = EDG_route_AKK_baghdad } } }
+custom_icon = { name = EDG_opening_route_AKK_1_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_route_AKK_baghdad } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_button = {
+	name = EDG_opening_route_AKK_2 tooltip = EDG_opening_route_AKK_2_tt
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		clr_global_flag = EDG_route_AKK_baghdad
+		set_global_flag = EDG_route_AKK_stay
+	} }
+}
+custom_icon = { name = EDG_opening_route_AKK_2_active potential = { from = { has_global_flag = EDG_route_AKK_stay } } }
+custom_icon = { name = EDG_opening_route_AKK_2_state potential = {  }
+	frame = { number = 2 trigger = { from = { has_global_flag = EDG_route_AKK_stay } } }
+	frame = { number = 1 trigger = { always = yes } }
+}
+custom_window = { name = EDG_opening_route_AKK_details potential = { from = { is_variable_equal = { which = EDG_opening_route value = 20 } } } }
+custom_window = { name = EDG_opening_routes_page potential = { from = { is_variable_equal = { which = EDG_opening_page value = 3 } is_variable_equal = { which = EDG_opening_prompt value = 0 } } } }
+
+# Select regions
+custom_button = {
+	name = EDG_opening_region_china tooltip = ""
+	potential = {  } trigger = { }
+	frame = { number = 2 trigger = { from = { has_country_flag = EDG_purge_china } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = {
+		if = { limit = { has_country_flag = EDG_purge_china } clr_country_flag = EDG_purge_china }
+		else = { set_country_flag = EDG_purge_china }
+	} }
+}
+custom_button = {
+	name = EDG_opening_region_china_name tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		if = { limit = { has_country_flag = EDG_purge_china } clr_country_flag = EDG_purge_china }
+		else = { set_country_flag = EDG_purge_china }
+	} }
+}
+custom_button = {
+	name = EDG_opening_region_india tooltip = ""
+	potential = {  } trigger = { }
+	frame = { number = 2 trigger = { from = { has_country_flag = EDG_purge_india } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = {
+		if = { limit = { has_country_flag = EDG_purge_india } clr_country_flag = EDG_purge_india }
+		else = { set_country_flag = EDG_purge_india }
+	} }
+}
+custom_button = {
+	name = EDG_opening_region_india_name tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		if = { limit = { has_country_flag = EDG_purge_india } clr_country_flag = EDG_purge_india }
+		else = { set_country_flag = EDG_purge_india }
+	} }
+}
+custom_button = {
+	name = EDG_opening_region_east_indies tooltip = ""
+	potential = {  } trigger = { }
+	frame = { number = 2 trigger = { from = { has_country_flag = EDG_purge_east_indies } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = {
+		if = { limit = { has_country_flag = EDG_purge_east_indies } clr_country_flag = EDG_purge_east_indies }
+		else = { set_country_flag = EDG_purge_east_indies }
+	} }
+}
+custom_button = {
+	name = EDG_opening_region_east_indies_name tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		if = { limit = { has_country_flag = EDG_purge_east_indies } clr_country_flag = EDG_purge_east_indies }
+		else = { set_country_flag = EDG_purge_east_indies }
+	} }
+}
+custom_button = {
+	name = EDG_opening_region_europe tooltip = ""
+	potential = {  } trigger = { }
+	frame = { number = 2 trigger = { from = { has_country_flag = EDG_purge_europe } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = {
+		if = { limit = { has_country_flag = EDG_purge_europe } clr_country_flag = EDG_purge_europe }
+		else = { set_country_flag = EDG_purge_europe }
+	} }
+}
+custom_button = {
+	name = EDG_opening_region_europe_name tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		if = { limit = { has_country_flag = EDG_purge_europe } clr_country_flag = EDG_purge_europe }
+		else = { set_country_flag = EDG_purge_europe }
+	} }
+}
+custom_button = {
+	name = EDG_opening_region_tartary tooltip = ""
+	potential = {  } trigger = { }
+	frame = { number = 2 trigger = { from = { has_country_flag = EDG_purge_tartary } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = {
+		if = { limit = { has_country_flag = EDG_purge_tartary } clr_country_flag = EDG_purge_tartary }
+		else = { set_country_flag = EDG_purge_tartary }
+	} }
+}
+custom_button = {
+	name = EDG_opening_region_tartary_name tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		if = { limit = { has_country_flag = EDG_purge_tartary } clr_country_flag = EDG_purge_tartary }
+		else = { set_country_flag = EDG_purge_tartary }
+	} }
+}
+custom_button = {
+	name = EDG_opening_region_far_east tooltip = ""
+	potential = {  } trigger = { }
+	frame = { number = 2 trigger = { from = { has_country_flag = EDG_purge_far_east } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = {
+		if = { limit = { has_country_flag = EDG_purge_far_east } clr_country_flag = EDG_purge_far_east }
+		else = { set_country_flag = EDG_purge_far_east }
+	} }
+}
+custom_button = {
+	name = EDG_opening_region_far_east_name tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		if = { limit = { has_country_flag = EDG_purge_far_east } clr_country_flag = EDG_purge_far_east }
+		else = { set_country_flag = EDG_purge_far_east }
+	} }
+}
+custom_button = {
+	name = EDG_opening_region_africa tooltip = ""
+	potential = {  } trigger = { }
+	frame = { number = 2 trigger = { from = { has_country_flag = EDG_purge_africa } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = {
+		if = { limit = { has_country_flag = EDG_purge_africa } clr_country_flag = EDG_purge_africa }
+		else = { set_country_flag = EDG_purge_africa }
+	} }
+}
+custom_button = {
+	name = EDG_opening_region_africa_name tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		if = { limit = { has_country_flag = EDG_purge_africa } clr_country_flag = EDG_purge_africa }
+		else = { set_country_flag = EDG_purge_africa }
+	} }
+}
+custom_button = {
+	name = EDG_opening_region_southern_africa tooltip = ""
+	potential = {  } trigger = { }
+	frame = { number = 2 trigger = { from = { has_country_flag = EDG_purge_southern_africa } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = {
+		if = { limit = { has_country_flag = EDG_purge_southern_africa } clr_country_flag = EDG_purge_southern_africa }
+		else = { set_country_flag = EDG_purge_southern_africa }
+	} }
+}
+custom_button = {
+	name = EDG_opening_region_southern_africa_name tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		if = { limit = { has_country_flag = EDG_purge_southern_africa } clr_country_flag = EDG_purge_southern_africa }
+		else = { set_country_flag = EDG_purge_southern_africa }
+	} }
+}
+custom_button = {
+	name = EDG_opening_region_near_east tooltip = ""
+	potential = {  } trigger = { }
+	frame = { number = 2 trigger = { from = { has_country_flag = EDG_purge_near_east } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = {
+		if = { limit = { has_country_flag = EDG_purge_near_east } clr_country_flag = EDG_purge_near_east }
+		else = { set_country_flag = EDG_purge_near_east }
+	} }
+}
+custom_button = {
+	name = EDG_opening_region_near_east_name tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		if = { limit = { has_country_flag = EDG_purge_near_east } clr_country_flag = EDG_purge_near_east }
+		else = { set_country_flag = EDG_purge_near_east }
+	} }
+}
+custom_button = {
+	name = EDG_opening_region_persia tooltip = ""
+	potential = {  } trigger = { }
+	frame = { number = 2 trigger = { from = { has_country_flag = EDG_purge_persia } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = {
+		if = { limit = { has_country_flag = EDG_purge_persia } clr_country_flag = EDG_purge_persia }
+		else = { set_country_flag = EDG_purge_persia }
+	} }
+}
+custom_button = {
+	name = EDG_opening_region_persia_name tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		if = { limit = { has_country_flag = EDG_purge_persia } clr_country_flag = EDG_purge_persia }
+		else = { set_country_flag = EDG_purge_persia }
+	} }
+}
+custom_button = {
+	name = EDG_opening_region_south_america tooltip = ""
+	potential = {  } trigger = { }
+	frame = { number = 2 trigger = { from = { has_country_flag = EDG_purge_south_america } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = {
+		if = { limit = { has_country_flag = EDG_purge_south_america } clr_country_flag = EDG_purge_south_america }
+		else = { set_country_flag = EDG_purge_south_america }
+	} }
+}
+custom_button = {
+	name = EDG_opening_region_south_america_name tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		if = { limit = { has_country_flag = EDG_purge_south_america } clr_country_flag = EDG_purge_south_america }
+		else = { set_country_flag = EDG_purge_south_america }
+	} }
+}
+custom_button = {
+	name = EDG_opening_region_north_america tooltip = ""
+	potential = {  } trigger = { }
+	frame = { number = 2 trigger = { from = { has_country_flag = EDG_purge_north_america } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = {
+		if = { limit = { has_country_flag = EDG_purge_north_america } clr_country_flag = EDG_purge_north_america }
+		else = { set_country_flag = EDG_purge_north_america }
+	} }
+}
+custom_button = {
+	name = EDG_opening_region_north_america_name tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		if = { limit = { has_country_flag = EDG_purge_north_america } clr_country_flag = EDG_purge_north_america }
+		else = { set_country_flag = EDG_purge_north_america }
+	} }
+}
+custom_button = {
+	name = EDG_opening_region_central_america tooltip = ""
+	potential = {  } trigger = { }
+	frame = { number = 2 trigger = { from = { has_country_flag = EDG_purge_central_america } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = {
+		if = { limit = { has_country_flag = EDG_purge_central_america } clr_country_flag = EDG_purge_central_america }
+		else = { set_country_flag = EDG_purge_central_america }
+	} }
+}
+custom_button = {
+	name = EDG_opening_region_central_america_name tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		if = { limit = { has_country_flag = EDG_purge_central_america } clr_country_flag = EDG_purge_central_america }
+		else = { set_country_flag = EDG_purge_central_america }
+	} }
+}
+custom_button = {
+	name = EDG_opening_region_andes tooltip = ""
+	potential = {  } trigger = { }
+	frame = { number = 2 trigger = { from = { has_country_flag = EDG_purge_andes } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = {
+		if = { limit = { has_country_flag = EDG_purge_andes } clr_country_flag = EDG_purge_andes }
+		else = { set_country_flag = EDG_purge_andes }
+	} }
+}
+custom_button = {
+	name = EDG_opening_region_andes_name tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		if = { limit = { has_country_flag = EDG_purge_andes } clr_country_flag = EDG_purge_andes }
+		else = { set_country_flag = EDG_purge_andes }
+	} }
+}
+custom_button = {
+	name = EDG_opening_region_oceania tooltip = ""
+	potential = {  } trigger = { }
+	frame = { number = 2 trigger = { from = { has_country_flag = EDG_purge_oceania } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = { hidden_effect = {
+		if = { limit = { has_country_flag = EDG_purge_oceania } clr_country_flag = EDG_purge_oceania }
+		else = { set_country_flag = EDG_purge_oceania }
+	} }
+}
+custom_button = {
+	name = EDG_opening_region_oceania_name tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		if = { limit = { has_country_flag = EDG_purge_oceania } clr_country_flag = EDG_purge_oceania }
+		else = { set_country_flag = EDG_purge_oceania }
+	} }
+}
+custom_button = {
+	name = EDG_opening_clear tooltip = ""
+	potential = {  } trigger = { hidden_trigger = { EDG_purge_has_selection = yes } }
+	effect = { hidden_effect = { EDG_opening_clear_regions = yes } }
+}
+custom_button = {
+	name = EDG_opening_purge_prompt tooltip = ""
+	potential = {  } trigger = { hidden_trigger = { EDG_purge_has_selection = yes } }
+	effect = { hidden_effect = { set_variable = { which = EDG_opening_prompt value = 3 } } }
+}
+custom_icon = { name = EDG_opening_purge_prompt_tint potential = { from = { EDG_purge_has_selection = yes } } }
+custom_window = { name = EDG_opening_purge_page potential = { from = { is_variable_equal = { which = EDG_opening_page value = 4 } is_variable_equal = { which = EDG_opening_prompt value = 0 } } } }
+
+# Confirmations
+custom_button = {
+	name = EDG_opening_prompt_1_back tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = { set_variable = { which = EDG_opening_prompt value = 0 } } }
+}
+custom_button = {
+	name = EDG_opening_prompt_1_accept tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		EDG_opening_defaults = yes
+		set_variable = { which = EDG_opening_prompt value = 0 }
+	} }
+}
+custom_window = { name = EDG_opening_prompt_1 potential = { from = { is_variable_equal = { which = EDG_opening_prompt value = 1 } } } }
+custom_button = {
+	name = EDG_opening_prompt_2_back tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = { set_variable = { which = EDG_opening_prompt value = 0 } } }
+}
+custom_button = {
+	name = EDG_opening_prompt_2_accept tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = {
+		EDG_opening_reset_routes = yes
+		set_variable = { which = EDG_opening_prompt value = 0 }
+	} }
+}
+custom_window = { name = EDG_opening_prompt_2 potential = { from = { is_variable_equal = { which = EDG_opening_prompt value = 2 } } } }
+custom_button = {
+	name = EDG_opening_prompt_3_back tooltip = ""
+	potential = {  } trigger = { }
+	effect = { hidden_effect = { set_variable = { which = EDG_opening_prompt value = 0 } } }
+}
+custom_text_box = { name = EDG_opening_prompt_3_selection potential = {  } }
+custom_text_box = { name = EDG_opening_prompt_3_capital potential = { from = { EDG_purge_includes_capital = yes } } }
+custom_button = {
+	name = EDG_opening_prompt_3_accept tooltip = ""
+	potential = {  } trigger = { hidden_trigger = { is_variable_equal = { which = EDG_opening_prompt value = 3 } EDG_purge_has_selection = yes } }
+	effect = { hidden_effect = { EDG_opening_purge_regions = yes } }
+}
+custom_icon = { name = EDG_opening_prompt_3_accept_tint potential = { from = { is_variable_equal = { which = EDG_opening_prompt value = 3 } EDG_purge_has_selection = yes } } }
+custom_window = { name = EDG_opening_prompt_3 potential = { from = { is_variable_equal = { which = EDG_opening_prompt value = 3 } } } }
+
+# Footer
+custom_button = {
+	name = EDG_game_rule_main_close_button tooltip = EDG_opening_finish_tt
+	potential = {  } trigger = { hidden_trigger = { is_variable_equal = { which = EDG_opening_prompt value = 0 } } }
+	effect = { hidden_effect = { EDG_opening_finish = yes } }
+}
+custom_button = {
+	name = EDG_opening_reset_prompt tooltip = ""
+	potential = {  } trigger = { hidden_trigger = { is_variable_equal = { which = EDG_opening_prompt value = 0 } } }
+	effect = { hidden_effect = { set_variable = { which = EDG_opening_prompt value = 1 } } }
+}
 custom_window = {
 	name = EDG_game_rule_main_window
 	potential = {
-		NOT = {
-			has_global_flag = EDG_open_game_rule_flag
-		}
-	}
-}
-custom_button = {
-	name = EDG_game_rule_select_button_1
-	tooltip = ""
-	potential = { }
-	trigger = { }
-	effect = {
-		hidden_effect = {
-			set_variable = {
-				which = EDG_game_rule_select_var
-				value = 1
-			}
+		from = {
+			ai = no
+			has_country_flag = EDG_opening_visible
+			NOT = { has_country_flag = EDG_welcome_visible }
 		}
 	}
 }
 custom_window = {
-	name = EDG_game_rule_1_window
+	name = EDG_opening_launcher
 	potential = {
 		from = {
-			check_variable = {
-				which = EDG_game_rule_select_var
-				value = 1
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_game_rule_select_var
-					value = 2
-				}
-			}
-		}
-	}
-}
-custom_text_box = {
-	name = EDG_game_rule_1_title
-	potential = { }
-}
-
-custom_window = {
-	name = EDG_game_rule_1_1_window
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_1_1_title
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_1_1_tooltip
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_1_1_desc
-	potential = { }
-}
-custom_button = {
-	name = EDG_game_rule_1_1_right
-	tooltip = ""
-	potential = { }
-	trigger = {
-		hidden_trigger = {
-			NOT = {
-				has_global_flag = EDG_game_rule_1_1_open_flag
-			}
-		}
-	}
-	effect = {
-		hidden_effect = {
-			clr_global_flag = EDG_game_rule_1_1_close_flag
-			clr_global_flag = EDG_lucky_tag_ban_flag
-			set_global_flag = EDG_game_rule_1_1_open_flag
+			ai = no
+			NOT = { has_country_flag = EDG_opening_visible }
+			NOT = { has_country_flag = EDG_welcome_visible }
 		}
 	}
 }
 custom_button = {
-	name = EDG_game_rule_1_1_left
-	tooltip = ""
-	potential = { }
-	trigger = {
-		hidden_trigger = {
-			NOT = {
-				has_global_flag = EDG_game_rule_1_1_close_flag
-			}
-		}
-	}
-	effect = {
-		hidden_effect = {
-			clr_global_flag = EDG_game_rule_1_1_open_flag
-			set_global_flag = EDG_lucky_tag_ban_flag
-			set_global_flag = EDG_game_rule_1_1_close_flag
-		}
-	}
-}
-
-custom_window = {
-	name = EDG_game_rule_1_2_window
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_1_2_title
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_1_2_tooltip
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_1_2_desc
-	potential = { }
-}
-custom_button = {
-	name = EDG_game_rule_1_2_right
-	tooltip = EDG_game_rule_1_2_right.tt
-	potential = { }
-	trigger = {
-		hidden_trigger = {
-			NOT = {
-				has_global_flag = EDG_game_rule_1_2_epic_flag
-			}
-		}
-	}
-	effect = {
-		if = {
-			limit = { 
-				has_global_flag = EDG_game_rule_1_2_common_flag
-			}
-			hidden_effect = {
-				clr_global_flag = EDG_game_rule_1_2_common_flag
-				set_global_flag = EDG_great_conquer_enable_flag
-				set_global_flag = EDG_game_rule_1_2_great_flag
-			}
-			custom_tooltip = EDG_great_conquer_enable_tooltip
-			
-		}
-		else_if = {
-			limit = { 
-				has_global_flag = EDG_game_rule_1_2_great_flag
-			}
-			hidden_effect = {
-				clr_global_flag = EDG_game_rule_1_2_great_flag
-				set_global_flag = EDG_mythical_conquer_enable_flag
-				set_global_flag = EDG_game_rule_1_2_epic_flag
-			}
-			custom_tooltip = EDG_mythical_conquer_enable_tooltip
-		}
-	}
-}
-custom_button = {
-	name = EDG_game_rule_1_2_left
-	tooltip = EDG_game_rule_1_2_left.tt
-	potential = { }
-	trigger = {
-		hidden_trigger = {
-			NOT = {
-				has_global_flag = EDG_game_rule_1_2_common_flag
-			}
-		}
-	}
-	effect = {
-		if = {
-			limit = { 
-				has_global_flag = EDG_game_rule_1_2_great_flag
-			}
-			hidden_effect = {
-				clr_global_flag = EDG_game_rule_1_2_great_flag
-				clr_global_flag = EDG_great_conquer_enable_flag
-				set_global_flag = EDG_game_rule_1_2_common_flag
-			}
-		}
-		else_if = {
-			limit = { 
-				has_global_flag = EDG_game_rule_1_2_epic_flag
-			}
-			hidden_effect = {
-				clr_global_flag = EDG_game_rule_1_2_epic_flag
-				clr_global_flag = EDG_mythical_conquer_enable_flag
-				set_global_flag = EDG_game_rule_1_2_great_flag
-			}
-			custom_tooltip = EDG_great_conquer_enable_tooltip
-		}
-	}
-}
-
-custom_window = {
-	name = EDG_game_rule_1_3_window
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_1_3_title
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_1_3_tooltip
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_1_3_desc
-	potential = { }
-}
-custom_button = {
-	name = EDG_game_rule_1_3_right
-	tooltip = ""
-	potential = { }
-	trigger = {
-		hidden_trigger = {
-			NOT = {
-				has_global_flag = EDG_game_rule_1_3_open_flag
-			}
-		}
-	}
-	effect = {
-		hidden_effect = {
-			clr_global_flag = EDG_game_rule_1_3_close_flag
-			clr_global_flag = EDG_DEBUG_decision_price_revolution_ban_flag
-			set_global_flag = EDG_game_rule_1_3_open_flag
-		}
-	}
-}
-custom_button = {
-	name = EDG_game_rule_1_3_left
-	tooltip = ""
-	potential = { }
-	trigger = {
-		hidden_trigger = {
-			NOT = {
-				has_global_flag = EDG_game_rule_1_3_close_flag
-			}
-		}
-	}
-	effect = {
-		hidden_effect = {
-			clr_global_flag = EDG_game_rule_1_3_open_flag
-			set_global_flag = EDG_DEBUG_decision_price_revolution_ban_flag
-			set_global_flag = EDG_game_rule_1_3_close_flag
-
-			every_country = {
-				remove_country_modifier = EDG_flavor_Price_Revolution_0_a_modifier
-				remove_country_modifier = EDG_flavor_Grand_Exchange_5_a_modifier
-				remove_country_modifier = EDG_flavor_Price_Revolution_3_a_modifier
-				remove_country_modifier = EDG_flavor_Price_Revolution_3_B_modifier
-				remove_country_modifier = EDG_flavor_Price_Revolution_5_a_modifier
-				remove_country_modifier = EDG_flavor_Price_Revolution_8_a_modifier
-				remove_country_modifier = EDG_flavor_Price_Revolution_8_b_modifier
-				remove_country_modifier = EDG_flavor_Price_Revolution_9_a_modifier
-				remove_country_modifier = EDG_flavor_Price_Revolution_9_b_modifier
-				remove_country_modifier = EDG_flavor_Price_Revolution_10_a_modifier
-				remove_country_modifier = EDG_flavor_Price_Revolution_10_b_modifier
-				remove_country_modifier = EDG_flavor_Price_Revolution_11_a_modifier
-				remove_country_modifier = EDG_flavor_Price_Revolution_14_aa_modifier
-				remove_country_modifier = EDG_flavor_Price_Revolution_15_aa_modifier
-				remove_country_modifier = EDG_flavor_Price_Revolution_15_cc_modifier
-				remove_country_modifier = EDG_flavor_Price_Revolution_16_aa_modifier
-				remove_country_modifier = EDG_flavor_Price_Revolution_17_aa_modifier
-				remove_country_modifier = EDG_flavor_Price_Revolution_17_bb_modifier
-			}
-		}
-	}
-}
-
-custom_window = {
-	name = EDG_game_rule_1_4_window
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_1_4_title
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_1_4_tooltip
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_1_4_desc
-	potential = { }
-}
-custom_button = {
-	name = EDG_game_rule_1_4_right
-	tooltip = ""
-	potential = { }
-	trigger = {
-		hidden_trigger = {
-			NOT = {
-				has_global_flag = EDG_game_rule_1_4_open_flag
-			}
-		}
-	}
-	effect = {
-		hidden_effect = {
-			clr_global_flag = EDG_game_rule_1_4_close_flag
-			clr_global_flag = EDG_DEBUG_decision_price_revolution_ban_flag
-			set_global_flag = EDG_game_rule_1_4_open_flag
-		}
-	}
-}
-custom_button = {
-	name = EDG_game_rule_1_4_left
-	tooltip = ""
-	potential = { }
-	trigger = {
-		hidden_trigger = {
-			NOT = {
-				has_global_flag = EDG_game_rule_1_4_close_flag
-			}
-		}
-	}
-	effect = {
-		hidden_effect = {
-			clr_global_flag = EDG_game_rule_1_4_open_flag
-			set_global_flag = EDG_DEBUG_decision_price_revolution_ban_flag
-			set_global_flag = EDG_game_rule_1_4_close_flag
-		}
-	}
-}
-
-custom_window = {
-	name = EDG_game_rule_1_5_window
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_1_5_title
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_1_5_tooltip
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_1_5_desc
-	potential = { }
-}
-custom_button = {
-	name = EDG_game_rule_1_5_right
-	tooltip = ""
-	potential = { }
-	trigger = {
-		hidden_trigger = {
-			NOT = {
-				has_global_flag = EDG_game_rule_1_5_open_flag
-			}
-		}
-	}
-	effect = {
-		hidden_effect = {
-			clr_global_flag = EDG_game_rule_1_5_close_flag
-			clr_global_flag = EDG_DEBUG_decision_price_revolution_ban_flag
-			set_global_flag = EDG_game_rule_1_5_open_flag
-		}
-	}
-}
-custom_button = {
-	name = EDG_game_rule_1_5_left
-	tooltip = ""
-	potential = { }
-	trigger = {
-		hidden_trigger = {
-			NOT = {
-				has_global_flag = EDG_game_rule_1_5_close_flag
-			}
-		}
-	}
-	effect = {
-		hidden_effect = {
-			clr_global_flag = EDG_game_rule_1_5_open_flag
-			set_global_flag = EDG_DEBUG_decision_price_revolution_ban_flag
-			set_global_flag = EDG_game_rule_1_5_close_flag
-		}
-	}
-}
-
-custom_button = {
-	name = EDG_game_rule_select_button_2
-	tooltip = ""
-	potential = { }
-	trigger = { }
-	effect = {
-		hidden_effect = {
-			set_variable = {
-				which = EDG_game_rule_select_var
-				value = 2
-			}
-		}
-	}
-}
-custom_window = {
-	name = EDG_game_rule_2_window
-	potential = {
-		from = {
-			check_variable = {
-				which = EDG_game_rule_select_var
-				value = 2
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_game_rule_select_var
-					value = 3
-				}
-			}
-		}
-	}
-}
-custom_text_box = {
-	name = EDG_game_rule_2_title
-	potential = { }
-}
-
-custom_window = {
-	name = EDG_game_rule_2_1_window
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_2_1_title
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_2_1_tooltip
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_2_1_desc
-	potential = { }
-}
-custom_button = {
-	name = EDG_game_rule_2_1_right
-	tooltip = ""
-	potential = { }
-	trigger = {
-		hidden_trigger = {
-			NOT = {
-				has_global_flag = EDG_game_rule_2_1_open_flag
-			}
-		}
-	}
-	effect = {
-		hidden_effect = {
-			clr_global_flag = EDG_game_rule_2_1_close_flag
-			clr_global_flag = EDG_lucky_tag_ban_flag
-			set_global_flag = EDG_game_rule_2_1_open_flag
-		}
-	}
-}
-custom_button = {
-	name = EDG_game_rule_2_1_left
-	tooltip = ""
-	potential = { }
-	trigger = {
-		hidden_trigger = {
-			NOT = {
-				has_global_flag = EDG_game_rule_2_1_close_flag
-			}
-		}
-	}
-	effect = {
-		hidden_effect = {
-			clr_global_flag = EDG_game_rule_2_1_open_flag
-			set_global_flag = EDG_lucky_tag_ban_flag
-			set_global_flag = EDG_game_rule_2_1_close_flag
-		}
-	}
-}
-
-custom_window = {
-	name = EDG_game_rule_2_2_window
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_2_2_title
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_2_2_tooltip
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_2_2_desc
-	potential = { }
-}
-custom_button = {
-	name = EDG_game_rule_2_2_right
-	tooltip = ""
-	potential = { }
-	trigger = {
-		hidden_trigger = {
-			NOT = {
-				has_global_flag = EDG_game_rule_2_2_open_flag
-			}
-		}
-	}
-	effect = {
-		hidden_effect = {
-			clr_global_flag = EDG_game_rule_2_2_close_flag
-			clr_global_flag = EDG_lucky_tag_ban_flag
-			set_global_flag = EDG_game_rule_2_2_open_flag
-		}
-	}
-}
-custom_button = {
-	name = EDG_game_rule_2_2_left
-	tooltip = ""
-	potential = { }
-	trigger = {
-		hidden_trigger = {
-			NOT = {
-				has_global_flag = EDG_game_rule_2_2_close_flag
-			}
-		}
-	}
-	effect = {
-		hidden_effect = {
-			clr_global_flag = EDG_game_rule_2_2_open_flag
-			set_global_flag = EDG_lucky_tag_ban_flag
-			set_global_flag = EDG_game_rule_2_2_close_flag
-		}
-	}
-}
-
-custom_window = {
-	name = EDG_game_rule_2_3_window
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_2_3_title
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_2_3_tooltip
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_2_3_desc
-	potential = { }
-}
-custom_button = {
-	name = EDG_game_rule_2_3_right
-	tooltip = ""
-	potential = { }
-	trigger = {
-		hidden_trigger = {
-			NOT = {
-				has_global_flag = EDG_game_rule_2_3_open_flag
-			}
-		}
-	}
-	effect = {
-		hidden_effect = {
-			clr_global_flag = EDG_game_rule_2_3_close_flag
-			clr_global_flag = EDG_lucky_tag_ban_flag
-			set_global_flag = EDG_game_rule_2_3_open_flag
-		}
-	}
-}
-custom_button = {
-	name = EDG_game_rule_2_3_left
-	tooltip = ""
-	potential = { }
-	trigger = {
-		hidden_trigger = {
-			NOT = {
-				has_global_flag = EDG_game_rule_2_3_close_flag
-			}
-		}
-	}
-	effect = {
-		hidden_effect = {
-			clr_global_flag = EDG_game_rule_2_3_open_flag
-			set_global_flag = EDG_lucky_tag_ban_flag
-			set_global_flag = EDG_game_rule_2_3_close_flag
-		}
-	}
-}
-
-custom_window = {
-	name = EDG_game_rule_2_4_window
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_2_4_title
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_2_4_tooltip
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_2_4_desc
-	potential = { }
-}
-custom_button = {
-	name = EDG_game_rule_2_4_right
-	tooltip = ""
-	potential = { }
-	trigger = {
-		hidden_trigger = {
-			NOT = {
-				has_global_flag = EDG_game_rule_2_4_open_flag
-			}
-		}
-	}
-	effect = {
-		hidden_effect = {
-			clr_global_flag = EDG_game_rule_2_4_close_flag
-			clr_global_flag = EDG_lucky_tag_ban_flag
-			set_global_flag = EDG_game_rule_2_4_open_flag
-		}
-	}
-}
-custom_button = {
-	name = EDG_game_rule_2_4_left
-	tooltip = ""
-	potential = { }
-	trigger = {
-		hidden_trigger = {
-			NOT = {
-				has_global_flag = EDG_game_rule_2_4_close_flag
-			}
-		}
-	}
-	effect = {
-		hidden_effect = {
-			clr_global_flag = EDG_game_rule_2_4_open_flag
-			set_global_flag = EDG_lucky_tag_ban_flag
-			set_global_flag = EDG_game_rule_2_4_close_flag
-		}
-	}
-}
-
-
-custom_window = {
-	name = EDG_game_rule_2_5_window
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_2_5_title
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_2_5_tooltip
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_2_5_desc
-	potential = { }
-}
-custom_button = {
-	name = EDG_game_rule_2_5_right
-	tooltip = ""
-	potential = { }
-	trigger = {
-		hidden_trigger = {
-			NOT = {
-				has_global_flag = EDG_game_rule_2_5_open_flag
-			}
-			NOT = {
-				has_global_flag = EDG_game_rule_2_7_ban_flag
-			}
-		}
-	}
-	effect = {
-		hidden_effect = {
-			clr_global_flag = EDG_game_rule_2_5_close_flag
-			clr_global_flag = EDG_lucky_tag_ban_flag
-			set_global_flag = EDG_game_rule_2_5_open_flag
-
-			
-		}
-	}
-}
-custom_button = {
-	name = EDG_game_rule_2_5_left
-	tooltip = ""
-	potential = { }
-	trigger = {
-		hidden_trigger = {
-			NOT = {
-				has_global_flag = EDG_game_rule_2_5_close_flag
-			}
-			NOT = {
-				has_global_flag = EDG_game_rule_2_7_ban_flag
-			}
-		}
-	}
-	effect = {
-		hidden_effect = {
-			clr_global_flag = EDG_game_rule_2_5_open_flag
-			set_global_flag = EDG_lucky_tag_ban_flag
-			set_global_flag = EDG_game_rule_2_5_close_flag
-
-			clr_global_flag = EDG_game_rule_2_6_great_flag
-			clr_global_flag = EDG_game_rule_2_6_epic_flag
-			set_global_flag = EDG_game_rule_2_6_common_flag
-		}
-	}
-}
-
-custom_window = {
-	name = EDG_game_rule_2_6_window
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_2_6_title
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_2_6_tooltip
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_2_6_desc
-	potential = { }
-}
-custom_button = {
-	name = EDG_game_rule_2_6_right
-	tooltip = ""
-	potential = { }
-	trigger = {
-		hidden_trigger = {
-			NOT = {
-				has_global_flag = EDG_game_rule_2_5_close_flag
-			}
-			NOT = {
-				has_global_flag = EDG_game_rule_2_6_epic_flag
-			}
-			NOT = {
-				has_global_flag = EDG_game_rule_2_7_ban_flag
-			}
-		}
-	}
-	effect = {
-		hidden_effect = {
-			if = {
-				limit = { 
-					has_global_flag = EDG_game_rule_2_6_common_flag
-				}
-				clr_global_flag = EDG_game_rule_2_6_common_flag
-				set_global_flag = EDG_game_rule_2_6_great_flag
-			}
-			else_if = {
-				limit = { 
-					has_global_flag = EDG_game_rule_2_6_great_flag
-				}
-				clr_global_flag = EDG_game_rule_2_6_great_flag
-				set_global_flag = EDG_game_rule_2_6_epic_flag
-			}
-		}
-	}
-}
-custom_button = {
-	name = EDG_game_rule_2_6_left
-	tooltip = ""
-	potential = { }
-	trigger = {
-		hidden_trigger = {
-			NOT = {
-				has_global_flag = EDG_game_rule_2_5_close_flag
-			}
-			NOT = {
-				has_global_flag = EDG_game_rule_2_6_common_flag
-			}
-			NOT = {
-				has_global_flag = EDG_game_rule_2_7_ban_flag
-			}
-		}
-	}
-	effect = {
-		hidden_effect = {
-			if = {
-				limit = { 
-					has_global_flag = EDG_game_rule_2_6_great_flag
-				}
-				clr_global_flag = EDG_game_rule_2_6_great_flag
-				set_global_flag = EDG_game_rule_2_6_common_flag
-			}
-			else_if = {
-				limit = { 
-					has_global_flag = EDG_game_rule_2_6_epic_flag
-				}
-				clr_global_flag = EDG_game_rule_2_6_epic_flag
-				set_global_flag = EDG_game_rule_2_6_great_flag
-			}
-		}
-	}
-}
-
-custom_window = {
-	name = EDG_game_rule_2_7_window
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_2_7_title
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_2_7_tooltip
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_2_7_desc
-	potential = { }
-}
-custom_button = {
-	name = EDG_game_rule_2_7_right
-	tooltip = ""
-	potential = { }
-	trigger = {
-		hidden_trigger = {
-			NOT = {
-				has_global_flag = EDG_game_rule_2_7_ban_flag
-			}
-		}
-	}
-	effect = {
-		hidden_effect = {
-			clr_global_flag = EDG_game_rule_2_7_common_flag
-			clr_global_flag = EDG_game_rule_2_6_great_flag
-			clr_global_flag = EDG_game_rule_2_6_epic_flag
-			set_global_flag = EDG_game_rule_2_6_common_flag
-			set_global_flag = EDG_game_rule_2_7_ban_flag
-			clr_global_flag = EDG_game_rule_2_5_open_flag
-			set_global_flag = EDG_game_rule_2_5_close_flag
-		}
-	}
-}
-custom_button = {
-	name = EDG_game_rule_2_7_left
-	tooltip = ""
-	potential = { }
-	trigger = {
-		hidden_trigger = {
-			NOT = {
-				has_global_flag = EDG_game_rule_2_7_common_flag
-			}
-		}
-	}
-	effect = {
-		hidden_effect = {
-			set_global_flag = EDG_game_rule_2_7_common_flag
-			clr_global_flag = EDG_game_rule_2_7_ban_flag
-		}
-	}
-}
-
-
-custom_button = {
-	name = EDG_game_rule_select_button_3
-	tooltip = ""
-	potential = { }
-	trigger = { }
-	effect = {
-		hidden_effect = {
-			set_variable = {
-				which = EDG_game_rule_select_var
-				value = 3
-			}
-		}
-	}
-}
-custom_window = {
-	name = EDG_game_rule_3_window
-	potential = {
-		from = {
-			check_variable = {
-				which = EDG_game_rule_select_var
-				value = 3
-			}
-			NOT = {
-				check_variable = {
-					which = EDG_game_rule_select_var
-					value = 4
-				}
-			}
-		}
-	}
-}
-custom_text_box = {
-	name = EDG_game_rule_3_title
-	potential = { }
-}
-
-custom_window = {
-	name = EDG_game_rule_3_1_window
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_3_1_title
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_3_1_tooltip
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_3_1_desc
-	potential = { }
-}
-custom_button = {
-	name = EDG_game_rule_3_1_right
-	tooltip = ""
-	potential = { }
-	trigger = {
-		hidden_trigger = {
-			NOT = {
-				has_global_flag = EDG_game_rule_3_1_confirm_flag
-			}
-		}
-	}
-	effect = {
-		hidden_effect = {
-			clr_global_flag = EDG_game_rule_3_1_common_flag
-			set_global_flag = EDG_game_rule_3_1_confirm_flag
-		}
-	}
-}
-custom_button = {
-	name = EDG_game_rule_3_1_left
-	tooltip = ""
-	potential = { }
-	trigger = {
-		hidden_trigger = {
-			NOT = {
-				has_global_flag = EDG_game_rule_3_1_common_flag
-			}
-		}
-	}
-	effect = {
-		hidden_effect = {
-			clr_global_flag = EDG_game_rule_3_1_confirm_flag
-			set_global_flag = EDG_game_rule_3_1_common_flag
-		}
-	}
-}
-
-custom_window = {
-	name = EDG_game_rule_3_2_window
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_3_2_title
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_3_2_tooltip
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_3_2_desc
-	potential = { }
-}
-custom_button = {
-	name = EDG_game_rule_3_2_right
-	tooltip = ""
-	potential = { }
-	trigger = {
-		hidden_trigger = {
-			NOT = {
-				has_global_flag = EDG_game_rule_3_2_disable_flag
-			}
-		}
-	}
-	effect = {
-		hidden_effect = {
-			clr_global_flag = EDG_game_rule_3_2_common_flag
-			set_global_flag = EDG_game_rule_3_2_disable_flag
-		}
-	}
-}
-custom_button = {
-	name = EDG_game_rule_3_2_left
-	tooltip = ""
-	potential = { }
-	trigger = {
-		hidden_trigger = {
-			NOT = {
-				has_global_flag = EDG_game_rule_3_2_common_flag
-			}
-		}
-	}
-	effect = {
-		hidden_effect = {
-			clr_global_flag = EDG_game_rule_3_2_disable_flag
-			set_global_flag = EDG_game_rule_3_2_common_flag
-		}
-	}
-}
-
-custom_window = {
-	name = EDG_game_rule_3_3_window
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_3_3_title
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_3_3_tooltip
-	potential = { }
-}
-custom_text_box = {
-	name = EDG_game_rule_3_3_desc
-	potential = { }
-}
-custom_button = {
-	name = EDG_game_rule_3_3_right
-	tooltip = ""
-	potential = { }
-	trigger = {
-		hidden_trigger = {
-			NOT = {
-				has_global_flag = EDG_game_rule_3_3_sunni_flag
-			}
-		}
-	}
-	effect = {
-		hidden_effect = {
-			if = {
-				limit = { 
-					has_global_flag = EDG_game_rule_3_3_common_flag
-				}
-				clr_global_flag = EDG_game_rule_3_3_common_flag
-				set_global_flag = EDG_game_rule_3_3_catholicism_flag
-			}
-			else_if = {
-				limit = { 
-					has_global_flag = EDG_game_rule_3_3_catholicism_flag
-				}
-				clr_global_flag = EDG_game_rule_3_3_catholicism_flag
-				set_global_flag = EDG_game_rule_3_3_sunni_flag
-			}
-		}
-	}
-}
-custom_button = {
-	name = EDG_game_rule_3_3_left
-	tooltip = ""
-	potential = { }
-	trigger = {
-		hidden_trigger = {
-			NOT = {
-				has_global_flag = EDG_game_rule_3_3_common_flag
-			}
-		}
-	}
-	effect = {
-		hidden_effect = {
-			if = {
-				limit = { 
-					has_global_flag = EDG_game_rule_3_3_sunni_flag
-				}
-				clr_global_flag = EDG_game_rule_3_3_sunni_flag
-				set_global_flag = EDG_game_rule_3_3_catholicism_flag
-			}
-			else_if = {
-				limit = { 
-					has_global_flag = EDG_game_rule_3_3_catholicism_flag
-				}
-				clr_global_flag = EDG_game_rule_3_3_sunni_flag
-				set_global_flag = EDG_game_rule_3_3_common_flag
-			}
-		}
-	}
-}
-
-
-
-
-
-
-
-
-
-
-
-
-custom_button = {
-	name = EDG_game_rule_main_close_button
-	tooltip = EDG_game_rule_main_open_button.tt
-	potential = { }
-	trigger = { }
-	effect = {
-		hidden_effect = {
-			set_global_flag = EDG_open_game_rule_flag
-			if = {
-				limit = {
-					ai = no
-				}
-				country_event = {
-					id = EDG_flavorDEBUG_MODE.0
-				}
-			}
-		}
-	}
-}
-
-custom_button = {
-	name = EDG_game_rule_main_open_button
-	tooltip = ""
-	potential = { }
-	trigger = { }
-	effect = { 
-		hidden_effect = {
-			clr_global_flag = EDG_open_game_rule_flag
-		}
-	}
+	name = EDG_game_rule_main_open_button tooltip = EDG_opening_open_tt
+	potential = { } trigger = { }
+	effect = { hidden_effect = { EDG_opening_begin = yes } }
 }

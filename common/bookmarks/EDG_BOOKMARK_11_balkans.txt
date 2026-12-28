@@ -1,0 +1,11 @@
+bookmark = {
+	name = "EDG_BOOKMARK_BALKANS"
+	desc = "EDG_BOOKMARK_BALKANS_DESC"
+	date = 1444.11.11
+	center = 3001	# GSR
+
+	country = BUL	# 1.078
+	country = BYZ	# 1.185
+	country = GSR	# 1.188
+	country = MHM	# 1.227
+}

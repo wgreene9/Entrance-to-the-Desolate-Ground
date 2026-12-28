@@ -1914,14 +1914,31 @@ country_event = {#欧罗巴之父
     hidden_effect = {
       every_province = {
         limit = {
-          or = {
+          OR = {
+            owned_by = ROOT
+            owner = { is_subject_of = ROOT }
+          }
+          OR = {
             culture_group = germanic
             culture_group = british
             culture_group = latin
             culture_group = iberian
+            AND = {
+              region = british_isles_region
+              OR = {
+                culture = EDG_gaelic_english
+                culture = EDG_gaelic_scottish
+              }
+            }
           }
         }
-        EDG_FRA_culture_assimilate_province_effect = yes
+        if = {
+          limit = { culture_group = gaelic }
+          change_culture = anglois
+        }
+        else = {
+          EDG_FRA_culture_assimilate_province_effect = yes
+        }
       }
     }
     hidden_effect = { country_event = { id = EDG_LOT_War_of_Succession.0 } }

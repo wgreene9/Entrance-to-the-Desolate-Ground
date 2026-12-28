@@ -72,6 +72,11 @@ country_event = {
     name = "EDG_flavorBUL.2.a"
     ai_chance = {
       factor = 100
+      modifier = {
+        factor = 0
+        ai = yes
+        has_global_flag = EDG_route_BUL_peace
+      }
     }
     
     capital_scope = {
@@ -112,6 +117,11 @@ country_event = {
     name = "EDG_flavorBUL.2.b"
     ai_chance = {
       factor = 5
+      modifier = {
+        factor = 0
+        ai = yes
+        has_global_flag = EDG_route_BUL_war
+      }
     }
     add_prestige = -10
   }

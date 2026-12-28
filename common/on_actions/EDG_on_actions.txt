@@ -551,8 +551,6 @@ on_yearly_pulse = {
 	# 	add_adm_power = -800
 	# }
 	events = {
-		EDG_DLC_check_event.4
-		EDG_DLC_check_event.5
 		#EDG
 		EDG_flavor_LIT.13
 		EDG_flavor_LIT.32
@@ -660,10 +658,10 @@ on_yearly_pulse = {
 		EDG_incident_tolgo_alliance_event.1
 		EDG_incident_worms_conference_event.1
 		EDG_flavor_LOT_mission.24
-		EDG_flavorAEL.103
 	}
 	if = {
 		limit = {
+			ai = yes
 			tag = BOH
 			has_global_flag = EDG_game_rule_3_1_confirm_flag
 			NOT = { has_global_flag = EDG_death_of_Sigismund }
@@ -1694,7 +1692,7 @@ on_five_year_pulse_2 = {
 		#100 = EDG_copt2_estate_events.9
 		#400 = EDG_copt2_estate_events.10 #Demands
 	}
-	events = { EDG_flavor_Price_Revolution.1 EDG_flavor_Grand_Exchange.1 EDG_DLC_check_event.3 2001 EDG_flavorMAM.5 EDG_flavor_LOT_mission.14 EDG_flavor_LOT_mission.33 EDG_flavor_LOT_mission.54 EDG_flavor_LOT_mission.44 }
+	events = { EDG_flavor_Price_Revolution.1 EDG_flavor_Grand_Exchange.1 EDG_EasterEggEvents.1 2001 EDG_flavorMAM.5 EDG_flavor_LOT_mission.14 EDG_flavor_LOT_mission.33 EDG_flavor_LOT_mission.54 EDG_flavor_LOT_mission.44 }
 	if = {
 		limit = { tag = FYM }
 		random_list = {

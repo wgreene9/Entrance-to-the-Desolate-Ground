@@ -1,0 +1,13 @@
+bookmark = {
+	name = "EDG_BOOKMARK_STEPPE"
+	desc = "EDG_BOOKMARK_STEPPE_DESC"
+	date = 1444.11.11
+	center = 454	# TIM
+
+	country = KAZ	# 1.155
+	country = GOL	# 1.155
+	country = SHY	# 1.170
+	country = TIM	# 1.188
+	country = FEO	# 1.190
+	country = BDX	# 1.266
+}

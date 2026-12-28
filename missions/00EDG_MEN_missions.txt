@@ -468,13 +468,9 @@ EDG_MEN_2 = {
 						who = BUL
 						value = 80
 					}
-					AND = {
-						defensive_war_with = BUL
-						war_score = 80
-					}
 					BYZ = {
 						defensive_war_with = BUL
-						war_score = 80
+						war_score_against = { who = BUL value = 80 }
 					}
 				}
 			}
@@ -694,13 +690,9 @@ EDG_MEN_3 = {
 						who = MHM
 						value = 80
 					}
-					AND = {
-						defensive_war_with = MHM
-						war_score = 80
-					}
 					BYZ = {
 						defensive_war_with = MHM
-						war_score = 80
+						war_score_against = { who = MHM value = 80 }
 					}
 				}
 			}

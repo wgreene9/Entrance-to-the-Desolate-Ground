@@ -70,9 +70,7 @@ guiTypes = {
 			textureFile = "GFX_FOI_UCI_UI_court_label"
 			position = { x= 649 y = 78 }
 			font = "vic_16"
-			clicksound = click
 			format = center
-			scale = 1
 			scripted = yes
 		}
 		instantTextBoxType = {

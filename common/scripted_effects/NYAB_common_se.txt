@@ -1850,33 +1850,7 @@ NYAB_on_province_culture_converted_effect = {
 	}
 }
 #当焚掠省份时，
-NYAB_on_raze_effect = {
-	#烧地加教会力量
-	if = {
-		limit = {
-			owner = {
-				has_country_flag = NYAB_burN_city_give_church_power_flag
-			}
-			NOT = {
-				religion = owner
-			}
-		}
-		owner = {
-			NYAB_add_church_power_or_power = {
-				amount = 5
-			}
-		}
-	}
-	#烧东斯拉夫地多一次
-	if = {
-		limit = {
-			owner = {
-				has_country_flag = NYAB_KSA_burn_silafu_more_flag
-			}
-			culture_group = east_slavic
-		}
-		NYAB_KSA_burn_city_effect = yes
-	}
+NYAB_raze_church_effect = {
 	#烧地摧毁教堂
 	if = {
 		limit = {
@@ -1908,6 +1882,36 @@ NYAB_on_raze_effect = {
 			}
 		}
 	}
+}
+
+NYAB_on_raze_effect = {
+	#烧地加教会力量
+	if = {
+		limit = {
+			owner = {
+				has_country_flag = NYAB_burN_city_give_church_power_flag
+			}
+			NOT = {
+				religion = owner
+			}
+		}
+		owner = {
+			NYAB_add_church_power_or_power = {
+				amount = 5
+			}
+		}
+	}
+	#烧东斯拉夫地多一次
+	if = {
+		limit = {
+			owner = {
+				has_country_flag = NYAB_KSA_burn_silafu_more_flag
+			}
+			culture_group = east_slavic
+		}
+		NYAB_KSA_burn_city_effect = yes
+	}
+	NYAB_raze_church_effect = yes
 	#烧地99%概率返还1基础税收
 	if = {
 		limit = {

@@ -3023,31 +3023,13 @@ EDG_CWN_pro_4 = {
 			EDG_CWN_4_10
 		}
 		provinces_to_highlight = {
-			has_terrain = woods
-			owned_by = root
+			owned_by = ROOT
+			EDG_CWN_protected_area_has_manufactory = yes
 		}
 		trigger = {
-			all_owned_province = {
-				OR = {
-					NOT = {
-						has_terrain = woods
-					}
-					AND = {
-						has_terrain = woods
-						owned_by = ROOT
-					}
-				}
-				NOT = {
-					OR = {
-						has_building = mills
-						has_building = farm_estate
-						has_building = tradecompany
-						has_building = plantations
-						has_building = textile
-						has_building = weapons
-						has_building = wharf
-						has_building = furnace
-					}
+			NOT = {
+				any_owned_province = {
+					EDG_CWN_protected_area_has_manufactory = yes
 				}
 			}
 		}

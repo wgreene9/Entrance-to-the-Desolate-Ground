@@ -566,8 +566,7 @@ EDG_mission_LOT_1 = {
 			country_event = { id = EDG_flavor_LOT_mission.72 }
 
 			custom_tooltip = EDG_SPACE_TT
-			set_country_flag = EDG_papal_subjugation_free_flag
-			custom_tooltip = EDG_papal_subjugation_free_flag_tt
+			EDG_grant_papal_subjugation_exemption = yes
 
 			custom_tooltip = EDG_SPACE_TT
 			custom_tooltip = EDG_Depose_pope_decision_enable_tt

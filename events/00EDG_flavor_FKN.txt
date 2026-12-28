@@ -21,6 +21,11 @@ country_event = {#法兰克尼亚的继承
     name = "EDG_flavorFKN.1.a"
     ai_chance = {
       factor = 10
+      modifier = {
+        factor = 0
+        ai = yes
+        has_global_flag = EDG_route_FKN_refuse
+      }
     }
     trigger = {
       any_country = {
@@ -98,6 +103,7 @@ country_event = {#法兰克尼亚的继承
           }
         }
       }
+      EDG_return_cores_to_existing_countries = yes
       random_country = {
         limit = { has_country_flag = EDG_HAB_flag }
         inherit = ROOT 
@@ -122,8 +128,14 @@ country_event = {#法兰克尼亚的继承
       factor = 10
       
       modifier = {
+        NOT = { OR = { has_global_flag = EDG_route_FKN_refuse has_global_flag = EDG_route_FKN_accept } }
         factor = 0
         has_global_flag = EDG_HAB_mission_3_1_global_flag
+      }
+      modifier = {
+        factor = 0
+        ai = yes
+        AND = { has_global_flag = EDG_route_FKN_accept any_country = { has_country_flag = EDG_HAB_flag } }
       }
     }
 	  add_prestige = -5

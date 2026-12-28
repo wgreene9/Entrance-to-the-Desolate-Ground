@@ -3929,6 +3929,7 @@ country_event = {
 	is_triggered_only = yes
 	immediate = {
 		disallow_baseline_invite_scholar = yes
+		clr_country_flag = privilege_can_always_invite_muwashid_school
 	}
 	option = {
 		name = muslim_school_events.24.a
@@ -4068,6 +4069,26 @@ country_event = {
 		}
 		allow_baseline_invite_scholar_privilege = {
 			religious_school = zaidi_school
+		}
+	}
+	option = {
+		name = muwashid_school
+		trigger = {
+			NOT = {
+				has_country_flag = can_always_invite_muwashid_school
+			}
+			NOT = {
+				has_country_flag = privilege_can_always_invite_muwashid_school
+			}
+			NOT = {
+				religious_school = {
+					group = muslim
+					school = muwashid_school
+				}
+			}
+		}
+		allow_baseline_invite_scholar_privilege = {
+			religious_school = muwashid_school
 		}
 	}
 	after = {

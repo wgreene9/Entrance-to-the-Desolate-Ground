@@ -715,6 +715,7 @@ country_event = {
 					}
 				}
 				release_all_possible_countries = yes
+				EDG_return_cores_to_existing_countries = yes
 				set_bankruptcy = this
 				every_province = {
 					limit = {
@@ -737,6 +738,7 @@ country_event = {
 		tooltip = {
 			event_target:rig_subject_unrest_target = {
 				release_all_possible_countries = yes
+				EDG_return_cores_to_existing_countries = yes
 				set_bankruptcy = this
 			}
 			change_variable = {

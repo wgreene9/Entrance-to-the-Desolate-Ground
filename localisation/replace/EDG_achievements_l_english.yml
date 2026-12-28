@@ -1,0 +1,251 @@
+﻿l_english:
+ EDG_opening_achievements_selected:0 "§YýV¶Rb1S§!"
+ EDG_opening_achievements_name:0 "ýV¶Rb1S"
+ EDG_opening_tab_achievements_label:0 "[From.EDGOpeningTabAchievements]"
+ EDG_achievement_empty_heading:0 "§Y[From.GetName]§!"
+ EDG_achievement_empty_text:0 "SVMRýV¶R‚fàeN^Sb1S0"
+ EDG_achievement_up_tt:0 "TNÚn¨RNy˜"
+ EDG_achievement_down_tt:0 "TNÚn¨RNy˜"
+ EDG_achievement_track_tt:0 "¹pûQÑnhól0Røv”^MOn0\n	cNN¹eT.•agÚn¨Rÿ	c Page Up b Page Down ûu˜0"
+ EDG_achievement_notice_caption:0 "b1S¾b"
+ EDG_achievement_done:0 "§GòTŒRb§!"
+ EDG_achievement_wait:0 "*g¾b"
+ EDG_achievement_heading_FDM:0 "§Y[From.GetName]§!   òTŒRb §G[From.EDG_achievements_done.GetValue]§! / 7"
+ EDG_FDM_enable_achievement_tt:0 "8nb¾–¦^:N§Yg¾–§!ÿ—‰Nµköeô•eg¾‹nh×VÿVNS>f:yNán³=fck8^„v	ÿ"
+ EDG_achievement_FDM_1_row_1_status:0 "[From.EDGAchievementFDM1]"
+ EDG_achievement_FDM_1_title:0 "§Y‹YëV„vï§!"
+ EDG_achievement_FDM_1_desc:0 "(W1454t^11g12åeKNMRÿbŸRÓumgŒp¾–0Í‘uKNï00"
+ EDG_FDM_achievement_Fatima_reborn_decision_title:0 "@FDM §Ob1S§!ÿ‹YëV„vï"
+ EDG_FDM_achievement_Fatima_reborn_decision_desc:0 ""
+ EDG_achievement_FDM_2_row_2_status:0 "[From.EDGAchievementFDM2]"
+ EDG_achievement_FDM_2_title:0 "§Y†vlŽNwIN„vIQ‰KNN§!"
+ EDG_achievement_FDM_2_desc:0 "(W0Wt'YÑS°söeãNÿ©‹Nb	gFz¯e—gýV¶RýáOIYÀNöS>m0"
+ EDG_FDM_achievement_all_under_anlah_decision_title:0 "@FDM §Ob1S§!ÿ†vlŽNwIN„vIQ‰KNN"
+ EDG_FDM_achievement_all_under_anlah_decision_desc:0 ""
+ EDG_achievement_FDM_3_row_3_status:0 "[From.EDGAchievementFDM3]"
+ EDG_achievement_FDM_3_title:0 "§YÙ=fS¦žœgAlÿ§!"
+ EDG_achievement_FDM_3_desc:0 "b:NpQ(ƒáwyrbôTO)RšN„v—RINýV0"
+ EDG_FDM_achievement_overlord_bavaria_decision_title:0 "@FDM §Ob1S§!ÿÙ=fS¦žœgAlÿ"
+ EDG_FDM_achievement_overlord_bavaria_decision_desc:0 ""
+ EDG_FDM_achievement_overlord_bavaria_decision_tt:0 "ã‰•§YwýN’N¨R§!ÿ§Oú^.dUR‘åT‚S§!0\nã‰•§Y³Q®‹§!ÿ§OybÏ‘ú^.dUR‘åT‚S§!0\n\n§gV©sr„vÿv^NOuHe0§!"
+ EDG_achievement_FDM_4_row_4_status:0 "[From.EDGAchievementFDM4]"
+ EDG_achievement_FDM_4_title:0 "§Y‰|ŽxÍSÕlTßv§!"
+ EDG_achievement_FDM_4_desc:0 "jO:NSôVQb‰N„v2–ˆR¹e†˜–ˆÿÖS—VóS50%„vb‰NRpe0"
+ EDG_FDM_achievement_anti_fatimid_alliance_decision_title:0 "@FDM §Ob1S§!ÿ‰|ŽxÍSÕlTßv"
+ EDG_FDM_achievement_anti_fatimid_alliance_decision_desc:0 ""
+ EDG_achievement_FDM_2_row_1_status:0 "[From.EDGAchievementFDM2]"
+ EDG_achievement_FDM_3_row_2_status:0 "[From.EDGAchievementFDM3]"
+ EDG_achievement_FDM_4_row_3_status:0 "[From.EDGAchievementFDM4]"
+ EDG_achievement_FDM_5_row_4_status:0 "[From.EDGAchievementFDM5]"
+ EDG_achievement_FDM_5_title:0 "§YNqSN¹RŒNlš§!"
+ EDG_achievement_FDM_5_desc:0 "b:Nlš^·VpQ„v—RINýV0"
+ EDG_FDM_achievement_overlord_mazandaran_decision_title:0 "@FDM §Ob1S§!ÿNqSN¹RŒNlš"
+ EDG_FDM_achievement_overlord_mazandaran_decision_desc:0 ""
+ EDG_achievement_FDM_3_row_1_status:0 "[From.EDGAchievementFDM3]"
+ EDG_achievement_FDM_4_row_2_status:0 "[From.EDGAchievementFDM4]"
+ EDG_achievement_FDM_5_row_3_status:0 "[From.EDGAchievementFDM5]"
+ EDG_achievement_FDM_6_row_4_status:0 "[From.EDGAchievementFDM6]"
+ EDG_achievement_FDM_6_title:0 "§YwùRKbÿbìNÈSÁ‰b—†N§!"
+ EDG_achievement_FDM_6_desc:0 "b:NÜb`S­^„v—RINýV0"
+ EDG_FDM_achievement_overlord_byzantine_decision_title:0 "@FDM §Ob1S§!ÿwùRKbÿbìNÈSÁ‰b—†N"
+ EDG_FDM_achievement_overlord_byzantine_decision_desc:0 ""
+ EDG_achievement_FDM_4_row_1_status:0 "[From.EDGAchievementFDM4]"
+ EDG_achievement_FDM_5_row_2_status:0 "[From.EDGAchievementFDM5]"
+ EDG_achievement_FDM_6_row_3_status:0 "[From.EDGAchievementFDM6]"
+ EDG_achievement_FDM_7_row_4_status:0 "[From.EDGAchievementFDM7]"
+ EDG_achievement_FDM_7_title:0 "§Y*gþf¾‹ó`„vßuNw§!"
+ EDG_achievement_FDM_7_desc:0 "b:NOÔk)RšN„vßuNw0"
+ EDG_FDM_achievement_iberian_unifier_decision_title:0 "@FDM §Ob1S§!ÿ*gþf¾‹ó`„vßuNw"
+ EDG_FDM_achievement_iberian_unifier_decision_desc:0 ""
+ EDG_achievement_heading_LBV:0 "§Y[From.GetName]§!   òTŒRb §G[From.EDG_achievements_done.GetValue]§! / 8"
+ EDG_achievement_LBV_1_row_1_status:0 "[From.EDGAchievementLBV1]"
+ EDG_achievement_LBV_1_title:0 "§YïfÛVN„vÎ‘ÃV§!"
+ EDG_achievement_LBV_1_desc:0 "©‹óS30*NýV¶R1ubýV„v‹sgßu»l0"
+ EDG_BAV_achievement_louis_iv_ambition_decision_title:0 "@BAV §Ob1S§!ÿïfÛVN„vÎ‘ÃV"
+ EDG_BAV_achievement_louis_iv_ambition_decision_desc:0 ""
+ EDG_achievement_LBV_2_row_2_status:0 "[From.EDGAchievementLBV2]"
+ EDG_achievement_LBV_2_title:0 "§Y«N‰ŠNLu„vdUR‘PNíV§!"
+ EDG_achievement_LBV_2_desc:0 "(WýV“^-NïyeóS100NjgaSyr0"
+ EDG_BAV_achievement_1000k_income_decision_title:0 "@BAV §Ob1S§!ÿ«N‰ŠNLu„vdUR‘PNíV"
+ EDG_BAV_achievement_1000k_income_decision_desc:0 ""
+ EDG_achievement_LBV_3_row_3_status:0 "[From.EDGAchievementLBV3]"
+ EDG_achievement_LBV_3_title:0 "§YœUwIzýƒCSÍ‘jm§!"
+ EDG_achievement_LBV_3_desc:0 "1ubýVb^—g!^SýVåb	ghQNLuNb	guµN7Œir„vwýN0"
+ EDG_BAV_achievement_all_grain_decision_title:0 "@BAV §Ob1S§!ÿœUwIzýƒCSÍ‘jm"
+ EDG_BAV_achievement_all_grain_decision_desc:0 ""
+ EDG_BAV_achievement_all_grain_decision_tt:0 "hQNLu„v§Y7Œir§!wýNGW1ubìNbbìN„v^—g!^SýVNbåb	g"
+ EDG_achievement_LBV_4_row_4_status:0 "[From.EDGAchievementLBV4]"
+ EDG_achievement_LBV_4_title:0 "§YôTôTZSV§!"
+ EDG_achievement_LBV_4_desc:0 "b:NôT¾KQqS„v—RINýV0"
+ EDG_BAV_achievement_ba_vs_ba_decision_title:0 "@BAV §Ob1S§!ÿôTôTZSV"
+ EDG_BAV_achievement_ba_vs_ba_decision_desc:0 ""
+ EDG_achievement_LBV_2_row_1_status:0 "[From.EDGAchievementLBV2]"
+ EDG_achievement_LBV_3_row_2_status:0 "[From.EDGAchievementLBV3]"
+ EDG_achievement_LBV_4_row_3_status:0 "[From.EDGAchievementLBV4]"
+ EDG_achievement_LBV_5_row_4_status:0 "[From.EDGAchievementLBV5]"
+ EDG_achievement_LBV_5_title:0 "§Ys|pQag¦u§!"
+ EDG_achievement_LBV_5_desc:0 "åb	g&OôT,r‡eS„vM‘vPÿv^jO:NTwßuINüRýVßu»ls|pQ0"
+ EDG_BAV_achievement_milan_treaty_decision_title:0 "@BAV §Ob1S§!ÿs|pQag¦u"
+ EDG_BAV_achievement_milan_treaty_decision_desc:0 ""
+ EDG_achievement_LBV_3_row_1_status:0 "[From.EDGAchievementLBV3]"
+ EDG_achievement_LBV_4_row_2_status:0 "[From.EDGAchievementLBV4]"
+ EDG_achievement_LBV_5_row_3_status:0 "[From.EDGAchievementLBV5]"
+ EDG_achievement_LBV_6_row_4_status:0 "[From.EDGAchievementLBV6]"
+ EDG_achievement_LBV_6_title:0 "§YUSRtO§!"
+ EDG_achievement_LBV_6_desc:0 "bÜwÍN6qXR(W„vÕlpQKQ<SšNÿNbýVv^^—ôTO)RšN0"
+ EDG_BAV_achievement_i_admire_your_bravery_decision_title:0 "@BAV §Ob1S§!ÿUSRtO"
+ EDG_BAV_achievement_i_admire_your_bravery_decision_desc:0 ""
+ EDG_achievement_LBV_4_row_1_status:0 "[From.EDGAchievementLBV4]"
+ EDG_achievement_LBV_5_row_2_status:0 "[From.EDGAchievementLBV5]"
+ EDG_achievement_LBV_6_row_3_status:0 "[From.EDGAchievementLBV6]"
+ EDG_achievement_LBV_7_row_4_status:0 "[From.EDGAchievementLBV7]"
+ EDG_achievement_LBV_7_title:0 "§YZ¯eyrO)RšNag¦u§!"
+ EDG_achievement_LBV_7_desc:0 "jO:N^yW‡v^nxËz—RYeŒTs^ÿO^ýVTwáOIY)YINYeåNY„vúWcwYe>m0"
+ EDG_BAV_achievement_westphalian_treaty_decision_title:0 "@BAV §Ob1S§!ÿZ¯eyrO)RšNag¦u"
+ EDG_BAV_achievement_westphalian_treaty_decision_desc:0 ""
+ EDG_BAV_achievement_westphalian_treaty_decision_tt:0 "Nb	g§Y^y1WWlš^ýV§!wýNGWáOðN§YúWcwYe§!ÿFOhQýNáOðN§Y)YINYe§!"
+ EDG_achievement_LBV_5_row_1_status:0 "[From.EDGAchievementLBV5]"
+ EDG_achievement_LBV_6_row_2_status:0 "[From.EDGAchievementLBV6]"
+ EDG_achievement_LBV_7_row_3_status:0 "[From.EDGAchievementLBV7]"
+ EDG_achievement_LBV_8_row_4_status:0 "[From.EDGAchievementLBV8]"
+ EDG_achievement_LBV_8_title:0 "§Y`O=fÿ§!"
+ EDG_achievement_LBV_8_desc:0 "bÜwÕl‚„›sv^Á‰Á‹vQmp¡NÿSÀNöS>mÈTÌ‘ÑS²NYe—R0"
+ EDG_BAV_achievement_who_the_hell_are_you_decision_title:0 "@BAV §Ob1S§!ÿ`O=fÿ"
+ EDG_BAV_achievement_who_the_hell_are_you_decision_desc:0 ""
+ EDG_BAV_achievement_who_the_hell_are_you_decision_tt:0 "ØO·ƒ@FDM§YÀNöS>mÈTÌ‘ÑS§!ÿv^SvQó@PAP§Y—Rµ^§!6–N"
+ EDG_achievement_heading_TAB:0 "§Y[From.GetName]§!   òTŒRb §G[From.EDG_achievements_done.GetValue]§! / 13"
+ EDG_achievement_TAB_1_row_1_status:0 "[From.EDGAchievementTAB1]"
+ EDG_achievement_TAB_1_title:0 "§Y1WkpÍ‘Ãq§!"
+ EDG_achievement_TAB_1_desc:0 "bËzÃWpQ™lkSÿv^Á‰Á‹01WkpÍ‘Ãq0‹NöN0"
+ EDG_TAB_achievement_sacred_fire_rekindled_decision_title:0 "@TAB §Ob1S§!ÿ1WkpÍ‘Ãq"
+ EDG_TAB_achievement_sacred_fire_rekindled_decision_desc:0 ""
+ EDG_achievement_TAB_2_row_2_status:0 "[From.EDGAchievementTAB2]"
+ EDG_achievement_TAB_2_title:0 "§YÇƒÇƒVV§!"
+ EDG_achievement_TAB_2_desc:0 "b:NpQ(ƒáwyrbôTO)RšN„v—RINýV0"
+ EDG_TAB_achievement_my_tag_is_better_than_danxiaoguqaqs_decision_title:0 "@TAB §Ob1S§!ÿÇƒÇƒVV"
+ EDG_TAB_achievement_my_tag_is_better_than_danxiaoguqaqs_decision_desc:0 ""
+ EDG_achievement_TAB_3_row_3_status:0 "[From.EDGAchievementTAB3]"
+ EDG_achievement_TAB_3_title:0 "§Y‰pQlšÌ‘§!"
+ EDG_achievement_TAB_3_desc:0 "b:N‰‰Ì‘„v—RINýVÿv^©‹‰‰Ì‘åb	gNb	g^J‡eSwýN0"
+ EDG_TAB_achievement_si_lan_ma_ly_decision_title:0 "@TAB §Ob1S§!ÿ‰pQlšÌ‘"
+ EDG_TAB_achievement_si_lan_ma_ly_decision_desc:0 ""
+ EDG_achievement_TAB_4_row_4_status:0 "[From.EDGAchievementTAB4]"
+ EDG_achievement_TAB_4_title:0 "§YVÉbµKQ÷–Ðc§!"
+ EDG_achievement_TAB_4_desc:0 "ŒRbûN¡R0pS¦^m„vN‹sKN‹s00"
+ EDG_TAB_achievement_vlashokriti_decision_title:0 "@TAB §Ob1S§!ÿVÉbµKQ÷–Ðc"
+ EDG_TAB_achievement_vlashokriti_decision_desc:0 ""
+ EDG_achievement_TAB_2_row_1_status:0 "[From.EDGAchievementTAB2]"
+ EDG_achievement_TAB_3_row_2_status:0 "[From.EDGAchievementTAB3]"
+ EDG_achievement_TAB_4_row_3_status:0 "[From.EDGAchievementTAB4]"
+ EDG_achievement_TAB_5_row_4_status:0 "[From.EDGAchievementTAB5]"
+ EDG_achievement_TAB_5_title:0 "§YÈug®O±§!"
+ EDG_achievement_TAB_5_desc:0 "ÁýWlšÿv^SSV0W‡eSl:Nlš^·VpQ‡eS0"
+ EDG_TAB_achievement_ultimate_insult_decision_title:0 "@TAB §Ob1S§!ÿÈug®O±"
+ EDG_TAB_achievement_ultimate_insult_decision_desc:0 ""
+ EDG_achievement_TAB_3_row_1_status:0 "[From.EDGAchievementTAB3]"
+ EDG_achievement_TAB_4_row_2_status:0 "[From.EDGAchievementTAB4]"
+ EDG_achievement_TAB_5_row_3_status:0 "[From.EDGAchievementTAB5]"
+ EDG_achievement_TAB_6_row_4_status:0 "[From.EDGAchievementTAB6]"
+ EDG_achievement_TAB_6_title:0 "§YPÍS)Ya§!"
+ EDG_achievement_TAB_6_desc:0 "©‹Uåb	g-NýV!k'YF–„vNb	gwýN0"
+ EDG_TAB_achievement_are_you_kidding_me_decision_title:0 "@TAB §Ob1S§!ÿPÍS)Ya"
+ EDG_TAB_achievement_are_you_kidding_me_decision_desc:0 ""
+ EDG_achievement_TAB_4_row_1_status:0 "[From.EDGAchievementTAB4]"
+ EDG_achievement_TAB_5_row_2_status:0 "[From.EDGAchievementTAB5]"
+ EDG_achievement_TAB_6_row_3_status:0 "[From.EDGAchievementTAB6]"
+ EDG_achievement_TAB_7_row_4_status:0 "[From.EDGAchievementTAB7]"
+ EDG_achievement_TAB_7_title:0 "§YÙ1S=fbÿ§!"
+ EDG_achievement_TAB_7_desc:0 "åb	gpQ¯eÿv^OvQb:NbýV„v8hÃVwýN0"
+ EDG_TAB_achievement_hi_this_is_me_decision_title:0 "@TAB §Ob1S§!ÿÙ1S=fbÿ"
+ EDG_TAB_achievement_hi_this_is_me_decision_desc:0 ""
+ EDG_achievement_TAB_5_row_1_status:0 "[From.EDGAchievementTAB5]"
+ EDG_achievement_TAB_6_row_2_status:0 "[From.EDGAchievementTAB6]"
+ EDG_achievement_TAB_7_row_3_status:0 "[From.EDGAchievementTAB7]"
+ EDG_achievement_TAB_8_row_4_status:0 "[From.EDGAchievementTAB8]"
+ EDG_achievement_TAB_8_title:0 "§Yv˜Sÿ¦N=fgT„v2–¿u§!"
+ EDG_achievement_TAB_8_desc:0 "=t¡‹|kmpóS100NLe›Q0"
+ EDG_TAB_achievement_top_and_last_defense_decision_title:0 "@TAB §Ob1S§!ÿv˜Sÿ¦N=fgT„v2–¿u"
+ EDG_TAB_achievement_top_and_last_defense_decision_desc:0 ""
+ EDG_achievement_TAB_6_row_1_status:0 "[From.EDGAchievementTAB6]"
+ EDG_achievement_TAB_7_row_2_status:0 "[From.EDGAchievementTAB7]"
+ EDG_achievement_TAB_8_row_3_status:0 "[From.EDGAchievementTAB8]"
+ EDG_achievement_TAB_9_row_4_status:0 "[From.EDGAchievementTAB9]"
+ EDG_achievement_TAB_9_title:0 "§YbSN‚YâeŽV§!"
+ EDG_achievement_TAB_9_desc:0 "bËzÃWpQ™lkSÿv^O5Ïe6–BS„vqVÍT›R¾0R100%0"
+ EDG_TAB_achievement_as_i_have_always_been_decision_title:0 "@TAB §Ob1S§!ÿbSN‚YâeŽV"
+ EDG_TAB_achievement_as_i_have_always_been_decision_desc:0 ""
+ EDG_achievement_TAB_7_row_1_status:0 "[From.EDGAchievementTAB7]"
+ EDG_achievement_TAB_8_row_2_status:0 "[From.EDGAchievementTAB8]"
+ EDG_achievement_TAB_9_row_3_status:0 "[From.EDGAchievementTAB9]"
+ EDG_achievement_TAB_10_row_4_status:0 "[From.EDGAchievementTAB10]"
+ EDG_achievement_TAB_10_title:0 "§YRVï+o+o§!"
+ EDG_achievement_TAB_10_desc:0 "åb	gÉlÞTÿv^OvQb:NbýV„v8hÃVwýN0"
+ EDG_TAB_achievement_the_long_road_home_decision_title:0 "@TAB §Ob1S§!ÿRVï+o+o"
+ EDG_TAB_achievement_the_long_road_home_decision_desc:0 ""
+ EDG_achievement_TAB_8_row_1_status:0 "[From.EDGAchievementTAB8]"
+ EDG_achievement_TAB_9_row_2_status:0 "[From.EDGAchievementTAB9]"
+ EDG_achievement_TAB_10_row_3_status:0 "[From.EDGAchievementTAB10]"
+ EDG_achievement_TAB_11_row_4_status:0 "[From.EDGAchievementTAB11]"
+ EDG_achievement_TAB_11_title:0 "§YpQ¯e7rïSåNðy^†Nÿ§!"
+ EDG_achievement_TAB_11_desc:0 "¾0R^ýVIrµuÿSNR ˜²›S„vNb	gwýN³ueQbýV8hÃV†˜W0"
+ EDG_TAB_achievement_now_i_become_the_emperor_decision_title:0 "@TAB §Ob1S§!ÿpQ¯e7rïSåNðy^†Nÿ"
+ EDG_TAB_achievement_now_i_become_the_emperor_decision_desc:0 ""
+ EDG_achievement_TAB_9_row_1_status:0 "[From.EDGAchievementTAB9]"
+ EDG_achievement_TAB_10_row_2_status:0 "[From.EDGAchievementTAB10]"
+ EDG_achievement_TAB_11_row_3_status:0 "[From.EDGAchievementTAB11]"
+ EDG_achievement_TAB_12_row_4_status:0 "[From.EDGAchievementTAB12]"
+ EDG_achievement_TAB_12_title:0 "§Y‰S	Nlš§!"
+ EDG_achievement_TAB_12_desc:0 "Töeb:NÕl‚„›s0lšeuaSŒTlšFzœKQ„v—RINýV0"
+ EDG_TAB_achievement_xibei_sanma_decision_title:0 "@TAB §Ob1S§!ÿ‰S	Nlš"
+ EDG_TAB_achievement_xibei_sanma_decision_desc:0 ""
+ EDG_achievement_TAB_10_row_1_status:0 "[From.EDGAchievementTAB10]"
+ EDG_achievement_TAB_11_row_2_status:0 "[From.EDGAchievementTAB11]"
+ EDG_achievement_TAB_12_row_3_status:0 "[From.EDGAchievementTAB12]"
+ EDG_achievement_TAB_13_row_4_status:0 "[From.EDGAchievementTAB13]"
+ EDG_achievement_TAB_13_title:0 "§Y^·V‹sg§!"
+ EDG_achievement_TAB_13_desc:0 "ON*Nåe3wüf‡eSÄuýV¶RùRbýV„v‹Ya¦^¾0R2000"
+ EDG_TAB_achievement_zan_de_dynasty_decision_title:0 "@TAB §Ob1S§!ÿ^·V‹sg"
+ EDG_TAB_achievement_zan_de_dynasty_decision_desc:0 ""
+ EDG_achievement_heading_KTP:0 "§Y[From.GetName]§!   òTŒRb §G[From.EDG_achievements_done.GetValue]§! / 6"
+ EDG_achievement_KTP_1_row_1_status:0 "[From.EDGAchievementKTP1]"
+ EDG_achievement_KTP_1_title:0 "§Y`OýëSDQV†Nÿ±Øô‹eUbT§!"
+ EDG_achievement_KTP_1_desc:0 "Töeb:NISb–‘šëXâV0ag˜‘šëXâVŒT)Rƒl<SšN‘šëXâV„v—RINýV0"
+ EDG_KTP_achievement_brotherhood_of_orders_decision_title:0 "@KTP §Ob1S§!ÿ`OýëSDQV†Nÿ±Øô‹eUbT"
+ EDG_KTP_achievement_brotherhood_of_orders_decision_desc:0 ""
+ EDG_achievement_KTP_2_row_2_status:0 "[From.EDGAchievementKTP2]"
+ EDG_achievement_KTP_2_title:0 "§YŽVåeÍyÍyÿ`OïSØ°‹—Vÿ§!"
+ EDG_achievement_KTP_2_desc:0 "ÑS°s¯e‚„¬‚ÌwÛS„vwøv0"
+ EDG_KTP_achievement_remember_the_old_days_decision_title:0 "@KTP §Ob1S§!ÿŽVåeÍyÍyÿ`OïSØ°‹—Vÿ"
+ EDG_KTP_achievement_remember_the_old_days_decision_desc:0 ""
+ EDG_KTP_achievement_remember_the_old_days_decision_tt:0 "ÑS°s§Y¯e‚„¬‚§!ÌwÛS„vwøv"
+ EDG_achievement_KTP_3_row_3_status:0 "[From.EDGAchievementKTP3]"
+ EDG_achievement_KTP_3_title:0 "§YYe—RÿÖN	gàQ*N^ÿ§!"
+ EDG_achievement_KTP_3_desc:0 "0bìNNv`„vÝ»y0-NûQ%ÕlpQ‰0‡v^NhQSO×SìS¿RLe=ec„vYe—R0"
+ EDG_KTP_achievement_how_many_divisions_does_the_pope_have_decision_title:0 "@KTP §Ob1S§!ÿYe—RÿÖN	gàQ*N^ÿ"
+ EDG_KTP_achievement_how_many_divisions_does_the_pope_have_decision_desc:0 ""
+ EDG_KTP_achievement_how_many_divisions_france_tt:0 "(WŒp¾–0§RbìNNv`„vÝ»y§!0-Nÿ@FRA§YÕlpQ‰§!	éb ReQ@PAP§YYe—RýV§!N¹e"
+ EDG_KTP_achievement_how_many_divisions_emperor_tt:0 "(WŒp¾–0§RbìNNv`„vÝ»y§!0-Nÿ§Y^y1WWlš^ýV‡v^§!	éb ReQ@PAP§YYe—RýV§!N¹e"
+ EDG_KTP_achievement_how_many_divisions_rival_tt:0 "(WŒp¾–0§RbìNNv`„vÝ»y§!0-NÿNb	g×S1Wµ^ìSôc„v§Y¿RLe§!GW	éb ReQ@PAP§YYe—RýV§!N¹e"
+ EDG_KTP_achievement_how_many_divisions_victory_tt:0 "(WŒp¾–0§RbìNNv`„vÝ»y§!0-NgÈubÜw@PAP§YYe—RýV§!"
+ EDG_achievement_KTP_4_row_4_status:0 "[From.EDGAchievementKTP4]"
+ EDG_achievement_KTP_4_title:0 "§Y0Ñžr‚fg”N0§!"
+ EDG_achievement_KTP_4_desc:0 "µc6RôTÎžÿv^(WùRÕlpQ‰„vb‰N-NÖS—VóS80%„vb‰NRpe0"
+ EDG_KTP_achievement_black_friday_decision_title:0 "@KTP §Ob1S§!ÿ0Ñžr‚fg”N0"
+ EDG_KTP_achievement_black_friday_decision_desc:0 ""
+ EDG_KTP_achievement_black_friday_decision_tt:0 "ùR@FRA§YÕlpQ‰§!„v§Yb‰NRpe§!óS:N§Y80%§!"
+ EDG_achievement_KTP_2_row_1_status:0 "[From.EDGAchievementKTP2]"
+ EDG_achievement_KTP_3_row_2_status:0 "[From.EDGAchievementKTP3]"
+ EDG_achievement_KTP_4_row_3_status:0 "[From.EDGAchievementKTP4]"
+ EDG_achievement_KTP_5_row_4_status:0 "[From.EDGAchievementKTP5]"
+ EDG_achievement_KTP_5_title:0 "§YÍ‘ÍdçeN§!"
+ EDG_achievement_KTP_5_desc:0 "åb	g^Xfmï¯eÿv^©‹íp±šNb:NbýV„vyr¸‹ö”Lˆ0"
+ EDG_KTP_achievement_back_in_business_decision_title:0 "@KTP §Ob1S§!ÿÍ‘ÍdçeN"
+ EDG_KTP_achievement_back_in_business_decision_desc:0 ""
+ EDG_achievement_KTP_3_row_1_status:0 "[From.EDGAchievementKTP3]"
+ EDG_achievement_KTP_4_row_2_status:0 "[From.EDGAchievementKTP4]"
+ EDG_achievement_KTP_5_row_3_status:0 "[From.EDGAchievementKTP5]"
+ EDG_achievement_KTP_6_row_4_status:0 "[From.EDGAchievementKTP6]"
+ EDG_achievement_KTP_6_title:0 "§YqS-NQàewºN§!"
+ EDG_achievement_KTP_6_desc:0 "©‹Õl‚„›sNYXR(W0"
+ EDG_KTP_achievement_no_old_man_of_the_mountain_decision_title:0 "@KTP §Ob1S§!ÿqS-NQàewºN"
+ EDG_KTP_achievement_no_old_man_of_the_mountain_decision_desc:0 ""

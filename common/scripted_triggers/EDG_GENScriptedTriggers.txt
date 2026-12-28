@@ -20,6 +20,16 @@ EDG_GEN_enable_george_house_dip_trigger = {
 		NOT = { war_with = FROM }
 	}
 }
+EDG_GEN_george_house_available_trigger = {
+	if = {
+		limit = { has_saved_global_event_target = EDG_St_George_House_Target }
+		event_target:EDG_St_George_House_Target = {
+			has_government_mechanic = EDG_GEN_george_house_mechanic
+		}
+	}
+	else = { always = no }
+}
+
 EDG_GEN_enable_george_house_decision_potential_trigger = {
 	if = {
 		limit = { has_saved_global_event_target = EDG_St_George_House_Target }

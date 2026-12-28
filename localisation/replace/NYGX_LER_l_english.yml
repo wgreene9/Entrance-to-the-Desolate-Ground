@@ -4,8 +4,8 @@
  HOLY_POL_ADJ:"^y1WâlpQ"
  NYGX_LER_3a_modifier:"âlpQ1Wb›Q"
 
- NYGX_LER_tier1_2_reform:"^y#WmtÆY"
- NYGX_LER_tier1_2_reform_desc:"^y#WmtÆY/fýV¶RgØšCg›R:gsQÿuªVbìNckßu„vYeINÿŒcácNwàeN„vCg›R0N^0VyýV0ºNlÿ"
+ NYGX_LER_tier1_2_reform:"^y1WmtÆY"
+ NYGX_LER_tier1_2_reform_desc:"^y1WmtÆY=fýV¶RgØšCg›R:gsQÿuªVbìNckßu„vYeINÿŒcácNwàeN„vCg›R0N^0VyýV0ºNlÿ"
  
 ability_NYGX_LER_end_time_mechanic:"§OÀQSÂríp§!"
  NYGX_LER_end_zeal:"§OÀQSÂríp§!"
@@ -158,11 +158,11 @@ ability_NYGX_LER_end_time_mechanic:"§OÀQSÂríp§!"
 
 
  NYGX_LER_livonia_develop_title:"Ì‘ RINµ^YeX"
- NYGX_LER_livonia_develop_desc:"Ì‘ R/fN*NúWcwYeZwÆ–0Wÿ(WÙÌ‘ú^ËzNµ^INµ^YeXTÛVhT±R²‹bìN„vINˆVT0"
+ NYGX_LER_livonia_develop_desc:"Ì‘ R=fN*NúWcwYeZwÆ–0Wÿ(WÙÌ‘ú^ËzNµ^INµ^YeXTÛVhT±R²‹bìN„vINˆVT0"
  NYGX_LER_priate_port_title:"ˆmmpwm×vZÁw"
  NYGX_LER_priate_port_desc:"åT—VpQNØvŽNwN²N²‹fk·V„vwm×v0ÖNìN†wàeÌVî`0W­ˆûQŽVeg„vFU9‚ÿbìNÅV‰˜ˆmmpÖNìNÿv^(WÙKNNú^ËzN*N8fÙz0"
  NYGX_LER_silk_secret_title:"NøuKNØy"
- NYGX_LER_silk_secret_desc:"egêeÜN¹e„vNøuNôv/f*NŒÿNÇbìN,Tô‹Üb`S­^^ýV<ONNŒcácNwÙÍyØyÆRÿÈSbwbìNïSåN²Nê»SN¹eN¢cvzßz&&"
+ NYGX_LER_silk_secret_desc:"egêeÜN¹e„vNøuNôv=f*NŒÿNÇbìN,Tô‹Üb`S­^^ýV<ONNŒcácNwÙÍyØyÆRÿÈSbwbìNïSåN²Nê»SN¹eN¢cvzßz&&"
  NYGX_LER_gongyehua_title:"âlpQåTNS"
  NYGX_LER_gongyehua_desc:"âlpQ„vÑSUSÅÿ'YÏ‘„våT‚SÔb0Www0¾|Ž„våTz‚ÁTnnN­e•ŽV'k2mT0W0"
  NYAB_pol_tend_east_title:"sQèlNè"
@@ -181,11 +181,11 @@ ability_NYGX_LER_end_time_mechanic:"§OÀQSÂríp§!"
  NYGX_LER_silk_secret_modifier_prov3:"Ùb±R„v/jÿN"
  NYGX_LER_silk_secret_tt1:"£yes£bìNÎN<S‰šNFUºNY·ƒ—V„vNøu:NÑSwN:WhQ°e„vNÇuNi—‹TÐc›O†NüRkp0tÿ\n[257.GetName]N§Y5§!*NÑSUS¦^gØš„v§Y^™e§!wýNS9e:NuµN§YNøu§!v^·ƒ—Vÿ"
  NYGX_LER_silk_secret_tt2:"£yes£ÎNbìN»lN„v§YNøu§!ŽbåTÌ‘Z<)Rñ‹ÿbìNùRNøu§Jz	g†Nã‰§!ÿ\n[257.GetName]N§Y2§!*NÑSUS¦^gØš„v§Y^™e§!wýNS9e:NuµN§YNøu§!v^·ƒ—Vÿ"
- NYGX_LER_silk_secret_tt3:"£no£Nx^„v/fÿbìNùRNøuÍN6q§RNàeNbåw§!ÿêSýwÂSwÎNYýVØš÷NpNeg„vNøuSÕ‹/jÿN&&\n"
+ NYGX_LER_silk_secret_tt3:"£no£Nx^„v=fÿbìNùRNøuÍN6q§RNàeNbåw§!ÿêSýwÂSwÎNYýVØš÷NpNeg„vNøuSÕ‹/jÿN&&\n"
  NYGX_LER_gongyehua_tt:"§Y10§!*NuµN§YŠÛk§!„vwýNSVËYuµN§Y^™e§!0\n"
  NYGX_LER_gongyehua_modifier:"åTNÑSUS"
- NYAB_plc_dominate_european_markets_ttyes:"£yes£‚YœgbìN/f§YÏuNm8—Cg§!ÿ"
- NYAB_plc_dominate_european_markets_ttno:"£no£‚YœgbìN/f§YÏuNm8—Cg§!ÿ"
+ NYAB_plc_dominate_european_markets_ttyes:"£yes£‚YœgbìN=f§YÏuNm8—Cg§!ÿ"
+ NYAB_plc_dominate_european_markets_ttno:"£no£‚YœgbìN=f§YÏuNm8—Cg§!ÿ"
  NYAB_plc_dominate_european_markets_modifier:"IN°RÏuNm"
  NYAB_pol_tend_east_modifier:"ØšHez6R"
  NYAB_pol_tend_east_modifier_prov:"NèÑSUS"

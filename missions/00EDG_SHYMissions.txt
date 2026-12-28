@@ -4894,9 +4894,12 @@ EDG_SHY_mission_3 = {
 				custom_tooltip = SEPERATOR_TOOLTIP
 			}
 			else = {
-				add_country_modifier = {
-					name = EDG_SHY_great_expedition
-					duration = 36500
+				if = {
+					limit = { OR = { ai = no NOT = { has_global_flag = EDG_game_rule_2_6_common_flag } } }
+					add_country_modifier = {
+						name = EDG_SHY_great_expedition
+						duration = 36500
+					}
 				}
 			}
 			add_country_modifier = {

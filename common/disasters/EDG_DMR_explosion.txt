@@ -6,11 +6,15 @@ EDG_DMR_exploison = {
       }
     }
     can_start = {
+        has_any_disaster = no
         total_development = 1500
         mission_completed = EDG_DMR_3_17
     }
     can_stop = {
-        not = {total_development = 500 }
+        OR = {
+            has_any_disaster = yes
+            NOT = { total_development = 500 }
+        }
     }
     can_end = {
         or = {

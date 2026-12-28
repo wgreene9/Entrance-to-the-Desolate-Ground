@@ -1,0 +1,889 @@
+# The parent settings window already restricts this to the local human country.
+custom_button = {
+	name = EDG_opening_tab_achievements tooltip = ""
+	potential = { }
+	trigger = { hidden_trigger = { is_variable_equal = { which = EDG_opening_prompt value = 0 } } }
+	frame = { number = 2 trigger = { from = { is_variable_equal = { which = EDG_opening_page value = 6 } } } }
+	frame = { number = 1 trigger = { always = yes } }
+	effect = {
+		hidden_effect = {
+			set_variable = { which = EDG_opening_page value = 6 }
+			set_variable = { which = EDG_achievement_offset value = 0 }
+			EDG_refresh_achievements = yes
+		}
+	}
+}
+custom_text_box = { name = EDG_opening_tab_achievements_label potential = { } }
+custom_window = {
+	name = EDG_opening_achievements_page
+	potential = {
+		from = {
+			is_variable_equal = { which = EDG_opening_page value = 6 }
+			is_variable_equal = { which = EDG_opening_prompt value = 0 }
+		}
+	}
+}
+custom_window = { name = EDG_achievement_empty potential = { from = { EDG_has_achievements = no } } }
+custom_text_box = { name = EDG_achievement_empty_heading potential = { } }
+custom_window = { name = EDG_achievement_list potential = { from = { EDG_has_achievements = yes } } }
+
+# Same discrete track as Historical Paths, with a separate offset for achievements.
+custom_button = {
+	name = EDG_achievement_scroll_up tooltip = EDG_achievement_up_tt
+	potential = { } trigger = { hidden_trigger = { check_variable = { which = EDG_achievement_offset value = 1 } } }
+	effect = { hidden_effect = { change_variable = { which = EDG_achievement_offset value = -1 } } }
+}
+custom_button = {
+	name = EDG_achievement_page_up tooltip = EDG_achievement_up_tt
+	potential = { } trigger = { hidden_trigger = { check_variable = { which = EDG_achievement_offset value = 1 } } }
+	effect = { hidden_effect = { EDG_achievement_page_up = yes } }
+}
+custom_button = {
+	name = EDG_achievement_scroll_down tooltip = EDG_achievement_down_tt
+	potential = { } trigger = { hidden_trigger = { NOT = { check_variable = { which = EDG_achievement_offset which = EDG_achievement_last } } } }
+	effect = { hidden_effect = { change_variable = { which = EDG_achievement_offset value = 1 } } }
+}
+custom_button = {
+	name = EDG_achievement_page_down tooltip = EDG_achievement_down_tt
+	potential = { } trigger = { hidden_trigger = { NOT = { check_variable = { which = EDG_achievement_offset which = EDG_achievement_last } } } }
+	effect = { hidden_effect = { EDG_achievement_page_down = yes } }
+}
+custom_button = {
+	name = EDG_achievement_jump_0 tooltip = EDG_achievement_track_tt
+	potential = { } trigger = { }
+	effect = { hidden_effect = { EDG_achievement_scroll_to = { FDM = 0 LBV = 0 TAB = 0 KTP = 0 } } }
+}
+custom_button = {
+	name = EDG_achievement_jump_1 tooltip = EDG_achievement_track_tt
+	potential = { } trigger = { }
+	effect = { hidden_effect = { EDG_achievement_scroll_to = { FDM = 0 LBV = 0 TAB = 1 KTP = 0 } } }
+}
+custom_button = {
+	name = EDG_achievement_jump_2 tooltip = EDG_achievement_track_tt
+	potential = { } trigger = { }
+	effect = { hidden_effect = { EDG_achievement_scroll_to = { FDM = 1 LBV = 1 TAB = 2 KTP = 0 } } }
+}
+custom_button = {
+	name = EDG_achievement_jump_3 tooltip = EDG_achievement_track_tt
+	potential = { } trigger = { }
+	effect = { hidden_effect = { EDG_achievement_scroll_to = { FDM = 1 LBV = 1 TAB = 3 KTP = 1 } } }
+}
+custom_button = {
+	name = EDG_achievement_jump_4 tooltip = EDG_achievement_track_tt
+	potential = { } trigger = { }
+	effect = { hidden_effect = { EDG_achievement_scroll_to = { FDM = 1 LBV = 2 TAB = 4 KTP = 1 } } }
+}
+custom_button = {
+	name = EDG_achievement_jump_5 tooltip = EDG_achievement_track_tt
+	potential = { } trigger = { }
+	effect = { hidden_effect = { EDG_achievement_scroll_to = { FDM = 2 LBV = 2 TAB = 5 KTP = 1 } } }
+}
+custom_button = {
+	name = EDG_achievement_jump_6 tooltip = EDG_achievement_track_tt
+	potential = { } trigger = { }
+	effect = { hidden_effect = { EDG_achievement_scroll_to = { FDM = 2 LBV = 3 TAB = 6 KTP = 1 } } }
+}
+custom_button = {
+	name = EDG_achievement_jump_7 tooltip = EDG_achievement_track_tt
+	potential = { } trigger = { }
+	effect = { hidden_effect = { EDG_achievement_scroll_to = { FDM = 2 LBV = 3 TAB = 7 KTP = 2 } } }
+}
+custom_button = {
+	name = EDG_achievement_jump_8 tooltip = EDG_achievement_track_tt
+	potential = { } trigger = { }
+	effect = { hidden_effect = { EDG_achievement_scroll_to = { FDM = 3 LBV = 4 TAB = 8 KTP = 2 } } }
+}
+custom_button = {
+	name = EDG_achievement_jump_9 tooltip = EDG_achievement_track_tt
+	potential = { } trigger = { }
+	effect = { hidden_effect = { EDG_achievement_scroll_to = { FDM = 3 LBV = 4 TAB = 9 KTP = 2 } } }
+}
+
+# The disabled conditions controls only display the engine's requirement tooltips.
+# FDM: four visible achievements at a time.
+custom_window = { name = EDG_achievement_list_FDM potential = { from = { EDG_achievements_FDM = yes } } }
+custom_text_box = { name = EDG_achievement_heading_FDM potential = { } }
+custom_window = { name = EDG_achievement_FDM_offset_0 potential = { from = { is_variable_equal = { which = EDG_achievement_offset value = 0 } } } }
+custom_button = {
+	name = EDG_achievement_FDM_1_row_1_conditions tooltip = EDG_FDM_achievement_Fatima_reborn_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_FDM_achievement_Fatima_reborn_decision_flag } } }
+	trigger = { EDG_FDM_achievement_Fatima_reborn_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_FDM_1_row_1_status potential = { } }
+custom_icon = { name = EDG_achievement_FDM_1_row_1_filled potential = { from = { has_country_flag = EDG_FDM_achievement_Fatima_reborn_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_FDM_2_row_2_conditions tooltip = EDG_FDM_achievement_all_under_anlah_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_FDM_achievement_all_under_anlah_decision_flag } } }
+	trigger = { EDG_FDM_achievement_all_under_anlah_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_FDM_2_row_2_status potential = { } }
+custom_icon = { name = EDG_achievement_FDM_2_row_2_filled potential = { from = { has_country_flag = EDG_FDM_achievement_all_under_anlah_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_FDM_3_row_3_conditions tooltip = EDG_FDM_achievement_overlord_bavaria_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_FDM_achievement_overlord_bavaria_decision_flag } } }
+	trigger = { EDG_FDM_achievement_overlord_bavaria_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_FDM_3_row_3_status potential = { } }
+custom_icon = { name = EDG_achievement_FDM_3_row_3_filled potential = { from = { has_country_flag = EDG_FDM_achievement_overlord_bavaria_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_FDM_4_row_4_conditions tooltip = EDG_FDM_achievement_anti_fatimid_alliance_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_FDM_achievement_anti_fatimid_alliance_decision_flag } } }
+	trigger = { EDG_FDM_achievement_anti_fatimid_alliance_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_FDM_4_row_4_status potential = { } }
+custom_icon = { name = EDG_achievement_FDM_4_row_4_filled potential = { from = { has_country_flag = EDG_FDM_achievement_anti_fatimid_alliance_decision_flag } } }
+custom_window = { name = EDG_achievement_FDM_offset_1 potential = { from = { is_variable_equal = { which = EDG_achievement_offset value = 1 } } } }
+custom_button = {
+	name = EDG_achievement_FDM_2_row_1_conditions tooltip = EDG_FDM_achievement_all_under_anlah_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_FDM_achievement_all_under_anlah_decision_flag } } }
+	trigger = { EDG_FDM_achievement_all_under_anlah_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_FDM_2_row_1_status potential = { } }
+custom_icon = { name = EDG_achievement_FDM_2_row_1_filled potential = { from = { has_country_flag = EDG_FDM_achievement_all_under_anlah_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_FDM_3_row_2_conditions tooltip = EDG_FDM_achievement_overlord_bavaria_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_FDM_achievement_overlord_bavaria_decision_flag } } }
+	trigger = { EDG_FDM_achievement_overlord_bavaria_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_FDM_3_row_2_status potential = { } }
+custom_icon = { name = EDG_achievement_FDM_3_row_2_filled potential = { from = { has_country_flag = EDG_FDM_achievement_overlord_bavaria_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_FDM_4_row_3_conditions tooltip = EDG_FDM_achievement_anti_fatimid_alliance_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_FDM_achievement_anti_fatimid_alliance_decision_flag } } }
+	trigger = { EDG_FDM_achievement_anti_fatimid_alliance_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_FDM_4_row_3_status potential = { } }
+custom_icon = { name = EDG_achievement_FDM_4_row_3_filled potential = { from = { has_country_flag = EDG_FDM_achievement_anti_fatimid_alliance_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_FDM_5_row_4_conditions tooltip = EDG_FDM_achievement_overlord_mazandaran_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_FDM_achievement_overlord_mazandaran_decision_flag } } }
+	trigger = { EDG_FDM_achievement_overlord_mazandaran_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_FDM_5_row_4_status potential = { } }
+custom_icon = { name = EDG_achievement_FDM_5_row_4_filled potential = { from = { has_country_flag = EDG_FDM_achievement_overlord_mazandaran_decision_flag } } }
+custom_window = { name = EDG_achievement_FDM_offset_2 potential = { from = { is_variable_equal = { which = EDG_achievement_offset value = 2 } } } }
+custom_button = {
+	name = EDG_achievement_FDM_3_row_1_conditions tooltip = EDG_FDM_achievement_overlord_bavaria_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_FDM_achievement_overlord_bavaria_decision_flag } } }
+	trigger = { EDG_FDM_achievement_overlord_bavaria_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_FDM_3_row_1_status potential = { } }
+custom_icon = { name = EDG_achievement_FDM_3_row_1_filled potential = { from = { has_country_flag = EDG_FDM_achievement_overlord_bavaria_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_FDM_4_row_2_conditions tooltip = EDG_FDM_achievement_anti_fatimid_alliance_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_FDM_achievement_anti_fatimid_alliance_decision_flag } } }
+	trigger = { EDG_FDM_achievement_anti_fatimid_alliance_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_FDM_4_row_2_status potential = { } }
+custom_icon = { name = EDG_achievement_FDM_4_row_2_filled potential = { from = { has_country_flag = EDG_FDM_achievement_anti_fatimid_alliance_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_FDM_5_row_3_conditions tooltip = EDG_FDM_achievement_overlord_mazandaran_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_FDM_achievement_overlord_mazandaran_decision_flag } } }
+	trigger = { EDG_FDM_achievement_overlord_mazandaran_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_FDM_5_row_3_status potential = { } }
+custom_icon = { name = EDG_achievement_FDM_5_row_3_filled potential = { from = { has_country_flag = EDG_FDM_achievement_overlord_mazandaran_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_FDM_6_row_4_conditions tooltip = EDG_FDM_achievement_overlord_byzantine_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_FDM_achievement_overlord_byzantine_decision_flag } } }
+	trigger = { EDG_FDM_achievement_overlord_byzantine_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_FDM_6_row_4_status potential = { } }
+custom_icon = { name = EDG_achievement_FDM_6_row_4_filled potential = { from = { has_country_flag = EDG_FDM_achievement_overlord_byzantine_decision_flag } } }
+custom_window = { name = EDG_achievement_FDM_offset_3 potential = { from = { is_variable_equal = { which = EDG_achievement_offset value = 3 } } } }
+custom_button = {
+	name = EDG_achievement_FDM_4_row_1_conditions tooltip = EDG_FDM_achievement_anti_fatimid_alliance_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_FDM_achievement_anti_fatimid_alliance_decision_flag } } }
+	trigger = { EDG_FDM_achievement_anti_fatimid_alliance_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_FDM_4_row_1_status potential = { } }
+custom_icon = { name = EDG_achievement_FDM_4_row_1_filled potential = { from = { has_country_flag = EDG_FDM_achievement_anti_fatimid_alliance_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_FDM_5_row_2_conditions tooltip = EDG_FDM_achievement_overlord_mazandaran_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_FDM_achievement_overlord_mazandaran_decision_flag } } }
+	trigger = { EDG_FDM_achievement_overlord_mazandaran_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_FDM_5_row_2_status potential = { } }
+custom_icon = { name = EDG_achievement_FDM_5_row_2_filled potential = { from = { has_country_flag = EDG_FDM_achievement_overlord_mazandaran_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_FDM_6_row_3_conditions tooltip = EDG_FDM_achievement_overlord_byzantine_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_FDM_achievement_overlord_byzantine_decision_flag } } }
+	trigger = { EDG_FDM_achievement_overlord_byzantine_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_FDM_6_row_3_status potential = { } }
+custom_icon = { name = EDG_achievement_FDM_6_row_3_filled potential = { from = { has_country_flag = EDG_FDM_achievement_overlord_byzantine_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_FDM_7_row_4_conditions tooltip = EDG_FDM_achievement_iberian_unifier_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_FDM_achievement_iberian_unifier_decision_flag } } }
+	trigger = { EDG_FDM_achievement_iberian_unifier_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_FDM_7_row_4_status potential = { } }
+custom_icon = { name = EDG_achievement_FDM_7_row_4_filled potential = { from = { has_country_flag = EDG_FDM_achievement_iberian_unifier_decision_flag } } }
+
+# LBV: four visible achievements at a time.
+custom_window = { name = EDG_achievement_list_LBV potential = { from = { EDG_achievements_LBV = yes } } }
+custom_text_box = { name = EDG_achievement_heading_LBV potential = { } }
+custom_window = { name = EDG_achievement_LBV_offset_0 potential = { from = { is_variable_equal = { which = EDG_achievement_offset value = 0 } } } }
+custom_button = {
+	name = EDG_achievement_LBV_1_row_1_conditions tooltip = EDG_BAV_achievement_louis_iv_ambition_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_BAV_achievement_louis_iv_ambition_decision_flag } } }
+	trigger = { EDG_BAV_achievement_louis_iv_ambition_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_LBV_1_row_1_status potential = { } }
+custom_icon = { name = EDG_achievement_LBV_1_row_1_filled potential = { from = { has_country_flag = EDG_BAV_achievement_louis_iv_ambition_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_LBV_2_row_2_conditions tooltip = EDG_BAV_achievement_1000k_income_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_BAV_achievement_1000k_income_decision_flag } } }
+	trigger = { EDG_BAV_achievement_1000k_income_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_LBV_2_row_2_status potential = { } }
+custom_icon = { name = EDG_achievement_LBV_2_row_2_filled potential = { from = { has_country_flag = EDG_BAV_achievement_1000k_income_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_LBV_3_row_3_conditions tooltip = EDG_BAV_achievement_all_grain_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_BAV_achievement_all_grain_decision_flag } } }
+	trigger = { EDG_BAV_achievement_all_grain_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_LBV_3_row_3_status potential = { } }
+custom_icon = { name = EDG_achievement_LBV_3_row_3_filled potential = { from = { has_country_flag = EDG_BAV_achievement_all_grain_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_LBV_4_row_4_conditions tooltip = EDG_BAV_achievement_ba_vs_ba_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_BAV_achievement_ba_vs_ba_decision_flag } } }
+	trigger = { EDG_BAV_achievement_ba_vs_ba_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_LBV_4_row_4_status potential = { } }
+custom_icon = { name = EDG_achievement_LBV_4_row_4_filled potential = { from = { has_country_flag = EDG_BAV_achievement_ba_vs_ba_decision_flag } } }
+custom_window = { name = EDG_achievement_LBV_offset_1 potential = { from = { is_variable_equal = { which = EDG_achievement_offset value = 1 } } } }
+custom_button = {
+	name = EDG_achievement_LBV_2_row_1_conditions tooltip = EDG_BAV_achievement_1000k_income_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_BAV_achievement_1000k_income_decision_flag } } }
+	trigger = { EDG_BAV_achievement_1000k_income_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_LBV_2_row_1_status potential = { } }
+custom_icon = { name = EDG_achievement_LBV_2_row_1_filled potential = { from = { has_country_flag = EDG_BAV_achievement_1000k_income_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_LBV_3_row_2_conditions tooltip = EDG_BAV_achievement_all_grain_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_BAV_achievement_all_grain_decision_flag } } }
+	trigger = { EDG_BAV_achievement_all_grain_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_LBV_3_row_2_status potential = { } }
+custom_icon = { name = EDG_achievement_LBV_3_row_2_filled potential = { from = { has_country_flag = EDG_BAV_achievement_all_grain_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_LBV_4_row_3_conditions tooltip = EDG_BAV_achievement_ba_vs_ba_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_BAV_achievement_ba_vs_ba_decision_flag } } }
+	trigger = { EDG_BAV_achievement_ba_vs_ba_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_LBV_4_row_3_status potential = { } }
+custom_icon = { name = EDG_achievement_LBV_4_row_3_filled potential = { from = { has_country_flag = EDG_BAV_achievement_ba_vs_ba_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_LBV_5_row_4_conditions tooltip = EDG_BAV_achievement_milan_treaty_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_BAV_achievement_milan_treaty_decision_flag } } }
+	trigger = { EDG_BAV_achievement_milan_treaty_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_LBV_5_row_4_status potential = { } }
+custom_icon = { name = EDG_achievement_LBV_5_row_4_filled potential = { from = { has_country_flag = EDG_BAV_achievement_milan_treaty_decision_flag } } }
+custom_window = { name = EDG_achievement_LBV_offset_2 potential = { from = { is_variable_equal = { which = EDG_achievement_offset value = 2 } } } }
+custom_button = {
+	name = EDG_achievement_LBV_3_row_1_conditions tooltip = EDG_BAV_achievement_all_grain_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_BAV_achievement_all_grain_decision_flag } } }
+	trigger = { EDG_BAV_achievement_all_grain_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_LBV_3_row_1_status potential = { } }
+custom_icon = { name = EDG_achievement_LBV_3_row_1_filled potential = { from = { has_country_flag = EDG_BAV_achievement_all_grain_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_LBV_4_row_2_conditions tooltip = EDG_BAV_achievement_ba_vs_ba_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_BAV_achievement_ba_vs_ba_decision_flag } } }
+	trigger = { EDG_BAV_achievement_ba_vs_ba_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_LBV_4_row_2_status potential = { } }
+custom_icon = { name = EDG_achievement_LBV_4_row_2_filled potential = { from = { has_country_flag = EDG_BAV_achievement_ba_vs_ba_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_LBV_5_row_3_conditions tooltip = EDG_BAV_achievement_milan_treaty_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_BAV_achievement_milan_treaty_decision_flag } } }
+	trigger = { EDG_BAV_achievement_milan_treaty_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_LBV_5_row_3_status potential = { } }
+custom_icon = { name = EDG_achievement_LBV_5_row_3_filled potential = { from = { has_country_flag = EDG_BAV_achievement_milan_treaty_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_LBV_6_row_4_conditions tooltip = EDG_BAV_achievement_i_admire_your_bravery_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_BAV_achievement_i_admire_your_bravery_decision_flag } } }
+	trigger = { EDG_BAV_achievement_i_admire_your_bravery_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_LBV_6_row_4_status potential = { } }
+custom_icon = { name = EDG_achievement_LBV_6_row_4_filled potential = { from = { has_country_flag = EDG_BAV_achievement_i_admire_your_bravery_decision_flag } } }
+custom_window = { name = EDG_achievement_LBV_offset_3 potential = { from = { is_variable_equal = { which = EDG_achievement_offset value = 3 } } } }
+custom_button = {
+	name = EDG_achievement_LBV_4_row_1_conditions tooltip = EDG_BAV_achievement_ba_vs_ba_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_BAV_achievement_ba_vs_ba_decision_flag } } }
+	trigger = { EDG_BAV_achievement_ba_vs_ba_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_LBV_4_row_1_status potential = { } }
+custom_icon = { name = EDG_achievement_LBV_4_row_1_filled potential = { from = { has_country_flag = EDG_BAV_achievement_ba_vs_ba_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_LBV_5_row_2_conditions tooltip = EDG_BAV_achievement_milan_treaty_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_BAV_achievement_milan_treaty_decision_flag } } }
+	trigger = { EDG_BAV_achievement_milan_treaty_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_LBV_5_row_2_status potential = { } }
+custom_icon = { name = EDG_achievement_LBV_5_row_2_filled potential = { from = { has_country_flag = EDG_BAV_achievement_milan_treaty_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_LBV_6_row_3_conditions tooltip = EDG_BAV_achievement_i_admire_your_bravery_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_BAV_achievement_i_admire_your_bravery_decision_flag } } }
+	trigger = { EDG_BAV_achievement_i_admire_your_bravery_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_LBV_6_row_3_status potential = { } }
+custom_icon = { name = EDG_achievement_LBV_6_row_3_filled potential = { from = { has_country_flag = EDG_BAV_achievement_i_admire_your_bravery_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_LBV_7_row_4_conditions tooltip = EDG_BAV_achievement_westphalian_treaty_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_BAV_achievement_westphalian_treaty_decision_flag } } }
+	trigger = { EDG_BAV_achievement_westphalian_treaty_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_LBV_7_row_4_status potential = { } }
+custom_icon = { name = EDG_achievement_LBV_7_row_4_filled potential = { from = { has_country_flag = EDG_BAV_achievement_westphalian_treaty_decision_flag } } }
+custom_window = { name = EDG_achievement_LBV_offset_4 potential = { from = { is_variable_equal = { which = EDG_achievement_offset value = 4 } } } }
+custom_button = {
+	name = EDG_achievement_LBV_5_row_1_conditions tooltip = EDG_BAV_achievement_milan_treaty_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_BAV_achievement_milan_treaty_decision_flag } } }
+	trigger = { EDG_BAV_achievement_milan_treaty_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_LBV_5_row_1_status potential = { } }
+custom_icon = { name = EDG_achievement_LBV_5_row_1_filled potential = { from = { has_country_flag = EDG_BAV_achievement_milan_treaty_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_LBV_6_row_2_conditions tooltip = EDG_BAV_achievement_i_admire_your_bravery_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_BAV_achievement_i_admire_your_bravery_decision_flag } } }
+	trigger = { EDG_BAV_achievement_i_admire_your_bravery_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_LBV_6_row_2_status potential = { } }
+custom_icon = { name = EDG_achievement_LBV_6_row_2_filled potential = { from = { has_country_flag = EDG_BAV_achievement_i_admire_your_bravery_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_LBV_7_row_3_conditions tooltip = EDG_BAV_achievement_westphalian_treaty_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_BAV_achievement_westphalian_treaty_decision_flag } } }
+	trigger = { EDG_BAV_achievement_westphalian_treaty_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_LBV_7_row_3_status potential = { } }
+custom_icon = { name = EDG_achievement_LBV_7_row_3_filled potential = { from = { has_country_flag = EDG_BAV_achievement_westphalian_treaty_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_LBV_8_row_4_conditions tooltip = EDG_BAV_achievement_who_the_hell_are_you_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_BAV_achievement_who_the_hell_are_you_decision_flag } } }
+	trigger = { EDG_BAV_achievement_who_the_hell_are_you_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_LBV_8_row_4_status potential = { } }
+custom_icon = { name = EDG_achievement_LBV_8_row_4_filled potential = { from = { has_country_flag = EDG_BAV_achievement_who_the_hell_are_you_decision_flag } } }
+
+# TAB: four visible achievements at a time.
+custom_window = { name = EDG_achievement_list_TAB potential = { from = { EDG_achievements_TAB = yes } } }
+custom_text_box = { name = EDG_achievement_heading_TAB potential = { } }
+custom_window = { name = EDG_achievement_TAB_offset_0 potential = { from = { is_variable_equal = { which = EDG_achievement_offset value = 0 } } } }
+custom_button = {
+	name = EDG_achievement_TAB_1_row_1_conditions tooltip = EDG_TAB_achievement_sacred_fire_rekindled_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_sacred_fire_rekindled_decision_flag } } }
+	trigger = { EDG_TAB_achievement_sacred_fire_rekindled_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_1_row_1_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_1_row_1_filled potential = { from = { has_country_flag = EDG_TAB_achievement_sacred_fire_rekindled_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_TAB_2_row_2_conditions tooltip = EDG_TAB_achievement_my_tag_is_better_than_danxiaoguqaqs_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_my_tag_is_better_than_danxiaoguqaqs_decision_flag } } }
+	trigger = { EDG_TAB_achievement_my_tag_is_better_than_danxiaoguqaqs_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_2_row_2_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_2_row_2_filled potential = { from = { has_country_flag = EDG_TAB_achievement_my_tag_is_better_than_danxiaoguqaqs_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_TAB_3_row_3_conditions tooltip = EDG_TAB_achievement_si_lan_ma_ly_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_si_lan_ma_ly_decision_flag } } }
+	trigger = { EDG_TAB_achievement_si_lan_ma_ly_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_3_row_3_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_3_row_3_filled potential = { from = { has_country_flag = EDG_TAB_achievement_si_lan_ma_ly_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_TAB_4_row_4_conditions tooltip = EDG_TAB_achievement_vlashokriti_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_vlashokriti_decision_flag } } }
+	trigger = { EDG_TAB_achievement_vlashokriti_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_4_row_4_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_4_row_4_filled potential = { from = { has_country_flag = EDG_TAB_achievement_vlashokriti_decision_flag } } }
+custom_window = { name = EDG_achievement_TAB_offset_1 potential = { from = { is_variable_equal = { which = EDG_achievement_offset value = 1 } } } }
+custom_button = {
+	name = EDG_achievement_TAB_2_row_1_conditions tooltip = EDG_TAB_achievement_my_tag_is_better_than_danxiaoguqaqs_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_my_tag_is_better_than_danxiaoguqaqs_decision_flag } } }
+	trigger = { EDG_TAB_achievement_my_tag_is_better_than_danxiaoguqaqs_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_2_row_1_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_2_row_1_filled potential = { from = { has_country_flag = EDG_TAB_achievement_my_tag_is_better_than_danxiaoguqaqs_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_TAB_3_row_2_conditions tooltip = EDG_TAB_achievement_si_lan_ma_ly_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_si_lan_ma_ly_decision_flag } } }
+	trigger = { EDG_TAB_achievement_si_lan_ma_ly_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_3_row_2_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_3_row_2_filled potential = { from = { has_country_flag = EDG_TAB_achievement_si_lan_ma_ly_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_TAB_4_row_3_conditions tooltip = EDG_TAB_achievement_vlashokriti_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_vlashokriti_decision_flag } } }
+	trigger = { EDG_TAB_achievement_vlashokriti_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_4_row_3_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_4_row_3_filled potential = { from = { has_country_flag = EDG_TAB_achievement_vlashokriti_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_TAB_5_row_4_conditions tooltip = EDG_TAB_achievement_ultimate_insult_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_ultimate_insult_decision_flag } } }
+	trigger = { EDG_TAB_achievement_ultimate_insult_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_5_row_4_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_5_row_4_filled potential = { from = { has_country_flag = EDG_TAB_achievement_ultimate_insult_decision_flag } } }
+custom_window = { name = EDG_achievement_TAB_offset_2 potential = { from = { is_variable_equal = { which = EDG_achievement_offset value = 2 } } } }
+custom_button = {
+	name = EDG_achievement_TAB_3_row_1_conditions tooltip = EDG_TAB_achievement_si_lan_ma_ly_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_si_lan_ma_ly_decision_flag } } }
+	trigger = { EDG_TAB_achievement_si_lan_ma_ly_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_3_row_1_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_3_row_1_filled potential = { from = { has_country_flag = EDG_TAB_achievement_si_lan_ma_ly_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_TAB_4_row_2_conditions tooltip = EDG_TAB_achievement_vlashokriti_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_vlashokriti_decision_flag } } }
+	trigger = { EDG_TAB_achievement_vlashokriti_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_4_row_2_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_4_row_2_filled potential = { from = { has_country_flag = EDG_TAB_achievement_vlashokriti_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_TAB_5_row_3_conditions tooltip = EDG_TAB_achievement_ultimate_insult_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_ultimate_insult_decision_flag } } }
+	trigger = { EDG_TAB_achievement_ultimate_insult_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_5_row_3_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_5_row_3_filled potential = { from = { has_country_flag = EDG_TAB_achievement_ultimate_insult_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_TAB_6_row_4_conditions tooltip = EDG_TAB_achievement_are_you_kidding_me_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_are_you_kidding_me_decision_flag } } }
+	trigger = { EDG_TAB_achievement_are_you_kidding_me_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_6_row_4_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_6_row_4_filled potential = { from = { has_country_flag = EDG_TAB_achievement_are_you_kidding_me_decision_flag } } }
+custom_window = { name = EDG_achievement_TAB_offset_3 potential = { from = { is_variable_equal = { which = EDG_achievement_offset value = 3 } } } }
+custom_button = {
+	name = EDG_achievement_TAB_4_row_1_conditions tooltip = EDG_TAB_achievement_vlashokriti_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_vlashokriti_decision_flag } } }
+	trigger = { EDG_TAB_achievement_vlashokriti_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_4_row_1_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_4_row_1_filled potential = { from = { has_country_flag = EDG_TAB_achievement_vlashokriti_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_TAB_5_row_2_conditions tooltip = EDG_TAB_achievement_ultimate_insult_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_ultimate_insult_decision_flag } } }
+	trigger = { EDG_TAB_achievement_ultimate_insult_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_5_row_2_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_5_row_2_filled potential = { from = { has_country_flag = EDG_TAB_achievement_ultimate_insult_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_TAB_6_row_3_conditions tooltip = EDG_TAB_achievement_are_you_kidding_me_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_are_you_kidding_me_decision_flag } } }
+	trigger = { EDG_TAB_achievement_are_you_kidding_me_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_6_row_3_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_6_row_3_filled potential = { from = { has_country_flag = EDG_TAB_achievement_are_you_kidding_me_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_TAB_7_row_4_conditions tooltip = EDG_TAB_achievement_hi_this_is_me_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_hi_this_is_me_decision_flag } } }
+	trigger = { EDG_TAB_achievement_hi_this_is_me_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_7_row_4_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_7_row_4_filled potential = { from = { has_country_flag = EDG_TAB_achievement_hi_this_is_me_decision_flag } } }
+custom_window = { name = EDG_achievement_TAB_offset_4 potential = { from = { is_variable_equal = { which = EDG_achievement_offset value = 4 } } } }
+custom_button = {
+	name = EDG_achievement_TAB_5_row_1_conditions tooltip = EDG_TAB_achievement_ultimate_insult_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_ultimate_insult_decision_flag } } }
+	trigger = { EDG_TAB_achievement_ultimate_insult_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_5_row_1_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_5_row_1_filled potential = { from = { has_country_flag = EDG_TAB_achievement_ultimate_insult_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_TAB_6_row_2_conditions tooltip = EDG_TAB_achievement_are_you_kidding_me_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_are_you_kidding_me_decision_flag } } }
+	trigger = { EDG_TAB_achievement_are_you_kidding_me_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_6_row_2_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_6_row_2_filled potential = { from = { has_country_flag = EDG_TAB_achievement_are_you_kidding_me_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_TAB_7_row_3_conditions tooltip = EDG_TAB_achievement_hi_this_is_me_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_hi_this_is_me_decision_flag } } }
+	trigger = { EDG_TAB_achievement_hi_this_is_me_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_7_row_3_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_7_row_3_filled potential = { from = { has_country_flag = EDG_TAB_achievement_hi_this_is_me_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_TAB_8_row_4_conditions tooltip = EDG_TAB_achievement_top_and_last_defense_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_top_and_last_defense_decision_flag } } }
+	trigger = { EDG_TAB_achievement_top_and_last_defense_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_8_row_4_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_8_row_4_filled potential = { from = { has_country_flag = EDG_TAB_achievement_top_and_last_defense_decision_flag } } }
+custom_window = { name = EDG_achievement_TAB_offset_5 potential = { from = { is_variable_equal = { which = EDG_achievement_offset value = 5 } } } }
+custom_button = {
+	name = EDG_achievement_TAB_6_row_1_conditions tooltip = EDG_TAB_achievement_are_you_kidding_me_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_are_you_kidding_me_decision_flag } } }
+	trigger = { EDG_TAB_achievement_are_you_kidding_me_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_6_row_1_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_6_row_1_filled potential = { from = { has_country_flag = EDG_TAB_achievement_are_you_kidding_me_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_TAB_7_row_2_conditions tooltip = EDG_TAB_achievement_hi_this_is_me_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_hi_this_is_me_decision_flag } } }
+	trigger = { EDG_TAB_achievement_hi_this_is_me_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_7_row_2_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_7_row_2_filled potential = { from = { has_country_flag = EDG_TAB_achievement_hi_this_is_me_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_TAB_8_row_3_conditions tooltip = EDG_TAB_achievement_top_and_last_defense_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_top_and_last_defense_decision_flag } } }
+	trigger = { EDG_TAB_achievement_top_and_last_defense_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_8_row_3_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_8_row_3_filled potential = { from = { has_country_flag = EDG_TAB_achievement_top_and_last_defense_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_TAB_9_row_4_conditions tooltip = EDG_TAB_achievement_as_i_have_always_been_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_as_i_have_always_been_decision_flag } } }
+	trigger = { EDG_TAB_achievement_as_i_have_always_been_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_9_row_4_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_9_row_4_filled potential = { from = { has_country_flag = EDG_TAB_achievement_as_i_have_always_been_decision_flag } } }
+custom_window = { name = EDG_achievement_TAB_offset_6 potential = { from = { is_variable_equal = { which = EDG_achievement_offset value = 6 } } } }
+custom_button = {
+	name = EDG_achievement_TAB_7_row_1_conditions tooltip = EDG_TAB_achievement_hi_this_is_me_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_hi_this_is_me_decision_flag } } }
+	trigger = { EDG_TAB_achievement_hi_this_is_me_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_7_row_1_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_7_row_1_filled potential = { from = { has_country_flag = EDG_TAB_achievement_hi_this_is_me_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_TAB_8_row_2_conditions tooltip = EDG_TAB_achievement_top_and_last_defense_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_top_and_last_defense_decision_flag } } }
+	trigger = { EDG_TAB_achievement_top_and_last_defense_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_8_row_2_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_8_row_2_filled potential = { from = { has_country_flag = EDG_TAB_achievement_top_and_last_defense_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_TAB_9_row_3_conditions tooltip = EDG_TAB_achievement_as_i_have_always_been_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_as_i_have_always_been_decision_flag } } }
+	trigger = { EDG_TAB_achievement_as_i_have_always_been_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_9_row_3_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_9_row_3_filled potential = { from = { has_country_flag = EDG_TAB_achievement_as_i_have_always_been_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_TAB_10_row_4_conditions tooltip = EDG_TAB_achievement_the_long_road_home_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_the_long_road_home_decision_flag } } }
+	trigger = { EDG_TAB_achievement_the_long_road_home_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_10_row_4_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_10_row_4_filled potential = { from = { has_country_flag = EDG_TAB_achievement_the_long_road_home_decision_flag } } }
+custom_window = { name = EDG_achievement_TAB_offset_7 potential = { from = { is_variable_equal = { which = EDG_achievement_offset value = 7 } } } }
+custom_button = {
+	name = EDG_achievement_TAB_8_row_1_conditions tooltip = EDG_TAB_achievement_top_and_last_defense_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_top_and_last_defense_decision_flag } } }
+	trigger = { EDG_TAB_achievement_top_and_last_defense_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_8_row_1_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_8_row_1_filled potential = { from = { has_country_flag = EDG_TAB_achievement_top_and_last_defense_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_TAB_9_row_2_conditions tooltip = EDG_TAB_achievement_as_i_have_always_been_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_as_i_have_always_been_decision_flag } } }
+	trigger = { EDG_TAB_achievement_as_i_have_always_been_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_9_row_2_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_9_row_2_filled potential = { from = { has_country_flag = EDG_TAB_achievement_as_i_have_always_been_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_TAB_10_row_3_conditions tooltip = EDG_TAB_achievement_the_long_road_home_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_the_long_road_home_decision_flag } } }
+	trigger = { EDG_TAB_achievement_the_long_road_home_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_10_row_3_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_10_row_3_filled potential = { from = { has_country_flag = EDG_TAB_achievement_the_long_road_home_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_TAB_11_row_4_conditions tooltip = EDG_TAB_achievement_now_i_become_the_emperor_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_now_i_become_the_emperor_decision_flag } } }
+	trigger = { EDG_TAB_achievement_now_i_become_the_emperor_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_11_row_4_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_11_row_4_filled potential = { from = { has_country_flag = EDG_TAB_achievement_now_i_become_the_emperor_decision_flag } } }
+custom_window = { name = EDG_achievement_TAB_offset_8 potential = { from = { is_variable_equal = { which = EDG_achievement_offset value = 8 } } } }
+custom_button = {
+	name = EDG_achievement_TAB_9_row_1_conditions tooltip = EDG_TAB_achievement_as_i_have_always_been_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_as_i_have_always_been_decision_flag } } }
+	trigger = { EDG_TAB_achievement_as_i_have_always_been_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_9_row_1_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_9_row_1_filled potential = { from = { has_country_flag = EDG_TAB_achievement_as_i_have_always_been_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_TAB_10_row_2_conditions tooltip = EDG_TAB_achievement_the_long_road_home_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_the_long_road_home_decision_flag } } }
+	trigger = { EDG_TAB_achievement_the_long_road_home_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_10_row_2_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_10_row_2_filled potential = { from = { has_country_flag = EDG_TAB_achievement_the_long_road_home_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_TAB_11_row_3_conditions tooltip = EDG_TAB_achievement_now_i_become_the_emperor_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_now_i_become_the_emperor_decision_flag } } }
+	trigger = { EDG_TAB_achievement_now_i_become_the_emperor_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_11_row_3_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_11_row_3_filled potential = { from = { has_country_flag = EDG_TAB_achievement_now_i_become_the_emperor_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_TAB_12_row_4_conditions tooltip = EDG_TAB_achievement_xibei_sanma_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_xibei_sanma_decision_flag } } }
+	trigger = { EDG_TAB_achievement_xibei_sanma_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_12_row_4_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_12_row_4_filled potential = { from = { has_country_flag = EDG_TAB_achievement_xibei_sanma_decision_flag } } }
+custom_window = { name = EDG_achievement_TAB_offset_9 potential = { from = { is_variable_equal = { which = EDG_achievement_offset value = 9 } } } }
+custom_button = {
+	name = EDG_achievement_TAB_10_row_1_conditions tooltip = EDG_TAB_achievement_the_long_road_home_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_the_long_road_home_decision_flag } } }
+	trigger = { EDG_TAB_achievement_the_long_road_home_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_10_row_1_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_10_row_1_filled potential = { from = { has_country_flag = EDG_TAB_achievement_the_long_road_home_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_TAB_11_row_2_conditions tooltip = EDG_TAB_achievement_now_i_become_the_emperor_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_now_i_become_the_emperor_decision_flag } } }
+	trigger = { EDG_TAB_achievement_now_i_become_the_emperor_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_11_row_2_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_11_row_2_filled potential = { from = { has_country_flag = EDG_TAB_achievement_now_i_become_the_emperor_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_TAB_12_row_3_conditions tooltip = EDG_TAB_achievement_xibei_sanma_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_xibei_sanma_decision_flag } } }
+	trigger = { EDG_TAB_achievement_xibei_sanma_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_12_row_3_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_12_row_3_filled potential = { from = { has_country_flag = EDG_TAB_achievement_xibei_sanma_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_TAB_13_row_4_conditions tooltip = EDG_TAB_achievement_zan_de_dynasty_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_TAB_achievement_zan_de_dynasty_decision_flag } } }
+	trigger = { EDG_TAB_achievement_zan_de_dynasty_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_TAB_13_row_4_status potential = { } }
+custom_icon = { name = EDG_achievement_TAB_13_row_4_filled potential = { from = { has_country_flag = EDG_TAB_achievement_zan_de_dynasty_decision_flag } } }
+
+# KTP: four visible achievements at a time.
+custom_window = { name = EDG_achievement_list_KTP potential = { from = { EDG_achievements_KTP = yes } } }
+custom_text_box = { name = EDG_achievement_heading_KTP potential = { } }
+custom_window = { name = EDG_achievement_KTP_offset_0 potential = { from = { is_variable_equal = { which = EDG_achievement_offset value = 0 } } } }
+custom_button = {
+	name = EDG_achievement_KTP_1_row_1_conditions tooltip = EDG_KTP_achievement_brotherhood_of_orders_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_KTP_achievement_brotherhood_of_orders_decision_flag } } }
+	trigger = { EDG_KTP_achievement_brotherhood_of_orders_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_KTP_1_row_1_status potential = { } }
+custom_icon = { name = EDG_achievement_KTP_1_row_1_filled potential = { from = { has_country_flag = EDG_KTP_achievement_brotherhood_of_orders_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_KTP_2_row_2_conditions tooltip = EDG_KTP_achievement_remember_the_old_days_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_KTP_achievement_remember_the_old_days_decision_flag } } }
+	trigger = { EDG_KTP_achievement_remember_the_old_days_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_KTP_2_row_2_status potential = { } }
+custom_icon = { name = EDG_achievement_KTP_2_row_2_filled potential = { from = { has_country_flag = EDG_KTP_achievement_remember_the_old_days_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_KTP_3_row_3_conditions tooltip = EDG_KTP_achievement_how_many_divisions_does_the_pope_have_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_KTP_achievement_how_many_divisions_does_the_pope_have_decision_flag } } }
+	trigger = { EDG_KTP_achievement_how_many_divisions_does_the_pope_have_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_KTP_3_row_3_status potential = { } }
+custom_icon = { name = EDG_achievement_KTP_3_row_3_filled potential = { from = { has_country_flag = EDG_KTP_achievement_how_many_divisions_does_the_pope_have_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_KTP_4_row_4_conditions tooltip = EDG_KTP_achievement_black_friday_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_KTP_achievement_black_friday_decision_flag } } }
+	trigger = { EDG_KTP_achievement_black_friday_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_KTP_4_row_4_status potential = { } }
+custom_icon = { name = EDG_achievement_KTP_4_row_4_filled potential = { from = { has_country_flag = EDG_KTP_achievement_black_friday_decision_flag } } }
+custom_window = { name = EDG_achievement_KTP_offset_1 potential = { from = { is_variable_equal = { which = EDG_achievement_offset value = 1 } } } }
+custom_button = {
+	name = EDG_achievement_KTP_2_row_1_conditions tooltip = EDG_KTP_achievement_remember_the_old_days_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_KTP_achievement_remember_the_old_days_decision_flag } } }
+	trigger = { EDG_KTP_achievement_remember_the_old_days_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_KTP_2_row_1_status potential = { } }
+custom_icon = { name = EDG_achievement_KTP_2_row_1_filled potential = { from = { has_country_flag = EDG_KTP_achievement_remember_the_old_days_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_KTP_3_row_2_conditions tooltip = EDG_KTP_achievement_how_many_divisions_does_the_pope_have_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_KTP_achievement_how_many_divisions_does_the_pope_have_decision_flag } } }
+	trigger = { EDG_KTP_achievement_how_many_divisions_does_the_pope_have_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_KTP_3_row_2_status potential = { } }
+custom_icon = { name = EDG_achievement_KTP_3_row_2_filled potential = { from = { has_country_flag = EDG_KTP_achievement_how_many_divisions_does_the_pope_have_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_KTP_4_row_3_conditions tooltip = EDG_KTP_achievement_black_friday_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_KTP_achievement_black_friday_decision_flag } } }
+	trigger = { EDG_KTP_achievement_black_friday_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_KTP_4_row_3_status potential = { } }
+custom_icon = { name = EDG_achievement_KTP_4_row_3_filled potential = { from = { has_country_flag = EDG_KTP_achievement_black_friday_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_KTP_5_row_4_conditions tooltip = EDG_KTP_achievement_back_in_business_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_KTP_achievement_back_in_business_decision_flag } } }
+	trigger = { EDG_KTP_achievement_back_in_business_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_KTP_5_row_4_status potential = { } }
+custom_icon = { name = EDG_achievement_KTP_5_row_4_filled potential = { from = { has_country_flag = EDG_KTP_achievement_back_in_business_decision_flag } } }
+custom_window = { name = EDG_achievement_KTP_offset_2 potential = { from = { is_variable_equal = { which = EDG_achievement_offset value = 2 } } } }
+custom_button = {
+	name = EDG_achievement_KTP_3_row_1_conditions tooltip = EDG_KTP_achievement_how_many_divisions_does_the_pope_have_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_KTP_achievement_how_many_divisions_does_the_pope_have_decision_flag } } }
+	trigger = { EDG_KTP_achievement_how_many_divisions_does_the_pope_have_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_KTP_3_row_1_status potential = { } }
+custom_icon = { name = EDG_achievement_KTP_3_row_1_filled potential = { from = { has_country_flag = EDG_KTP_achievement_how_many_divisions_does_the_pope_have_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_KTP_4_row_2_conditions tooltip = EDG_KTP_achievement_black_friday_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_KTP_achievement_black_friday_decision_flag } } }
+	trigger = { EDG_KTP_achievement_black_friday_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_KTP_4_row_2_status potential = { } }
+custom_icon = { name = EDG_achievement_KTP_4_row_2_filled potential = { from = { has_country_flag = EDG_KTP_achievement_black_friday_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_KTP_5_row_3_conditions tooltip = EDG_KTP_achievement_back_in_business_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_KTP_achievement_back_in_business_decision_flag } } }
+	trigger = { EDG_KTP_achievement_back_in_business_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_KTP_5_row_3_status potential = { } }
+custom_icon = { name = EDG_achievement_KTP_5_row_3_filled potential = { from = { has_country_flag = EDG_KTP_achievement_back_in_business_decision_flag } } }
+custom_button = {
+	name = EDG_achievement_KTP_6_row_4_conditions tooltip = EDG_KTP_achievement_no_old_man_of_the_mountain_decision_title
+	potential = { from = { NOT = { has_country_flag = EDG_KTP_achievement_no_old_man_of_the_mountain_decision_flag } } }
+	trigger = { EDG_KTP_achievement_no_old_man_of_the_mountain_met = yes hidden_trigger = { always = no } }
+	effect = { }
+}
+custom_text_box = { name = EDG_achievement_KTP_6_row_4_status potential = { } }
+custom_icon = { name = EDG_achievement_KTP_6_row_4_filled potential = { from = { has_country_flag = EDG_KTP_achievement_no_old_man_of_the_mountain_decision_flag } } }
+
+# Independent of the settings page. Closing a card only advances the queue.
+custom_window = {
+	name = EDG_achievement_notice
+	potential = { from = { ai = no has_country_flag = EDG_achievement_notice_active } }
+}
+custom_button = {
+	name = EDG_achievement_notice_close tooltip = "CLOSE"
+	potential = { }
+	trigger = { hidden_trigger = { has_country_flag = EDG_achievement_notice_active } }
+	effect = { hidden_effect = { EDG_next_achievement_notice = yes } }
+}
+custom_window = { name = EDG_achievement_FDM_1_notice potential = { from = { has_country_flag = EDG_FDM_achievement_Fatima_reborn_showing } } }
+custom_window = { name = EDG_achievement_FDM_2_notice potential = { from = { has_country_flag = EDG_FDM_achievement_all_under_anlah_showing } } }
+custom_window = { name = EDG_achievement_FDM_3_notice potential = { from = { has_country_flag = EDG_FDM_achievement_overlord_bavaria_showing } } }
+custom_window = { name = EDG_achievement_FDM_4_notice potential = { from = { has_country_flag = EDG_FDM_achievement_anti_fatimid_alliance_showing } } }
+custom_window = { name = EDG_achievement_FDM_5_notice potential = { from = { has_country_flag = EDG_FDM_achievement_overlord_mazandaran_showing } } }
+custom_window = { name = EDG_achievement_FDM_6_notice potential = { from = { has_country_flag = EDG_FDM_achievement_overlord_byzantine_showing } } }
+custom_window = { name = EDG_achievement_FDM_7_notice potential = { from = { has_country_flag = EDG_FDM_achievement_iberian_unifier_showing } } }
+custom_window = { name = EDG_achievement_LBV_1_notice potential = { from = { has_country_flag = EDG_BAV_achievement_louis_iv_ambition_showing } } }
+custom_window = { name = EDG_achievement_LBV_2_notice potential = { from = { has_country_flag = EDG_BAV_achievement_1000k_income_showing } } }
+custom_window = { name = EDG_achievement_LBV_3_notice potential = { from = { has_country_flag = EDG_BAV_achievement_all_grain_showing } } }
+custom_window = { name = EDG_achievement_LBV_4_notice potential = { from = { has_country_flag = EDG_BAV_achievement_ba_vs_ba_showing } } }
+custom_window = { name = EDG_achievement_LBV_5_notice potential = { from = { has_country_flag = EDG_BAV_achievement_milan_treaty_showing } } }
+custom_window = { name = EDG_achievement_LBV_6_notice potential = { from = { has_country_flag = EDG_BAV_achievement_i_admire_your_bravery_showing } } }
+custom_window = { name = EDG_achievement_LBV_7_notice potential = { from = { has_country_flag = EDG_BAV_achievement_westphalian_treaty_showing } } }
+custom_window = { name = EDG_achievement_LBV_8_notice potential = { from = { has_country_flag = EDG_BAV_achievement_who_the_hell_are_you_showing } } }
+custom_window = { name = EDG_achievement_TAB_1_notice potential = { from = { has_country_flag = EDG_TAB_achievement_sacred_fire_rekindled_showing } } }
+custom_window = { name = EDG_achievement_TAB_2_notice potential = { from = { has_country_flag = EDG_TAB_achievement_my_tag_is_better_than_danxiaoguqaqs_showing } } }
+custom_window = { name = EDG_achievement_TAB_3_notice potential = { from = { has_country_flag = EDG_TAB_achievement_si_lan_ma_ly_showing } } }
+custom_window = { name = EDG_achievement_TAB_4_notice potential = { from = { has_country_flag = EDG_TAB_achievement_vlashokriti_showing } } }
+custom_window = { name = EDG_achievement_TAB_5_notice potential = { from = { has_country_flag = EDG_TAB_achievement_ultimate_insult_showing } } }
+custom_window = { name = EDG_achievement_TAB_6_notice potential = { from = { has_country_flag = EDG_TAB_achievement_are_you_kidding_me_showing } } }
+custom_window = { name = EDG_achievement_TAB_7_notice potential = { from = { has_country_flag = EDG_TAB_achievement_hi_this_is_me_showing } } }
+custom_window = { name = EDG_achievement_TAB_8_notice potential = { from = { has_country_flag = EDG_TAB_achievement_top_and_last_defense_showing } } }
+custom_window = { name = EDG_achievement_TAB_9_notice potential = { from = { has_country_flag = EDG_TAB_achievement_as_i_have_always_been_showing } } }
+custom_window = { name = EDG_achievement_TAB_10_notice potential = { from = { has_country_flag = EDG_TAB_achievement_the_long_road_home_showing } } }
+custom_window = { name = EDG_achievement_TAB_11_notice potential = { from = { has_country_flag = EDG_TAB_achievement_now_i_become_the_emperor_showing } } }
+custom_window = { name = EDG_achievement_TAB_12_notice potential = { from = { has_country_flag = EDG_TAB_achievement_xibei_sanma_showing } } }
+custom_window = { name = EDG_achievement_TAB_13_notice potential = { from = { has_country_flag = EDG_TAB_achievement_zan_de_dynasty_showing } } }
+custom_window = { name = EDG_achievement_KTP_1_notice potential = { from = { has_country_flag = EDG_KTP_achievement_brotherhood_of_orders_showing } } }
+custom_window = { name = EDG_achievement_KTP_2_notice potential = { from = { has_country_flag = EDG_KTP_achievement_remember_the_old_days_showing } } }
+custom_window = { name = EDG_achievement_KTP_3_notice potential = { from = { has_country_flag = EDG_KTP_achievement_how_many_divisions_does_the_pope_have_showing } } }
+custom_window = { name = EDG_achievement_KTP_4_notice potential = { from = { has_country_flag = EDG_KTP_achievement_black_friday_showing } } }
+custom_window = { name = EDG_achievement_KTP_5_notice potential = { from = { has_country_flag = EDG_KTP_achievement_back_in_business_showing } } }
+custom_window = { name = EDG_achievement_KTP_6_notice potential = { from = { has_country_flag = EDG_KTP_achievement_no_old_man_of_the_mountain_showing } } }

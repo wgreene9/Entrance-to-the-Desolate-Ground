@@ -4891,9 +4891,18 @@ EDG_DMR_5 = {
 			}
 		}
 		effect = {
-			every_owned_province = {
-				add_local_autonomy = -100
-				add_nationalism = -10
+			custom_tooltip = give_all_province_the_modifier_tooltip
+			tooltip = {
+				capital_scope = {
+					add_local_autonomy = -100
+					add_nationalism = -10
+				}
+			}
+			hidden_effect = {
+				every_owned_province = {
+					add_local_autonomy = -100
+					add_nationalism = -10
+				}
 			}
 			custom_tooltip = EDG_SPACE_TT
 			custom_tooltip = EDG_TOV_unfinished_business_TT

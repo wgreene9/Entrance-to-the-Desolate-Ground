@@ -303,7 +303,6 @@ papal_subjugation = {
 		overlord_of = PAP
 		NOT = { tag = ITA }
 		NOT = { tag = HLR }
-		NOT = { has_country_flag =  EDG_Legally_holding_Rome_flag }
 		if = {
 			limit = {
 				is_emperor = yes
@@ -327,10 +326,6 @@ papal_subjugation = {
 				}
 				NOT = { hre_reform_passed = privilegia_de_non_appelando }
 			}
-		}
-		custom_trigger_tooltip = {
-			tooltip = no_dip_malus_reward_tt
-			NOT = { has_country_flag = general_flag_for_FU_Rome_flag }			
 		}
 	}
 

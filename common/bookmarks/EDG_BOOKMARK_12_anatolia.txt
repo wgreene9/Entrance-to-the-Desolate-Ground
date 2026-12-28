@@ -1,0 +1,10 @@
+bookmark = {
+	name = "EDG_BOOKMARK_ANATOLIA"
+	desc = "EDG_BOOKMARK_ANATOLIA_DESC"
+	date = 1444.11.11
+	center = 319	# MEN
+
+	country = SUG	# 1.175
+	country = KNI	# 1.187
+	country = MEN	# 1.210
+}

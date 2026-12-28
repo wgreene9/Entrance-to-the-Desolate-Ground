@@ -1,0 +1,12 @@
+bookmark = {
+	name = "EDG_BOOKMARK_SOUTH_GERMANY"
+	desc = "EDG_BOOKMARK_SOUTH_GERMANY_DESC"
+	date = 1444.11.11
+	center = 72	# WUR
+
+	country = WUR	# 1.070
+	country = SWI	# 1.130
+	country = H02	# 1.248
+	country = FRN	# 1.281
+	country = LBV	# 1.294
+}

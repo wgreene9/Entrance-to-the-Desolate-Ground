@@ -1,4 +1,4 @@
-version = "1.314.1"
+version = "1.315"
 
 tags = {
 	"Alternative History"

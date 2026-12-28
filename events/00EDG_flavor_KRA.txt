@@ -46,6 +46,11 @@ country_event = {
 		name = "EDG_flavor_KRA.1.aa"
 		ai_chance = {
 			factor = 5
+			modifier = {
+				factor = 0
+				ai = yes
+				has_global_flag = EDG_route_MAZ_divide
+			}
 		}
 		set_government_rank = 2
 		if = {
@@ -94,6 +99,11 @@ country_event = {
 		name = "EDG_flavor_KRA.1.bb"
 		ai_chance = {
 			factor = 10
+			modifier = {
+				factor = 0
+				ai = yes
+				has_global_flag = EDG_route_MAZ_unite
+			}
 		}
 		if = {
 			limit = {

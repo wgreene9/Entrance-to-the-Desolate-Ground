@@ -9,6 +9,7 @@ estate_burghers_enforced_interfaith_dialogue = {
 			NOT = { religion = root }
 		}
 		OR = {
+			has_country_flag = orm_unlock_enforced_interfaith_dialogue
 			has_estate_privilege = estate_burghers_enforced_interfaith_dialogue
 			NOT = { has_estate = estate_dhimmi }
 		}

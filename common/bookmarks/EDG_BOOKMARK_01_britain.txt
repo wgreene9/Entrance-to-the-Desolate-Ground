@@ -1,0 +1,12 @@
+bookmark = {
+	name = "EDG_BOOKMARK_BRITAIN"
+	desc = "EDG_BOOKMARK_BRITAIN_DESC"
+	date = 1444.11.11
+	center = 248	# SCO
+
+	country = SCO	# 1.058
+	country = ENG	# 1.189
+	country = LST	# 1.287
+	country = DBY	# 1.287
+	country = DOS	# 1.287
+}

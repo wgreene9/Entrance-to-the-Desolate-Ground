@@ -1,5 +1,6 @@
 merc_rig_TEU_kinght = {
 	regiments_per_development = 0.1
+	max_size = 40
 	home_province = 38
 	cavalry_weight = 1.0
 	sprites = { dlc040_kni_sprite_pack westerngfx_sprite_pack }
@@ -24,6 +25,7 @@ merc_rig_TEU_kinght = {
 }
 merc_rig_LIV_kinght = {
 	regiments_per_development = 0.1
+	max_size = 40
 	home_province = 38
 	cavalry_weight = 0.5
 	sprites = { dlc040_kni_sprite_pack westerngfx_sprite_pack }
@@ -47,6 +49,7 @@ merc_rig_LIV_kinght = {
 }
 merc_rig_KNI_kinght = {
 	regiments_per_development = 0.1
+	max_size = 40
 	home_province = 38
 	artillery_weight = 0.3
 	cavalry_weight = 0.2
@@ -71,6 +74,7 @@ merc_rig_KNI_kinght = {
 }
 merc_rig_KTP_kinght = {
 	regiments_per_development = 0.1
+	max_size = 40
 	home_province = 38
 	cavalry_weight = 0.8
 	artillery_weight = 0.2
@@ -93,6 +97,7 @@ merc_rig_KTP_kinght = {
 }
 merc_rig_riga_holy_kinght = {
 	regiments_per_development = 0.1
+	max_size = 40
 	home_province = 38
 	cavalry_weight = 0.6
 	artillery_weight = 0.4

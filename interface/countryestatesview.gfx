@@ -38,7 +38,7 @@ spriteTypes = {
 					
 	spriteType = {
 		name = "GFX_estate_privileges_entry"
-		texturefile = "gfx/interface/estate_interface/estate_privileges_entry.dds"
+		texturefile = "gfx/interface/estate_interface/estate_privilege_entry.dds"
 	}
 	
 	spriteType = {
@@ -680,10 +680,6 @@ spriteTypes = {
 		texturefile = "gfx/interface/privileges/privilege_force_limit.dds"
 	}
 
-	spriteType = {
-		name = "privilege_admin_power"
-		texturefile = "gfx/interface/privileges/privilege_admin_power.dds"
-	}
 
 	spriteType = {
 		name = "privilege_janissaries"
@@ -841,10 +837,6 @@ spriteTypes = {
 		texturefile = "gfx/interface/privileges/privilege_military.dds"
 	}
 
-	spriteType = {
-		name = "privilege_admin_power"
-		texturefile = "gfx/interface/privileges/privilege_admin_power.dds"
-	}
 
 	spriteType = {
 		name = "privilege_land_rights"
@@ -856,20 +848,12 @@ spriteTypes = {
 		texturefile = "gfx/interface/privileges/privilege_missionary.dds"
 	}
 
-	spriteType = {
-		name = "privilege_army_professionalism"
-		texturefile = "gfx/interface/privileges/privilege_army_professionalism.dds"
-	}
 
 	spriteType = {
 		name = "privilege_royal_rule"
 		texturefile = "gfx/interface/privileges/privilege_royal_rule.dds"
 	}
 
-	spriteType = {
-		name = "privilege_army_tradition"
-		texturefile = "gfx/interface/privileges/privilege_army_tradition.dds"
-	}
 
 	spriteType = {
 		name = "privilege_religious"
@@ -1087,10 +1071,6 @@ spriteTypes = {
 		texturefile = "gfx/interface/privileges/privilege_mayan_canoes.dds"
 	}
 	spriteType = {
-		name = "privilege_nomadic_tolerance"
-		texturefile = "gfx/interface/privileges/privilege_nomadic_tolerance.dds"
-	}
-	spriteType = {
 		name = "privilege_mayan_crown"
 		texturefile = "gfx/interface/privileges/privilege_mayan_crown.dds"
 	}
@@ -1098,10 +1078,6 @@ spriteTypes = {
 	spriteType = {
 		name = "privilege_monopoly_of_cocoa"
 		texturefile = "gfx/interface/privileges/privilege_monopoly_of_cocoa.dds"
-	}
-	spriteType = {
-		name = "privilege_nomadic_tolerance"
-		texturefile = "gfx/interface/privileges/privilege_nomadic_tolerance.dds"
 	}
 	spriteType = {
 		name = "privilege_states"

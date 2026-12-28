@@ -91,7 +91,7 @@ spriteTypes = {
 
 	spriteType = {
 		name = "EDG_RMG_event_1"
-	    texturefile = "gfx//event_pictures//EDG_RMG_event_1.dds"
+	    texturefile = "gfx//event_pictures//EDG_RMG_event_2.dds"
 		alwaystransparent = yes
 	}
 	spriteType = {

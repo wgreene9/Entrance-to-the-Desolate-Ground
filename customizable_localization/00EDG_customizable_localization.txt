@@ -568,58 +568,6 @@ defined_text = {
 	text = { localisation_key = EDG_flavorFRA_reform_0_t_0 }
 }
 defined_text = {
-	name = EDG_flavorDEBUG_MODE_2_desc_1
-	random = no
-	text = {
-		localisation_key = EDG_flavorDEBUG_MODE_2_desc_1_yes
-		trigger = {
-			OR = {
-				tag = BUL
-				tag = AEL
-				tag = MRK
-				tag = WUR
-				tag = SCO
-				tag = ARL
-				tag = VOL
-				tag = ZAZ
-				tag = SMO
-				tag = CBI
-				tag = CDC
-				tag = RIG
-				tag = CAS
-				tag = BDH
-				tag = GAL
-				tag = ASU
-				tag = SVL
-				tag = LER
-				tag = APU
-				tag = CBI
-				tag = PUA
-				tag = VOL
-				tag = ZAZ
-				tag = AKK
-				tag = TVE
-			}
-		}
-	}
-	text = {
-		localisation_key = EDG_flavorDEBUG_MODE_2_desc_1_no
-		trigger = { }
-	}
-}
-defined_text = {
-	name = EDG_flavorDEBUG_MODE_2_desc_2
-	random = no
-	text = {
-		localisation_key = EDG_flavorDEBUG_MODE_2_desc_2_yes
-		trigger = { }
-	}
-	text = {
-		localisation_key = EDG_flavorDEBUG_MODE_2_desc_2_no
-		trigger = { }
-	}
-}
-defined_text = {
 	name = EDG_flavor_BUL_Mission_9_a_tt
 	random = no
 	text = {

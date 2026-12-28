@@ -149,7 +149,7 @@ country_event = {#尘埃落地
 	}
 	desc = "EDG_MRK_civil_war_2_event_2_d1"
   }
-  picture = REIREUTION_eventPicture
+  picture = REVOLUTION_eventPicture
   fire_only_once = yes
   is_triggered_only = yes
   fire_only_once = yes

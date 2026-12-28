@@ -968,6 +968,27 @@ EDG_PER_Shahanshah_decree_in_10_years_effect = {
 	}
 	custom_tooltip = EDG_SPACE_TT
 }
+# Country scope. Run after releases and any bookkeeping for newly released countries.
+# Optional limit restricts the provinces affected by a regional settlement.
+EDG_return_cores_to_existing_countries = {
+	every_owned_province = {
+		limit = {
+			is_capital = no
+			[[limit]
+				$limit$
+			]
+		}
+		random_core_country = {
+			limit = {
+				exists = yes
+				# PREV is the province. Inside it PREV is the candidate country.
+				PREV = { NOT = { owned_by = PREV } }
+			}
+			PREV = { cede_province = PREV }
+		}
+	}
+}
+
 EDG_lost_all_core_effect = {
 	custom_tooltip = EDG_lost_all_core_effect_tt
 	hidden_effect = {
@@ -1247,319 +1268,29 @@ EDG_add_or_extend_TTS_raising_mission_modifier_25_years_effect = {
 		}
 	}
 }
-EDG_DEBUG_remove_tag_effect_1 = {
-	hidden_effect = {
-		north_america_superregion = {
-			limit = {
-				NOT = { is_core = ROOT }
-				NOT = { is_permanent_claim = ROOT }
-			}
-			decolonize = yes
-			change_native_size = 10
-			native_ferocity = 4
-			native_hostileness = 9
-		}
-		brazil_region = {
-			limit = {
-				NOT = { is_core = ROOT }
-				NOT = { is_permanent_claim = ROOT }
-			}
-			decolonize = yes
-			change_native_size = 10
-			native_ferocity = 4
-			native_hostileness = 9
-		}
-		east_indies_superregion = {
-			limit = {
-				NOT = { is_core = ROOT }
-				NOT = { is_permanent_claim = ROOT }
-			}
-			decolonize = yes
-			change_native_size = 10
-			native_ferocity = 4
-			native_hostileness = 9
-		}
-		far_east_superregion = {
-			limit = {
-				NOT = { is_core = ROOT }
-				NOT = { is_permanent_claim = ROOT }
-			}
-			decolonize = yes
-			change_native_size = 10
-			native_ferocity = 4
-			native_hostileness = 9
-		}
-		australia_region = {
-			limit = {
-				NOT = { is_core = ROOT }
-				NOT = { is_permanent_claim = ROOT }
-			}
-			decolonize = yes
-			change_native_size = 10
-			native_ferocity = 4
-			native_hostileness = 9
-		}
-		andes_superregion = {
-			limit = { owner = { culture_group = andean_group } }
-			add_core = CSU
-			cede_province = CSU
-		}
-		# 	kongo_region = {
-		# 		limit = {
-		# 			owner = { culture_group = kongo_group NOT = { tag = KON } }
-		# 		}
-		# 		#add_core = KON cede_province = KON
-		# 		decolonize = yes
-		#   change_native_size = 60
-		#   native_ferocity = 4
-		#   native_hostileness = 9
-		# 	}
-		# 	central_africa_region = {
-		# 		limit = {
-		# 			owner = { culture_group = kongo_group NOT = { tag = KON } }
-		# 		}
-		# 		#add_core = KON cede_province = KON
-		# 		decolonize = yes
-		#   change_native_size = 60
-		#   native_ferocity = 4
-		#   native_hostileness = 9
-		# 	}
-		mexico_region = {
-			limit = { owner = { technology_group = mesoamerican } }
-			add_core = AZT
-			cede_province = AZT
-		}
-		mexico_region = {
-			limit = { base_manpower = 2 }
-			add_base_manpower = -1
-		}
-		mexico_region = {
-			limit = { base_production = 2 }
-			add_base_production = -1
-		}
-		mexico_region = {
-			limit = { base_tax = 2 }
-			add_base_tax = -1
-		}
-		east_africa_region = {
-			limit = { #owner = { technology_group = east_african }
-				NOT = { owned_by = ZAN }
-			}
-			#add_core = ZAN cede_province = ZAN
-			decolonize = yes
-			change_native_size = 60
-			native_ferocity = 4
-			native_hostileness = 9
-		}
-		east_africa_region = {
-			limit = { base_manpower = 2 }
-			add_base_manpower = -1
-		}
-		east_africa_region = {
-			limit = { base_production = 2 }
-			add_base_production = -1
-		}
-		east_africa_region = {
-			limit = { base_tax = 2 }
-			add_base_tax = -1
-		}
-		central_africa_region = {
-			limit = { owner = { culture_group = great_lakes_group } }
-			add_core = BNY
-			cede_province = BNY
-		}
-		niger_region = {
-			limit = { owner = { culture_group = west_african } }
-			add_core = MAL
-			cede_province = MAL
-		}
-		east_africa_region = {
-			limit = { owner = { culture_group = southern_african } }
-			add_core = ZIM
-			cede_province = ZIM
-		}
-		central_america_region = {
-			limit = { owner = { culture_group = maya } }
-			add_core = CNP
-			cede_province = CNP
-		}
-		#BEI = {
-		# SMB = { every_owned_province = { decolonize = yes
-		# change_native_size = 60
-		# native_ferocity = 4
-		# native_hostileness = 9 } }
-		# BNJ = { every_owned_province = { decolonize = yes
-		# change_native_size = 60
-		# native_ferocity = 4
-		# native_hostileness = 9 } }
-		# KUT = { every_owned_province = { decolonize = yes
-		# change_native_size = 60
-		# native_ferocity = 4
-		# native_hostileness = 9 } }
-		# BEU = { every_owned_province = { decolonize = yes
-		# change_native_size = 60
-		# native_ferocity = 4
-		# native_hostileness = 9 } }
-		# MKS = { every_owned_province = { decolonize = yes
-		# change_native_size = 60
-		# native_ferocity = 4
-		# native_hostileness = 9 } }
-		# BNE = { every_owned_province = { decolonize = yes
-		# change_native_size = 60
-		# native_ferocity = 4
-		# native_hostileness = 9 } }
-		# LUW = { every_owned_province = { decolonize = yes
-		# change_native_size = 60
-		# native_ferocity = 4
-		# native_hostileness = 9 } }
-		# BTN = { every_owned_province = { decolonize = yes
-		# change_native_size = 60
-		# native_ferocity = 4
-		# native_hostileness = 9 } }
-		#}
-		MLC = {
-			inherit = PAH
-			inherit = PAT
-			inherit = KEL
-			inherit = KED
-			every_owned_province = {
-				limit = { base_manpower = 2 }
-				add_base_manpower = -1
-			}
-			every_owned_province = {
-				limit = { base_production = 2 }
-				add_base_production = -1
-			}
-			every_owned_province = {
-				limit = { base_tax = 2 }
-				add_base_tax = -1
+
+# 首次确认游戏规则后打开欢迎页。
+EDG_welcome_begin = {
+	set_country_flag = EDG_welcome_visible
+}
+
+# 两个清除选项共用的范围。美洲在地图上分为北美洲和南美洲。
+EDG_welcome_clear_shared_regions = {
+	every_province = {
+		limit = {
+			is_empty = no
+			OR = {
+				continent = north_america
+				continent = south_america
+				continent = oceania
+				superregion = east_indies_superregion
+				AND = {
+					superregion = southern_africa_superregion
+					# 保留基尔瓦开局八省，供埃塞俄比亚完成东非任务。
+					NOT = { owned_by = ZAN }
+				}
 			}
 		}
-		SAK = {
-			inherit = PLB
-			inherit = JMB
-			inherit = DLI
-			inherit = PSA
-			inherit = ATJ
-			inherit = BRS
-			inherit = IND
-			inherit = PGR
-			every_owned_province = {
-				limit = { base_manpower = 2 }
-				add_base_manpower = -1
-			}
-			every_owned_province = {
-				limit = { base_production = 2 }
-				add_base_production = -1
-			}
-			every_owned_province = {
-				limit = { base_tax = 2 }
-				add_base_tax = -1
-			}
-		}
-		#MIN = {
-		TDO = {
-			every_owned_province = {
-				decolonize = yes
-				change_native_size = 60
-				native_ferocity = 4
-				native_hostileness = 9
-			}
-		}
-		MAS = {
-			every_owned_province = {
-				decolonize = yes
-				change_native_size = 60
-				native_ferocity = 4
-				native_hostileness = 9
-			}
-		}
-		MGB = {
-			every_owned_province = {
-				decolonize = yes
-				change_native_size = 60
-				native_ferocity = 4
-				native_hostileness = 9
-			}
-		}
-		SUL = {
-			every_owned_province = {
-				decolonize = yes
-				change_native_size = 60
-				native_ferocity = 4
-				native_hostileness = 9
-			}
-		}
-		TER = {
-			every_owned_province = {
-				decolonize = yes
-				change_native_size = 60
-				native_ferocity = 4
-				native_hostileness = 9
-			}
-		}
-		#}
-		#AIR = {
-		# KBO = { every_owned_province = { decolonize = yes
-		# change_native_size = 60
-		# native_ferocity = 4
-		# native_hostileness = 9 } }
-		# KTS = { every_owned_province = { decolonize = yes
-		# change_native_size = 60
-		# native_ferocity = 4
-		# native_hostileness = 9 } }
-		# KAN = { every_owned_province = { decolonize = yes
-		# change_native_size = 60
-		# native_ferocity = 4
-		# native_hostileness = 9 } }
-		# WAD = { every_owned_province = { decolonize = yes
-		# change_native_size = 60
-		# native_ferocity = 4
-		# native_hostileness = 9 } }
-		# YAO = { every_owned_province = { decolonize = yes
-		# change_native_size = 60
-		# native_ferocity = 4
-		# native_hostileness = 9 } }
-		#}
-		AVA = {
-			inherit = MYA
-			inherit = KAL
-			inherit = MNI
-			inherit = HSI
-			inherit = MPA
-			inherit = TAU
-			inherit = BPR
-			every_owned_province = {
-				limit = { base_manpower = 2 }
-				add_base_manpower = -1
-			}
-			every_owned_province = {
-				limit = { base_production = 2 }
-				add_base_production = -1
-			}
-			every_owned_province = {
-				limit = { base_tax = 2 }
-				add_base_tax = -1
-			}
-		}
-		BNG = {
-			inherit = TPR
-			inherit = KAC
-			inherit = MLB
-			inherit = ARK
-			inherit = KMR
-			every_owned_province = {
-				limit = { base_manpower = 2 }
-				add_base_manpower = -1
-			}
-			every_owned_province = {
-				limit = { base_production = 2 }
-				add_base_production = -1
-			}
-			every_owned_province = {
-				limit = { base_tax = 2 }
-				add_base_tax = -1
-			}
-		}
+		decolonize = yes
 	}
 }

@@ -1,0 +1,275 @@
+# Only the current tag or a continuation of its own campaign can display a list.
+# In particular, forming BAV or ERS from another start does not grant achievements.
+EDG_achievements_FDM = { tag = FDM }
+EDG_achievements_LBV = {
+	OR = {
+		tag = LBV
+		AND = { was_tag = LBV OR = { tag = BAV tag = GER } }
+	}
+}
+EDG_achievements_TAB = {
+	OR = {
+		tag = TAB
+		AND = { was_tag = TAB OR = { tag = ERS tag = PER tag = YUA tag = MGE } }
+	}
+}
+EDG_achievements_KTP = {
+	OR = {
+		tag = KTP
+		AND = { was_tag = KTP tag = FRK }
+	}
+}
+
+EDG_has_achievements = {
+	OR = {
+		EDG_achievements_FDM = yes
+		EDG_achievements_LBV = yes
+		EDG_achievements_TAB = yes
+		EDG_achievements_KTP = yes
+	}
+}
+
+# Original decision conditions, shared by automatic checks and the requirements tooltips.
+EDG_FDM_achievement_Fatima_reborn_met = {
+	NOT = { is_date = 1454.11.12 }
+	custom_trigger_tooltip = {
+		tooltip = EDG_FDM_path_of_rebirth_disaster_ended_tt_1
+		has_country_flag = EDG_FDM_path_of_rebirth_disaster_ended_flag_1
+	}
+}
+
+EDG_FDM_achievement_all_under_anlah_met = {
+	current_age = age_of_discovery
+	all_country = {
+		OR = {
+			religion = shiite
+			NOT = { religion_group = muslim }
+		}
+	}
+}
+
+EDG_FDM_achievement_overlord_bavaria_met = {
+	OR = {
+		overlord_of = LBV
+		overlord_of = BAV
+	}
+}
+
+EDG_FDM_achievement_anti_fatimid_alliance_met = {
+	is_in_war = {
+		defender_leader = FDM
+		casus_belli = cb_super_badboy
+		war_score = 50
+	}
+}
+
+EDG_FDM_achievement_overlord_mazandaran_met = { overlord_of = TAB }
+
+EDG_FDM_achievement_overlord_byzantine_met = { overlord_of = BYZ }
+
+EDG_FDM_achievement_iberian_unifier_met = {
+	custom_trigger_tooltip = {
+		tooltip = FOI_FOI_unify_iberia_country
+		has_country_flag = FOI_unify_iberia_country_flag
+	}
+}
+
+EDG_BAV_achievement_louis_iv_ambition_met = {
+	calc_true_if = {
+		amount = 30
+		dynasty = ROOT
+	}
+}
+
+EDG_BAV_achievement_1000k_income_met = { treasury = 1000000 }
+
+EDG_BAV_achievement_all_grain_met = {
+	custom_trigger_tooltip = {
+		tooltip = EDG_BAV_achievement_all_grain_decision_tt
+		all_province = {
+			OR = {
+				NOT = { trade_goods = grain }
+				country_or_non_sovereign_subject_holds = ROOT
+			}
+		}
+	}
+}
+
+EDG_BAV_achievement_ba_vs_ba_met = { overlord_of = BDX }
+
+EDG_BAV_achievement_milan_treaty_met = {
+	consort_culture = lombard
+	senior_union_with = MLO
+}
+
+EDG_BAV_achievement_i_admire_your_bravery_met = {
+	NOT = { tag = BAV }
+	exists = FKN
+	has_won_war_against = { who = FKN }
+}
+
+EDG_BAV_achievement_westphalian_treaty_met = {
+	is_emperor = yes
+	hre_religion_treaty = yes
+	custom_trigger_tooltip = {
+		tooltip = EDG_BAV_achievement_westphalian_treaty_decision_tt
+		all_province = {
+			OR = {
+				is_part_of_hre = no
+				AND = {
+					religion_group = christian
+					NOT = { religion = catholic }
+				}
+			}
+		}
+	}
+}
+
+EDG_BAV_achievement_who_the_hell_are_you_met = {
+	custom_trigger_tooltip = {
+		tooltip = EDG_BAV_achievement_who_the_hell_are_you_decision_tt
+		NOT = { exists = FDM }
+		has_global_flag = EDG_FDM_died_global_flag
+		any_country = {
+			has_opinion_modifier = {
+				who = PAP
+				modifier = EDG_flavor_caliphate_kill_opinion_modifier
+			}
+		}
+		has_won_war_against = { who = FDM }
+	}
+}
+
+EDG_TAB_achievement_sacred_fire_rekindled_met = {
+	tag = ERS
+	has_global_flag = mission_EDGERSmission_237_1_1_global_flag
+}
+
+EDG_TAB_achievement_my_tag_is_better_than_danxiaoguqaqs_met = {
+	OR = {
+		overlord_of = LBV
+		overlord_of = BAV
+	}
+}
+
+EDG_TAB_achievement_si_lan_ma_ly_met = {
+	overlord_of = SIC
+	SIC = { owns_all_provinces = { culture = greek } }
+}
+
+EDG_TAB_achievement_vlashokriti_met = { mission_completed = EDG_ERS_mission_2_11_1 }
+
+EDG_TAB_achievement_ultimate_insult_met = {
+	capital = 118
+	capital_scope = { culture = mazandarani }
+}
+
+EDG_TAB_achievement_are_you_kidding_me_met = {
+	china_superregion = {
+		type = all
+		owned_by = TNG
+	}
+}
+
+EDG_TAB_achievement_hi_this_is_me_met = { owns_core_province = 186 }
+
+EDG_TAB_achievement_top_and_last_defense_met = {
+	check_variable = {
+		which = total_land_units_killed
+		value = 1000000
+	}
+}
+
+EDG_TAB_achievement_as_i_have_always_been_met = {
+	tag = ERS
+	estate_influence = {
+		estate = estate_nobles
+		influence = 100
+	}
+}
+
+EDG_TAB_achievement_the_long_road_home_met = { owns_core_province = 1829 }
+
+EDG_TAB_achievement_now_i_become_the_emperor_met = {
+	government_rank = 3
+	british_isles_region = {
+		type = all
+		owned_by = ROOT
+		is_core = ROOT
+	}
+}
+
+EDG_TAB_achievement_xibei_sanma_met = {
+	overlord_of = FDM
+	overlord_of = MJO
+	overlord_of = MAM
+}
+
+EDG_TAB_achievement_zan_de_dynasty_met = {
+	any_country = {
+		culture_group = germanic
+		has_opinion = {
+			who = ROOT
+			value = 200
+		}
+	}
+}
+
+EDG_KTP_achievement_brotherhood_of_orders_met = {
+	overlord_of = KNI
+	overlord_of = TEU
+	overlord_of = LIV
+}
+
+EDG_KTP_achievement_remember_the_old_days_met = {
+	custom_trigger_tooltip = {
+		tooltip = EDG_KTP_achievement_remember_the_old_days_decision_tt
+		has_country_flag = EDG_KTP_stephen_truth_discovered_flag
+	}
+}
+
+EDG_KTP_achievement_how_many_divisions_does_the_pope_have_met = {
+	custom_trigger_tooltip = {
+		tooltip = EDG_KTP_achievement_how_many_divisions_france_tt
+		has_country_flag = EDG_KTP_evil_france_joined_flag
+	}
+	custom_trigger_tooltip = {
+		tooltip = EDG_KTP_achievement_how_many_divisions_emperor_tt
+		has_country_flag = EDG_KTP_evil_emperor_joined_flag
+	}
+	custom_trigger_tooltip = {
+		tooltip = EDG_KTP_achievement_how_many_divisions_rival_tt
+		has_country_flag = EDG_KTP_evil_rival_joined_flag
+		NOT = { has_country_flag = EDG_KTP_evil_rival_refused_flag }
+	}
+	custom_trigger_tooltip = {
+		tooltip = EDG_KTP_achievement_how_many_divisions_victory_tt
+		mission_completed = EDG_KTP_mission_3_15
+	}
+}
+
+EDG_KTP_achievement_black_friday_met = {
+	custom_trigger_tooltip = {
+		tooltip = EDG_KTP_achievement_black_friday_decision_tt
+		any_war_enemy_country = {
+			EDG_FRA_trigger = yes
+			ROOT = {
+				war_score_against = {
+					who = PREV
+					value = 80
+				}
+			}
+		}
+	}
+	controls = 183
+}
+
+EDG_KTP_achievement_back_in_business_met = {
+	owns = 321
+	GEN = {
+		is_subject_of = ROOT
+		is_subject_of_type = EDG_GEN_chartered_bank
+	}
+}
+
+EDG_KTP_achievement_no_old_man_of_the_mountain_met = { NOT = { exists = FDM } }

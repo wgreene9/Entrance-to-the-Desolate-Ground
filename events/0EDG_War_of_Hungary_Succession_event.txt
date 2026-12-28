@@ -112,7 +112,7 @@ country_event = {#唯一的国王
 	  trigger = { is_subject = yes }
 	  desc = "EDG_War_of_Hungary_Succession_event_2_d_2"
   }
-  picture = REIREUTION_eventPicture
+  picture = REVOLUTION_eventPicture
   #fire_only_once = yes
   is_triggered_only = yes
   option = {#[Root.Monarch.GetTitle][Root.Monarch.GetName]万岁！

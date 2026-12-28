@@ -770,6 +770,7 @@ country_event = {
 		set_revolution_target = ---
 		change_government = republic
 		release_all_possible_countries = yes
+		EDG_return_cores_to_existing_countries = yes
 		hidden_effect = {
 			every_province = {
 				set_revolution_in_province = no
@@ -844,6 +845,7 @@ country_event = {
 		change_tag = CAT
 		change_government = republic
 		release_all_possible_countries = yes
+		EDG_return_cores_to_existing_countries = yes
 	}
 }
 country_event = {
@@ -1660,6 +1662,7 @@ country_event = {
 			set_revolution_target = ---
 			change_government = republic
 			release_all_possible_countries = yes
+			EDG_return_cores_to_existing_countries = yes
 			every_province = {
 				set_revolution_in_province = no
 			}
@@ -1673,6 +1676,7 @@ country_event = {
 			set_revolution_target = ---
 			change_government = republic
 			release_all_possible_countries = yes
+			EDG_return_cores_to_existing_countries = yes
 			every_province = {
 				set_revolution_in_province = no
 			}

@@ -64,6 +64,90 @@ guiTypes = {
 			spriteType = "GFX_colony_terrain_steppe"
 			position = { x= 5 y = -76 }
 		}
+		iconType = {
+			name = "EDG_colony_pre_havanna"
+			position = { x = 5 y = -76 }
+			quadTextureSprite = "GFX_EDG_colony_pre_havanna"
+			scripted = yes
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "EDG_colony_pre_new_orleans"
+			position = { x = 5 y = -76 }
+			quadTextureSprite = "GFX_EDG_colony_pre_new_orleans"
+			scripted = yes
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "EDG_colony_pre_nassau"
+			position = { x = 5 y = -76 }
+			quadTextureSprite = "GFX_EDG_colony_pre_nassau"
+			scripted = yes
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "EDG_colony_colony_easter_island"
+			position = { x = 5 y = -78 }
+			quadTextureSprite = "GFX_EDG_colony_colony_easter_island"
+			scripted = yes
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "EDG_colony_colony_terrain_arctic"
+			position = { x = 5 y = -76 }
+			quadTextureSprite = "GFX_EDG_colony_colony_terrain_arctic"
+			scripted = yes
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "EDG_colony_colony_terrain_arctic_ice"
+			position = { x = 5 y = -76 }
+			quadTextureSprite = "GFX_EDG_colony_colony_terrain_arctic_ice"
+			scripted = yes
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "EDG_colony_colony_ural"
+			position = { x = 5 y = -76 }
+			quadTextureSprite = "GFX_EDG_colony_colony_ural"
+			scripted = yes
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "EDG_colony_colony_rocky_mountains"
+			position = { x = 5 y = -76 }
+			quadTextureSprite = "GFX_EDG_colony_colony_rocky_mountains"
+			scripted = yes
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "EDG_colony_colony_appalachian"
+			position = { x = 5 y = -76 }
+			quadTextureSprite = "GFX_EDG_colony_colony_appalachian"
+			scripted = yes
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "EDG_colony_colony_terrain_steppe"
+			position = { x = 5 y = -76 }
+			quadTextureSprite = "GFX_EDG_colony_colony_terrain_steppe"
+			scripted = yes
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "EDG_colony_colony_terrain_coast_america"
+			position = { x = 5 y = -76 }
+			quadTextureSprite = "GFX_EDG_colony_colony_terrain_coast_america"
+			scripted = yes
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "EDG_colony_guinean_forests_col_j"
+			position = { x = 8 y = -76 }
+			quadTextureSprite = "GFX_EDG_colony_guinean_forests_col_j"
+			scripted = yes
+			alwaystransparent = yes
+		}
 		
 		iconType =
 		{

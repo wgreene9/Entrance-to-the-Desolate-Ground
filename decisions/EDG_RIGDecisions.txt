@@ -1186,7 +1186,7 @@ country_decisions = {
 			OR = {
 				AND = {
 					exists = SIA
-					SST = {
+					SIA = {
 						NOT = {
 							is_subject_of = root
 						}
@@ -1234,13 +1234,8 @@ country_decisions = {
 					cede_province = SIA
 				}
 				else = {
-					cede_province = SST
+					cede_province = SIA
 				}
-			}
-			riga_set_up_special_vassal_effect = {
-				type = rig_episcopal_military_district
-				subject = SIA
-				reform = yes
 			}
 			every_province = {
 				limit = {
@@ -1259,6 +1254,22 @@ country_decisions = {
 				}
 			}
 			SIA = {
+				riga_set_up_special_vassal_effect = {
+					type = rig_episcopal_economic_district
+					subject = SST
+					reform = yes
+				}
+			}
+			riga_set_up_special_vassal_effect = {
+				type = rig_episcopal_military_district
+				subject = SIA
+				reform = yes
+			}
+			if = {
+				limit = {
+					exists = SST
+					SST = { is_subject = no }
+				}
 				riga_set_up_special_vassal_effect = {
 					type = rig_episcopal_economic_district
 					subject = SST
@@ -1867,61 +1878,6 @@ country_decisions = {
 		effect = {
 			38 = {
 				change_religion = catholic
-			}
-		}
-	}
-	rig_dye_for_subject = {
-		potential = {
-			ai = no
-			num_of_subjects = 1
-		}
-		allow = {
-			
-		}
-		effect = {
-			custom_tooltip = rig_dye_for_subject.tt
-			hidden_effect = {
-				every_subject_country = {
-					if = {
-						limit = { 
-							num_of_subjects = 1
-						}
-						every_subject_country = {
-							change_country_color = {
-								country = root
-							}
-						}
-					}
-					change_country_color = {
-						country = root
-					}
-				}
-			}
-		}
-	}
-	rig_reset_color_for_subject = {
-		potential = {
-			num_of_subjects = 1
-			ai = no
-		}
-		allow = {
-			
-		}
-		effect = {
-			custom_tooltip = rig_reset_color_for_subject.tt
-			hidden_effect = {
-				every_subject_country = {
-					if = {
-						limit = { 
-							num_of_subjects = 1
-						}
-						every_subject_country = {
-							restore_country_color = yes
-						}
-					}
-					restore_country_color = yes
-				}
-				
 			}
 		}
 	}

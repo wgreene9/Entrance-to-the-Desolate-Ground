@@ -43,9 +43,6 @@ country_event = {
   }
   option = {
     name = "EDG_LOT_inheritance.301.b"
-    trigger = {
-      not = { has_global_flag = EDG_game_rule_LOT_must_continue }
-    }
     ai_chance = {
       factor = 100
       modifier = {
@@ -65,12 +62,18 @@ country_event = {
         }
 		  }
       modifier = {
+        NOT = { has_global_flag = EDG_game_rule_LOT_must_break }
         factor = 0
         OR = {
           overlord_of = FRA
           total_development = 500
           has_global_flag = EDG_mission_FRA_5_10_global_flag
         }
+      }
+      modifier = {
+        factor = 0
+        ai = yes
+        has_global_flag = EDG_game_rule_LOT_must_continue
       }
     }
     custom_tooltip = EDG_LOT_inheritance_301_b_tt_1
@@ -86,9 +89,6 @@ country_event = {
       every_country = {
         limit = { is_subject_of = root }
         grant_independence = yes
-      }
-      every_owned_province = {
-        limit = {  }
       }
       every_province = {
         limit = {
@@ -121,12 +121,17 @@ country_event = {
             add_government_reform = feudalism_reform
           }
         }
-        else_if = {
+      }
+      EDG_return_cores_to_existing_countries = { limit = "has_province_flag = EDG_LOT_lowland_demanded_province" }
+      every_province = {
+        limit = {
+          owned_by = ROOT
+          has_province_flag = EDG_LOT_lowland_demanded_province
+          is_capital = no
+        }
+        if = {
           limit = {
-            owned_by = ROOT
-            NOT = {
-              region = france_region
-            }
+            NOT = { region = france_region }
           }
           cede_province = emperor
           add_core = emperor
@@ -162,9 +167,6 @@ country_event = {
   }
   option = {
       name = "EDG_LOT_inheritance.301.a"
-      trigger = {
-        not = { has_global_flag = EDG_game_rule_LOT_must_break }
-      }
       ai_chance = {
         factor = 10
         modifier = {
@@ -194,6 +196,11 @@ country_event = {
             who = emperor
             value = 2
           }
+        }
+        modifier = {
+          factor = 0
+          ai = yes
+          has_global_flag = EDG_game_rule_LOT_must_break
         }
       }
       if = {

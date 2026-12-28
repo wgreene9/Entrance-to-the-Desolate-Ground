@@ -1176,21 +1176,11 @@ custom_button = { #
 			}
 		}
 		custom_tooltip = EDG_SPACE_TT
-		if = {
-			limit = { 
-				NOT = {
-					owned_by = from
-				}
-			}
-			custom_tooltip = EDG_FRN_building_complete_tt
-		}
+		EDG_FRN_mark_external_construction = yes
 		add_building_construction = {
 			building = EDG_road_network
 			speed = 1
 			cost = 0
-		}
-		hidden_effect = {
-			set_province_flag = EDG_FRN_on_building_flag
 		}
 	}
 }

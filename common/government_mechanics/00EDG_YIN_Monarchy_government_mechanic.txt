@@ -87,7 +87,7 @@ EDG_YIN_Monarchy_government_ability = {
  	
  	interactions = {
 		EDG_YIN_Monarchy_government_interactions_1 = {#治平
-			gui = habsburg_glory_interaction
+			gui = EDG_YIN_government_interaction
  			icon = GFX_inward_focus_button
 			cost_type = EDG_YIN_Monarchy_government_power
 			cost = 10
@@ -127,7 +127,7 @@ EDG_YIN_Monarchy_government_ability = {
  			}
  		}
 		EDG_YIN_Monarchy_government_interactions_2 = {#进藩
-		 	gui = habsburg_glory_interaction
+			gui = EDG_YIN_government_interaction
 			icon = GFX_outward_focus_button
 			cost_type = EDG_YIN_Monarchy_government_power
 			cost = 10
@@ -179,7 +179,7 @@ EDG_YIN_Monarchy_government_ability = {
 			}
 		}
 		EDG_YIN_Monarchy_government_interactions_3 = {#威重
-			gui = habsburg_glory_interaction
+			gui = EDG_YIN_government_interaction
 			icon = GFX_expansion_focus_button
 			cost_type = EDG_YIN_Monarchy_government_power
 			cost = 10

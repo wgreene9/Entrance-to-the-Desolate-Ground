@@ -1,7 +1,7 @@
 spriteTypes = {
 	spriteType = {
 		name = "GFX_disaster_EDG_VOL_government_war"
-		texturefile = "gfx//interface//disasters//war_of_the_roses.dds"
+		texturefile = "gfx//interface//disasters//EDG_VOL_government_war.dds"
 		noOfFrames = 3
 		loadType = "INGAME"
 	}

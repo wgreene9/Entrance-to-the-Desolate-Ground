@@ -4,7 +4,7 @@ country_event = { #多想留在这片刻
     id = EDG_SUG_events.1
     title = EDG_SUG_events.1_title
     desc = EDG_SUG_events.1_desc
-    picture = hellas_dependence_eventPicture
+    picture = BYZ_ATHENS_eventPicture
     is_triggered_only = yes
     fire_only_once = yes
 

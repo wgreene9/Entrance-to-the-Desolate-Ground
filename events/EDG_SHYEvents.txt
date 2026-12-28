@@ -126,6 +126,7 @@ country_event = {
 		}
 		release_all_possible_countries = yes
 		release_all_subjects = yes
+		EDG_return_cores_to_existing_countries = yes
 	}
 }
 country_event = {
@@ -251,6 +252,11 @@ country_event = {
 		add_horde_unity = 50
 		ai_chance = {
 			factor = 1
+			modifier = {
+				factor = 0
+				ai = yes
+				has_global_flag = EDG_game_rule_2_6_epic_flag
+			}
 		}
 		if = {
 			limit = { 
@@ -268,10 +274,9 @@ country_event = {
 		trigger = {
 			ai = yes
 			OR = {
-				is_year = 1460
 				has_global_flag = EDG_game_rule_2_6_epic_flag
+				AND = { is_year = 1460 has_global_flag = EDG_great_conquer_enable_flag }
 			}
-			has_global_flag = EDG_great_conquer_enable_flag
 		}
 		add_stability = 6
 		if = {
@@ -401,6 +406,11 @@ country_event = {
 		add_prestige = -10
 		ai_chance = {
 			factor = 1
+			modifier = {
+				factor = 0
+				ai = yes
+				has_global_flag = EDG_game_rule_2_6_epic_flag
+			}
 		}
 	}
 

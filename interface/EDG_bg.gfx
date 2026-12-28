@@ -39,10 +39,6 @@ spriteTypes = {
 		texturefile = "gfx/interface/EDG_UI/EDG_religion_frame.dds"
 	}
 	spriteType = {
-		name = "GFX_icon_EDG_UI"
-		texturefile = "gfx/interface/EDG_UI.dds"
-	}
-	spriteType = {
 		name = "GFX_icon_EDG_HRE_UI"
 		texturefile = "gfx/interface/EDG_UI/EDG_HRE_UI.dds"
 	}
@@ -125,6 +121,36 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_icon_EDG_caliphat"
 		texturefile = "gfx/interface/EDG_interface/EDG_caliphat.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_opening_title"
+		texturefile = "gfx/interface/EDG_GUI/EDG_opening_title.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_opening_city"
+		texturefile = "gfx/interface/EDG_GUI/EDG_opening_city.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_opening_ruby"
+		texturefile = "gfx/interface/EDG_GUI/EDG_opening_ruby.dds"
+	}
+	# Scripted icons use the native achievement bar textures as two discrete states.
+	spriteType = {
+		name = "GFX_EDG_achievement_red"
+		texturefile = "gfx/interface/modifier_progress_w72_h18_red.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_achievement_green"
+		texturefile = "gfx/interface/modifier_progress_w72_h18_green.dds"
+	}
+	# Tint the full native list row beneath the shield and country name.
+	spriteType = {
+		name = "GFX_EDG_opening_route_selected"
+		texturefile = "gfx/interface/EDG_GUI/EDG_opening_row_highlight.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_opening_choice_selected"
+		texturefile = "gfx/interface/event_button_547_green.dds"
 	}
 	spriteType = {
 		name = "GFX_EDG_game_rule_bg"
@@ -262,10 +288,6 @@ spriteTypes = {
 		texturefile = "gfx/interface/EDG_UI/EDG_LOT_palace_system_custom.dds"
 	}
 	spriteType = {
-		name = "GFX_EDG_LOT_palace_custom"
-		texturefile = "gfx/interface/EDG_UI/EDG_LOT_palace_custom.dds"
-	}
-	spriteType = {
 		name = "GFX_EDG_LOT_button_unload"
 		texturefile = "gfx/interface/EDG_UI/GFX_EDG_LOT_button_unload.dds"
 	}
@@ -393,13 +415,5 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_EDG_DMR_MARKET_GUI_UI_bg"
 		texturefile = "gfx/interface/EDG_DMR_MARKET_GUI_UI_bg.dds"
-	}
-	spriteType = {
-		name = "GFX_country_modifier_button"
-		texturefile = "gfx/interface/country_modifier_button.dds"
-	}
-	spriteType = {
-		name = "GFX_icon_trigger_yes"
-		texturefile = "gfx/interface/icon_trigger_yes.dds"
 	}
 }

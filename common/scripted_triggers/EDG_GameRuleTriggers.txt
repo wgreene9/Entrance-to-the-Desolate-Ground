@@ -1,0 +1,224 @@
+# Country scope. These tests never redirect a player choosing an event or forming a nation.
+
+EDG_MAM_AI_nom = {
+	ai = yes
+	tag = MAM
+	has_global_flag = EDG_route_MAM_NOM
+}
+
+EDG_MAM_AI_coptic = {
+	ai = yes
+	tag = MAM
+	has_global_flag = EDG_route_MAM_COP
+}
+
+EDG_MAM_AI_caliph = {
+	ai = yes
+	tag = MAM
+	OR = {
+		has_global_flag = EDG_route_MAM_return
+		has_global_flag = EDG_route_MAM_refuse
+	}
+}
+
+EDG_MAM_AI_neutral = {
+	ai = yes
+	tag = MAM
+	OR = {
+		has_global_flag = EDG_game_rule_3_2_disable_flag
+		has_global_flag = EDG_route_MAM_return
+		has_global_flag = EDG_route_MAM_refuse
+	}
+}
+
+EDG_MAM_has_opening_route = {
+	ai = yes
+	tag = MAM
+	NOT = { has_country_flag = EDG_EGY_REFORM_OVER_flag }
+	OR = {
+		has_global_flag = EDG_game_rule_3_2_disable_flag
+		has_global_flag = EDG_route_MAM_NOM
+		has_global_flag = EDG_route_MAM_COP
+		has_global_flag = EDG_route_MAM_return
+		has_global_flag = EDG_route_MAM_refuse
+	}
+}
+
+# 局内 DLC 警告检查以下扩展是否全部启用。
+EDG_opening_has_dlc = {
+	has_dlc = "Conquest of Paradise"
+	has_dlc = "Wealth of Nations"
+	has_dlc = "Res Publica"
+	has_dlc = "El Dorado"
+	has_dlc = "The Cossacks"
+	has_dlc = "Mare Nostrum"
+	has_dlc = "Mandate of Heaven"
+	has_dlc = "Third Rome"
+	has_dlc = "Cradle of Civilization"
+	has_dlc = "Rule Britannia"
+	has_dlc = "Dharma"
+	has_dlc = "Golden Century"
+	has_dlc = "Emperor"
+	has_dlc = "Leviathan"
+	has_dlc = "Origins"
+	has_dlc = "Lions of the North"
+	has_dlc = "Domination"
+	has_dlc = "King of Kings"
+	has_dlc = "Winds of Change"
+}
+
+EDG_purge_has_selection = {
+	OR = {
+		has_country_flag = EDG_purge_china
+		has_country_flag = EDG_purge_india
+		has_country_flag = EDG_purge_east_indies
+		has_country_flag = EDG_purge_europe
+		has_country_flag = EDG_purge_tartary
+		has_country_flag = EDG_purge_far_east
+		has_country_flag = EDG_purge_africa
+		has_country_flag = EDG_purge_southern_africa
+		has_country_flag = EDG_purge_near_east
+		has_country_flag = EDG_purge_persia
+		has_country_flag = EDG_purge_south_america
+		has_country_flag = EDG_purge_north_america
+		has_country_flag = EDG_purge_central_america
+		has_country_flag = EDG_purge_andes
+		has_country_flag = EDG_purge_oceania
+	}
+}
+
+EDG_purge_includes_capital = {
+	OR = {
+		AND = { has_country_flag = EDG_purge_china capital_scope = { superregion = china_superregion } }
+		AND = { has_country_flag = EDG_purge_india capital_scope = { superregion = india_superregion } }
+		AND = { has_country_flag = EDG_purge_east_indies capital_scope = { superregion = east_indies_superregion } }
+		AND = { has_country_flag = EDG_purge_europe capital_scope = { OR = { superregion = europe_superregion superregion = eastern_europe_superregion } } }
+		AND = { has_country_flag = EDG_purge_tartary capital_scope = { superregion = tartary_superregion } }
+		AND = { has_country_flag = EDG_purge_far_east capital_scope = { superregion = far_east_superregion } }
+		AND = { has_country_flag = EDG_purge_africa capital_scope = { superregion = africa_superregion } }
+		AND = { has_country_flag = EDG_purge_southern_africa capital_scope = { superregion = southern_africa_superregion } }
+		AND = { has_country_flag = EDG_purge_near_east capital_scope = { superregion = near_east_superregion } }
+		AND = { has_country_flag = EDG_purge_persia capital_scope = { superregion = persia_superregion } }
+		AND = { has_country_flag = EDG_purge_south_america capital_scope = { superregion = south_america_superregion } }
+		AND = { has_country_flag = EDG_purge_north_america capital_scope = { superregion = north_america_superregion } }
+		AND = { has_country_flag = EDG_purge_central_america capital_scope = { superregion = central_america_superregion } }
+		AND = { has_country_flag = EDG_purge_andes capital_scope = { superregion = andes_superregion } }
+		AND = { has_country_flag = EDG_purge_oceania capital_scope = { superregion = oceania_superregion } }
+	}
+}
+
+# 公开测试也计入推荐名单，选国界面单独显示测试状态。
+EDG_is_public_beta_country = {
+	OR = {
+		is_or_was_tag = { tag = BOH } # 波希米亚
+	}
+}
+
+# 国家作用域。当前或曾用 TAG 命中任一项即可免除非推荐国提示。
+EDG_is_or_was_recommended_country = {
+	OR = {
+		EDG_is_public_beta_country = yes
+
+		# 懒狗
+		is_or_was_tag = { tag = VOL } # 1.000 沃里尼亚
+		is_or_was_tag = { tag = AEL } # 1.046 阿尔勒
+		is_or_was_tag = { tag = ZAZ } # 1.054 扎波罗热
+		is_or_was_tag = { tag = SCO } # 1.058 苏格兰
+		is_or_was_tag = { tag = CBI } # 1.063 卡拉布里亚
+		is_or_was_tag = { tag = APU } # 1.063 阿普利亚
+		is_or_was_tag = { tag = PUA } # 1.063 卡普阿
+		is_or_was_tag = { tag = WUR } # 1.070 符腾堡
+		is_or_was_tag = { tag = MRK } # 1.074 穆瓦希德
+		is_or_was_tag = { tag = BUL } # 1.078 保加利亚
+		is_or_was_tag = { tag = MLO } # 1.084 伦巴第
+		is_or_was_tag = { tag = FRA } # 1.091 法兰西
+		is_or_was_tag = { tag = ARL } # 1.096 萨法维
+		is_or_was_tag = { tag = AKK } # 1.097 白羊
+		is_or_was_tag = { tag = PIT } # 1.098 皮埃蒙特
+		is_or_was_tag = { tag = SAX } # 1.105 萨克森
+		is_or_was_tag = { tag = LIT } # 1.128 立陶宛
+		is_or_was_tag = { tag = GOL } # 1.155 大帐
+		is_or_was_tag = { tag = TBR } # 1.160 大不里士
+		is_or_was_tag = { tag = FYM } # 1.185 萨哈达
+		is_or_was_tag = { tag = GSR } # 1.188 大塞尔维亚
+		is_or_was_tag = { tag = HZB } # 1.190 哈扎拉比
+		is_or_was_tag = { tag = MHM } # 1.227 鲁米利亚
+		is_or_was_tag = { tag = BRI } # 1.232 布列塔尼
+		is_or_was_tag = { tag = H02 } # 1.248 奥地利
+		is_or_was_tag = { tag = LOT } # 1.281 洛塔林吉亚
+
+		# 无言
+		is_or_was_tag = { tag = SMO } # 1.052 斯摩棱斯克
+		is_or_was_tag = { tag = RIG } # 1.080 里加
+		is_or_was_tag = { tag = BDH } # 1.085 巴塔尔尧斯
+		is_or_was_tag = { tag = SWE } # 1.097 瑞典
+		is_or_was_tag = { tag = CAT } # 1.099 加泰罗尼亚
+		is_or_was_tag = { tag = ASU } # 1.099 阿斯图里亚斯
+		is_or_was_tag = { tag = GOT } # 1.100 哥特兰
+		is_or_was_tag = { tag = TEU } # 1.101 条顿骑士团
+		is_or_was_tag = { tag = HSA } # 1.108 吕贝克
+		is_or_was_tag = { tag = ETH } # 1.108 埃塞俄比亚
+		is_or_was_tag = { tag = SWI } # 1.130 瑞士
+		is_or_was_tag = { tag = GEN } # 1.140 热那亚
+		is_or_was_tag = { tag = WAL } # 1.140 瓦拉几亚
+		is_or_was_tag = { tag = SHY } # 1.170 月即别
+		is_or_was_tag = { tag = MOS } # 1.175 莫斯科
+		is_or_was_tag = { tag = MAZ } # 1.180 马佐夫舍
+		is_or_was_tag = { tag = BYZ } # 1.185 东帝国
+		is_or_was_tag = { tag = HUN } # 1.190 匈牙利
+		is_or_was_tag = { tag = H04 } # 1.200 上艾瑟尔
+		is_or_was_tag = { tag = FRN } # 1.281 法兰克福
+
+		# 帕拉斯卡特
+		is_or_was_tag = { tag = VEN } # 1.100 威尼斯
+		is_or_was_tag = { tag = BRA } # 1.112 勃兰登堡
+		is_or_was_tag = { tag = ORM } # 1.160 霍尔木兹
+		is_or_was_tag = { tag = ENG } # 1.189 英格兰
+
+		# 毛妹
+		is_or_was_tag = { tag = TVE } # 1.060 特维尔
+		is_or_was_tag = { tag = SMI } # 1.130 萨米
+		is_or_was_tag = { tag = WOL } # 1.150 沃尔加斯特
+
+		# NewYoung
+		is_or_was_tag = { tag = LER } # 1.061 桑多梅日
+		is_or_was_tag = { tag = CDC } # 1.080 突尼西亚
+		is_or_was_tag = { tag = KAZ } # 1.155 喀山
+
+		# 帮主
+		is_or_was_tag = { tag = H07 } # 1.140 魏玛
+		is_or_was_tag = { tag = SUG } # 1.175 士麦那
+
+		# 关木华
+		is_or_was_tag = { tag = BAH } # 1.180 巴赫曼尼
+		is_or_was_tag = { tag = FEO } # 1.190 狄奥多罗
+		is_or_was_tag = { tag = AK2 } # 1.284 红羊
+
+		# 晃晃
+		is_or_was_tag = { tag = KNI } # 1.187 医院骑士团
+		is_or_was_tag = { tag = LEB } # 1.200 黎巴嫩
+		is_or_was_tag = { tag = MEN } # 1.210 门泰谢
+		is_or_was_tag = { tag = LST } # 1.287 莱斯特
+		is_or_was_tag = { tag = DBY } # 1.287 德比
+		is_or_was_tag = { tag = DOS } # 1.287 波顿
+
+		# BellaCiao
+		is_or_was_tag = { tag = TIM } # 1.188 帖木儿
+		is_or_was_tag = { tag = BDX } # 1.266 巴达克山
+
+		# 日不落
+		is_or_was_tag = { tag = TOV } # 1.248 图罗夫
+		is_or_was_tag = { tag = DMR } # 1.248 多穆利亚（图罗夫起义后切换）
+		is_or_was_tag = { tag = CIO } # 1.250 开罗
+		is_or_was_tag = { tag = ALX } # 1.250 巴赫里
+		is_or_was_tag = { tag = HOL } # 1.271 荷兰
+
+		# 兰斯
+		is_or_was_tag = { tag = TAB } # 1.271 马赞德兰
+
+		# 胆小菇QAQ
+		is_or_was_tag = { tag = LBV } # 1.294 兰茨胡特
+		is_or_was_tag = { tag = FDM } # 1.300 法蒂玛
+		is_or_was_tag = { tag = KTP } # 1.314 圣殿骑士团
+	}
+}

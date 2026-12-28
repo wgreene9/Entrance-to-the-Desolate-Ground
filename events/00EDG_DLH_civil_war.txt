@@ -98,7 +98,7 @@ country_event = {
   id = EDG_DLH_civil_war.2
   title = "EDG_DLH_civil_war.2.EVTNAME"
   desc = "EDG_DLH_civil_war.2.EVTDESC"
-  picture = REIREUTION_eventPicture
+  picture = REVOLUTION_eventPicture
   fire_only_once = yes
   major = yes
   is_triggered_only = yes
@@ -276,6 +276,7 @@ country_event = {#印度帝国的分裂
 			clr_province_flag = EDG_DLH_civil_war_12_province_flag
 		}
 		release_all_subjects = yes
+		EDG_return_cores_to_existing_countries = yes
 		EDG_lost_all_core_effect = yes
 	}
 	

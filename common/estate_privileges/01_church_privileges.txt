@@ -2568,9 +2568,17 @@ estate_church_integrated_school = {
 	}
 	on_revoked = {
 		disable_baseline_invite_scholar = yes
+		if = {
+			limit = { NOT = { has_country_flag = enabled_baseline_invite_scholar_no_priv } }
+			clr_country_flag = privilege_can_always_invite_muwashid_school
+		}
 	}
 	on_invalid = {
 		disable_baseline_invite_scholar = yes
+		if = {
+			limit = { NOT = { has_country_flag = enabled_baseline_invite_scholar_no_priv } }
+			clr_country_flag = privilege_can_always_invite_muwashid_school
+		}
 	}
 	penalties = {
 	}

@@ -50,13 +50,13 @@ EDG_BOH_regent_ruler_consort:0 "Dd?e‹sM‘vP"
  EDG_marshal_title:0 "'YCQ^"
  EDG_EDG_military_junta_republic:0 "ìrÁˆ›Q?eœ^"
  
-EDG_Markgraf_state_name:0 "¹ƒX/OýV"
-EDG_Markgraf:0 "¹ƒX/O5r"
-EDG_Markgraf_female:0 "sY¹ƒX/O5r"
+EDG_Markgraf_state_name:0 "¹ƒX=OýV"
+EDG_Markgraf:0 "¹ƒX=O5r"
+EDG_Markgraf_female:0 "sY¹ƒX=O5r"
  #
-EDG_Landgraf_state_name:0 "†˜0W/OýV"
-EDG_Landgraf:0 "†˜0W/O5r"
-EDG_Landgraf_female:0 "sY†˜0W/O5r"
+EDG_Landgraf_state_name:0 "†˜0W=OýV"
+EDG_Landgraf:0 "†˜0W=O5r"
+EDG_Landgraf_female:0 "sY†˜0W=O5r"
 
 EDG_Marquis_state_name:0 "¯OýV"
 EDG_Marquis:0 "¯O5r"
@@ -111,15 +111,15 @@ EDG_SAV_oligarchy_reform_ruler_3:0 "Tw¦ÔYXT•"
 
 
 
-EDG_Cathar_Church_reform_name_1:0 "#W­^"
-EDG_Cathar_Church_reform_name_2:0 "'Y#W­^"
-EDG_Cathar_Church_reform_name_3:0 "óN#W­^"
+EDG_Cathar_Church_reform_name_1:0 "1W­^"
+EDG_Cathar_Church_reform_name_2:0 "'Y1W­^"
+EDG_Cathar_Church_reform_name_3:0 "óN1W­^"
 
 EDG_Cathar_Church_reform_ruler_1:0 "•w"
 EDG_Cathar_Church_reform_ruler_2:0 "'Y•w"
 EDG_Cathar_Church_reform_ruler_3:0 "óN•w"
 
-EDG_Cathar_Church_reform_heir_male:0 "#W<yøSÎ”"
+EDG_Cathar_Church_reform_heir_male:0 "1W<yøSÎ”"
 
 EDG_Lombardy_Philosopher_Council_name_king:0 "a'Y)R‹soR"
 EDG_Lombardy_Philosopher_Council_name_Queen:0 "a'Y)RsY‹soR"
@@ -202,7 +202,7 @@ EDG_GPL_early_rank_name:0 "lQýV†˜0W"
 EDG_Germany_Confessor_republic_1_name:0 "^yCgqQŒTýV"
 EDG_Germany_Confessor_republic_2_name:0 "'Y^yCgqQŒTýV"
 EDG_Germany_Confessor_republic_3_name:0 "^yCgTw¦"
-EDG_Germany_Confessor_republic_ruler_1_name:0 "¾|îO#WºN"
+EDG_Germany_Confessor_republic_ruler_1_name:0 "¾|îO1WºN"
 
 EDG_Fayoum_system_reform_name_1:0 "lš)RKQýV"
 EDG_Fayoum_system_reform_name_2:0 "'Ylš)RKQýV"

@@ -1,0 +1,12 @@
+bookmark = {
+	name = "EDG_BOOKMARK_EASTERN_EUROPE"
+	desc = "EDG_BOOKMARK_EASTERN_EUROPE_DESC"
+	date = 1444.11.11
+	center = 270	# LIT
+
+	country = LER	# 1.061
+	country = LIT	# 1.128
+	country = WAL	# 1.140
+	country = MAZ	# 1.180
+	country = HUN	# 1.190
+}

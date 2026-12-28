@@ -302,31 +302,6 @@
  EDG_KTP_chapter_mission_modifier: "±RYeàzz"
  desc_EDG_KTP_chapter_mission_modifier: ""
 
-# b1S³Q®‹
- EDG_KTP_achievement_brotherhood_of_orders_decision_title: "@KTP §Ob1S§!ÿ`OýëSDQV†Nÿ±Øô‹eUbT"
- EDG_KTP_achievement_brotherhood_of_orders_decision_desc: "âeT«bASWR›QîOO„v«bÎ˜ÿãSãSðXðXðyNðX0VDQ0ÿ±êSVqQtNY×e^KNN0‚YÊN@KNI§YISb–‘šëXâV§!0@TEU§Yag˜‘šëXâV§!N@LIV§Y)Rƒl<SšN‘šëXâV§!‰`peIYîOO:N—RINÿÙðXDQVÿI`—rëS—VToRvQžR0"
-
- EDG_KTP_achievement_remember_the_old_days_decision_title: "@KTP §Ob1S§!ÿŽVåeÍyÍyÿ`OïSØ°‹—Vÿ"
- EDG_KTP_achievement_remember_the_old_days_decision_desc: "òSŒQêS°‹ÛSßvKNjNÚV‰kKNNSÿ=U	gN†N•„vËbISÌ‘ÿØY—Y—ºŽNwN,gÑži—Sùˆ„vÁyºNKb°‹NN¸u*gþf=TS„vÏ‚^Xwmèn0WQY0ôTæe(g±‚V†NÈSK„ÿ±*Nó‰kN¯wNO4Y„vºNÿÈuvzŠb*gô‹úQãS„vÝ‹Yu(W†NŒNg+g„vPZf0"
- EDG_KTP_achievement_remember_the_old_days_decision_tt: "ÑS°s§Y¯e‚„¬‚§!ÌwÛS„vwøv"
-
- EDG_KTP_achievement_how_many_divisions_does_the_pope_have_decision_title: "@KTP §Ob1S§!ÿYe—RÿÖN	gàQ*N^ÿ"
- EDG_KTP_achievement_how_many_divisions_does_the_pope_have_decision_desc: "ðS=O³lTu„v%`ýQ2Ueg†N‡v^„vpž×e0ÕlpQ‰„v0ž>SNN†Æ‰ww„v¿RLeÿJS*N'kWôT„vuQ•ýcT†N‹vˆ‘šëX0ïSSVkxßpceKS01W)YO!X„vTehp6q>eNÿ1Wµ^MbN—VNb²‹QY RÖvÅ”pS„vUeäNÿÈuvzLeNÇŽÛ8lR`KNÎW„vÁ”‘š0"
- EDG_KTP_achievement_how_many_divisions_france_tt: "(WŒp¾–0§RbìNNv`„vÝ»y§!0-Nÿ@FRA§YÕlpQ‰§!	éb ReQ@PAP§YYe—RýV§!N¹e"
- EDG_KTP_achievement_how_many_divisions_emperor_tt: "(WŒp¾–0§RbìNNv`„vÝ»y§!0-Nÿ§Y^y1WWlš^ýV‡v^§!	éb ReQ@PAP§YYe—RýV§!N¹e"
- EDG_KTP_achievement_how_many_divisions_rival_tt: "(WŒp¾–0§RbìNNv`„vÝ»y§!0-NÿNb	g×S1Wµ^ìSôc„v§Y¿RLe§!GW	éb ReQ@PAP§YYe—RýV§!N¹e"
- EDG_KTP_achievement_how_many_divisions_victory_tt: "(WŒp¾–0§RbìNNv`„vÝ»y§!0-NgÈubÜw@PAP§YYe—RýV§!"
-
- EDG_KTP_achievement_black_friday_decision_title: "@KTP §Ob1S§!ÿ0Ñžr‚fg”N0"
- EDG_KTP_achievement_black_friday_decision_desc: "N	Nö–Nt^ASgAS	Nåe„v±*Nfg”Nÿ^X³u³lTu„v.UcäNNågSpSºsþfàQNNSîOOÞ9hÔbw0‚YÊN‹vˆÁ”‘šŽ4xôTÎžÎW2–ÿŠbÕlpQ‰‹s²R<óÝuƒXÙN!kÿn0RôTÎž°‹wfg”N„vœ˜r‚†N0"
- EDG_KTP_achievement_black_friday_decision_tt: "ùR@FRA§YÕlpQ‰§!„v§Yb‰NRpe§!óS:N§Y80%§!"
-
- EDG_KTP_achievement_back_in_business_decision_title: "@KTP §Ob1S§!ÿÍ‘ÍdçeN"
- EDG_KTP_achievement_back_in_business_decision_desc: "ÎN1W0WGlhyNèýV±”„^ÿ0RSVt^N¦^gbŒc(WKb„v^Xfmï¯e›Sÿ1W¿k‘šëXâV,g1S=fF–ô•wmNgée¾|ŽN—r&N*‚ï„vLˆ¶R0‚YÊN^Xfmï¯eÍ‘RVâV×eKNNÿ@GEN§Yíp±šN§!¦NjO:N§Tyr¸‹ö”Lˆ§!He‹TîOOQRN&?|ÿbìNNöNmN¡l	guu0"
-
- EDG_KTP_achievement_no_old_man_of_the_mountain_decision_title: "@KTP §Ob1S§!ÿqS-NQàewºN"
- EDG_KTP_achievement_no_old_man_of_the_mountain_decision_desc: "ÎNÎžáQyr²qS-N„vS–™—fqVÿ0R<SW³lNlš<hÌ‘^„vÿu×e‹sµ^ÿ?–(„›>mN‹vˆ‘šëXKNô•„v¿R(` u.†NpeŒvt^0‚YÊN@FDM§YÕl‚„›s§!òTNYXR(Wÿ²qSRVŽN‰lÂRÿQmNNO	gjoLˆŽN—fY„vwºNT1W¿k%cR0"
-
 # ========================================================================
 # 08 wýNÏu%„NµNN
 # ========================================================================

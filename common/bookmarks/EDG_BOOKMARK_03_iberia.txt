@@ -1,0 +1,10 @@
+bookmark = {
+	name = "EDG_BOOKMARK_IBERIA"
+	desc = "EDG_BOOKMARK_IBERIA_DESC"
+	date = 1444.11.11
+	center = 207	# ASU
+
+	country = BDH	# 1.085
+	country = CAT	# 1.099
+	country = ASU	# 1.099
+}

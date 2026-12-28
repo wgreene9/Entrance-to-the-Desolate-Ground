@@ -1,0 +1,179 @@
+# Keep each original decision flag once earned, even when the condition later lapses.
+EDG_record_achievement = {
+	if = {
+		limit = {
+			NOT = { has_country_flag = $id$_decision_flag }
+			$id$_met = yes
+		}
+		set_country_flag = $id$_decision_flag
+		change_variable = { which = EDG_achievements_done value = 1 }
+		set_country_flag = $id$_pending
+		if = {
+			limit = { NOT = { has_country_flag = EDG_achievement_notice_active } }
+			EDG_next_achievement_notice = yes
+		}
+	}
+}
+
+# Count old saves and newly met conditions exactly once during a full refresh.
+EDG_check_achievement = {
+	if = {
+		limit = { has_country_flag = $id$_decision_flag }
+		change_variable = { which = EDG_achievements_done value = 1 }
+	}
+	else = { EDG_record_achievement = { id = $id$ } }
+}
+
+EDG_refresh_achievements = {
+	set_variable = { which = EDG_achievements_done value = 0 }
+	if = {
+		limit = { EDG_achievements_FDM = yes }
+		set_variable = { which = EDG_achievement_last value = 3 }
+		EDG_check_achievement = { id = EDG_FDM_achievement_Fatima_reborn }
+		EDG_check_achievement = { id = EDG_FDM_achievement_all_under_anlah }
+		EDG_check_achievement = { id = EDG_FDM_achievement_overlord_bavaria }
+		EDG_check_achievement = { id = EDG_FDM_achievement_anti_fatimid_alliance }
+		EDG_check_achievement = { id = EDG_FDM_achievement_overlord_mazandaran }
+		EDG_check_achievement = { id = EDG_FDM_achievement_overlord_byzantine }
+		EDG_check_achievement = { id = EDG_FDM_achievement_iberian_unifier }
+	}
+	else_if = {
+		limit = { EDG_achievements_LBV = yes }
+		set_variable = { which = EDG_achievement_last value = 4 }
+		EDG_check_achievement = { id = EDG_BAV_achievement_louis_iv_ambition }
+		EDG_check_achievement = { id = EDG_BAV_achievement_1000k_income }
+		EDG_check_achievement = { id = EDG_BAV_achievement_all_grain }
+		EDG_check_achievement = { id = EDG_BAV_achievement_ba_vs_ba }
+		EDG_check_achievement = { id = EDG_BAV_achievement_milan_treaty }
+		EDG_check_achievement = { id = EDG_BAV_achievement_i_admire_your_bravery }
+		EDG_check_achievement = { id = EDG_BAV_achievement_westphalian_treaty }
+		EDG_check_achievement = { id = EDG_BAV_achievement_who_the_hell_are_you }
+	}
+	else_if = {
+		limit = { EDG_achievements_TAB = yes }
+		set_variable = { which = EDG_achievement_last value = 9 }
+		EDG_check_achievement = { id = EDG_TAB_achievement_sacred_fire_rekindled }
+		EDG_check_achievement = { id = EDG_TAB_achievement_my_tag_is_better_than_danxiaoguqaqs }
+		EDG_check_achievement = { id = EDG_TAB_achievement_si_lan_ma_ly }
+		EDG_check_achievement = { id = EDG_TAB_achievement_vlashokriti }
+		EDG_check_achievement = { id = EDG_TAB_achievement_ultimate_insult }
+		EDG_check_achievement = { id = EDG_TAB_achievement_are_you_kidding_me }
+		EDG_check_achievement = { id = EDG_TAB_achievement_hi_this_is_me }
+		EDG_check_achievement = { id = EDG_TAB_achievement_top_and_last_defense }
+		EDG_check_achievement = { id = EDG_TAB_achievement_as_i_have_always_been }
+		EDG_check_achievement = { id = EDG_TAB_achievement_the_long_road_home }
+		EDG_check_achievement = { id = EDG_TAB_achievement_now_i_become_the_emperor }
+		EDG_check_achievement = { id = EDG_TAB_achievement_xibei_sanma }
+		EDG_check_achievement = { id = EDG_TAB_achievement_zan_de_dynasty }
+	}
+	else_if = {
+		limit = { EDG_achievements_KTP = yes }
+		set_variable = { which = EDG_achievement_last value = 2 }
+		EDG_check_achievement = { id = EDG_KTP_achievement_brotherhood_of_orders }
+		EDG_check_achievement = { id = EDG_KTP_achievement_remember_the_old_days }
+		EDG_check_achievement = { id = EDG_KTP_achievement_how_many_divisions_does_the_pope_have }
+		EDG_check_achievement = { id = EDG_KTP_achievement_black_friday }
+		EDG_check_achievement = { id = EDG_KTP_achievement_back_in_business }
+		EDG_check_achievement = { id = EDG_KTP_achievement_no_old_man_of_the_mountain }
+	}
+}
+
+# Wartime objectives may expire before the next monthly pulse.
+EDG_check_wartime_achievements = {
+	if = {
+		limit = { ai = no EDG_achievements_FDM = yes }
+		EDG_record_achievement = { id = EDG_FDM_achievement_anti_fatimid_alliance }
+	}
+	else_if = {
+		limit = { ai = no EDG_achievements_KTP = yes }
+		EDG_record_achievement = { id = EDG_KTP_achievement_black_friday }
+	}
+}
+
+# Only one card at a time. Clear the previous card and take the first waiting
+# achievement in list order. The permanent completion flags are never touched.
+EDG_take_achievement_notice = {
+	if = {
+		limit = { has_country_flag = $id$_showing }
+		clr_country_flag = $id$_showing
+	}
+	else_if = {
+		limit = {
+			has_country_flag = $id$_pending
+			NOT = { has_country_flag = EDG_achievement_notice_active }
+		}
+		clr_country_flag = $id$_pending
+		set_country_flag = $id$_showing
+		set_country_flag = EDG_achievement_notice_active
+	}
+}
+
+EDG_next_achievement_notice = {
+	clr_country_flag = EDG_achievement_notice_active
+	EDG_take_achievement_notice = { id = EDG_FDM_achievement_Fatima_reborn }
+	EDG_take_achievement_notice = { id = EDG_FDM_achievement_all_under_anlah }
+	EDG_take_achievement_notice = { id = EDG_FDM_achievement_overlord_bavaria }
+	EDG_take_achievement_notice = { id = EDG_FDM_achievement_anti_fatimid_alliance }
+	EDG_take_achievement_notice = { id = EDG_FDM_achievement_overlord_mazandaran }
+	EDG_take_achievement_notice = { id = EDG_FDM_achievement_overlord_byzantine }
+	EDG_take_achievement_notice = { id = EDG_FDM_achievement_iberian_unifier }
+	EDG_take_achievement_notice = { id = EDG_BAV_achievement_louis_iv_ambition }
+	EDG_take_achievement_notice = { id = EDG_BAV_achievement_1000k_income }
+	EDG_take_achievement_notice = { id = EDG_BAV_achievement_all_grain }
+	EDG_take_achievement_notice = { id = EDG_BAV_achievement_ba_vs_ba }
+	EDG_take_achievement_notice = { id = EDG_BAV_achievement_milan_treaty }
+	EDG_take_achievement_notice = { id = EDG_BAV_achievement_i_admire_your_bravery }
+	EDG_take_achievement_notice = { id = EDG_BAV_achievement_westphalian_treaty }
+	EDG_take_achievement_notice = { id = EDG_BAV_achievement_who_the_hell_are_you }
+	EDG_take_achievement_notice = { id = EDG_TAB_achievement_sacred_fire_rekindled }
+	EDG_take_achievement_notice = { id = EDG_TAB_achievement_my_tag_is_better_than_danxiaoguqaqs }
+	EDG_take_achievement_notice = { id = EDG_TAB_achievement_si_lan_ma_ly }
+	EDG_take_achievement_notice = { id = EDG_TAB_achievement_vlashokriti }
+	EDG_take_achievement_notice = { id = EDG_TAB_achievement_ultimate_insult }
+	EDG_take_achievement_notice = { id = EDG_TAB_achievement_are_you_kidding_me }
+	EDG_take_achievement_notice = { id = EDG_TAB_achievement_hi_this_is_me }
+	EDG_take_achievement_notice = { id = EDG_TAB_achievement_top_and_last_defense }
+	EDG_take_achievement_notice = { id = EDG_TAB_achievement_as_i_have_always_been }
+	EDG_take_achievement_notice = { id = EDG_TAB_achievement_the_long_road_home }
+	EDG_take_achievement_notice = { id = EDG_TAB_achievement_now_i_become_the_emperor }
+	EDG_take_achievement_notice = { id = EDG_TAB_achievement_xibei_sanma }
+	EDG_take_achievement_notice = { id = EDG_TAB_achievement_zan_de_dynasty }
+	EDG_take_achievement_notice = { id = EDG_KTP_achievement_brotherhood_of_orders }
+	EDG_take_achievement_notice = { id = EDG_KTP_achievement_remember_the_old_days }
+	EDG_take_achievement_notice = { id = EDG_KTP_achievement_how_many_divisions_does_the_pope_have }
+	EDG_take_achievement_notice = { id = EDG_KTP_achievement_black_friday }
+	EDG_take_achievement_notice = { id = EDG_KTP_achievement_back_in_business }
+	EDG_take_achievement_notice = { id = EDG_KTP_achievement_no_old_man_of_the_mountain }
+	if = {
+		limit = { has_country_flag = EDG_achievement_notice_active }
+		if = {
+			limit = { ai = no }
+			play_sound = complete_mission
+		}
+		country_event = { id = EDG_achievement_notice.1 days = 45 }
+	}
+}
+
+# A track click snaps to the closest valid first row for this country.
+EDG_achievement_scroll_to = {
+	if = { limit = { EDG_achievements_FDM = yes } set_variable = { which = EDG_achievement_offset value = $FDM$ } }
+	else_if = { limit = { EDG_achievements_LBV = yes } set_variable = { which = EDG_achievement_offset value = $LBV$ } }
+	else_if = { limit = { EDG_achievements_TAB = yes } set_variable = { which = EDG_achievement_offset value = $TAB$ } }
+	else_if = { limit = { EDG_achievements_KTP = yes } set_variable = { which = EDG_achievement_offset value = $KTP$ } }
+}
+
+EDG_achievement_page_up = {
+	if = {
+		limit = { check_variable = { which = EDG_achievement_offset value = 4 } }
+		change_variable = { which = EDG_achievement_offset value = -4 }
+	}
+	else = { set_variable = { which = EDG_achievement_offset value = 0 } }
+}
+
+EDG_achievement_page_down = {
+	change_variable = { which = EDG_achievement_offset value = 4 }
+	if = {
+		limit = { check_variable = { which = EDG_achievement_offset which = EDG_achievement_last } }
+		set_variable = { which = EDG_achievement_offset which = EDG_achievement_last }
+	}
+}

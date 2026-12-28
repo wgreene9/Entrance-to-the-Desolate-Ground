@@ -2001,13 +2001,12 @@ country_decisions = {
 				name = "pap_papal_military_aid"
 				duration = 7300
 			}
-			custom_tooltip = EDG_KNI_mission_2_17_tt
+			EDG_grant_legal_rome = yes
 			add_country_modifier = {
 				name = fra_supplementary_pi_and_dip_rep_modifier
 				duration = -1
 				hidden = yes
 			}
-			set_country_flag = general_flag_Rome_flag
 			add_ruler_personality = papal_puppetmaster_personality
 		}
 	}

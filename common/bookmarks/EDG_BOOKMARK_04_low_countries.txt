@@ -1,0 +1,9 @@
+bookmark = {
+	name = "EDG_BOOKMARK_LOW_COUNTRIES"
+	desc = "EDG_BOOKMARK_LOW_COUNTRIES_DESC"
+	date = 1444.11.11
+	center = 4381	# H04
+
+	country = H04	# 1.200
+	country = HOL	# 1.271
+}

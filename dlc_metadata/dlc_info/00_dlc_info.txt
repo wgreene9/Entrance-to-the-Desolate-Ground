@@ -1446,20 +1446,20 @@ dlcs = {
 		id = 1416420
 		category = missions
 		#recommendations = {  }
-		icon = "GFX_EDG_button_missions"
+		icon = "GFX_EDG_status_beta"
 	}
-	EDG_new_mission = {
-		name = "EDG New Mission"
+	EDG_unsupported_mission = {
+		name = "EDG Unsupported Mission"
 		id = 1416420
 		category = missions
 		#recommendations = { }
-		icon = "GFX_EDG_button_missions"
+		icon = "GFX_EDG_status_unsupported"
 	}
 	EDG_mission = {
 		name = "EDG Mission"
 		id = 1416420
 		category = missions
 		#recommendations = { }
-		icon = "GFX_EDG_button_missions"
+		icon = "GFX_EDG_status_recommended"
 	}
 }

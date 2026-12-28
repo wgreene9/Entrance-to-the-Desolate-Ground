@@ -33,17 +33,4 @@ guiTypes = {
 		}
 	}
 
-	windowType = {
-		name = "habsburg_glory_interaction"
-		size = { x = 100 y = 100 }
-		moveable = 1
-
-		# Interaction button, graphics replaced from the interaction icon specification
-		guiButtonType = {
-			name = "government_interaction_button"
-			quadTextureSprite = "GFX_russian_ability_ADM"
-			buttonFont = "vic_18"
-			clicksound = back_click
-		}
-	}
 }

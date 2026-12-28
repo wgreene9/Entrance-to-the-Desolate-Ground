@@ -1,0 +1,400 @@
+﻿l_english:
+ EDG_Automation_action_core_provinces_label:0 "8hÃVS"
+ EDG_Automation_action_core_provinces_tt:0 "	éb‰ú^Ëz„v8hÃV‰|‹W00hQè.8h0OHQYtàe8hÃVwýNÿQGSµuòT	g„vNµu8hÃV0"
+ EDG_Automation_action_lower_autonomy_label:0 "M–NOê»l¦^"
+ EDG_Automation_action_lower_autonomy_tt:0 "	cÛSqN¦^ir	ôv^SÞTwýNÿM–NOSV0Wê»l¦^0–™ýŒTòT	gê»l¦^ŒteîOck„vwýNd–Y0"
+ EDG_Automation_action_raise_autonomy_label:0 "ÐcØšê»l¦^"
+ EDG_Automation_action_raise_autonomy_tt:0 "	cÛSqN¦^ir	ôv^SÞTwýNÿÐcØšSV0Wê»l¦^0–™ýŒTòT	gê»l¦^ŒteîOck„vwýNd–Y0"
+ EDG_Automation_action_state_edict_label:0 "¾‹nôv^SÞTÕläN"
+ EDG_Automation_action_state_edict_tt:0 ":NNb	gôv^SÞTßuN¾‹nÕläNÿbnd–°sLˆÕläN0"
+ EDG_Automation_action_exploit_tax_label:0 "eRJRúWNxz6e"
+ EDG_Automation_action_exploit_tax_tt:0 "eRJR8hÃVwýN„vúWNxz6eÿbcÖSN!k'`6eeQ0ïSÝO²bú^QrýiMObòT	gú^Qr0z6e0uµNŒTºN›ReRJRqQ«NTNwýN„v·QtSg0"
+ EDG_Automation_action_build_buildings_label:0 "ú^.ú^Qr"
+ EDG_Automation_action_build_buildings_tt:0 "(W&rTagöN„vôv^SÞTRybú^.0OHQGSµuòT	gú^QrÿÕlb–ŒT^?e…S	cÑSUS¦^RchÿÞT®‹OOHQ	éb	g Rb„vwýN0"
+ EDG_Automation_action_subject_buildings_label:0 ":N^SýVú^.ú^Qr"
+ EDG_Automation_action_subject_buildings_tt:0 ":NNb	g^SýVybÏ‘ú^.ú^QrÿS+Tg!ýV01ubýV=eØN9(uÿýV“^N³åN=eØNNNröejPbk,g!kú^.0"
+ EDG_Automation_action_remove_buildings_label:0 "Æbd–ú^Qr"
+ EDG_Automation_action_remove_buildings_tt:0 "	ébN‰|ú^QrÿËzsSÆbd–Nb	gôv^SÞT…QòTú^b„vT‰|ú^Qr0"
+ EDG_Automation_action_parliament_seats_label:0 "ˆcˆN®‹O-^MO"
+ EDG_Automation_action_parliament_seats_tt:0 "SbV®‹-^RM‘ÜƒUSÿTNb	g&rTagöN„vwýNˆcˆN®‹O-^MO0"
+ EDG_Automation_action_find_advisors_label:0 "Ç–cOŒ˜î•"
+ EDG_Automation_action_find_advisors_tt:0 "	ébŒ˜î•‰|+RŒTLwNTÿËzsSÇ–cONT 1 µuŒ˜î•0å‚å‹LwMOòT	gŒ˜î•ÿ°sûNŒ˜î•S«ˆã‰Ç–0"
+
+# ÕläNNeRJR·QtS
+ EDG_Automation_default_edict:0 "àeÕläN"
+ EDG_Automation_tax_cooldown_modifier:0 "ÑgòTeRJRÑSUS¦^"
+ EDG_Automation_tax_cooldown_tt:0 "å‹wýNÍN(W §Y20 t^§!qQ«N·QtSg…Qÿ‚föeàeÕleRJRz6e0uµNbºN›R0"
+
+# 01  8hÃVS
+ EDG_AutomationEvents.1.t:0 "8hÃVS"
+ EDG_AutomationEvents.1.d:0 "ÅNYtbýVµc6R0*g«ˆôVÎWN¡l	g(Wú^y˜îv„vT<hÎW^0\nÏk!k.8hMRÀhågLˆ?e¹ppe0iRYO¹ppeNOŽN §Y30§! öejPbk0gTN!k.8hïSýwO¹ppeNOŽNjPbk¿u0"
+ EDG_AutomationEvents.1.00:0 "ÖSˆm"
+ EDG_AutomationEvents.1.01:0 "êS.Nµu8hÃVÿê»l†˜0W8hÃV	ÿ"
+ EDG_AutomationEvents.1.01_tt:0 "ÅN(WSàebýV8hÃV„vê»l†˜0WwýNú^Ëz§YNµu8hÃV§!0\nLˆ?e¹ppeNOŽN §Y30§! öejPbk.8h0"
+ EDG_AutomationEvents.1.02:0 "êS.ŒNµu8hÃVÿŒRte8hÃV	ÿ"
+ EDG_AutomationEvents.1.02_tt:0 "ÅN(Wôv^SÞTú^Ëz§YŒNµu8hÃV§!0ïSôv¥cú^ËzŒRte8hÃVÿmNïSSNµu8hÃVGSµu:NŒRte8hÃV0\nLˆ?e¹ppeNOŽN §Y30§! öejPbk.8h0"
+ EDG_AutomationEvents.1.03:0 "hQè.8h"
+ EDG_AutomationEvents.1.03_tt:0 "OHQ:N§YàebýV8hÃV§!„vwýN.8hÿåNM–NOÇ¦^ib.V0ê»l†˜0Wú^ËzNµu8hÃVÿôv^SÞTú^ËzŒRte8hÃV0\n–TSôv^SÞT…QòT	g„vNµu8hÃVGSµu:N§YŒRte8hÃV§!02NnGWwÀhågÿLˆ?e¹ppeNOŽN §Y30§! öejPbk0"
+
+# 02  M–NOê»l¦^
+ EDG_AutomationEvents.2.t:0 "M–NOê»l¦^"
+ EDG_AutomationEvents.2.d:0 "ÅNŒteê»l¦^ØšŽNSV0WNP–NóS:N 0.1% „vôv^SÞTwýN0–™ýŒTÍN	gê»l¦^ŒteîOck„vwýNS«ˆóÇ0\nÅN>f:y	g&rTagöNwýN„v	y˜0"
+ EDG_AutomationEvents.2.00:0 "ÖSˆm"
+ EDG_AutomationEvents.2.01:0 "M–NOê»l¦^ÿÛSqN¦^NOŽN -10	ÿ"
+ EDG_AutomationEvents.2.01_tt:0 "qVÍTÛSqN¦^NOŽN §Y-10§! „vT<hôv^SÞTwýN0\nSV0Wê»l¦^: §G-25%§!ÿNNOŽNSV0WNP–	ÿ\nSV0WÛSqN¦^: §R+10§!ÿcíu §Y30 t^§!	ÿ\nN6R¦^: §G+0.05§!ÿ=T(uT	cÏk¹pÑSUS¦^¡‹—r	ÿ"
+ EDG_AutomationEvents.2.02:0 "M–NOê»l¦^ÿNb	g&rTagöN„vwýN	ÿ"
+ EDG_AutomationEvents.2.02_tt:0 "qVÍTNb	g&rTagöN„vôv^SÞTwýN0\nSV0Wê»l¦^: §G-25%§!ÿNNOŽNSV0WNP–	ÿ\nSV0WÛSqN¦^: §R+10§!ÿcíu §Y30 t^§!	ÿ\nN6R¦^: §G+0.05§!ÿ=T(uT	cÏk¹pÑSUS¦^¡‹—r	ÿ"
+
+# 03  ÐcØšê»l¦^
+ EDG_AutomationEvents.3.t:0 "ÐcØšê»l¦^"
+ EDG_AutomationEvents.3.d:0 "ÅNŒte^—–™ý„vôv^SÞTwýN0ê»l¦^òT¾ 100% bÍN	gê»l¦^ŒteîOck„vwýNS«ˆóÇ0\nÅN>f:y	g&rTagöNwýN„v	y˜0"
+ EDG_AutomationEvents.3.00:0 "ÖSˆm"
+ EDG_AutomationEvents.3.01:0 "ÐcØšê»l¦^ÿÛSqN¦^óS:N 10	ÿ"
+ EDG_AutomationEvents.3.01_tt:0 "qVÍTÛSqN¦^óS:N §Y10§! „vT<hôv^SÞTwýN0\nSV0Wê»l¦^: §R+25%§!ÿgØš §Y100%§!	ÿ\nSV0WÛSqN¦^: §G-10§!ÿcíu §Y30 t^§!	ÿ\nN6R¦^: §R-0.1§!ÿ=T(uT	cÏk¹pÑSUS¦^¡‹—r	ÿ"
+ EDG_AutomationEvents.3.02:0 "ÐcØšê»l¦^ÿNb	g&rTagöN„vwýN	ÿ"
+ EDG_AutomationEvents.3.02_tt:0 "qVÍTNb	g&rTagöN„vôv^SÞTwýN0\nSV0Wê»l¦^: §R+25%§!ÿgØš §Y100%§!	ÿ\nSV0WÛSqN¦^: §G-10§!ÿcíu §Y30 t^§!	ÿ\nN6R¦^: §R-0.1§!ÿ=T(uT	cÏk¹pÑSUS¦^¡‹—r	ÿ"
+
+# 04  ¾‹nôv^SÞTÕläN
+ EDG_AutomationEvents.4.t:0 "¾‹nôv^SÞTÕläN"
+ EDG_AutomationEvents.4.d:0 "Nb	ÕläNSÿfbcNb	gôv^SÞT„v°sLˆÕläN0ê»l†˜0WN×SqVÍT0"
+ EDG_AutomationEvents.4.00:0 "ÖSˆm"
+ EDG_AutomationEvents.4.01:0 "˜^Ÿ±RVÑSÿ,g0WÑSUSb,g: -10%	ÿ"
+ EDG_AutomationEvents.4.01_tt:0 "(WNb	gôv^SÞTžRËe§YŸ±RVÑS§!ÿÿfbcŸS	gÕläN0\n,g0WÑSUSb,g: §G-10%§!"
+ EDG_AutomationEvents.4.02:0 "˜^ÃOÛÛekÿ`no.O­d: +33%	ÿ"
+ EDG_AutomationEvents.4.02_tt:0 "(WNb	gôv^SÞTžRËe§YÃOÛÛek§!ÿÿfbcŸS	gÕläN0\n`no.O­d: §G+33%§!"
+ EDG_AutomationEvents.4.03:0 "˜^Æ–Cgßu»lÿÏkgê»l¦^ØSS: -0.03	ÿ"
+ EDG_AutomationEvents.4.03_tt:0 "(WNb	gôv^SÞTžRËe§YÆ–Cgßu»l§!ÿÿfbcŸS	gÕläN0\nÏkgê»l¦^ØSS: §G-0.03§!"
+ EDG_AutomationEvents.4.04:0 "˜^ÝO²b8fÿ,g0W8fÞz‰N›R: +50%	ÿ"
+ EDG_AutomationEvents.4.04_tt:0 "(WNb	gôv^SÞTžRËe§YÝO²b8f§!ÿÿfbcŸS	gÕläN0\n,g0W8fÞz‰N›R: §G+50%§!"
+ EDG_AutomationEvents.4.05:0 "˜^žX RVuQÿ,g0WºN›RîOck: +25%	ÿ"
+ EDG_AutomationEvents.4.05_tt:0 "(WNb	gôv^SÞTžRËe§YžX RVuQ§!ÿÿfbcŸS	gÕläN0\n,g0WºN›RîOck: §G+25%§!"
+ EDG_AutomationEvents.4.06:0 "˜^2–¡VÕläNÿ,g0W‰^X2–¡V: +33%	ÿ"
+ EDG_AutomationEvents.4.06_tt:0 "(WNb	gôv^SÞTžRËe§Y2–¡VÕläN§!ÿÿfbcŸS	gÕläN0\n,g0W‰^X2–¡V: §G+33%§!"
+ EDG_AutomationEvents.4.07:0 "˜^:Vë—RYeßuNÿ,g0W.OYe:V¦^: +1%	ÿ"
+ EDG_AutomationEvents.4.07_tt:0 "(WNb	gôv^SÞTžRËe§Y:Vë—RYeßuN§!ÿÿfbcŸS	gÕläN0\n,g0W.OYe:V¦^: §G+1%§!"
+ EDG_AutomationEvents.4.08:0 "˜^gåTNSÿ,g0WÑSUSb,g: -10%0,g0WFUÁTµNúQ: +20%	ÿ"
+ EDG_AutomationEvents.4.08_tt:0 "(WNb	gôv^SÞTžRËe§YgåTNS§!ÿÿfbcŸS	gÕläN0\n,g0WÑSUSb,g: §G-10%§!\n,g0WFUÁTµNúQ: §G+20%§!"
+ EDG_AutomationEvents.4.09:0 "˜^·Va×VúWNx¾‹Ëeú^¾‹ÿ,g0WÑSUSb,g: -10%0wýN»ltb,g: -10%	ÿ"
+ EDG_AutomationEvents.4.09_tt:0 "(WNb	gôv^SÞTžRËe§Y·Va×VúWNx¾‹Ëeú^¾‹§!ÿÿfbcŸS	gÕläN0\n,g0WÑSUSb,g: §G-10%§!\nwýN»ltb,g: §G-10%§!"
+ EDG_AutomationEvents.4.10:0 "˜^úWNxYe²wÿ,g0WÑSUSb,g: -5%0ÑyŽb±‚9: -1%	ÿ"
+ EDG_AutomationEvents.4.10_tt:0 "(WNb	gôv^SÞTžRËe§YúWNxYe²w§!ÿÿfbcŸS	gÕläN0\n,g0WÑSUSb,g: §G-5%§!\nÑyŽb±‚9: §G-1%§!"
+ EDG_AutomationEvents.4.11:0 "˜^ib'YSuµNÿ,g0WÑSUSb,g: -5%0,g0WuµNHe‡s: +25%	ÿ"
+ EDG_AutomationEvents.4.11_tt:0 "(WNb	gôv^SÞTžRËe§Yib'YSuµN§!ÿÿfbcŸS	gÕläN0\n,g0WÑSUSb,g: §G-5%§!\n,g0WuµNHe‡s: §G+25%§!"
+ EDG_AutomationEvents.4.12:0 "˜^ØšHeú^.ÿ,g0Wú^.öeô•: -25%	ÿ"
+ EDG_AutomationEvents.4.12_tt:0 "(WNb	gôv^SÞTžRËe§YØšHeú^.§!ÿÿfbcŸS	gÕläN0\n,g0Wú^.öeô•: §G-25%§!"
+ EDG_AutomationEvents.4.13:0 "˜^ R:V­VyVÿ,g0WO'YåTzGSµu±‚9: -25%	ÿ"
+ EDG_AutomationEvents.4.13_tt:0 "(WNb	gôv^SÞTžRËe§Y R:V­VyV§!ÿÿfbcŸS	gÕläN0\n,g0WO'YåTzGSµu±‚9: §G-25%§!"
+ EDG_AutomationEvents.4.14:0 "˜^lQ>yÕlHhÿú^QrýiMO: +1	ÿ"
+ EDG_AutomationEvents.4.14_tt:0 "(WNb	gôv^SÞTžRËe§YlQ>yÕlHh§!ÿÿfbcŸS	gÕläN0\nú^QrýiMO: §G+1§!"
+ EDG_AutomationEvents.4.15:0 "˜^Sú^z6eÕläNÿ,g0Wz6eîOck: +50%	ÿ"
+ EDG_AutomationEvents.4.15_tt:0 "(WNb	gôv^SÞTžRËe§YSú^z6eÕläN§!ÿÿfbcŸS	gÕläN0\n,g0Wz6eîOck: §G+50%§!"
+ EDG_AutomationEvents.4.16:0 "˜^ØšHez6eÿ,g0Wz6eîOck: +50%	ÿ"
+ EDG_AutomationEvents.4.16_tt:0 "(WNb	gôv^SÞTžRËe§YØšHez6e§!ÿÿfbcŸS	gÕläN0\n,g0Wz6eîOck: §G+50%§!"
+ EDG_AutomationEvents.4.17:0 "˜^ÎW^SÕläNÿ,g0WFUÁTµNúQ: +33%	ÿ"
+ EDG_AutomationEvents.4.17_tt:0 "(WNb	gôv^SÞTžRËe§YÎW^SÕläN§!ÿÿfbcŸS	gÕläN0\n,g0WFUÁTµNúQ: §G+33%§!"
+ EDG_AutomationEvents.4.18:0 "˜^’VåTÕläNÿ,g0WFUÁTµNúQ: +0.5	ÿ"
+ EDG_AutomationEvents.4.18_tt:0 "(WNb	gôv^SÞTžRËe§Y’VåTÕläN§!ÿÿfbcŸS	gÕläN0\n,g0WFUÁTµNúQ: §G+0.5§!"
+ EDG_AutomationEvents.4.19:0 "˜^eP·^ÕlHhÿ,g0WFUÁTµNúQ: +20%	ÿ"
+ EDG_AutomationEvents.4.19_tt:0 "(WNb	gôv^SÞTžRËe§YeP·^ÕlHh§!ÿÿfbcŸS	gÕläN0\n,g0WFUÁTµNúQ: §G+20%§!"
+ EDG_AutomationEvents.4.20:0 "˜^ØšHeuµNÿ,g0WuµNHe‡s: +50%	ÿ"
+ EDG_AutomationEvents.4.20_tt:0 "(WNb	gôv^SÞTžRËe§YØšHeuµN§!ÿÿfbcŸS	gÕläN0\n,g0WuµNHe‡s: §G+50%§!"
+ EDG_AutomationEvents.4.21:0 "˜^GWRÕlHhÿ,g0WuµNHe‡s: +33%	ÿ"
+ EDG_AutomationEvents.4.21_tt:0 "(WNb	gôv^SÞTžRËe§YGWRÕlHh§!ÿÿfbcŸS	gÕläN0\n,g0WuµNHe‡s: §G+33%§!"
+ EDG_AutomationEvents.4.22:0 "˜^ÃOÛ8fÿ,g0W8fÞz‰N›R: +75%	ÿ"
+ EDG_AutomationEvents.4.22_tt:0 "(WNb	gôv^SÞTžRËe§YÃOÛ8f§!ÿÿfbcŸS	gÕläN0\n,g0W8fÞz‰N›R: §G+75%§!"
+ EDG_AutomationEvents.4.23:0 "˜^ßu»lÕläNÿwýN»ltb,g: -5%	ÿ"
+ EDG_AutomationEvents.4.23_tt:0 "(WNb	gôv^SÞTžRËe§Yßu»lÕläN§!ÿÿfbcŸS	gÕläN0\nwýN»ltb,g: §G-5%§!"
+ EDG_AutomationEvents.4.24:0 "˜^lQckÕlHhÿwýN»ltb,g: -25%	ÿ"
+ EDG_AutomationEvents.4.24_tt:0 "(WNb	gôv^SÞTžRËe§YlQckÕlHh§!ÿÿfbcŸS	gÕläN0\nwýN»ltb,g: §G-25%§!"
+ EDG_AutomationEvents.4.25:0 "˜^Sú^ÕltÕlÿ,g0WÛSqN¦^: -5	ÿ"
+ EDG_AutomationEvents.4.25_tt:0 "(WNb	gôv^SÞTžRËe§YSú^ÕltÕl§!ÿÿfbcŸS	gÕläN0\n,g0WÛSqN¦^: §G-5§!"
+ EDG_AutomationEvents.4.26:0 "˜^»l‰RÕlHhÿ,g0WÛSqN¦^: -4	ÿ"
+ EDG_AutomationEvents.4.26_tt:0 "(WNb	gôv^SÞTžRËe§Y»l‰RÕlHh§!ÿÿfbcŸS	gÕläN0\n,g0WÛSqN¦^: §G-4§!"
+ EDG_AutomationEvents.4.27:0 "˜^0W:SteTÕläNÿR»yININt^pe: -10	ÿ"
+ EDG_AutomationEvents.4.27_tt:0 "(WNb	gôv^SÞTžRËe§Y0W:SteTÕläN§!ÿÿfbcŸS	gÕläN0\nR»yININt^pe: §G-10§!"
+ EDG_AutomationEvents.4.28:0 "˜^—RYeËR¹RÕläNÿ,g0W—RYeßuN!.s: -50%	ÿ"
+ EDG_AutomationEvents.4.28_tt:0 "(WNb	gôv^SÞTžRËe§Y—RYeËR¹RÕläN§!ÿÿfbcŸS	gÕläN0\n,g0W—RYeßuN!.s: §G-50%§!"
+ EDG_AutomationEvents.4.29:0 "˜^—RYe:V6RäNÿµb—b—RYe9ei—ýw›R: +100%	ÿ"
+ EDG_AutomationEvents.4.29_tt:0 "(WNb	gôv^SÞTžRËe§Y—RYe:V6RäN§!ÿÿfbcŸS	gÕläN0\nµb—b—RYe9ei—ýw›R: §G+100%§!"
+ EDG_AutomationEvents.4.30:0 "˜^‡eSßuNŒäNÿ,g0WlØS‡eS±‚9: -25%0,g0WlØS‡eSöeô•: -25%	ÿ"
+ EDG_AutomationEvents.4.30_tt:0 "(WNb	gôv^SÞTžRËe§Y‡eSßuNŒäN§!ÿÿfbcŸS	gÕläN0\n,g0WlØS‡eS±‚9: §G-25%§!\n,g0WlØS‡eSöeô•: §G-25%§!"
+ EDG_AutomationEvents.4.31:0 "˜^s^CgÕlHhÿ,g0WAucƒ¦^žX•: +0.1	ÿ"
+ EDG_AutomationEvents.4.31_tt:0 "(WNb	gôv^SÞTžRËe§Ys^CgÕlHh§!ÿÿfbcŸS	gÕläN0\n,g0WAucƒ¦^žX•: §G+0.1§!"
+ EDG_AutomationEvents.4.32:0 "˜^N6RININÕläNÿÏkgRƒŸ^¦^: -0.25	ÿ"
+ EDG_AutomationEvents.4.32_tt:0 "(WNb	gôv^SÞTžRËe§YN6RININÕläN§!ÿÿfbcŸS	gÕläN0\nÏkgRƒŸ^¦^: §G-0.25§!"
+ EDG_AutomationEvents.4.33:0 "˜^ã‰>eÕlHhÿÏkgRƒŸ^¦^: -0.1	ÿ"
+ EDG_AutomationEvents.4.33_tt:0 "(WNb	gôv^SÞTžRËe§Yã‰>eÕlHh§!ÿÿfbcŸS	gÕläN0\nÏkgRƒŸ^¦^: §G-0.1§!"
+ EDG_AutomationEvents.4.34:0 "˜^ØšHe¨RXTÿ,g0WºN›R: +500	ÿ"
+ EDG_AutomationEvents.4.34_tt:0 "(WNb	gôv^SÞTžRËe§YØšHe¨RXT§!ÿÿfbcŸS	gÕläN0\n,g0WºN›R: §G+500§!"
+ EDG_AutomationEvents.4.35:0 "˜^ØšHeVuQÿ,g0Wè–±‚9: -25%	ÿ"
+ EDG_AutomationEvents.4.35_tt:0 "(WNb	gôv^SÞTžRËe§YØšHeVuQ§!ÿÿfbcŸS	gÕläN0\n,g0Wè–±‚9: §G-25%§!"
+ EDG_AutomationEvents.4.36:0 "˜^ÛbßR·VÌ‘‘šëXÿ‘šuQjObýw›R: +1%0‘šuQ±‚9: +2%	ÿ"
+ EDG_AutomationEvents.4.36_tt:0 "(WNb	gôv^SÞTžRËe§YÛbßR·VÌ‘‘šëX§!ÿÿfbcŸS	gÕläN0\n‘šuQjObýw›R: §G+1%§!\n‘šuQ±‚9: §G+2%§!"
+ EDG_AutomationEvents.4.37:0 "˜^ÕlpQ‰úWNx¾‹ËeQÜuÿËS¹e›Q–ûy¨R¦^: +20%	ÿ"
+ EDG_AutomationEvents.4.37_tt:0 "(WNb	gôv^SÞTžRËe§YÕlpQ‰úWNx¾‹ËeQÜu§!ÿÿfbcŸS	gÕläN0\nËS¹e›Q–ûy¨R¦^: §G+20%§!"
+ EDG_AutomationEvents.4.38:0 "˜^8nûQjObÿÏkgRƒŸ^¦^: +0.250Le¹e›Q–ûy¨R¦^: -50%	ÿ"
+ EDG_AutomationEvents.4.38_tt:0 "(WNb	gôv^SÞTžRËe§Y8nûQjOb§!ÿÿfbcŸS	gÕläN0\nÏkgRƒŸ^¦^: §R+0.25§!\nLe¹e›Q–ûy¨R¦^: §G-50%§!"
+ EDG_AutomationEvents.4.39:0 "nd–Nb	gôv^SÞTÕläN"
+ EDG_AutomationEvents.4.39_tt:0 "SNb	gôv^SÞT„vÕläN¾‹:N§YàeÕläN§!ÿûyd–°sLˆÕläN„vHeœg0"
+
+# 05  RM‘®‹O-^MO
+ EDG_AutomationEvents.5.t:0 "RM‘®‹O-^MO"
+ EDG_AutomationEvents.5.d:0 "ÅNTôv^SÞT…QSàe®‹-^„vbýV8hÃVwýNˆcˆN-^MO0"
+ EDG_AutomationEvents.5.00:0 "ÖSˆm"
+ EDG_AutomationEvents.5.01:0 "TNb	g&rTagöN„vwýNˆcˆN®‹-^"
+ EDG_AutomationEvents.5.01_tt:0 "TÏk*N&rTagöN„vwýNˆcˆN §Y1§! *N®‹-^0\n=T(uN6R¦^TÿÏkˆcˆNN*N-^MOÿ	cå‹wýN„vÑSUS¦^cbd–N6R¦^0\nÏk¹pÑSUS¦^„vN6R¦^ØSS: §R-0.1§!"
+
+# 06  Ç–cOŒ˜î•
+ EDG_AutomationEvents.6.t:0 "Ç–cOŒ˜î•"
+ EDG_AutomationEvents.6.d:0 "	ébŒ˜î•‰|+RÿQ	ébLwN0	šRLwNTSËzsSÇ–cONT 1 µuŒ˜î•ÿ§Rÿfbcå‹‰|+R„v°sûNŒ˜î•§!0"
+ EDG_AutomationEvents.6.00:0 "ÖSˆm"
+ EDG_AutomationEvents.6.01:0 "	ébLˆ?eŒ˜î•"
+ EDG_AutomationEvents.6.01_tt:0 "ågwLˆ?eŒ˜î•„vLwNŒT Rb0	šRLwNTMbOÇ–cOŒ˜î•0"
+ EDG_AutomationEvents.6.02:0 "	ébY²NŒ˜î•"
+ EDG_AutomationEvents.6.02_tt:0 "ågwY²NŒ˜î•„vLwNŒT Rb0	šRLwNTMbOÇ–cOŒ˜î•0"
+ EDG_AutomationEvents.6.03:0 "	éb›Q‹NŒ˜î•"
+ EDG_AutomationEvents.6.03_tt:0 "ågw›Q‹NŒ˜î•„vLwNŒT Rb0	šRLwNTMbOÇ–cOŒ˜î•0"
+
+# 07  Ç–cOLˆ?eŒ˜î•
+ EDG_AutomationEvents.7.t:0 "Ç–cOLˆ?eŒ˜î•"
+ EDG_AutomationEvents.7.d:0 "	ébLwNTÿËzsSÇ–cONT 1 µuLˆ?eŒ˜î•0å‚òT	gLˆ?eŒ˜î•ÿ§R°sûNŒ˜î•S«ˆã‰Ç–§!0\n30 SŒ˜î•ÛbßR9(u §Y[Root.EDG_Automation_adm_fee.GetValue]§!¤"
+ EDG_AutomationEvents.7.00:0 "ÔÞVŒ˜î•‰|+R"
+ EDG_AutomationEvents.7.00_tt:0 "ÔÞVŒ˜î•‰|+RÜƒUSÿÝOYu°sûNŒ˜î•0"
+ EDG_AutomationEvents.7.01:0 "Ç–cO'YôuPŸSÿÏkgLˆ?e¹ppe: +1	ÿ"
+ EDG_AutomationEvents.7.01_tt:0 "ËzsSÇ–cONT §Y1 µu'YôuPŸS§!0‚YòT	gLˆ?eŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\nÏkgLˆ?e¹ppe: §G+1§!"
+ EDG_AutomationEvents.7.02:0 "Ç–cO‡erØyfN•ÿÏkgLˆ?e¹ppe: +1	ÿ"
+ EDG_AutomationEvents.7.02_tt:0 "ËzsSÇ–cONT §Y1 µu‡erØyfN•§!0‚YòT	gLˆ?eŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\nÏkgLˆ?e¹ppe: §G+1§!"
+ EDG_AutomationEvents.7.03:0 "Ç–cOi—°efRwÿtõV±‚9: -10%	ÿ"
+ EDG_AutomationEvents.7.03_tt:0 "ËzsSÇ–cONT §Y1 µui—°efRw§!0‚YòT	gLˆ?eŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\ntõV±‚9: §G-10%§!"
+ EDG_AutomationEvents.7.04:0 "Ç–cOLˆ?eN¶Rÿ8hÃVS±‚9: -10%	ÿ"
+ EDG_AutomationEvents.7.04_tt:0 "ËzsSÇ–cONT §Y1 µuLˆ?eN¶R§!0‚YòT	gLˆ?eŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\n8hÃVS±‚9: §G-10%§!"
+ EDG_AutomationEvents.7.05:0 "Ç–cOÏuNmfR¶RÿÑSUSb,g: -10%	ÿ"
+ EDG_AutomationEvents.7.05_tt:0 "ËzsSÇ–cONT §Y1 µuÏuNmfR¶R§!0‚YòT	gLˆ?eŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\nÑSUSb,g: §G-10%§!"
+ EDG_AutomationEvents.7.06:0 "Ç–cOú^Qr^ÿú^.±‚9: -10%	ÿ"
+ EDG_AutomationEvents.7.06_tt:0 "ËzsSÇ–cONT §Y1 µuú^Qr^§!0‚YòT	gLˆ?eŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\nú^.±‚9: §G-10%§!"
+ EDG_AutomationEvents.7.07:0 "Ç–cO0¡RI`¡rÿýV¶Rz6eîOck: +10%	ÿ"
+ EDG_AutomationEvents.7.07_tt:0 "ËzsSÇ–cONT §Y1 µu0¡RI`¡r§!0‚YòT	gLˆ?eŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\nýV¶Rz6eîOck: §G+10%§!"
+ EDG_AutomationEvents.7.08:0 "Ç–cOê6qÑyfR¶RÿuµNHe‡s: +10%	ÿ"
+ EDG_AutomationEvents.7.08_tt:0 "ËzsSÇ–cONT §Y1 µuê6qÑyfR¶R§!0‚YòT	gLˆ?eŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\nuµNHe‡s: §G+10%§!"
+ EDG_AutomationEvents.7.09:0 "Ç–cOø”^N¶RÿÏkt^'¨ÀwM–NO<P: +0.10	ÿ"
+ EDG_AutomationEvents.7.09_tt:0 "ËzsSÇ–cONT §Y1 µuø”^N¶R§!0‚YòT	gLˆ?eŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\nÏkt^'¨ÀwM–NO<P: §G+0.10§!"
+ EDG_AutomationEvents.7.10:0 "Ç–cO«R÷^I`¡rÿŒ˜î•±‚9: -10%	ÿ"
+ EDG_AutomationEvents.7.10_tt:0 "ËzsSÇ–cONT §Y1 µu«R÷^I`¡r§!0‚YòT	gLˆ?eŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\nŒ˜î•±‚9: §G-10%§!"
+ EDG_AutomationEvents.7.11:0 "Ç–cOz‚=g¶Rÿ3zšR¦^±‚9îOck: -10%	ÿ"
+ EDG_AutomationEvents.7.11_tt:0 "ËzsSÇ–cONT §Y1 µuz‚=g¶R§!0‚YòT	gLˆ?eŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\n3zšR¦^±‚9îOck: §G-10%§!"
+ EDG_AutomationEvents.7.12:0 "Ç–cO^yfR¶RÿhQýVÛSqN¦^: -2	ÿ"
+ EDG_AutomationEvents.7.12_tt:0 "ËzsSÇ–cONT §Y1 µu^yfR¶R§!0‚YòT	gLˆ?eŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\nhQýVÛSqN¦^: §G-2§!"
+ EDG_AutomationEvents.7.13:0 "Ç–cO¡R¯‹˜Rÿ.OYe:V¦^: +2%	ÿ"
+ EDG_AutomationEvents.7.13_tt:0 "ËzsSÇ–cONT §Y1 µu¡R¯‹˜R§!0‚YòT	gLˆ?eŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\n.OYe:V¦^: §G+2%§!"
+ EDG_AutomationEvents.7.14:0 "Ç–cOgb¾˜RÿÏkgê»l¦^ØSS: -0.05	ÿ"
+ EDG_AutomationEvents.7.14_tt:0 "ËzsSÇ–cONT §Y1 µugb¾˜R§!0‚YòT	gLˆ?eŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\nÏkgê»l¦^ØSS: §G-0.05§!"
+ EDG_AutomationEvents.7.15:0 "Ç–cO9ei—¶Rÿ9ei—Û¦^žX•: +10%	ÿ"
+ EDG_AutomationEvents.7.15_tt:0 "ËzsSÇ–cONT §Y1 µu9ei—¶R§!0‚YòT	gLˆ?eŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\n9ei—Û¦^žX•: §G+10%§!"
+ EDG_AutomationEvents.7.16:0 "Ç–cOÀhßR˜RÿÏkt^P%¦^: -0.05	ÿ"
+ EDG_AutomationEvents.7.16_tt:0 "ËzsSÇ–cONT §Y1 µuÀhßR˜R§!0‚YòT	gLˆ?eŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\nÏkt^P%¦^: §G-0.05§!"
+ EDG_AutomationEvents.7.17:0 "Ç–cOòTfR¶RÿÏkt^Zg: +1	ÿ"
+ EDG_AutomationEvents.7.17_tt:0 "ËzsSÇ–cONT §Y1 µuòTfR¶R§!0‚YòT	gLˆ?eŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\nÏkt^Zg: §G+1§!"
+
+# 08  Ç–cOY²NŒ˜î•
+ EDG_AutomationEvents.8.t:0 "Ç–cOY²NŒ˜î•"
+ EDG_AutomationEvents.8.d:0 "	ébLwNTÿËzsSÇ–cONT 1 µuY²NŒ˜î•0å‚òT	gY²NŒ˜î•ÿ§R°sûNŒ˜î•S«ˆã‰Ç–§!0\n30 SŒ˜î•ÛbßR9(u §Y[Root.EDG_Automation_dip_fee.GetValue]§!¤"
+ EDG_AutomationEvents.8.00:0 "ÔÞVŒ˜î•‰|+R"
+ EDG_AutomationEvents.8.00_tt:0 "ÔÞVŒ˜î•‰|+RÜƒUSÿÝOYu°sûNŒ˜î•0"
+ EDG_AutomationEvents.8.01:0 "Ç–cO?e»l¶RÿY²NðX‰Š: +1	ÿ"
+ EDG_AutomationEvents.8.01_tt:0 "ËzsSÇ–cONT §Y1 µu?e»l¶R§!0‚YòT	gY²NŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\nY²NðX‰Š: §G+1§!"
+ EDG_AutomationEvents.8.02:0 "Ç–cOY²N˜Rÿ9e„UsQû|: +20%	ÿ"
+ EDG_AutomationEvents.8.02_tt:0 "ËzsSÇ–cONT §Y1 µuY²N˜R§!0‚YòT	gY²NŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\n9e„UsQû|: §G+20%§!"
+ EDG_AutomationEvents.8.03:0 "Ç–cO†SòSfR¶RÿµOeuib.VqVÍT: -10%	ÿ"
+ EDG_AutomationEvents.8.03_tt:0 "ËzsSÇ–cONT §Y1 µu†SòSfR¶R§!0‚YòT	gY²NŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\nµOeuib.VqVÍT: §G-10%§!"
+ EDG_AutomationEvents.8.04:0 "Ç–cOŒ2RN¶RÿNckSV‰Bl±‚9: -25%	ÿ"
+ EDG_AutomationEvents.8.04_tt:0 "ËzsSÇ–cONT §Y1 µuŒ2RN¶R§!0‚YòT	gY²NŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\nNckSV‰Bl±‚9: §G-25%§!"
+ EDG_AutomationEvents.8.05:0 "Ç–cOô•Œ–™ÿô•ŒQú^¾‹¦^: +25%	ÿ"
+ EDG_AutomationEvents.8.05_tt:0 "ËzsSÇ–cONT §Y1 µuô•Œ–™§!0‚YòT	gY²NŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\nô•ŒQú^¾‹¦^: §G+25%§!"
+ EDG_AutomationEvents.8.06:0 "Ç–cO^SýVãNhˆÿY²NTv^±‚9: -10%	ÿ"
+ EDG_AutomationEvents.8.06_tt:0 "ËzsSÇ–cONT §Y1 µu^SýVãNhˆ§!0‚YòT	gY²NŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\nY²NTv^±‚9: §G-10%§!"
+ EDG_AutomationEvents.8.07:0 "Ç–cOSú^zTÿD–¸^ýVÛ!6eeQ: +20%	ÿ"
+ EDG_AutomationEvents.8.07_tt:0 "ËzsSÇ–cONT §Y1 µuSú^zT§!0‚YòT	gY²NŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\nD–¸^ýVÛ!6eeQ: §G+20%§!"
+ EDG_AutomationEvents.8.08:0 "Ç–cOFUºNÿ8fHe‡s: +10%	ÿ"
+ EDG_AutomationEvents.8.08_tt:0 "ËzsSÇ–cONT §Y1 µuFUºN§!0‚YòT	gY²NŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\n8fHe‡s: §G+10%§!"
+ EDG_AutomationEvents.8.09:0 "Ç–cO–klI`cwÿhQNSsQz: +10%	ÿ"
+ EDG_AutomationEvents.8.09_tt:0 "ËzsSÇ–cONT §Y1 µu–klI`cw§!0‚YòT	gY²NŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\nhQNSsQz: §G+10%§!"
+ EDG_AutomationEvents.8.10:0 "Ç–cO*‚wm¶Rÿ–klƒôV: +20%	ÿ"
+ EDG_AutomationEvents.8.10_tt:0 "ËzsSÇ–cONT §Y1 µu*‚wm¶R§!0‚YòT	gY²NŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\n–klƒôV: §G+20%§!"
+ EDG_AutomationEvents.8.11:0 "Ç–cOwm›QCQ^ÿÏkt^wm›Q.Oßu: +1	ÿ"
+ EDG_AutomationEvents.8.11_tt:0 "ËzsSÇ–cONT §Y1 µuwm›QCQ^§!0‚YòT	gY²NŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\nÏkt^wm›Q.Oßu: §G+1§!"
+ EDG_AutomationEvents.8.12:0 "Ç–cOwm›Q9ei—¶Rÿwm›QëXl: +10%	ÿ"
+ EDG_AutomationEvents.8.12_tt:0 "ËzsSÇ–cONT §Y1 µuwm›Q9ei—¶R§!0‚YòT	gY²NŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\nwm›QëXl: §G+10%§!"
+ EDG_AutomationEvents.8.13:0 "Ç–cOTNÁNXTÿlØS‡eS±‚9: -25%	ÿ"
+ EDG_AutomationEvents.8.13_tt:0 "ËzsSÇ–cONT §Y1 µuTNÁNXT§!0‚YòT	gY²NŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\nlØS‡eS±‚9: §G-25%§!"
+ EDG_AutomationEvents.8.14:0 "Ç–cOYe²w¶Rÿ`no.O­d: +33%	ÿ"
+ EDG_AutomationEvents.8.14_tt:0 "ËzsSÇ–cONT §Y1 µuYe²w¶R§!0‚YòT	gY²NŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\n`no.O­d: §G+33%§!"
+ EDG_AutomationEvents.8.15:0 "Ç–cO¢g:gINYeÿÏkt^Ye÷^qVÍT›R: +1	ÿ"
+ EDG_AutomationEvents.8.15_tt:0 "ËzsSÇ–cONT §Y1 µu¢g:gINYe§!0‚YòT	gY²NŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\nÏkt^Ye÷^qVÍT›R: §G+1§!"
+
+# 09  Ç–cO›Q‹NŒ˜î•
+ EDG_AutomationEvents.9.t:0 "Ç–cO›Q‹NŒ˜î•"
+ EDG_AutomationEvents.9.d:0 "	ébLwNTÿËzsSÇ–cONT 1 µu›Q‹NŒ˜î•0å‚òT	g›Q‹NŒ˜î•ÿ§R°sûNŒ˜î•S«ˆã‰Ç–§!0\n30 SŒ˜î•ÛbßR9(u §Y[Root.EDG_Automation_mil_fee.GetValue]§!¤"
+ EDG_AutomationEvents.9.00:0 "ÔÞVŒ˜î•‰|+R"
+ EDG_AutomationEvents.9.00_tt:0 "ÔÞVŒ˜î•‰|+RÜƒUSÿÝOYu°sûNŒ˜î•0"
+ EDG_AutomationEvents.9.01:0 "Ç–cOäSÉbÆY•˜RÿÏkg›Q‹N¹ppe: +1	ÿ"
+ EDG_AutomationEvents.9.01_tt:0 "ËzsSÇ–cONT §Y1 µuäSÉbÆY•˜R§!0‚YòT	g›Q‹NŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\nÏkg›Q‹N¹ppe: §G+1§!"
+ EDG_AutomationEvents.9.02:0 "Ç–cOF–›Q9ei—¶RÿF–›QëXl: +10%	ÿ"
+ EDG_AutomationEvents.9.02_tt:0 "ËzsSÇ–cONT §Y1 µuF–›Q9ei—¶R§!0‚YòT	g›Q‹NŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\nF–›QëXl: §G+10%§!"
+ EDG_AutomationEvents.9.03:0 "Ç–cOYe˜Rÿ­‹Ãu¦^: +5%	ÿ"
+ EDG_AutomationEvents.9.03_tt:0 "ËzsSÇ–cONT §Y1 µuYe˜R§!0‚YòT	g›Q‹NŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\n­‹Ãu¦^: §G+5%§!"
+ EDG_AutomationEvents.9.04:0 "Ç–cOekuQc%c˜RÿekuQjObýw›R: +10%	ÿ"
+ EDG_AutomationEvents.9.04_tt:0 "ËzsSÇ–cONT §Y1 µuekuQc%c˜R§!0‚YòT	g›Q‹NŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\nekuQjObýw›R: §G+10%§!"
+ EDG_AutomationEvents.9.05:0 "Ç–cO‘šuQc%c˜Rÿ‘šuQjObýw›R: +10%	ÿ"
+ EDG_AutomationEvents.9.05_tt:0 "ËzsSÇ–cONT §Y1 µu‘šuQc%c˜R§!0‚YòT	g›Q‹NŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\n‘šuQjObýw›R: §G+10%§!"
+ EDG_AutomationEvents.9.06:0 "Ç–cO®puQc%c˜Rÿ®puQjObýw›R: +10%	ÿ"
+ EDG_AutomationEvents.9.06_tt:0 "ËzsSÇ–cONT §Y1 µu®puQc%c˜R§!0‚YòT	g›Q‹NŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\n®puQjObýw›R: §G+10%§!"
+ EDG_AutomationEvents.9.07:0 "Ç–cOôVÎWN¶RÿôVÎWýw›R: +10%	ÿ"
+ EDG_AutomationEvents.9.07_tt:0 "ËzsSÇ–cONT §Y1 µuôVÎWN¶R§!0‚YòT	g›Q‹NŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\nôVÎWýw›R: §G+10%§!"
+ EDG_AutomationEvents.9.08:0 "Ç–cO‰^XåTz^ÿ‰^X2–¡V: +20%	ÿ"
+ EDG_AutomationEvents.9.08_tt:0 "ËzsSÇ–cONT §Y1 µu‰^XåTz^§!0‚YòT	g›Q‹NŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\n‰^X2–¡V: §G+20%§!"
+ EDG_AutomationEvents.9.09:0 "Ç–cO!XINÿ‰^Xôu²b9: -20%	ÿ"
+ EDG_AutomationEvents.9.09_tt:0 "ËzsSÇ–cONT §Y1 µu!XIN§!0‚YòT	g›Q‹NŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\n‰^Xôu²b9: §G-20%§!"
+ EDG_AutomationEvents.9.10:0 "Ç–cOVuQ˜RÿýV¶RºN›RîOck: +10%	ÿ"
+ EDG_AutomationEvents.9.10_tt:0 "ËzsSÇ–cONT §Y1 µuVuQ˜R§!0‚YòT	g›Q‹NŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\nýV¶RºN›RîOck: §G+10%§!"
+ EDG_AutomationEvents.9.11:0 "Ç–cOF–›QÄuÇuwÿF–›QÄ‰!jNP–îOck: +10%	ÿ"
+ EDG_AutomationEvents.9.11_tt:0 "ËzsSÇ–cONT §Y1 µuF–›QÄuÇuw§!0‚YòT	g›Q‹NŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\nF–›QÄ‰!jNP–îOck: §G+10%§!"
+ EDG_AutomationEvents.9.12:0 "Ç–cOykS›Q•˜RÿyrŠkUSMOpeÏ‘NP–: +25%	ÿ"
+ EDG_AutomationEvents.9.12_tt:0 "ËzsSÇ–cONT §Y1 µuykS›Q•˜R§!0‚YòT	g›Q‹NŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\nyrŠkUSMOpeÏ‘NP–: §G+25%§!"
+ EDG_AutomationEvents.9.13:0 "Ç–cO›Q—˜RÿžXôc¦^: +33%	ÿ"
+ EDG_AutomationEvents.9.13_tt:0 "ËzsSÇ–cONT §Y1 µu›Q—˜R§!0‚YòT	g›Q‹NŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\nžXôc¦^: §G+33%§!"
+ EDG_AutomationEvents.9.14:0 "Ç–cOTäRN¶RÿF–›Qmcw: -25%	ÿ"
+ EDG_AutomationEvents.9.14_tt:0 "ËzsSÇ–cONT §Y1 µuTäRN¶R§!0‚YòT	g›Q‹NŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\nF–›Qmcw: §G-25%§!"
+ EDG_AutomationEvents.9.15:0 "Ç–cOF–›Q–•ÿF–›Qôu²b9îOck: -10%	ÿ"
+ EDG_AutomationEvents.9.15_tt:0 "ËzsSÇ–cONT §Y1 µuF–›Q–•§!0‚YòT	g›Q‹NŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\nF–›Qôu²b9îOck: §G-10%§!"
+ EDG_AutomationEvents.9.16:0 "Ç–cOcOuQâV•ÿÇ–cOuQôu²b9: -25%	ÿ"
+ EDG_AutomationEvents.9.16_tt:0 "ËzsSÇ–cONT §Y1 µucOuQâV•§!0‚YòT	g›Q‹NŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\nÇ–cOuQôu²b9: §G-25%§!"
+ EDG_AutomationEvents.9.17:0 "Ç–cOËR5ÿS†˜±‚9: -10%	ÿ"
+ EDG_AutomationEvents.9.17_tt:0 "ËzsSÇ–cONT §Y1 µuËR5§!0‚YòT	g›Q‹NŒ˜î•ÿ§RSã‰Ç–°sûNŒ˜î•§!0\nS†˜±‚9: §G-10%§!"
+
+# 10  eRJRúWNxz6e
+ EDG_AutomationEvents.10.t:0 "eRJRúWNxz6e"
+ EDG_AutomationEvents.10.d:0 "w¡‹—r6eÊvÿóÇ6eÊvN³ §Y1§! jgaSyr„vwýN0Ïk!keRJRcbd– §R1§! ¹púWNxz6eÿ·ƒ—V	ceRJRMRz6e0O—r„v §G5 t^§!6eeQÿv^Óu—røv”^„vûN¡RŒT?eœ^Heœg0\n\nÅNYtbýVµc6R0*g«ˆôVÎW0úWNxz6eóS:N 2 N·QtSòTÓumg„v8hÃVÎW^0Kb¨ReRJRz6e0uµN0ºN›RNN.•eRJRúWNxz6eqQ«N §Y20 t^§!wýN·QtS0\nå‚¡l	gwýN&rTÐgÍyeRJR¹eV„v6eÊvŒTú^QrÝO²bagöNÿå‹	y˜S–Ï…0"
+ EDG_AutomationEvents.10.00:0 "ÖSˆm"
+ EDG_AutomationEvents.10.01:0 "eRJRúWNxz6eÿÝOYuú^QrýiMO	ÿ"
+ EDG_AutomationEvents.10.01_tt:0 "óÇI`ÑSUS¦^:N §Y10 „vtepeP§!„vwýNÿ(WvQYO&rTagöN„vwýNeRJRúWNxz6eÿÝOYuú^QrýiMO0\nUSw6eÊvN³ §Y1§! jgaSyröeóÇÿNcbúWNxz6eÿmNNÛeQ·QtS0\nÏk!kbŸReRJRGW¡‹eQeRJR!kpeÿv^Óu—rÔz0ÑSUS¦^lbcIr(uHeœg0å‹wýN §Y20 t^§!…QàeÕlQ!keRJRz6e0uµNbºN›R0"
+ EDG_AutomationEvents.10.02:0 "eRJRúWNxz6eÿÝOYuòT	gú^Qr	ÿ"
+ EDG_AutomationEvents.10.02_tt:0 "(W&rTagöN„vwýNeRJRúWNxz6e0I`ÑSUS¦^:N §Y10 „vtepeP§!öeÿóS‰	gN*Nzzò•ú^QrýiMO0\n§YïSýw1Y»Szzò•ýiMO0§!\nUSw6eÊvN³ §Y1§! jgaSyröeóÇÿNcbúWNxz6eÿmNNÛeQ·QtS0\nÏk!kbŸReRJRGW¡‹eQeRJR!kpeÿv^Óu—rÔz0ÑSUS¦^lbcIr(uHeœg0å‹wýN §Y20 t^§!…QàeÕlQ!keRJRz6e0uµNbºN›R0"
+ EDG_AutomationEvents.10.03:0 "eRJRúWNxz6eÿNb	g&rTagöN„vwýN	ÿ"
+ EDG_AutomationEvents.10.03_tt:0 "(WNb	g&rTagöN„vwýNeRJRúWNxz6e0\n§RïSýw1Y»Sú^QrýiMObòT	gú^Qr0§!\nUSw6eÊvN³ §Y1§! jgaSyröeóÇÿNcbúWNxz6eÿmNNÛeQ·QtS0\nÏk!kbŸReRJRGW¡‹eQeRJR!kpeÿv^Óu—rÔz0ÑSUS¦^lbcIr(uHeœg0å‹wýN §Y20 t^§!…QàeÕlQ!keRJRz6e0uµNbºN›R0"
+
+# 11  ú^.ú^Qr
+ EDG_AutomationEvents.11.t:0 "ú^.ú^Qr"
+ EDG_AutomationEvents.11.d:0 "ÅNYt¡l	g(Wú^y˜îv„vôv^SÞTwýNÿÏkwgYVåTNy˜0OHQGSµuòT	gú^Qrÿ	ébSVMRïSú^„vgØšIrµu0Õlb–ŒT^?e…SHQ	cÑSUS¦^RchÿÞT®‹OOHQ	éb	g Rb„vwýN0\nÏk!kVåTMR0O—r±‚90ýV“^N³åN=eØNNNröejPbk,g!kú^.ÿžRE–9(u1u8nbÓu—r0"
+ EDG_AutomationEvents.11.00:0 "ÖSˆm"
+ EDG_AutomationEvents.11.01:0 "ú^.z6eú^QrÿúR™^0'YYeX	ÿ"
+ EDG_AutomationEvents.11.01_tt:0 "HQGSµuòT	g„vT‰|ú^QrÿQ(WvQÖN&rTagöN„vôv^SÞTwýN°eú^0ÏkwêSú^.SVMRïSú^„vgØšIrµu0\nIrµuÎNØš0RNOO!k:N§Y'YYeX0úR™^§!0\nÏk!kVåTMR0O—r±‚90ýV“^N³åN=eØNNNröejPbk,g!kú^.ÿžRE–9(u1u8nbÓu—r0"
+ EDG_AutomationEvents.11.02:0 "ú^.uµNú^QrÿåTJW0O¡‹²R	ÿ"
+ EDG_AutomationEvents.11.02_tt:0 "HQGSµuòT	g„vT‰|ú^QrÿQ(WvQÖN&rTagöN„vôv^SÞTwýN°eú^0ÏkwêSú^.SVMRïSú^„vgØšIrµu0\nIrµuÎNØš0RNOO!k:N§YO¡‹²R0åTJW§!0\nÏk!kVåTMR0O—r±‚90ýV“^N³åN=eØNNNröejPbk,g!kú^.ÿžRE–9(u1u8nbÓu—r0"
+ EDG_AutomationEvents.11.03:0 "ú^.8fú^QrÿÆ–^08fÓN“^0Á‹8R²NfNb	ÿ"
+ EDG_AutomationEvents.11.03_tt:0 "HQGSµuòT	g„vT‰|ú^QrÿQ(WvQÖN&rTagöN„vôv^SÞTwýN°eú^0ÏkwêSú^.SVMRïSú^„vgØšIrµu0\nIrµuÎNØš0RNOO!k:N§YÁ‹8R²NfNb08fÓN“^0Æ–^§!0\nÏk!kVåTMR0O—r±‚90ýV“^N³åN=eØNNNröejPbk,g!kú^.ÿžRE–9(u1u8nbÓu—r0"
+ EDG_AutomationEvents.11.04:0 "ú^.FUÁTåT:Wÿwm›QÅˆYåT:W0fkhVåT:W0ºuÇuåT:W0ÍyiíV0²NfÙz0œQ:W06R.‚S	ÿ"
+ EDG_AutomationEvents.11.04_tt:0 "ÅNYt¡l	g(Wú^y˜îv„vôv^SÞTwýN0Ïkw	ébNÍySVMRïSú^„vFUÁTåT:Wÿú^.Nµ^0\nÏk!kVåTMR0O—r±‚90ýV“^N³åN=eØNNNröejPbk,g!kú^.ÿžRE–9(u1u8nbÓu—r0"
+ EDG_AutomationEvents.11.05:0 "ú^.yrŠkåT:Wÿ”q‰p	ÿ"
+ EDG_AutomationEvents.11.05_tt:0 "(W&rTú^.agöNN¡l	g(Wú^y˜îv„vôv^SÞTwýNú^.§Y”q‰p§!0\nÏk!kVåTMR0O—r±‚90ýV“^N³åN=eØNNNröejPbk,g!kú^.ÿžRE–9(u1u8nbÓu—r0"
+ EDG_AutomationEvents.11.06:0 "ú^.Lˆ?eú^QrÿÕlb–0^?e…S	ÿ"
+ EDG_AutomationEvents.11.06_tt:0 "	cwýNÑSUS¦^ÎNØš0RNORchú^.0\n§Y30 ÊSåNN§!0§Y20^ÿ29§!0§Y10^ÿ19§!0§YNOŽN 10§!0\nÏkchHQSòT	gÕlb–GSµu:N^?e…SÿQ°eú^SVMRïSú^„vgØšIrµuú^Qr0\nÏk!kVåTMR0O—r±‚90ýV“^N³åN=eØNNNröejPbk,g!kú^.ÿžRE–9(u1u8nbÓu—r0"
+ EDG_AutomationEvents.11.07:0 "ú^.yrŠkåT:WÿÞT®‹O	ÿ"
+ EDG_AutomationEvents.11.07_tt:0 "OHQ(WuµN§Y¸u.V0»sƒtbRów§!„vT<hôv^SÞTwýNú^.ÞT®‹Oÿ·ƒ—V˜Y Rb0–TYtvQÖNÍNïSú^.ÞT®‹O„vwýN0\nÏk!kVåTMR0O—r±‚90ýV“^N³åN=eØNNNröejPbk,g!kú^.ÿžRE–9(u1u8nbÓu—r0"
+ EDG_AutomationEvents.11.08:0 "ú^.Ye²wú^Qrÿ'YfR	ÿ"
+ EDG_AutomationEvents.11.08_tt:0 "(W&rTú^.agöNN¡l	g(Wú^y˜îv„vôv^SÞTwýNú^.§Y'YfR§!0\nÏk!kVåTMR0O—r±‚90ýV“^N³åN=eØNNNröejPbk,g!kú^.ÿžRE–9(u1u8nbÓu—r0"
+ EDG_AutomationEvents.11.09:0 "ú^.ºN›Rú^QrÿuQ%„0­‹Ãu%„	ÿ"
+ EDG_AutomationEvents.11.09_tt:0 "HQGSµuòT	g„vT‰|ú^QrÿQ(WvQÖN&rTagöN„vôv^SÞTwýN°eú^0ÏkwêSú^.SVMRïSú^„vgØšIrµu0\nIrµuÎNØš0RNOO!k:N§Y­‹Ãu%„0uQ%„§!0\nÏk!kVåTMR0O—r±‚90ýV“^N³åN=eØNNNröejPbk,g!kú^.ÿžRE–9(u1u8nbÓu—r0"
+ EDG_AutomationEvents.11.10:0 "ú^.F–›QNP–ú^Qrÿ›Q%„0VìS-NÃV	ÿ"
+ EDG_AutomationEvents.11.10_tt:0 "HQGSµuòT	g„vT‰|ú^QrÿQ(WvQÖN&rTagöN„vôv^SÞTwýN°eú^0ÏkwêSú^.SVMRïSú^„vgØšIrµu0\nIrµuÎNØš0RNOO!k:N§YVìS-NÃV0›Q%„§!0\nÏk!kVåTMR0O—r±‚90ýV“^N³åN=eØNNNröejPbk,g!kú^.ÿžRE–9(u1u8nbÓu—r0"
+ EDG_AutomationEvents.11.11:0 "ú^.yrŠkåT:WÿëXuQKN¶R	ÿ"
+ EDG_AutomationEvents.11.11_tt:0 "(W&rTú^.agöNN¡l	g(Wú^y˜îv„vôv^SÞTwýNú^.§YëXuQKN¶R§!0\nÏk!kVåTMR0O—r±‚90ýV“^N³åN=eØNNNröejPbk,g!kú^.ÿžRE–9(u1u8nbÓu—r0"
+ EDG_AutomationEvents.11.12:0 "ú^.4lKbú^Qrÿ9‚^W0r^9‚^W	ÿ"
+ EDG_AutomationEvents.11.12_tt:0 "HQGSµuòT	g„vT‰|ú^QrÿQ(WvQÖN&rTagöN„vôv^SÞTwýN°eú^0ÏkwêSú^.SVMRïSú^„vgØšIrµu0\nIrµuÎNØš0RNOO!k:N§Yr^9‚^W09‚^W§!0\nÏk!kVåTMR0O—r±‚90ýV“^N³åN=eØNNNröejPbk,g!kú^.ÿžRE–9(u1u8nbÓu—r0"
+ EDG_AutomationEvents.11.13:0 "ú^.wm›QNP–ú^Qrÿ.9‚‚S0'Y9‚‚S	ÿ"
+ EDG_AutomationEvents.11.13_tt:0 "HQGSµuòT	g„vT‰|ú^QrÿQ(WvQÖN&rTagöN„vôv^SÞTwýN°eú^0ÏkwêSú^.SVMRïSú^„vgØšIrµu0\nIrµuÎNØš0RNOO!k:N§Y'Y9‚‚S0.9‚‚S§!0\nÏk!kVåTMR0O—r±‚90ýV“^N³åN=eØNNNröejPbk,g!kú^.ÿžRE–9(u1u8nbÓu—r0"
+ EDG_AutomationEvents.11.14:0 "ú^.yrŠkåT:Wÿ:V6RVuQžRlQ²R	ÿ"
+ EDG_AutomationEvents.11.14_tt:0 "(W&rTú^.agöNN¡l	g(Wú^y˜îv„vôv^SÞTwýNú^.§Y:V6RVuQžRlQ²R§!0\nÏk!kVåTMR0O—r±‚90ýV“^N³åN=eØNNNröejPbk,g!kú^.ÿžRE–9(u1u8nbÓu—r0"
+ EDG_AutomationEvents.11.15:0 "ú^.‰^XÿÎW!X0ñh!X0f!X0‰^X	ÿ"
+ EDG_AutomationEvents.11.15_tt:0 "HQGSµuòT	g„vT‰|ú^QrÿQ(WvQÖN&rTagöN„vôv^SÞTwýN°eú^0ÏkwêSú^.SVMRïSú^„vgØšIrµu0\nIrµuÎNØš0RNOO!k:N§Y‰^X0f!X0ñh!X0ÎW!X§!0\nÏk!kVåTMR0O—r±‚90ýV“^N³åN=eØNNNröejPbk,g!kú^.ÿžRE–9(u1u8nbÓu—r0"
+ EDG_AutomationEvents.11.16:0 "ú^.wm2–ú^Qrÿ¸S2–åT‹N0wm2–®pðS	ÿ"
+ EDG_AutomationEvents.11.16_tt:0 "HQGSµuòT	g„vT‰|ú^QrÿQ(WvQÖN&rTagöN„vôv^SÞTwýN°eú^0ÏkwêSú^.SVMRïSú^„vgØšIrµu0\nIrµuÎNØš0RNOO!k:N§Ywm2–®pðS0¸S2–åT‹N§!0\nÏk!kVåTMR0O—r±‚90ýV“^N³åN=eØNNNröejPbk,g!kú^.ÿžRE–9(u1u8nbÓu—r0"
+ EDG_AutomationEvents.11.17:0 "ú^.yrŠkåT:WÿÁX’W	ÿ"
+ EDG_AutomationEvents.11.17_tt:0 "(W&rTú^.agöNN¡l	g(Wú^y˜îv„vôv^SÞTwýNú^.§YÁX’W§!0\nÏk!kVåTMR0O—r±‚90ýV“^N³åN=eØNNNröejPbk,g!kú^.ÿžRE–9(u1u8nbÓu—r0"
+
+# 12  :N^SýVú^.ú^Qr
+ EDG_AutomationEvents.12.t:0 ":N^SýVú^.ú^Qr"
+ EDG_AutomationEvents.12.d:0 ":NNb	g^SýVÿ+Tg!ýV	ÿú^.ú^Qr0ÅNYt1u^SýVµc6R0*g«ˆôVÎW0¡l	g–klwŒT(Wú^y˜îv„vÎW^0ÏkwgYVåTNy˜ÿOHQGSµuòT	gú^Qrÿ	ébSVMRïSú^„vgØšIrµu0\n	cú^QrúW÷NbGSµuîT÷Nÿ¡‹eQbýVú^.±‚9îOck0SV0Wú^.±‚9îOckŒTbýV'¨ÀwÿÛV‚”NeQ0RtejgaSyr0\n1ubýV	c0O÷N=eØN9(u0býVýV“^N³åN=eØNNNröeÿjPbk:NNb	g^SýVú^.0"
+ EDG_AutomationEvents.12.00:0 "ÖSˆm"
+ EDG_AutomationEvents.12.01:0 "ú^.z6eú^QrÿúR™^0'YYeX	ÿ"
+ EDG_AutomationEvents.12.01_tt:0 "HQGSµuòT	g„vT‰|ú^QrÿQ(WvQÖN&rTagöN„v^SýVwýN°eú^0ÏkwêSú^.SVMRïSú^„vgØšIrµu0\nIrµuÎNØš0RNOO!k:N§Y'YYeX0úR™^§!0\n1ubýV	c0O÷N=eØN9(u0býVýV“^N³åN=eØNNNröeÿjPbk:NNb	g^SýVú^.0"
+ EDG_AutomationEvents.12.02:0 "ú^.uµNú^QrÿåTJW0O¡‹²R	ÿ"
+ EDG_AutomationEvents.12.02_tt:0 "HQGSµuòT	g„vT‰|ú^QrÿQ(WvQÖN&rTagöN„v^SýVwýN°eú^0ÏkwêSú^.SVMRïSú^„vgØšIrµu0\nIrµuÎNØš0RNOO!k:N§YO¡‹²R0åTJW§!0\n1ubýV	c0O÷N=eØN9(u0býVýV“^N³åN=eØNNNröeÿjPbk:NNb	g^SýVú^.0"
+ EDG_AutomationEvents.12.03:0 "ú^.8fú^QrÿÆ–^08fÓN“^0Á‹8R²NfNb	ÿ"
+ EDG_AutomationEvents.12.03_tt:0 "HQGSµuòT	g„vT‰|ú^QrÿQ(WvQÖN&rTagöN„v^SýVwýN°eú^0ÏkwêSú^.SVMRïSú^„vgØšIrµu0\nIrµuÎNØš0RNOO!k:N§YÁ‹8R²NfNb08fÓN“^0Æ–^§!0\n1ubýV	c0O÷N=eØN9(u0býVýV“^N³åN=eØNNNröeÿjPbk:NNb	g^SýVú^.0"
+ EDG_AutomationEvents.12.04:0 "ú^.FUÁTåT:Wÿwm›QÅˆYåT:W0fkhVåT:W0ºuÇuåT:W0ÍyiíV0²NfÙz0œQ:W06R.‚S	ÿ"
+ EDG_AutomationEvents.12.04_tt:0 "ÅNYt¡l	g(Wú^y˜îv„v^SýVwýN0Ïkw	ébNÍySVMRïSú^„vFUÁTåT:Wÿú^.Nµ^0\n1ubýV	c0O÷N=eØN9(u0býVýV“^N³åN=eØNNNröeÿjPbk:NNb	g^SýVú^.0"
+ EDG_AutomationEvents.12.05:0 "ú^.yrŠkåT:Wÿ”q‰p	ÿ"
+ EDG_AutomationEvents.12.05_tt:0 "(W&rTú^.agöNN¡l	g(Wú^y˜îv„v^SýVwýNú^.§Y”q‰p§!0\n1ubýV	c0O÷N=eØN9(u0býVýV“^N³åN=eØNNNröeÿjPbk:NNb	g^SýVú^.0"
+ EDG_AutomationEvents.12.06:0 "ú^.Lˆ?eú^QrÿÕlb–0^?e…S	ÿ"
+ EDG_AutomationEvents.12.06_tt:0 "	cwýNÑSUS¦^ÎNØš0RNORchú^.0\n§Y30 ÊSåNN§!0§Y20^ÿ29§!0§Y10^ÿ19§!0§YNOŽN 10§!0\nÏkchHQSòT	gÕlb–GSµu:N^?e…SÿQ°eú^SVMRïSú^„vgØšIrµuú^Qr0\n1ubýV	c0O÷N=eØN9(u0býVýV“^N³åN=eØNNNröeÿjPbk:NNb	g^SýVú^.0"
+ EDG_AutomationEvents.12.07:0 "ú^.yrŠkåT:WÿÞT®‹O	ÿ"
+ EDG_AutomationEvents.12.07_tt:0 "OHQ(WuµN§Y¸u.V0»sƒtbRów§!„vT<h^SýVwýNú^.ÞT®‹Oÿ·ƒ—V˜Y Rb0–TYtvQÖNÍNïSú^.ÞT®‹O„vwýN0\n1ubýV	c0O÷N=eØN9(u0býVýV“^N³åN=eØNNNröeÿjPbk:NNb	g^SýVú^.0"
+ EDG_AutomationEvents.12.08:0 "ú^.Ye²wú^Qrÿ'YfR	ÿ"
+ EDG_AutomationEvents.12.08_tt:0 "(W&rTú^.agöNN¡l	g(Wú^y˜îv„v^SýVwýNú^.§Y'YfR§!0\n1ubýV	c0O÷N=eØN9(u0býVýV“^N³åN=eØNNNröeÿjPbk:NNb	g^SýVú^.0"
+ EDG_AutomationEvents.12.09:0 "ú^.ºN›Rú^QrÿuQ%„0­‹Ãu%„	ÿ"
+ EDG_AutomationEvents.12.09_tt:0 "HQGSµuòT	g„vT‰|ú^QrÿQ(WvQÖN&rTagöN„v^SýVwýN°eú^0ÏkwêSú^.SVMRïSú^„vgØšIrµu0\nIrµuÎNØš0RNOO!k:N§Y­‹Ãu%„0uQ%„§!0\n1ubýV	c0O÷N=eØN9(u0býVýV“^N³åN=eØNNNröeÿjPbk:NNb	g^SýVú^.0"
+ EDG_AutomationEvents.12.10:0 "ú^.F–›QNP–ú^Qrÿ›Q%„0VìS-NÃV	ÿ"
+ EDG_AutomationEvents.12.10_tt:0 "HQGSµuòT	g„vT‰|ú^QrÿQ(WvQÖN&rTagöN„v^SýVwýN°eú^0ÏkwêSú^.SVMRïSú^„vgØšIrµu0\nIrµuÎNØš0RNOO!k:N§YVìS-NÃV0›Q%„§!0\n1ubýV	c0O÷N=eØN9(u0býVýV“^N³åN=eØNNNröeÿjPbk:NNb	g^SýVú^.0"
+ EDG_AutomationEvents.12.11:0 "ú^.yrŠkåT:WÿëXuQKN¶R	ÿ"
+ EDG_AutomationEvents.12.11_tt:0 "(W&rTú^.agöNN¡l	g(Wú^y˜îv„v^SýVwýNú^.§YëXuQKN¶R§!0\n1ubýV	c0O÷N=eØN9(u0býVýV“^N³åN=eØNNNröeÿjPbk:NNb	g^SýVú^.0"
+ EDG_AutomationEvents.12.12:0 "ú^.4lKbú^Qrÿ9‚^W0r^9‚^W	ÿ"
+ EDG_AutomationEvents.12.12_tt:0 "HQGSµuòT	g„vT‰|ú^QrÿQ(WvQÖN&rTagöN„v^SýVwýN°eú^0ÏkwêSú^.SVMRïSú^„vgØšIrµu0\nIrµuÎNØš0RNOO!k:N§Yr^9‚^W09‚^W§!0\n1ubýV	c0O÷N=eØN9(u0býVýV“^N³åN=eØNNNröeÿjPbk:NNb	g^SýVú^.0"
+ EDG_AutomationEvents.12.13:0 "ú^.wm›QNP–ú^Qrÿ.9‚‚S0'Y9‚‚S	ÿ"
+ EDG_AutomationEvents.12.13_tt:0 "HQGSµuòT	g„vT‰|ú^QrÿQ(WvQÖN&rTagöN„v^SýVwýN°eú^0ÏkwêSú^.SVMRïSú^„vgØšIrµu0\nIrµuÎNØš0RNOO!k:N§Y'Y9‚‚S0.9‚‚S§!0\n1ubýV	c0O÷N=eØN9(u0býVýV“^N³åN=eØNNNröeÿjPbk:NNb	g^SýVú^.0"
+ EDG_AutomationEvents.12.14:0 "ú^.yrŠkåT:Wÿ:V6RVuQžRlQ²R	ÿ"
+ EDG_AutomationEvents.12.14_tt:0 "(W&rTú^.agöNN¡l	g(Wú^y˜îv„v^SýVwýNú^.§Y:V6RVuQžRlQ²R§!0\n1ubýV	c0O÷N=eØN9(u0býVýV“^N³åN=eØNNNröeÿjPbk:NNb	g^SýVú^.0"
+ EDG_AutomationEvents.12.15:0 "ú^.‰^XÿÎW!X0ñh!X0f!X0‰^X	ÿ"
+ EDG_AutomationEvents.12.15_tt:0 "HQGSµuòT	g„vT‰|ú^QrÿQ(WvQÖN&rTagöN„v^SýVwýN°eú^0ÏkwêSú^.SVMRïSú^„vgØšIrµu0\nIrµuÎNØš0RNOO!k:N§Y‰^X0f!X0ñh!X0ÎW!X§!0\n1ubýV	c0O÷N=eØN9(u0býVýV“^N³åN=eØNNNröeÿjPbk:NNb	g^SýVú^.0"
+ EDG_AutomationEvents.12.16:0 "ú^.wm2–ú^Qrÿ¸S2–åT‹N0wm2–®pðS	ÿ"
+ EDG_AutomationEvents.12.16_tt:0 "HQGSµuòT	g„vT‰|ú^QrÿQ(WvQÖN&rTagöN„v^SýVwýN°eú^0ÏkwêSú^.SVMRïSú^„vgØšIrµu0\nIrµuÎNØš0RNOO!k:N§Ywm2–®pðS0¸S2–åT‹N§!0\n1ubýV	c0O÷N=eØN9(u0býVýV“^N³åN=eØNNNröeÿjPbk:NNb	g^SýVú^.0"
+ EDG_AutomationEvents.12.17:0 "ú^.yrŠkåT:WÿÁX’W	ÿ"
+ EDG_AutomationEvents.12.17_tt:0 "(W&rTú^.agöNN¡l	g(Wú^y˜îv„v^SýVwýNú^.§YÁX’W§!0\n1ubýV	c0O÷N=eØN9(u0býVýV“^N³åN=eØNNNröeÿjPbk:NNb	g^SýVú^.0"
+
+# 13  Æbd–ú^Qr
+ EDG_AutomationEvents.13.t:0 "Æbd–ú^Qr"
+ EDG_AutomationEvents.13.d:0 "	éb‰Æbd–„vú^Qr‰|+R0Nb	gôv^SÞTýOËzsSgbLˆÆbd–ÿê»l†˜0WN×SqVÍT0"
+ EDG_AutomationEvents.13.00:0 "ÖSˆm"
+ EDG_AutomationEvents.13.01:0 "Æbd–z6eú^QrÿúR™^0'YYeX	ÿ"
+ EDG_AutomationEvents.13.01_tt:0 "ËzsSÆbd–Nb	gôv^SÞT…QòTú^b„v§YúR™^0'YYeX§!0\n§RÆbd–TàeÕl²d•0§!"
+ EDG_AutomationEvents.13.02:0 "Æbd–uµNú^QrÿåTJW0O¡‹²R	ÿ"
+ EDG_AutomationEvents.13.02_tt:0 "ËzsSÆbd–Nb	gôv^SÞT…QòTú^b„v§YåTJW0O¡‹²R§!0\n§RÆbd–TàeÕl²d•0§!"
+ EDG_AutomationEvents.13.03:0 "Æbd–8fú^QrÿÆ–^08fÓN“^0Á‹8R²NfNb	ÿ"
+ EDG_AutomationEvents.13.03_tt:0 "ËzsSÆbd–Nb	gôv^SÞT…QòTú^b„v§YÆ–^08fÓN“^0Á‹8R²NfNb§!0\n§RÆbd–TàeÕl²d•0§!"
+ EDG_AutomationEvents.13.04:0 "Æbd–FUÁTåT:Wÿwm›QÅˆYåT:W0fkhVåT:W0ºuÇuåT:W0ÍyiíV0²NfÙz0œQ:W06R.‚S	ÿ"
+ EDG_AutomationEvents.13.04_tt:0 "ËzsSÆbd–Nb	gôv^SÞT…QòTú^b„v§Ywm›QÅˆYåT:W0fkhVåT:W0ºuÇuåT:W0ÍyiíV0²NfÙz0œQ:W06R.‚S§!0\n§RÆbd–TàeÕl²d•0§!"
+ EDG_AutomationEvents.13.05:0 "Æbd–yrŠkåT:Wÿ”q‰p	ÿ"
+ EDG_AutomationEvents.13.05_tt:0 "ËzsSÆbd–Nb	gôv^SÞT…QòTú^b„v§Y”q‰p§!0\n§RÆbd–TàeÕl²d•0§!"
+ EDG_AutomationEvents.13.06:0 "Æbd–Lˆ?eú^QrÿÕlb–0^?e…S	ÿ"
+ EDG_AutomationEvents.13.06_tt:0 "ËzsSÆbd–Nb	gôv^SÞT…QòTú^b„v§YÕlb–0^?e…S§!0\n§RÆbd–TàeÕl²d•0§!"
+ EDG_AutomationEvents.13.07:0 "Æbd–yrŠkåT:WÿÞT®‹O	ÿ"
+ EDG_AutomationEvents.13.07_tt:0 "ËzsSÆbd–Nb	gôv^SÞT…QòTú^b„v§YÞT®‹O§!0\n§RÆbd–TàeÕl²d•0§!"
+ EDG_AutomationEvents.13.08:0 "Æbd–Ye²wú^Qrÿ'YfR	ÿ"
+ EDG_AutomationEvents.13.08_tt:0 "ËzsSÆbd–Nb	gôv^SÞT…QòTú^b„v§Y'YfR§!0\n§RÆbd–TàeÕl²d•0§!"
+ EDG_AutomationEvents.13.09:0 "Æbd–ºN›Rú^QrÿuQ%„0­‹Ãu%„	ÿ"
+ EDG_AutomationEvents.13.09_tt:0 "ËzsSÆbd–Nb	gôv^SÞT…QòTú^b„v§YuQ%„0­‹Ãu%„§!0\n§RÆbd–TàeÕl²d•0§!"
+ EDG_AutomationEvents.13.10:0 "Æbd–F–›QNP–ú^Qrÿ›Q%„0VìS-NÃV	ÿ"
+ EDG_AutomationEvents.13.10_tt:0 "ËzsSÆbd–Nb	gôv^SÞT…QòTú^b„v§Y›Q%„0VìS-NÃV§!0\n§RÆbd–TàeÕl²d•0§!"
+ EDG_AutomationEvents.13.11:0 "Æbd–yrŠkåT:WÿëXuQKN¶R	ÿ"
+ EDG_AutomationEvents.13.11_tt:0 "ËzsSÆbd–Nb	gôv^SÞT…QòTú^b„v§YëXuQKN¶R§!0\n§RÆbd–TàeÕl²d•0§!"
+ EDG_AutomationEvents.13.12:0 "Æbd–4lKbú^Qrÿ9‚^W0r^9‚^W	ÿ"
+ EDG_AutomationEvents.13.12_tt:0 "ËzsSÆbd–Nb	gôv^SÞT…QòTú^b„v§Y9‚^W0r^9‚^W§!0\n§RÆbd–TàeÕl²d•0§!"
+ EDG_AutomationEvents.13.13:0 "Æbd–wm›QNP–ú^Qrÿ.9‚‚S0'Y9‚‚S	ÿ"
+ EDG_AutomationEvents.13.13_tt:0 "ËzsSÆbd–Nb	gôv^SÞT…QòTú^b„v§Y.9‚‚S0'Y9‚‚S§!0\n§RÆbd–TàeÕl²d•0§!"
+ EDG_AutomationEvents.13.14:0 "Æbd–yrŠkåT:Wÿ:V6RVuQžRlQ²R	ÿ"
+ EDG_AutomationEvents.13.14_tt:0 "ËzsSÆbd–Nb	gôv^SÞT…QòTú^b„v§Y:V6RVuQžRlQ²R§!0\n§RÆbd–TàeÕl²d•0§!"
+ EDG_AutomationEvents.13.15:0 "Æbd–‰^XÿÎW!X0ñh!X0f!X0‰^X	ÿ"
+ EDG_AutomationEvents.13.15_tt:0 "ËzsSÆbd–Nb	gôv^SÞT…QòTú^b„v§YÎW!X0ñh!X0f!X0‰^X§!0\n§RÆbd–TàeÕl²d•0§!"
+ EDG_AutomationEvents.13.16:0 "Æbd–wm2–ú^Qrÿ¸S2–åT‹N0wm2–®pðS	ÿ"
+ EDG_AutomationEvents.13.16_tt:0 "ËzsSÆbd–Nb	gôv^SÞT…QòTú^b„v§Y¸S2–åT‹N0wm2–®pðS§!0\n§RÆbd–TàeÕl²d•0§!"
+ EDG_AutomationEvents.13.17:0 "Æbd–yrŠkåT:WÿÁX’W	ÿ"
+ EDG_AutomationEvents.13.17_tt:0 "ËzsSÆbd–Nb	gôv^SÞT…QòTú^b„v§YÁX’W§!0\n§RÆbd–TàeÕl²d•0§!"

@@ -2144,7 +2144,7 @@ muslim = {
 					}
 					adm_power_cost = 50
 				}
-				clear_religious_scholar_modifiers_effect = yes
+				EDG_clear_muslim_scholar_modifiers = yes
 				custom_tooltip = INVITE_SCHOLAR_COUNTRY_TEXT
 				add_country_modifier = {
 					name = hanafi_scholar_modifier
@@ -2247,7 +2247,7 @@ muslim = {
 					}
 					adm_power_cost = 50
 				}
-				clear_religious_scholar_modifiers_effect = yes
+				EDG_clear_muslim_scholar_modifiers = yes
 				custom_tooltip = INVITE_SCHOLAR_COUNTRY_TEXT
 				add_country_modifier = {
 					name = hanbali_scholar_modifier
@@ -2343,7 +2343,7 @@ muslim = {
 					}
 					adm_power_cost = 50
 				}
-				clear_religious_scholar_modifiers_effect = yes
+				EDG_clear_muslim_scholar_modifiers = yes
 				custom_tooltip = INVITE_SCHOLAR_COUNTRY_TEXT
 				add_country_modifier = {
 					name = maliki_scholar_modifier
@@ -2439,7 +2439,7 @@ muslim = {
 					}
 					adm_power_cost = 50
 				}
-				clear_religious_scholar_modifiers_effect = yes
+				EDG_clear_muslim_scholar_modifiers = yes
 				custom_tooltip = INVITE_SCHOLAR_COUNTRY_TEXT
 				add_country_modifier = {
 					name = shafii_scholar_modifier
@@ -2536,7 +2536,7 @@ muslim = {
 					}
 					adm_power_cost = 50
 				}
-				clear_religious_scholar_modifiers_effect = yes
+				EDG_clear_muslim_scholar_modifiers = yes
 				custom_tooltip = INVITE_SCHOLAR_COUNTRY_TEXT
 				add_country_modifier = {
 					name = ismaili_scholar_modifier
@@ -2638,7 +2638,7 @@ muslim = {
 					}
 					adm_power_cost = 50
 				}
-				clear_religious_scholar_modifiers_effect = yes
+				EDG_clear_muslim_scholar_modifiers = yes
 				custom_tooltip = INVITE_SCHOLAR_COUNTRY_TEXT
 				add_country_modifier = {
 					name = jafari_scholar_modifier
@@ -2737,7 +2737,7 @@ muslim = {
 					}
 					adm_power_cost = 50
 				}
-				clear_religious_scholar_modifiers_effect = yes
+				EDG_clear_muslim_scholar_modifiers = yes
 				custom_tooltip = INVITE_SCHOLAR_COUNTRY_TEXT
 				add_country_modifier = {
 					name = zaidi_scholar_modifier
@@ -2832,7 +2832,7 @@ muslim = {
 					}
 					adm_power_cost = 50
 				}
-				clear_religious_scholar_modifiers_effect = yes
+				EDG_clear_muslim_scholar_modifiers = yes
 				custom_tooltip = INVITE_SCHOLAR_COUNTRY_TEXT
 				add_country_modifier = {
 					name = muwashid_school_modifier

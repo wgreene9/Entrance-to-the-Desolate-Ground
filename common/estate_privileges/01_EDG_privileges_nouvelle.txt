@@ -78,6 +78,12 @@ EDG_estate_nouvelle_privilege_land = {#授予新军地产
 	benefits = {
 		governing_capacity = 100
 	}
+	conditional_modifier = {
+		trigger = { has_country_flag = ned_land_rights_buff_flag }
+		modifier = {
+			governing_capacity = 20
+		}
+	}
 	ai_will_do = {
 		factor = 1
 	}

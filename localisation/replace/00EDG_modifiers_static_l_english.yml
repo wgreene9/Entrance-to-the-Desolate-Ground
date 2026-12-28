@@ -7,7 +7,6 @@ EDG_Infertile_ruler_modifier:0 "¯gg%öS„vßu»lw"
  EDG_advisor_cost_2:0 "ºNMbNmNm„v«R÷^"
  EDG_advisor_cost_2_desc:0 "bìN„v«R÷^EQánIm›RÿTïºNMbý?aa:NbìNg¡R0"
  
- EDG_flavorDEBUG_MODE_0_c_modifier:0 "hQW‰šNgØš8^¡RÔYXTO°eNLu¯eÉb+YININyr	ggïz RININcüR`ó`NÝO R)RšN™l‡vyr›OÒa×rŽb=g	gP–lQøSZ†zzVÎdÑyŽbhQê¨RÏ‘PRfkhV"
  EDG_flavorDEBUG_MODE_0_e_modifier:0 "Òa×rn01r"
 
 EDG_waging_war_for_china:0 "-NNSßuNb‰N"
@@ -743,7 +742,7 @@ EDG_gc_ara_2_1_pre_modifier_desc:0 "N¡rYýVºNb²‹N&TÿbìN
     
     #-NýV
     EDG_new_mandate_holder:0 "×S‹TŽN)Y"
-    EDG_new_mandate_holder_desc:0 "bìN:Y—V†N)Y‹Tÿú^Ëz†NN*N°e„v‡vgÿÙ:NbìN&^eg†NèT'Y„vqVÍT0wôfÍ‘‰„v/fÿbìNv^N/fN*N•b:gININwÿw/fwck	gýw›RNßu-NýV„v:VCgÿÙ(WRÂˆòTEN4ngQ¦^ßuN„v-NýVSýwY&^egàewz„vqVÍT0"
+    EDG_new_mandate_holder_desc:0 "bìN:Y—V†N)Y‹Tÿú^Ëz†NN*N°e„v‡vgÿÙ:NbìN&^eg†NèT'Y„vqVÍT0wôfÍ‘‰„v=fÿbìNv^N=fN*N•b:gININwÿw=fwck	gýw›RNßu-NýV„v:VCgÿÙ(WRÂˆòTEN4ngQ¦^ßuN„v-NýVSýwY&^egàewz„vqVÍT0"
 
     EDG_new_mandate_holder_2:0 "?e»lnf"
     EDG_new_mandate_holder_3:0 "ÏuNmYtQ"
@@ -809,7 +808,7 @@ EDG_new_mandate_holder_5:0 "-NNSlÏeININ"
 
 
 #‰R¾bS‰šN
-EDG_ADU_vassalizeIFZ_country_tooltip:0 "êS‰bìN/f§YO+YÌ‘PŸšNÃWs|SýV§!„v—RINÿbìNS·ƒ—V§YY²NsQû|+1§!ÿ§YY²NðX‰Š+1§!ÿ§YY²N˜R+1§!0"
+EDG_ADU_vassalizeIFZ_country_tooltip:0 "êS‰bìN=f§YO+YÌ‘PŸšNÃWs|SýV§!„v—RINÿbìNS·ƒ—V§YY²NsQû|+1§!ÿ§YY²NðX‰Š+1§!ÿ§YY²N˜R+1§!0"
 EDG_ADU_vassalizeIFZ_country_modifier:0 "O+YÌ‘PŸšNÃWs|SýV"
 EDG_modifier_IFZ:0 "O+YÌ‘PŸšNÃWs|SýV"
 EDG_ADU_vassalizeIFZ_country_modifier_desc:0 "‰‰Ì‘›S=fNWW¥wƒl„vW0Wÿ,g«Ž1S=fNWWtó`„v†˜0WÿƒRMOŽN0W-Nwm2N*NÆv0WKNô•ÿàVdkùRŽNûNUO(WFUNNb?e»lNwQ	gµOeu'`„vwmN:VýVegô‹ÿƒRý=fN*NgvQÍ‘‰„vîvhÿwùRŽNNMOÄ–ÃVÃRÃR„vßu»lwegô‹ÿÙ=fŽVa'Y)RŒTšN—VÌ‘šNwm'Yè•„vŽów0"
@@ -1074,8 +1073,8 @@ EDG_flavorSCO_monarch_1_g:0 "Swm‹sg"
 EDG_flavorSCO_26_modifier:0 "ƒlS‰0?e9ei—"
 EDG_flavorSCO_27_modifier:0 "ƒlS‰øSÕl9ei—"
 EDG_flavorSCO_29_modifier:0 "KQ&OZS0?e9ei—"
-EDG_flavorSCO_33_modifier_a:0 "Ÿ^d–mQ#WagÕlHh"
-EDG_flavorSCO_33_modifier_b:0 " R:VmQ#WagÕlHh"
+EDG_flavorSCO_33_modifier_a:0 "Ÿ^d–mQ1WagÕlHh"
+EDG_flavorSCO_33_modifier_b:0 " R:VmQ1WagÕlHh"
 
 #:0 ""
 EDG_naval_professionalism_interactions_modifier_1:0 "te˜wm›Q0¡R"
@@ -1099,9 +1098,9 @@ EDG_Latin_decision_ADM_17_modifier:0 "ÃOÛ'YfRYe²w"
 EDG_Latin_decision_ADM_18_modifier:0 "¨c^ýV¶RININ"
 EDG_Latin_decision_ADM_20_modifier:0 "žRLˆN6RININ"
 EDG_Latin_decision_ADM_21_modifier:0 "¥c³uœQNi—‹T"
-EDG_Latin_decision_ADM_22_modifier:0 "Í‘/TªR?e.Oßu"
+EDG_Latin_decision_ADM_22_modifier:0 "Í‘=TªR?e.Oßu"
 EDG_Latin_decision_ADM_24_modifier:0 "¨cLˆfWÄ„7O"
-EDG_Latin_decision_ADM_29_modifier:0 "ÑSlb/T™„ININ"
+EDG_Latin_decision_ADM_29_modifier:0 "ÑSlb=T™„ININ"
 
 EDG_Latin_decision_ADM_5_modifier_desc:0 "–Nwa'Y)R0W:SÑyŽbNÏuNm„vÑSUSÿbìNSùRýV¶R»ltŒT>yOÓu„g	gôfñmIR„v²‹Æ‹0"
 EDG_Latin_decision_ADM_6_modifier_desc:0 "–Nwa'Y)R0W:SÑyŽbNÏuNm„vÑSUSÿbìNSùRýV¶R»ltŒT>yOÓu„g	gôfñmIR„v²‹Æ‹0"
@@ -1131,19 +1130,19 @@ EDG_short_lived_ruler_modifier_2:0 "íw‹T„vßu»lw"
 
 #意大利战争
 italian_wars_triggered_modifier_1:0 "a'Y)Rb‰N0I0"
-italian_wars_triggered_modifier_1_desc:0 "Ù/fÇ–cOuQ„vöeãNÿa'Y)R„vS›QìNZwÆ–†N¸‹YÇ–cOuQâVÿ6qTúQßyÖNìN0"
+italian_wars_triggered_modifier_1_desc:0 "Ù=fÇ–cOuQ„vöeãNÿa'Y)R„vS›QìNZwÆ–†N¸‹YÇ–cOuQâVÿ6qTúQßyÖNìN0"
 
 italian_wars_triggered_modifier_2:0 "a'Y)Rb‰N0II0"
-italian_wars_triggered_modifier_2_desc:0 "Ù/fÇ–cOuQ„vöeãNÿa'Y)R„vS›QìNZwÆ–†N¸‹YÇ–cOuQâVÿ6qTúQßyÖNìN0"
+italian_wars_triggered_modifier_2_desc:0 "Ù=fÇ–cOuQ„vöeãNÿa'Y)R„vS›QìNZwÆ–†N¸‹YÇ–cOuQâVÿ6qTúQßyÖNìN0"
 
 italian_wars_triggered_modifier_3:0 "a'Y)Rb‰N0III0"
-italian_wars_triggered_modifier_3_desc:0 "Ù/fÇ–cOuQ„vöeãNÿa'Y)R„vS›QìNZwÆ–†N¸‹YÇ–cOuQâVÿ6qTúQßyÖNìN0"
+italian_wars_triggered_modifier_3_desc:0 "Ù=fÇ–cOuQ„vöeãNÿa'Y)R„vS›QìNZwÆ–†N¸‹YÇ–cOuQâVÿ6qTúQßyÖNìN0"
 
 italian_wars_triggered_modifier_4:0 "a'Y)Rb‰N0IV0"
-italian_wars_triggered_modifier_4_desc:0 "Ù/fÇ–cOuQ„vöeãNÿa'Y)R„vS›QìNZwÆ–†N¸‹YÇ–cOuQâVÿ6qTúQßyÖNìN0"
+italian_wars_triggered_modifier_4_desc:0 "Ù=fÇ–cOuQ„vöeãNÿa'Y)R„vS›QìNZwÆ–†N¸‹YÇ–cOuQâVÿ6qTúQßyÖNìN0"
 
 italian_wars_triggered_modifier_5:0 "a'Y)Rb‰N0V0"
-italian_wars_triggered_modifier_5_desc:0 "Ù/fÇ–cOuQ„vöeãNÿa'Y)R„vS›QìNZwÆ–†N¸‹YÇ–cOuQâVÿ6qTúQßyÖNìN0"
+italian_wars_triggered_modifier_5_desc:0 "Ù=fÇ–cOuQ„vöeãNÿa'Y)R„vS›QìNZwÆ–†N¸‹YÇ–cOuQâVÿ6qTúQßyÖNìN0"
 
 EDG_flavor_age_ITA_war_8_a_modifier:0 "a'Y)R8—CgININ"
 EDG_flavor_age_ITA_war_8_b_modifier:0 ")nŒT„vY²NÿY`"
@@ -1158,7 +1157,7 @@ EDG_flavor_TTS_2_modifier:0 "±NÒR¯eLˆ?eag‹O"
 EDG_TTS_mission_3_5_modifier:0 "yrÌ‘³uKQÌ‘šNýV¶R®‹O"
 EDG_TTS_mission_2_3_modifier:0 "ú‹üfºN„v±NÒR¯e‹sýV"
 EDG_TTS_mission_2_7_modifier:0 "ßuNa'Y)R„vSV"
-EDG_TTS_mission_2_8_modifier:0 "4·ƒiOW&O(„z‚/gÁT"
+EDG_TTS_mission_2_8_modifier:0 "4·ƒiOW&O(„z‚=gÁT"
 EDG_TTS_mission_3_6_a_modifier:0 "ªR?eŸSR"
 EDG_TTS_mission_3_6_b_modifier:0 "N6RŸSR"
 EDG_TTS_mission_3_8_modifier_1:0 "ûQ%WlšYe÷^"
@@ -1196,7 +1195,7 @@ EDG_country_event_7_province_modifier:0 "j–ýs|pQ"
 EDG_TTS_mission_4_6_province_modifier:0 "DµN6–µuÎW^"
 EDG_TTS_2_mission_2_20_modifier:0 "lšúWÅ–ôu)R9ei—"
 EDG_TTS_2_mission_2_21_modifier:0 "/(„m›Q–"
-EDG_TTS_2_mission_2_22_modifier:0 "Vg‰¯eÑyb/g"
+EDG_TTS_2_mission_2_22_modifier:0 "Vg‰¯eÑyb=g"
 EDG_TTS_2_mission_1_21_modifier:0 "Õht—›Q"
 EDG_TTS_2_mission_1_23_modifier:0 "Ì‘Ñy‚„·lš<h³u<S9ei—"
 EDG_TTS_2_mission_3_21_modifier:0 "Ye²wÐ¨R„vWµN"
@@ -1216,7 +1215,7 @@ EDG_flavor_TTS_17_modifier:0 "›Q–P`ç`a'Y)RZÁw"
 EDG_flavor_TTS_18_modifier:0 "ÕlpQ‰kS–"
 EDG_flavor_TTS_19_modifier:0 "'Y¹e5–›QâV"
 EDG_TTS_decision_special_fleet_1_modifier:0 "0W-NwmÄ–pž0‚–"
-EDG_TTS_decision_special_fleet_2_modifier:0 "^9‚Žb/g9eo‚"
+EDG_TTS_decision_special_fleet_2_modifier:0 "^9‚Žb=g9eo‚"
 EDG_flavor_TTS_30_modifier:0 "WlšÍ‘u"
 
 
@@ -1234,11 +1233,11 @@ EDG_HAB_mission_1_3_modifier:0 "ÞV6e—¨N¯ev–¬‚¶RÏe„vW
 EDG_HAB_mission_1_3_province_modifier:0 "Ëeæt,g„vÏuNm²NAm"
 EDG_flavorHAB_mission_1_4_d_modifier:0 "‰	T¯e™„·V'Y^„vckßuçubw"
 EDG_HAB_mission_1_6_province_modifier:0 "^Éb<hågt'YfR"
-EDG_flavorHAB_19_modifier_a:0 "îX'Y„v^Éb<h6w#zO"
-EDG_flavorHAB_19_modifier_b:0 "N#Wog>mqQXR"
+EDG_flavorHAB_19_modifier_a:0 "îX'Y„v^Éb<h6w1zO"
+EDG_flavorHAB_19_modifier_b:0 "N1Wog>mqQXR"
 EDG_flavorHAB_19_modifier_a_2:0 "áw¯e>mÈuÓuw"
 EDG_HAB_mission_1_8_modifier:0 "teTwcKQlÏe"
-EDG_HAB_mission_1_8_province_modifier:0 "wcKQºN„v/ec"
+EDG_HAB_mission_1_8_province_modifier:0 "wcKQºN„v=ec"
 EDG_flavorHAB_mission_8_modifier:0 "ŒcácÕlpQKQ<SšNlQýV"
 EDG_flavorHAB_mission_11_modifier_a:0 "9ei—„vâl‰s|šN®‹O"
 EDG_flavorHAB_mission_11_modifier_b:0 "àVÚ‹„vwcKQ5Ïe"
@@ -1249,11 +1248,11 @@ EDG_flavorHAB_mission_13_modifier_b:0 "ÃRpQ‰v/Xj–ãé…P"
 EDG_flavorHAB_mission_13_modifier_c:0 "ÃRpQ‰v/X‹s Q"
 EDG_HAB_mission_2_7_modifier:0 "éTúV^ýV¹†u"
 EDG_HAB_mission_3_1_modifier:0 "lQ5r5rMO„v	g›RÞz‰Nw"
-EDG_HAB_mission_3_2_province_modifier:0 "lQýV„v†˜0W/O5r"
+EDG_HAB_mission_3_2_province_modifier:0 "lQýV„v†˜0W=O5r"
 EDG_HAB_mission_3_5_modifier:0 "WS·Va×V†˜IN"
 EDG_HAB_mission_3_5_province_modifier:0 "teTLˆ?eDn"
 EDG_HAB_mission_4_4_modifier:0 "nm?–SÔk"
-EDG_HAB_mission_4_4_province_modifier:0 "ltm#WS„v'k‰fWN R¯eÑy…mºN"
+EDG_HAB_mission_4_4_province_modifier:0 "ltm1WS„v'k‰fWN R¯eÑy…mºN"
 EDG_HAB_mission_4_8_modifier:0 "?–S^÷–^yrKN×V"
 EDG_HAB_mission_4_13_modifier:0 "àV¯e^œKQýV“^"
 EDG_HAB_mission_5_1_a_modifier:0 "¹r*YºNÍ‘RVÑ‘‡û|ßu"
@@ -1299,7 +1298,7 @@ EDG_HAB_mission_5_20_modifier:0 "WlšºN„váOðN"
 EDG_HAB_mission_5_26_modifier:0 "^ýV®?eû|ßu"
 EDG_HAB_mission_5_29_modifier:0 "w<S(ƒ9ei—"
 EDG_HAB_mission_4_17_modifier:0 "úWcwKNkp"
-EDG_HAB_mission_4_19_province_modifier:0 "^y#WKNIQgqwŽNN¹e"
+EDG_HAB_mission_4_19_province_modifier:0 "^y1WKNIQgqwŽNN¹e"
 EDG_HAB_mission_4_19_modifier:0 "^ýVKN­—"
 EDG_HAB_mission_4_30_modifier:0 "ÈT^¯e/XVfN6R"
 EDG_flavorHAB_mission_15_b_modifier:0 "åe3wüfÏeÔˆ„vŒmeQ"
@@ -1369,11 +1368,11 @@ EDG_WG_superiority_Holy_Roman_Invasion_tag_modifier:0 "ASWR›QýV¶R"
 EDG_Muwahhidun_government_modifier_1:0 "îO¢‹™lÌ‘šN"
 EDG_Muwahhidun_government_modifier_2:0 "qšNáOw"
 EDG_Muwahhidun_government_modifier_3:0 "÷SìS	TÈT·V"
-province_EDG_holy_razed:0 "^y#Wq c"
+province_EDG_holy_razed:0 "^y1Wq c"
 EDG_MRK_mission_4_18_modifier:0 "teTþV?–÷–<h‘šuQ"
 EDG_flavorMRK_mission_1_b_modifier:0 "teTþV?–÷–<hèK„"
 EDG_flavorMRK_1_modifier:0 "Nb³uTX&^eg„vR2O"
-EDG_MRK_mission_2_1_modifier:0 "Í‘ú^#Wb›Q"
+EDG_MRK_mission_2_1_modifier:0 "Í‘ú^1Wb›Q"
 EDG_flavorMRK_2_modifier_a:0 "Fzæt^·V‹sgÍ‘ú^éy^"
 EDG_flavorMRK_2_modifier_b:0 "Fzæt^·V‹sgÍ‘ú^éy^"
 EDG_MRK_mission_1_2_modifier:0 "mp¡NÕl‚„›s*OÈTÌ‘ÑS"
@@ -1383,7 +1382,7 @@ EDG_MRK_mission_missionary_province_modifier_2:0 "ë³RVïz"
 EDG_flavorMRK_5_modifier_a:0 "ÍSQVgÐ¨R"
 EDG_MRK_mission_4_7_modifier:0 "6eY‰R¾bS‰šN"
 EDG_MRK_mission_3_8_modifier:0 "b^yðlÕl„vWµN"
-EDG_MRK_mission_3_10_modifier:0 "m«R#WÅ–Tï"
+EDG_MRK_mission_3_10_modifier:0 "m«R1WÅ–Tï"
 EDG_MRK_mission_3_11_modifier:0 "Í‘ú^ðlÕlSOû|"
 EDG_MRK_mission_4_9_modifier:0 "Í‘ú^‰R¾bS‰šNLˆ?eSOû|"
 EDG_MRK_mission_5_10_modifier:0 "T™q·VYÇN"
@@ -1391,14 +1390,14 @@ EDG_MRK_mission_1_4_modifier:0 "qšASWR›Q"
 EDG_MRK_mission_1_6_modifier:0 "åeK„KN0W¯uÀQwóN„váOðN"
 EDG_MRK_mission_2_5_modifier:0 "LeúWcw"
 EDG_MRK_mission_2_7_modifier:0 "lšÈT^„v°eœœNˆ²m"
-EDG_MRK_mission_2_8_modifier:0 "Ì‘ôTXbb/g"
+EDG_MRK_mission_2_8_modifier:0 "Ì‘ôTXbb=g"
 EDG_MRK_mission_2_9_modifier:0 "æt¾šN‘šuQ"
 EDG_MRK_mission_2_10_a_modifier:0 "VÛÝO R)RšNkphV"
 EDG_MRK_mission_2_10_b_modifier:0 "fR`N6w<SRÌ‘6R¦^"
 EDG_MRK_mission_2_10_c_modifier:0 "^J©Á‹ININ"
 EDG_MRK_mission_2_10_d_modifier:0 "¥c×SÜb`S­^¾–l"
 EDG_MRK_mission_2_10_e_modifier:0 "NWlš„vINºNÞz‰N"
-EDG_MRK_mission_2_13_modifier:0 "ÏgÏgSËR5„v/ec"
+EDG_MRK_mission_2_13_modifier:0 "ÏgÏgSËR5„v=ec"
 EDG_MRK_mission_2_14_modifier:0 "ÖSèK„SO6R"
 EDG_MRK_mission_3_3_modifier:0 "^—¯e'YO"
 EDG_MRK_mission_5_4_modifier:0 "9ei—I`cw:S6R¦^"
@@ -1408,7 +1407,7 @@ EDG_flavorMRK_mission_5_b_modifier:0 "teTýàVèK„"
 
 EDG_MRK_mission_1_8_modifier:0 "teTúWÀN"
 EDG_MRK_mission_1_10_modifier:0 "(„?–ê›Q‹N9ei—"
-EDG_MRK_mission_1_11_a_modifier:0 "ÕlpQKQ›Q‹NŽb/g"
+EDG_MRK_mission_1_11_a_modifier:0 "ÕlpQKQ›Q‹NŽb=g"
 EDG_MRK_mission_1_11_b_modifier:0 "?–SÒR^SSO6R"
 EDG_MRK_mission_1_11_c_modifier:0 "^ýV„våuV—"
 EDG_MRK_mission_1_19_modifier:0 "hQ'k‹vtY8f"
@@ -1437,7 +1436,7 @@ EDG_MISSION_BUL_3_5_modifier:0 "ã‰ceâl¯e<SšNYeO"
 EDG_MISSION_BUL_4_4_modifier:0 "žR°sÝO R)RšNßuN"
 EDG_MISSION_BUL_4_6_province_modifier:0 "ú^ËzKQW0WšNôTf–:S"
 EDG_MISSION_BUL_5_4_modifier:0 "^ýVkpªgkS–"
-EDG_MISSION_BUL_5_5_modifier:0 "kpªg–Rb/g"
+EDG_MISSION_BUL_5_5_modifier:0 "kpªg–Rb=g"
 EDG_Military_Service_government_modifier_1:0 " R:V^yLw›QyVS"
 EDG_Military_Service_government_modifier_2:0 " R:VlQl›QyVS"
 EDG_Military_Service_government_modifier_3:0 " R:VËR5›QyVS"
@@ -1453,15 +1452,15 @@ EDG_MISSION_BUL_3_5_modifier:0 "ã‰ceâl¯e<SšNYeO"
 EDG_MISSION_BUL_4_4_modifier:0 "žR°sÝO R)RšNßuN"
 EDG_MISSION_BUL_4_6_province_modifier:0 "ú^ËzKQW0WšNôTf–:S"
 EDG_MISSION_BUL_5_4_modifier:0 "^ýVkpªgkS–"
-EDG_MISSION_BUL_5_5_modifier:0 "kpªg–Rb/g"
+EDG_MISSION_BUL_5_5_modifier:0 "kpªg–Rb=g"
 EDG_MISSION_BUL_roma_1_7_province_modifier:0 "ŽUSôT/–‰^X"
 EDG_beat_Romania_modifier:0 "VgWlš<SšN"
 EDG_MISSION_BUL_roma_1_8_province_modifier:0 "YYt³lLˆCg"
 EDG_MISSION_BUL_roma_1_9_modifier:0 "teTN'k‘šuQ"
 EDG_MISSION_BUL_roma_4_7_province_modifier:0 "àVÚ‹„vôTf–:S"
-EDG_MISSION_BUL_roma_4_7_province_modifier_2:0 "ùR^ýV„v/ec"
+EDG_MISSION_BUL_roma_4_7_province_modifier_2:0 "ùR^ýV„v=ec"
 EDG_MISSION_BUL_roma_5_6_modifier:0 "lQlIN¡RuQuQâV"
-EDG_MISSION_BUL_roma_5_7_modifier:0 "8^Y#Wb›Q"
+EDG_MISSION_BUL_roma_5_7_modifier:0 "8^Y1Wb›Q"
 EDG_MISSION_BUL_roma_5_8_modifier:0 "^ýVÁ”kS›Q"
 EDG_MISSION_BUL_roma_5_9_modifier:0 "ÑãN›Q‹N­‹Ãu"
 EDG_MISSION_BUL_slav_3_13_modifier:0 "ßuN¯eÉb+YTè"
@@ -1516,13 +1515,13 @@ NYGX_CDC_recover_jerusalem_edg_modifier:0 "6eY6wï’d·Q"
 NYGX_CDC_conquer_makka_edg_modifier:0 "Vg¦ž R"
 
 #法兰西
-EDG_appanage_overlord_DIP_modifier:0 "‹sg/eû|S‘"
+EDG_appanage_overlord_DIP_modifier:0 "‹sg=eû|S‘"
 EDG_emasculate_appanage_subject_modifier:0 "‹s²RS‘"
 
 
 #伦巴第
 EDG_MLO_government_interactions_1_modifier:0 "tQžR‡eSYe²w"
-EDG_MLO_government_interactions_2_modifier:0 "VžRz‚/gUSÈ‰"
+EDG_MLO_government_interactions_2_modifier:0 "VžRz‚=gUSÈ‰"
 EDG_MLO_government_interactions_3_modifier:0 "•bDÑyŽbR°e"
 EDG_flavorMLO_0_modifier:0 "a'Y)R‹soR"
 EDG_flavorMLO_0_modifier_2:0 "1Yµc„vòTºN®‹O"
@@ -1535,7 +1534,7 @@ EDG_MISSION_MLO_2_3_modifier:0 "éTúVD–¸^"
 EDG_MISSION_MLO_3_2_modifier:0 "éTúV›Q‹NCg›R"
 EDG_MISSION_MLO_3_4_modifier_fra:0 "ÕlpQ‰UeäN‘šuQ"
 EDG_MISSION_MLO_3_4_modifier_ael:0 "?–SÒRYeâV"
-EDG_MISSION_MLO_3_4_modifier_HAB:0 "ÈT^¯e/X‹sg„v/ec"
+EDG_MISSION_MLO_3_4_modifier_HAB:0 "ÈT^¯e/X‹sg„v=ec"
 EDG_MISSION_MLO_3_4_modifier_ASU:0 "‰ísYrY²N"
 EDG_MISSION_MLO_3_4_modifier:0 "éTúVìrËz„vÝOœ–"
 EDG_MISSION_MLO_3_5_a_modifier:0 "àVŽN^ýV"
@@ -1545,7 +1544,7 @@ EDG_flavorMLO_1_modifier_b:0 "àVÚ‹„vòTºN®‹O"
 EDG_flavorMLO_2_modifier:0 "‡^²b)YINYe’V"
 EDG_flavorMLO_3_modifier:0 "Üb`S­^Aml„v‡^²bNb"
 EDG_flavorMLO_4_modifier:0 "Ye—R-&OôT,rTßv"
-EDG_flavorMLO_5_modifier:0 "a'Y)R‹soR-^y#WWlš‡v^Tßv"
+EDG_flavorMLO_5_modifier:0 "a'Y)R‹soR-^y1WWlš‡v^Tßv"
 EDG_flavorMLO_6_modifier:0 "&OôT,r-ÕlpQ‰Tßv"
 EDG_flavorMLO_7_modifier:0 "&OôT,r-ÝO R)RšNTßv"
 EDG_flavorMLO_8_modifier:0 "&OôT,r-?–¯eþVÌ‘šN¯eTßv"
@@ -1556,11 +1555,11 @@ EDG_MISSION_MLO_4_3_b_modifier:0 "éTúVqQŒTININ"
 EDG_MISSION_MLO_4_3_c_modifier:0 "›Q‹NìrÁˆSO6R"
 EDG_flavorMLO_mission_1_modifier:0 "hQ&OôT,r–™-^'YINYe"
 EDG_MISSION_MLO_5_10_modifier:0 "ÄžÑ‘KN›Q"
-EDG_Purchase_artwork_action_asked_for_10_years_modifier:0 "ASt^…Q«ˆ÷‹BlÇ-nz‚/gÁT"
+EDG_Purchase_artwork_action_asked_for_10_years_modifier:0 "ASt^…Q«ˆ÷‹BlÇ-nz‚=gÁT"
 EDG_flavorMLO_12_modifier:0 "¯eySNb0?e9ei—"
 EDG_flavorMLO_13_modifier:0 "&OôT,rGW¿R?eVr"
-EDG_MLO_TTS_1_12_modifier:0 "'k‰fWz‚/gÎ˜<h"
-EDG_MLO_TTS_1_17_modifier:0 "#WbIN˜˜jOÁT"
+EDG_MLO_TTS_1_12_modifier:0 "'k‰fWz‚=gÎ˜<h"
+EDG_MLO_TTS_1_17_modifier:0 "1WbIN˜˜jOÁT"
 EDG_MLO_TTS_2_13_modifier:0 "ôTmKQÎ˜<h"
 EDG_MLO_TTS_2_14_modifier:0 "ýÎ”KNÎ˜"
 EDG_MLO_TTS_2_18_modifier:0 "0åTyr0"
@@ -1591,7 +1590,7 @@ EDG_MISSION_ITA_5_28_modifier:0 "éTúVènwmÎW^"
 
 
 #法兰西
-EDG_appanage_overlord_DIP_modifier:0 "‹sg/eû|S‘"
+EDG_appanage_overlord_DIP_modifier:0 "‹sg=eû|S‘"
 EDG_emasculate_appanage_subject_modifier:0 "‹s²RS‘"
 EDG_flavorFRA_7_modifier:0 "Å–KQ·ÑySöeãN"
 EDG_FRA_decision_2_modifier:0 "Í‘ßuNÕlb–"
@@ -1604,7 +1603,7 @@ EDG_FRA_Public_Welfare_Alliance_Reform_modifier_subject:0 "lQÊvTßv„v)
 EDG_flavorFRA_8_a_modifier:0 "¥bYJT:y‹NöN"
 EDG_flavorFRA_10_b_modifier:0 "0W«ƒgfWÕläN0"
 EDG_flavorFRA_11_b_modifier:0 "0NgÕläN0"
-EDG_flavorFRA_12_b_modifier:0 "#Wåe3wüfÕläN"
+EDG_flavorFRA_12_b_modifier:0 "1Wåe3wüfÕläN"
 EDG_FRA_culture_assimilation_province_modifier:0 "‡eSÕlpQ‰S"
 EDG_FRA_culture_assimilation_province_modifier_desc:0 "bìNck(WSå‹wýN„v‡eSÛLˆÕlpQ‰Sÿ(Wå‹îOck0RgTÿbìNS(WN*Ng…QSvQlØS:NÕlpQ‰‡eSÄu…Q„v‡eS0"
 EDG_national_spirit_static_mil_modifier_1:0 "0lÏe¾|^y0Âríp"
@@ -1667,7 +1666,7 @@ EDG_mission_FRA_2_2_modifier:0 "0ž>S±‚KN¦h"
 EDG_mission_FRA_5_2_modifier:0 "bÜwñ‚<hpQºN"
 EDG_mission_FRA_3_2_province_modifier:0 "Í‘ú^?–úWfW–™œ^"
 EDG_mission_FRA_1_2_modifier:0 "Í‘ú^Sú^ßu»léy^"
-EDG_mission_FRA_5_3_167_province_modifier:0 "ÒR?–VS/n"
+EDG_mission_FRA_5_3_167_province_modifier:0 "ÒR?–VS=n"
 EDG_mission_FRA_1_10_modifier:0 "ˆmmpnm>m"
 EDG_mission_FRA_2_10_modifier:0 "ˆmmpætÒR¦^>m"
 EDG_faith_protector_provide_war_province_cost_modifier:0 "áOðNˆR²bw"
@@ -1705,7 +1704,7 @@ EDG_mission_FRA_5_16_province_modifier:0 "1rSpQœQ:W"
 EDG_mission_FRA_4_23_modifier:0 "Sb^ýV¹†u"
 EDG_mission_FRA_4_20_province_modifier:0 "?–S(„¯e¹ƒX"
 EDG_mission_FRA_4_20_modifier:0 "Œcác±ƒ5ƒ³l"
-EDG_mission_FRA_5_3_4385_province_modifier:0 "mt/X›Q‹Nwm/n"
+EDG_mission_FRA_5_3_4385_province_modifier:0 "mt/X›Q‹Nwm=n"
 EDG_mission_FRA_3_7_NAP_modifier:0 "±NÒR¯e‹s Q"
 EDG_mission_FRA_4_14_modifier:0 "NR ˜beu"
 EDG_mission_FRA_5_15_modifier:0 "teTZSëX‹sýV"
@@ -1717,20 +1716,20 @@ EDG_fra_catholic_italy_modifier:0 ")YINYeNLu„vˆR²bw"
 EDG_mission_FRA_1_5_modifier:0 "aSnfys|eYag¦u"
 EDG_mission_FRA_2_5_modifier:0 "âl³lTw¦„vÝO²bºN"
 EDG_mission_FRA_2_5_ruler_modifier:0 "Á”‹s Q R•Q„va'Y)RýV‹s"
-EDG_mission_FRA_3_5_modifier:0 "a'Y)Ryr¸‹/nãS"
+EDG_mission_FRA_3_5_modifier:0 "a'Y)Ryr¸‹=nãS"
 EDG_mission_FRA_4_7_friend_with_pap_modifier:0 "Õl–hQ‰ísYróyYeO"
 EDG_mission_FRA_5_6_friend_with_pap_modifier:0 "Ye—R²‹ïSÔk)Rir`ag¦u"
 EDG_mission_IBR_culture_sub_provide_papal_influence_modifier:0 "Ye—R²‹ïSÔk)Rir`ag¦u"
 EDG_mission_FRA_3_8_vassal_IBR_sub_modifier:0 "OÔk)RšNé…G•"
 EDG_mission_FRA_2_13_friend_with_pap_modifier:0 "Ye—Rb²‹„vwmY‡v^"
-EDG_mission_FRA_5_15_province_modifier_pap_friend:0 "Ye—RPy„v#W'YkSINYe:S"
-EDG_mission_FRA_5_16_province_modifier_pap_friend:0 "Ye—RPy„v#W^yrÌ‘KQINYe:S"
+EDG_mission_FRA_5_15_province_modifier_pap_friend:0 "Ye—RPy„v1W'YkSINYe:S"
+EDG_mission_FRA_5_16_province_modifier_pap_friend:0 "Ye—RPy„v1W^yrÌ‘KQINYe:S"
 EDG_mission_FRA_4_17_modifier:0 "teTNR ˜<SšN"
 EDG_mission_FRA_4_19_modifier_friend_with_pap:0 "Ye—RØž¸‹eQµO^ýV"
 EDG_mission_FRA_5_22_modifier:0 "ßu»lS·Va×V"
 EDG_mission_FRA_3_30_modifier:0 "O'Y„vËzÕlw"
 EDG_mission_FRA_2_19_elector_modifier:0 "jo(W„v‡v^P	ºN"
-EDG_mission_FRA_2_19_modifier_friend_with_pap:0 "Ye—R/ec„v‡v^P	ºN"
+EDG_mission_FRA_2_19_modifier_friend_with_pap:0 "Ye—R=ec„v‡v^P	ºN"
 EDG_mission_FRA_2_27_modifier:0 "ÿb4xÑN›Q‹N9ei—"
 EDG_FRA_civil_war_end_1_modifier:0 "ÕlpQ‰‹sMOçubÕl"
 EDG_mission_FRA_3_28_modifier:0 "âl&OšN—RYeOS®‹"
@@ -1740,10 +1739,10 @@ EDG_flavorFRA_mission_27_b_modifier:0 "Yw>mR»yININ¨Àw"
 EDG_FRA_government_interactions_1_modifier:0 "ib'YØšIrÕlb–"
 EDG_FRA_government_interactions_2_modifier:0 "ìSV	NµuO®‹"
 EDG_FRA_government_interactions_3_modifier:0 "ib'Y8^Y‹s›Q"
-EDG_incident_franche_comte_event_0_a_modifier:0 "^ýV/ecê1u/OýV"
+EDG_incident_franche_comte_event_0_a_modifier:0 "^ýV=ecê1u=OýV"
 EDG_incident_franche_comte_event_0_a_modifier_2:0 "^ýV„v6RÁˆ"
-EDG_incident_franche_comte_event_1_b_modifier:0 "ê1u/OýV„vyrCg"
-EDG_incident_franche_comte_event_1_b_modifier_2:0 "b²‹ê1u/OýVyrCg"
+EDG_incident_franche_comte_event_1_b_modifier:0 "ê1u=OýV„vyrCg"
+EDG_incident_franche_comte_event_1_b_modifier_2:0 "b²‹ê1u=OýVyrCg"
 EDG_incident_fra_encirclement_event_0_a_modifier:0 "b—4N^ýV6RÁˆ"
 EDG_flavorFRA_27_a_modifier:0 "Îž^XYuI`cw6R9ei—"
 EDG_flavorFRA_29_a_modifier:0 "ÕlpQ‰xvzb–"
@@ -1796,16 +1795,16 @@ EDG_PER_Primary_Muslims_province_modifier:0 "OgINAmÏeÔˆÿFz¯e�
 EDG_PER_Primary_Christian_province_modifier:0 "OgINAmÏeÔˆÿúWcw’V"
 EDG_PER_Primary_Zoroastrianism_province_modifier:0 "OgINAmÏeÔˆÿFyYe’V"
 
-EDG_PER_Turkmen_tribe_province_modifier_desc:0 "ÎNäSóÊN„vºNìNùRŽNW“^üf„v(uÕlŒTšRINNôvý/f/jÊ|„vÿFOëkàe‘uî•„v/fÿêÎNW“^üfºNÛeQOg0W:SåNegÿÖNìN¿ONOg„v†SòSÆRNïSR†N0'YÏ‘„vW“^üfèÏe(WOgšRESNegÿÖNìN-N„vN›NºN‡eQ†N?–^XÜb†u0âl¯eŒT“^S·VºNKN-NÿN›NT‰‰š³‰R³uXb)RšNŒT2N³lAmßWÿv^ú^Ëz†NêñT„v?eCg0"
+EDG_PER_Turkmen_tribe_province_modifier_desc:0 "ÎNäSóÊN„vºNìNùRŽNW“^üf„v(uÕlŒTšRINNôvý=f/jÊ|„vÿFOëkàe‘uî•„v=fÿêÎNW“^üfºNÛeQOg0W:SåNegÿÖNìN¿ONOg„v†SòSÆRNïSR†N0'YÏ‘„vW“^üfèÏe(WOgšRESNegÿÖNìN-N„vN›NºN‡eQ†N?–^XÜb†u0âl¯eŒT“^S·VºNKN-NÿN›NT‰‰š³‰R³uXb)RšNŒT2N³lAmßWÿv^ú^Ëz†NêñT„v?eCg0"
 EDG_PER_Minority_Muslims_province_modifier_desc:0 "Og0W:S„v—RYeî•˜˜•gðVpbNwSV0W„vºNlŒTßu»lwìNÿSpe—RYeÏeÔˆNôv4ng¨c¨R>yOØSi—0(WÙ*NwýN-NÿXR(WNw'YÏ‘„vFz¯e—gSpeÏeÔˆÿÖNìNN«ˆINAm>yONb²‹ïSÿ4ng>yOØS¨R0"
 EDG_PER_Minority_Christian_province_modifier_desc:0 "Og0W:S„v—RYeî•˜˜•gðVpbNwSV0W„vºNlŒTßu»lwìNÿSpe—RYeÏeÔˆNôv4ng¨c¨R>yOØSi—0(WÙ*NwýN-NÿXR(WNw'YÏ‘„vúWcw’VSpeÏeÔˆÿÖNìNN«ˆINAm>yONb²‹ïSÿ4ng>yOØS¨R0"
 EDG_PER_Minority_Zoroastrianism_province_modifier_desc:0 "Og0W:S„v—RYeî•˜˜•gðVpbNwSV0W„vºNlŒTßu»lwìNÿSpe—RYeÏeÔˆNôv4ng¨c¨R>yOØSi—0(WÙ*NwýN-NÿXR(WNw'YÏ‘„vFyYe’VSpeÏeÔˆÿÖNìNN«ˆINAm>yONb²‹ïSÿ4ng>yOØS¨R0"
 EDG_PER_Minority_Muslims_province_modifier_new_desc:0 "1uŽNbìN6emg†N—RYe?eVrÿv^bŸR¨cLˆ†N—RYeßuNÿSV0W„vFz¯e—gSpeÏeÔˆ„vpeÏ‘«ˆµc6R0R†NNšR„vz¦^ÿN*NÖNìNýwYHSgNÍN6qýwYÑS%c>yOHeÊv„vz¦^01uŽNbìNÝOYu†NSV0W„v—RYeSpeÏeÔˆ>y²ÿÖNìN:NbìN„v>yOÐc›O†NôfY„vIm›R0"
 EDG_PER_Minority_Christian_province_modifier_new_desc:0 "1uŽNbìN6emg†N—RYe?eVrÿv^bŸR¨cLˆ†N—RYeßuNÿSV0W„vúWcw’VSpeÏeÔˆ„vpeÏ‘«ˆµc6R0R†NNšR„vz¦^ÿN*NÖNìNýwYHSgNÍN6qýwYÑS%c>yOHeÊv„vz¦^01uŽNbìNÝOYu†NSV0W„v—RYeSpeÏeÔˆ>y²ÿÖNìN:NbìN„v>yOÐc›O†NôfY„vIm›R0"
 EDG_PER_Minority_Zoroastrianism_province_modifier_new_desc:0 "1uŽNbìN6emg†N—RYe?eVrÿv^bŸR¨cLˆ†N—RYeßuNÿSV0W„vFyYe’VSpeÏeÔˆ„vpeÏ‘«ˆµc6R0R†NNšR„vz¦^ÿN*NÖNìNýwYHSgNÍN6qýwYÑS%c>yOHeÊv„vz¦^01uŽNbìNÝOYu†NSV0W„v—RYeSpeÏeÔˆ>y²ÿÖNìN:NbìN„v>yOÐc›O†NôfY„vIm›R0"
-EDG_PER_Primary_Muslims_province_modifier_desc:0 "å‹ÏeÔˆ/fSV0WINAm—RYe„váO’VÿÖNìN(WOgqSô•aNW„v.OßuNÒbÝuØSi—ŒT9eáOÿVYeßu»lwSO×S0RÖNìN„v’c¥e0"
-EDG_PER_Primary_Christian_province_modifier_desc:0 "å‹ÏeÔˆ/fSV0WINAm—RYe„váO’VÿÖNìN(WOgqSô•aNW„v.OßuNÒbÝuØSi—ŒT9eáOÿVYeßu»lwSO×S0RÖNìN„v’c¥e0"
-EDG_PER_Primary_Zoroastrianism_province_modifier_desc:0 "å‹ÏeÔˆ/fSV0WINAm—RYe„váO’VÿÖNìN(WOgqSô•aNW„v.OßuNÒbÝuØSi—ŒT9eáOÿVYeßu»lwSO×S0RÖNìN„v’c¥e0"
+EDG_PER_Primary_Muslims_province_modifier_desc:0 "å‹ÏeÔˆ=fSV0WINAm—RYe„váO’VÿÖNìN(WOgqSô•aNW„v.OßuNÒbÝuØSi—ŒT9eáOÿVYeßu»lwSO×S0RÖNìN„v’c¥e0"
+EDG_PER_Primary_Christian_province_modifier_desc:0 "å‹ÏeÔˆ=fSV0WINAm—RYe„váO’VÿÖNìN(WOgqSô•aNW„v.OßuNÒbÝuØSi—ŒT9eáOÿVYeßu»lwSO×S0RÖNìN„v’c¥e0"
+EDG_PER_Primary_Zoroastrianism_province_modifier_desc:0 "å‹ÏeÔˆ=fSV0WINAm—RYe„váO’VÿÖNìN(WOgqSô•aNW„v.OßuNÒbÝuØSi—ŒT9eáOÿVYeßu»lwSO×S0RÖNìN„v’c¥e0"
 
 
 EDG_PER_Minority_Muslims_province_modifier:0 "OgSpeÏeÔˆÿFz¯e—g"
@@ -1826,9 +1825,9 @@ EDG_PER_war_decision_Religious_conflicts_3_modifier:0 " R:VOg—RYeßu
 EDG_flavor_PER_war_3_a_modifier:0 "|Qv^âl¯eø‹¯O"
 EDG_flavor_PER_war_4_a_modifier:0 "O¯epQKNQR"
 EDG_flavor_PER_war_4_b_modifier:0 "bŸR„vOgASWR›Q"
-EDG_flavor_PER_war_4_c_modifier:0 "Og„v#Wkp"
+EDG_flavor_PER_war_4_c_modifier:0 "Og„v1Wkp"
 EDG_flavor_PER_war_4_other_modifier:0 "Og„v°eÙfIQ"
-EDG_EDG_flavorARL_2_province_modifier:0 "(„Õlôu‹sg#W0W"
+EDG_EDG_flavorARL_2_province_modifier:0 "(„Õlôu‹sg1W0W"
 EDG_flavor_PER_206_a_modifier:0 "^ýV?e»lÓu„g„vÍ‘QX"
 EDG_flavor_PER_207_a_modifier:0 "Aucƒ„vÃWpQ™lkS"
 EDG_flavor_PER_war_7_a_modifier:0 "Og„vÄ–îr"
@@ -1840,7 +1839,7 @@ EDG_flavor_PER_war_15_a_modifier:0 "W3wvQkpóuªg"
 EDG_flavor_PER_5_a_modifier:0 "W0WVz9ei—"
 EDG_flavor_PER_6_a_modifier:0 "—S(gyQFUN9ei—"
 EDG_flavor_PER_Monchy_25_a_modifier:0 "éTúVüR^6R¦^"
-EDG_flavor_PER_Monchy_26_a_modifier:0 "GYyQSôTÀN/ecçubºN"
+EDG_flavor_PER_Monchy_26_a_modifier:0 "GYyQSôTÀN=ecçubºN"
 EDG_flavor_PER_Monchy_26_b_modifier:0 "™l?–JR1VçubºNCg›R"
 EDG_flavor_PER_Monchy_27_a_modifier:0 "?eØS™l?–"
 EDG_PER_disaster_throne_war_end_modifier:0 "8lENJR1VGYyQSôTÀN"
@@ -1877,10 +1876,10 @@ EDG_Mission_ARL_2_5_religion_weaken_modifier:0 "ÀNöS>mn"
 EDG_Mission_ARL_2_7_modifier:0 "teTôTfVjgSèÏe"
 EDG_Mission_ARL_2_7_418_proince_modifier:0 "êšNôTKQSÐc2SS"
 EDG_Mission_ARL_2_7_turkish_proince_modifier:0 "ÛbßR‰R³uXb)RšNz¥SÀNöS>m"
-EDG_Mission_ARL_2_9_modifier:0 "·ƒÖSÏ‚òƒ>m/ec"
+EDG_Mission_ARL_2_9_modifier:0 "·ƒÖSÏ‚òƒ>m=ec"
 EDG_Mission_ARL_2_10_modifier:0 "ASŒNO›sîvKNðX"
 EDG_Mission_ARL_3_2_modifier:0 "hQ?–^XÜb†u„v0Œk"
-EDG_Mission_ARL_3_5_modifier:0 "OÉbKQ„v^y#Wßu»lw"
+EDG_Mission_ARL_3_5_modifier:0 "OÉbKQ„v^y1Wßu»lw"
 EDG_Mission_ARL_Allah_Representative_modifier:0 "‰RÉb(WºNô•„vãNhˆ"
 EDG_Mission_ARL_3_6_province_modifier:0 "2N³lAmßW„v°eu"
 EDG_Mission_ARL_4_1_modifier:0 "ó¯uólQ„vO›sîv"
@@ -1918,7 +1917,7 @@ EDG_flavor_PER_208_province_modifier:0 " RyQ)nÿ^ýV„vÃV"
 EDG_flavor_PER_210_province_modifier:0 "O¯eÕlU„vAucƒ"
 EDG_Mission_PER_4_15_province_modifier:0 "ØšŸS)YýV"
 EDG_Mission_PER_3_20_modifier:0 "³uêS·™l9ei—"
-EDG_Mission_PER_3_18_modifier:0 "µc6R#WÔˆ5Ïe"
+EDG_Mission_PER_3_18_modifier:0 "µc6R1WÔˆ5Ïe"
 EDG_Mission_PER_5_26_province_modifier:0 "YtQ„vNOgºN"
 
 EDG_PER_vassal_overlord_modifier:0 "æt)R†˜"
@@ -1937,15 +1936,15 @@ EDG_PER_disaster_throne_war_decision_cd_modifier:0 "N*Ng…Q‰RšbÇ
 EDG_PER_disaster_throne_war_decision_reform_1_modifier:0 "JR1VüR^6R¦^"
 EDG_PER_disaster_throne_war_decision_reform_2_modifier:0 "GYyQSôTÀN…Qès^aˆ"
 EDG_PER_disaster_Shah_insane_qizilbash_unrest_modifier:0 "ÍSùR-N.YÆ–Cg"
-EDG_PER_disaster_Shah_insane_9_a_modifier:0 "JR1V#WÔˆ5ÏeyrCg"
+EDG_PER_disaster_Shah_insane_9_a_modifier:0 "JR1V1WÔˆ5ÏeyrCg"
 EDG_PER_disaster_Shah_insane_10_a_modifier:0 "ib'YGYyQSôTÀN-“^SGY"
 EDG_PER_disaster_Shah_insane_11_a_modifier:0 "8lENib.V‹s²R†˜0W"
 
 
-mal_the_declining_authority_of_mali_desc:0 "bìN„vCgZck(Wpˆÿ(WÙ7h„vÅ`µQNÿôuc^SýV„vàVÚ‹žR(W/f¾–N R¾–0"
+mal_the_declining_authority_of_mali_desc:0 "bìN„vCgZck(Wpˆÿ(WÙ7h„vÅ`µQNÿôuc^SýV„vàVÚ‹žR(W=f¾–N R¾–0"
 
 
-EDG_mission_AKK_1_6_country_modifier:0 "#WÎWˆR²bw"
+EDG_mission_AKK_1_6_country_modifier:0 "1WÎWˆR²bw"
 EDG_mission_AKK_1_4_country_modifier:0 "ÃWÊS„vW“^üfßu»lw"
 EDG_mission_AKK_2_2_province_modifier:0 "ú^ËzOÉbKQßu»l"
 EDG_mission_AKK_2_3_modifier:0 "ÈTÌ‘ÑSRµ^"
@@ -1985,9 +1984,9 @@ EDG_flavorPIT_5_a_province_modifier:0 "ôu³ušN«R"
 EDG_mission_PIT_2_9_modifier:0 "lQqQ‡eS"
 EDG_mission_PIT_2_10_modifier:0 "Ye²w9ei—"
 EDG_mission_PIT_3_1_modifer:0 "›Q‹NÆQY"
-EDG_flavorPIT_7_a_modifier:0 "qQŒT>m„v/ec"
+EDG_flavorPIT_7_a_modifier:0 "qQŒT>m„v=ec"
 EDG_flavorPIT_8_a_modifier:0 "Nípk±¶RÏe„vFUNTjO"
-EDG_flavorPIT_9_a_modifier:0 "ípk±-íp±šN¶RÏe„v/ec"
+EDG_flavorPIT_9_a_modifier:0 "ípk±-íp±šN¶RÏe„v=ec"
 EDG_flavorPIT_9_b_modifier:0 "8fÝO²b"
 EDG_flavorPIT_10_a_province_modifier:0 "’dNlQlCg"
 EDG_flavorPIT_10_b_province_modifier:0 "ŒNIrlQl"
@@ -2000,9 +1999,9 @@ EDG_mission_PIT_3_9_a_modifier:0 "›Q‹NfRô‹ÿðNVýVl›Q"
 EDG_mission_PIT_3_9_b_modifier:0 "›Q‹NfRô‹ÿðNVÇ–cO›Q"
 EDG_mission_PIT_3_10_modifier:0 "›Q‹N9ei—"
 EDG_mission_PIT_3_11_modifier:0 "°sãNS9ei—"
-EDG_mission_PIT_4_2_province_modifier:0 "#WTNæt<SYeX"
-EDG_mission_PIT_5_2_province_modifier:0 "#W¹eNmTYeX"
-EDG_mission_PIT_5_1_province_modifier:0 "#Ws|æÒRYeX"
+EDG_mission_PIT_4_2_province_modifier:0 "1WTNæt<SYeX"
+EDG_mission_PIT_5_2_province_modifier:0 "1W¹eNmTYeX"
+EDG_mission_PIT_5_1_province_modifier:0 "1Ws|æÒRYeX"
 EDG_mission_PIT_4_4_modifier:0 "'Y®vÃW™„yr„vTw"
 EDG_mission_PIT_4_5_modifier:0 "&OôT,rb‰N"
 EDG_mission_PIT_4_7_modifier:0 "ûQ%WlšYe÷^"
@@ -2053,12 +2052,12 @@ EDG_EMP_Return_of_small_territories_action_modifier:0 "«ˆ‰BlRVØ^
 EDG_EMP_ask_to_Return_of_small_territories_action_10_years:0 "ASt^…Q«ˆ‰BlÇRVØ^ýVôv–†˜0W"
 EDG_EMP_Request_to_eliminate_heresy_action_modifier:0 "‰BlƒwnVïz"
 EDG_EMP_ask_to_Request_to_eliminate_heresy_action_10_years:0 "ASt^…Q«ˆ‰BlÇƒwnVïz"
-EDG_Emperor_crowned_by_the_Pope_modifier:0 "Ye—R R•Q„v^y#WWlš‡v^"
+EDG_Emperor_crowned_by_the_Pope_modifier:0 "Ye—R R•Q„v^y1WWlš‡v^"
 EDG_Emperor_uncrowned_by_the_Pope_modifier:0 "S*g«ˆYe—R R•Q„v‡v^"
 EDG_Refused_title_Markgraf_within_10_years:0 "ASt^…QÒbÝuÇé…PyrCg"
 EDG_flavorHRE_17_modifier:0 "ASt^…Q«ˆYe—RÒbÝu R•Q"
-incident_EDG_support_the_reconquista_event_1_a_modifier:0 "^ýV/ec6eY1Y0WÐ¨R"
-incident_EDG_support_the_Maghreb_Crusade_event_1_a_modifier:0 "^ýV/ec6eY1Y0WÐ¨R"
+incident_EDG_support_the_reconquista_event_1_a_modifier:0 "^ýV=ec6eY1Y0WÐ¨R"
+incident_EDG_support_the_Maghreb_Crusade_event_1_a_modifier:0 "^ýV=ec6eY1Y0WÐ¨R"
 EDG_incident_regensburg_conference_event_0_a_modifier:0 "÷–9h¯e/XO®‹0ÀoÛ0"
 EDG_incident_regensburg_conference_event_0_b_modifier:0 "÷–9h¯e/XO®‹0ËR¹R0"
 EDG_incident_worms_conference_event_0_a_modifier:0 "ƒlSÆY¯eO®‹0ÀoÛ0"
@@ -2142,7 +2141,7 @@ EDG_HRE_Archbishop_country_shield_target_modifier_controll:0 "µc6RhQåe3w
 
 #宗教改革
 
-EDG_protestant_religion_decision_1_modifier:0 "¨cLˆ#WÏuÑ‹,g"
+EDG_protestant_religion_decision_1_modifier:0 "¨cLˆ1WÏuÑ‹,g"
 EDG_protestant_religion_decision_2_modifier:0 "¡l6eçeYeOW0W"
 EDG_protestant_religion_decision_3_modifier:0 "êbûN‹TýV¶RYeOCQ–™"
 EDG_protestant_religion_decision_4_1_modifier:0 "^ýV—RYeËz:WÿËR¹R"
@@ -2162,7 +2161,7 @@ EDG_58_province_modifier:0 "ÈTyQqS	NfS³l„v²NGlãS"
 EDG_58_province_modifier_desc:0 "‰RÈTSyrMOŽNÈTyQqS	ŒTfS³lKNô•ÿNS·Va×V„vvQÖN0W:S”–»yVeg0àQ*NNªuåNegÿÙÍyøvùRdRËzN)RŽN2–¡V„v0WbVÙu‰RÈTSyr&^eg†NAucƒuQO‰RÈTSyrb:N†NfS³l„vfàs0"
 
 EDG_53_province_modifier:0 "T·‹/XÐvý"
-EDG_53_province_modifier_desc:0 "·Va×VºN(WˆVENåNMR¿OŽNdk0WÑS°s†NÐvÿwÿv^ÛLˆVÇ‘0(W-NNªuÿÐv/f/UN„vß˜ir2–PBRÿ«ˆðy:N‹vr‚Ñ‘PR0ºNìN(uÐv6RjO†NL‰wŒTL|œÿO—VÐ“ŒTÏu•ýØS—VøvSV¹e¿OÿT·‹/XjO:NtQúeÑS¾„vÐvµN0Wÿb†NW„T„v·Va×VÐvï„vw¹p0ºNìNÎNÙÌ‘ŠbÐvÐŽVTKQÿQÅˆ9‚ÐŽVS'kTýV0‹vr‚„vÑ‘PRÙuÙ*NÎW^&^eg†NèT'Y„v0ÌRŒTte*N-NNªu„vAucƒ0"
+EDG_53_province_modifier_desc:0 "·Va×VºN(WˆVENåNMR¿OŽNdk0WÑS°s†NÐvÿwÿv^ÛLˆVÇ‘0(W-NNªuÿÐv=f=UN„vß˜ir2–PBRÿ«ˆðy:N‹vr‚Ñ‘PR0ºNìN(uÐv6RjO†NL‰wŒTL|œÿO—VÐ“ŒTÏu•ýØS—VøvSV¹e¿OÿT·‹/XjO:NtQúeÑS¾„vÐvµN0Wÿb†NW„T„v·Va×VÐvï„vw¹p0ºNìNÎNÙÌ‘ŠbÐvÐŽVTKQÿQÅˆ9‚ÐŽVS'kTýV0‹vr‚„vÑ‘PRÙuÙ*NÎW^&^eg†NèT'Y„v0ÌRŒTte*N-NNªu„vAucƒ0"
 
 
 
@@ -2187,7 +2186,7 @@ EDG_mission_SAX_1_10_modifier2:0 "eY+YjŒîhTwßv„v†˜–ˆ"
 EDG_mission_SAX_1_12_modifier:0 "	NASt^b‰N„vwck†˜–ˆ"
 EDG_mission_SAX_1_12_a_modifier:0 "Ëk¸^n‘u„vïQ’d"
 EDG_mission_SAX_1_14_modifier:0 "WlšºN„v‡v^"
-EDG_mission_SAX_1_15_modifier:0 "0^y#W0„vnfN^ýV"
+EDG_mission_SAX_1_15_modifier:0 "0^y1W0„vnfN^ýV"
 EDG_mission_SAX_2_1_modifier:0 "lQýV0îrÃV0"
 EDG_mission_SAX_2_4_province_modifier:0 "teTwƒSËeðlàV†˜0W"
 EDG_flavorSAX_2_a_modifier:0 "¥c³u9N¦žºN"
@@ -2226,7 +2225,7 @@ EDG_mission_SAX_4_1_modifier1:0 "ùR—b‡v^"
 EDG_mission_SAX_4_1_modifier2:0 "^ýV¡VMR›Q‹NŒ˜î•"
 EDG_mission_SAX_4_1_modifier3:0 "‡v^„vCgÄg"
 EDG_mission_SAX_4_1_modifier4:0 "·Va×V›Q‹N:VýV"
-EDG_flavorSAX_9_a_modifier:0 "^ýV'YCQ^„v/ec"
+EDG_flavorSAX_9_a_modifier:0 "^ýV'YCQ^„v=ec"
 EDG_flavorSAX_9_b_modifier:0 "'YCQ^NCg"
 EDG_mission_SAX_4_2_flag_modifier:0 "^ýV?eœ^VßRCQ^²NuQ"
 EDG_mission_SAX_5_2_flag_modifier:0 "^ýVlQPczôu²bCQ–™kS–"
@@ -2326,7 +2325,7 @@ EDG_mission_GER_4_22_modifier:0 "åe3wüflÏe²‹T"
 EDG_mission_GER_4_23_modifier:0 "·Va×VØšIrYe²w"
 EDG_mission_GER_5_21_modifier:0 "·Va×VYe²w9ei—"
 EDG_mission_GER_5_23_modifier:0 "äSxQININYe²w"
-EDG_mission_GER_5_24_modifier:0 "/T™„ININYe²w"
+EDG_mission_GER_5_24_modifier:0 "=T™„ININYe²w"
 
 
 EDG_flavor_religion_protestant_2_a_province_modifier:0 "V¦W°eW0W"
@@ -2357,13 +2356,13 @@ EDG_LIT_mission_1_10_modifier:0 "kQgªRÕl"
 EDG_LIT_mission_5_10_modifier:0 "”N	NªRÕl"
 EDG_LIT_mission_1_11_modifier:0 "âlÅ–S±c˜w	Tú‹¯e"
 EDG_LIT_mission_1_12_modifier:0 "Ëzv–›RIrµuTIN6R"
-EDG_LIT_mission_1_14_modifier:0 "®pb„vz‚/g"
-EDG_LIT_mission_2_8_modifier:0 "‰/O)RšNÓbRƒ:S"
+EDG_LIT_mission_1_14_modifier:0 "®pb„vz‚=g"
+EDG_LIT_mission_2_8_modifier:0 "‰=O)RšNÓbRƒ:S"
 EDG_LIT_mission_2_9_modifier:0 "teT‘—|—ºN"
 EDG_LIT_mission_2_12_province_modifier:0 "YM|›QâV‰š0W"
 EDG_LIT_mission_2_13_modifier:0 "›Q‹Nnfåg"
 EDG_LIT_mission_2_14_modifier:0 "Äuú^cR¦^›Q"
-EDG_LIT_mission_3_3_a_province_modifier:0 "ƒlÌ‘<SšN6w#zO"
+EDG_LIT_mission_3_3_a_province_modifier:0 "ƒlÌ‘<SšN6w1zO"
 EDG_LIT_mission_3_3_b_province_modifier:0 "NckYeÁX’W"
 EDG_flavor_LIT_34_a_modifier:0 "Ëzv–›R—RYe¹RÍV"
 EDG_flavor_LIT_34_b_modifier:0 "NckYeÂríp"
@@ -2389,9 +2388,9 @@ EDG_LIT_overseer:0 "ûN‹Tcw›Q"
 EDG_LIT_financial_establishment:0 "ú^Ëz0?e^S"
 EDG_LIT_creation_of_kiev_province:0 "ú^ËzúW…w"
 EDG_LIT_ruthenian_centralization:0 "œ^X<SšNÆ–CgS"
-EDG_LIT_siberian_frontier:0 "‰/O)RšN¹†u"
+EDG_LIT_siberian_frontier:0 "‰=O)RšN¹†u"
 EDG_LIT_integrated_gunnery_corps:0 "teTSûQ›Q"
-EDG_LIT_enlarge_society_of_jesus:0 "ib'Y6w#zO"
+EDG_LIT_enlarge_society_of_jesus:0 "ib'Y6w1zO"
 EDG_LIT_protect_the_power_of_the_patriarch:0 "ÝO²bgr–™Cg)R"
 EDG_LIT_protect_the_rights_of_the_catholic_church:0 "ÝO²blQYeOCg)R"
 EDG_LIT_faithful_patriarch:0 "àVÚ‹„vgr–™"
@@ -2430,9 +2429,9 @@ EDG_LIT_family_province_modifier_1:0 "<hcRs|³u¯e¶RÏe†˜0W"
 EDG_LIT_family_province_modifier_2:0 "ÉbPŸôuLN¶RÏe†˜0W"
 EDG_LIT_family_province_modifier_3:0 "Å–Öv†–¶RÏe†˜0W"
 
-EDG_LIT_family_province_modifier_1_desc:0 "SV0W/f<hcRs|³u¯e¶RÏe„v†˜0WÿÖNìN/fËzv–›R„vg	gCg¿R„v¶RÏeKNNÿ(WSV0W	g'YÏ‘„vDnŒTqVÍT›R0"
-EDG_LIT_family_province_modifier_2_desc:0 "SV0W/fÉbPŸôuLN¶RÏe„v†˜0WÿÖNìN/fËzv–›R„vg	gCg¿R„v¶RÏeKNNÿ(WSV0W	g'YÏ‘„vDnŒTqVÍT›R0"
-EDG_LIT_family_province_modifier_3_desc:0 "SV0W/fÅ–Öv†–¶RÏe„v†˜0WÿÖNìN/fËzv–›R„vg	gCg¿R„v¶RÏeKNNÿ(WSV0W	g'YÏ‘„vDnŒTqVÍT›R0"
+EDG_LIT_family_province_modifier_1_desc:0 "SV0W=f<hcRs|³u¯e¶RÏe„v†˜0WÿÖNìN=fËzv–›R„vg	gCg¿R„v¶RÏeKNNÿ(WSV0W	g'YÏ‘„vDnŒTqVÍT›R0"
+EDG_LIT_family_province_modifier_2_desc:0 "SV0W=fÉbPŸôuLN¶RÏe„v†˜0WÿÖNìN=fËzv–›R„vg	gCg¿R„v¶RÏeKNNÿ(WSV0W	g'YÏ‘„vDnŒTqVÍT›R0"
+EDG_LIT_family_province_modifier_3_desc:0 "SV0W=fÅ–Öv†–¶RÏe„v†˜0WÿÖNìN=fËzv–›R„vg	gCg¿R„v¶RÏeKNNÿ(WSV0W	g'YÏ‘„vDnŒTqVÍT›R0"
 EDG_LIT_Monarchy_interactions_1_modifier:0 "îO.Ëzv–›RÕlÄ‰"
 EDG_LIT_Monarchy_interactions_2_modifier:0 "8TVûyl¦W–k"
 EDG_LIT_Monarchy_interactions_3_modifier:0 "<rÜu	Tú‹¯e"
@@ -2454,10 +2453,10 @@ EDG_TIM_ban_war_modifier:0 "^(g?Q^ýV„v…QqN"
 
 
 #萨哈达
-EDG_flavor_FYM_1_in_10_years_modifier:0 "ASt^…Q/T(uÇå‹ýw›R"
-EDG_flavor_FYM_1_in_5_years_modifier:0 "”Nt^…Q/T(uÇå‹ýw›R"
-EDG_flavor_FYM_2_in_10_years_modifier:0 "ASt^…Q/T(uÇå‹ýw›R"
-EDG_flavor_FYM_3_in_10_years_modifier:0 "ASt^…Q/T(uÇå‹ýw›R"
+EDG_flavor_FYM_1_in_10_years_modifier:0 "ASt^…Q=T(uÇå‹ýw›R"
+EDG_flavor_FYM_1_in_5_years_modifier:0 "”Nt^…Q=T(uÇå‹ýw›R"
+EDG_flavor_FYM_2_in_10_years_modifier:0 "ASt^…Q=T(uÇå‹ýw›R"
+EDG_flavor_FYM_3_in_10_years_modifier:0 "ASt^…Q=T(uÇå‹ýw›R"
 EDG_create_slave_button_province_modifier:0 "°e¾‹Ëz„vtY¶–µN0W"
 EDG_flavor_FYM_1_aa_modifier:0 "ÔYûNØyfN•"
 EDG_flavor_FYM_1_bb_modifier:0 "ÔYûNÀhßR•"
@@ -2540,7 +2539,7 @@ EDG_flavor_Price_Revolution_17_aa_modifier:0 "÷N<hi—‹T>eûN?eVr"
 EDG_flavor_Price_Revolution_17_bb_modifier:0 "÷N<hi—‹T¡rµc?eVr"
 
 
-EDG_MISSION_SIC_1_1_modifier:0 "Y²N/e¹p"
+EDG_MISSION_SIC_1_1_modifier:0 "Y²N=e¹p"
 EDG_MISSION_SIC_2_2_modifier:0 "ú^Ëz‰‰Ì‘ckYeO"
 EDG_MISSION_SIC_2_4_modifier:0 "‰‰Ì‘›Q:Sû|ßu"
 EDG_MISSION_SIC_3_1_modifier:0 "²býV®‹O„v3zšR"
@@ -2576,7 +2575,7 @@ EDG_KAZ_mission_5_2_modifier:0 "ž'YIƒŸS"
 
 
 EDG_KAZ_mission_4_4_modifier:0 "Í‘ú^WlýV„véy^"
-NYAB_KAZ_1_a_modifier:0 "Í‘ú^/gdNQœ`"
+NYAB_KAZ_1_a_modifier:0 "Í‘ú^=gdNQœ`"
 NYAB_KAZ_106_a_modifier:0 "ÝO RS)Y‹T"
 
 
@@ -2607,8 +2606,8 @@ EDG_FYM_disaster_mission_3_4_province_modifier:0 "?–Ôb¯eÈTÌ‘ÑS�
 EDG_FYM_disaster_mission_3_6_modifier:0 "lš)RKQKNb„vgÈub¶R"
 EDG_FYM_disaster_mission_4_2_modifier:0 "3zšRmNè•¿R›R"
 EDG_FYM_disaster_mission_4_4_province_modifier:0 "™píp„v•þ”"
-EDG_FYM_disaster_mission_4_1_province_modifier:0 "#WÎWgb¾˜R"
-EDG_FYM_disaster_mission_5_2_province_modifier:0 "#WÎWgb¾˜R"
+EDG_FYM_disaster_mission_4_1_province_modifier:0 "1WÎWgb¾˜R"
+EDG_FYM_disaster_mission_5_2_province_modifier:0 "1WÎWgb¾˜R"
 EDG_FYM_disaster_mission_5_4_modifier:0 "m`z˜„vÑynfyr˜RÚP"
 EDG_flavor_FYM_mission_4_a_modifier:0 "ÝOYu^S	TyrCg"
 EDG_FYM_civil_war_14_province_modifier:0 "3–IY4–Ý„v˜RXT"
@@ -2621,11 +2620,11 @@ EDG_FYM_civil_war_20_province_a_modifier:0 "*jV´fie"
 EDG_FYM_civil_war_20_province_b_modifier:0 "ÏQMQKz"
 
 
-EDG_FYM_civil_war_22_a_modifier:0 "ŒNg#WÔˆtZ?Q„v´f’V"
+EDG_FYM_civil_war_22_a_modifier:0 "ŒNg1WÔˆtZ?Q„v´f’V"
 EDG_FYM_mission_3_5_province_modifier:0 "Í‘‰„vÑžtYµN0W"
 EDG_FYM_mission_1_2_modifier:0 "Û›Qlš<hÌ‘^"
 EDG_flavor_FYM_mission_6_a_modifier:0 "b—4N(„ÈT¾„v›Q‹NZÁw"
-EDG_flavor_FYM_mission_7_a_modifier:0 "P†Ng#W¿k‘šëXâV"
+EDG_flavor_FYM_mission_7_a_modifier:0 "P†Ng1W¿k‘šëXâV"
 EDG_FYM_mission_1_3_provincce_modifier:0 "µO­ˆ„vÎžâlÌ‘"
 EDG_flavor_FYM_mission_8_b_modifier:0 "ƒwnlš<hÌ‘^ASWR›Q"
 EDG_flavor_FYM_mission_12_b_porvince_modifier:0 "ƒwnFzNbVjS"
@@ -2651,13 +2650,13 @@ EDG_FYM_mission_1_5_province_modifier:0 "Fz¯e—gºNãS„vÞVAm"
 EDG_FYM_mission_1_18_province_modifier:0 "ØVtSNªu„vR2O"
 EDG_FYM_mission_2_20_modifier:0 "…Q^è"
 EDG_FYM_mission_1_21_modifier:0 "0?eè"
-EDG_FYM_mission_2_29_modifier:0 "?–Éb/O8n‘šuQâV"
+EDG_FYM_mission_2_29_modifier:0 "?–Éb=O8n‘šuQâV"
 EDG_FYM_mission_1_30_modifier:0 "°sãNkpªg2uÄw‘šuQ"
 EDG_FYM_mission_1_31_modifier:0 "^ýV?eœ^i—°e0Lˆ?e0"
 EDG_FYM_mission_2_31_modifier:0 "^ýV?eœ^i—°e0Y²N0"
 EDG_FYM_mission_3_31_modifier:0 "^ýV?eœ^i—°e0›Q‹N0"
 EDG_FYM_mission_2_2_province_modifier:0 "ÈTQh‰^X"
-EDG_FYM_mission_2_4_province_modifier:0 "Í‘/c<SW³l8f"
+EDG_FYM_mission_2_4_province_modifier:0 "Í‘=c<SW³l8f"
 EDG_FYM_mission_2_5_province_modifier:0 "0W-Nwm„vfàs"
 EDG_FYM_mission_2_9_province_modifier:0 "‰R¾bS¯eªuõV‘x"
 EDG_FYM_mission_2_11_modifier:0 "YÇNnfætÐcÃWKNb"
@@ -2693,8 +2692,8 @@ EDG_FYM_mission_5_18_province_modifier:0 "O¯epQ‡ez‚YtQ"
 EDG_FYM_mission_5_28_modifier:0 "TðX(WY„v-tYºN"
 EDG_FYM_mission_5_30_modifier:0 "ib'Y‡v¶RlšFzœKQ"
 EDG_FYM_mission_5_31_modifier:0 "^ýV¹†u*g¾KS4Y"
-EDG_FYM_mission_4_20_province_modifier:0 "Û‹mp0#WPR0"
-EDG_FYM_mission_5_18_province_modifier:0 "ã‰>e„vÑynfyr#W0W"
+EDG_FYM_mission_4_20_province_modifier:0 "Û‹mp01WPR0"
+EDG_FYM_mission_5_18_province_modifier:0 "ã‰>e„vÑynfyr1W0W"
 EDG_FYM_mission_5_21_modifier:0 "Ñynfyr„v,r”NTINýV"
 EDG_FYM_mission_5_21_province_modifier:0 ",r”NTINýV»lN„vŒTs^"
 EDG_FYM_mission_3_14_province_modifier:0 "Og¹eS‘x"
@@ -2709,7 +2708,7 @@ EDG_flavor_FYM_7_f_modifier:0 "ýV¶RÍ‘ÃVÿ¹:SkSb"
 
 EDG_FYM_disaster_lxd_avenger_ruler_modifier:0 "ÈT&O·Éb^·V0YÇNw0"
 EDG_FYM_disaster_ABS_avenger_ruler_modifier:0 "?–Ôb¯eYÇNw"
-EDG_FYM_Caliph_war_4_a_modifier:0 "é`bNfRàe/g„vfRw"
+EDG_FYM_Caliph_war_4_a_modifier:0 "é`bNfRàe=g„vfRw"
 EDG_FYM_civil_war_26_a_modifier:0 "lš)RKQKNb„v›Q‹NÍ‘Äu"
 EDG_flavor_FYM_212_a_procinde_modifier:0 "NbO·V'Y…S"
 EDG_FYM_Caliph_war_9_a_modifier:0 "W^XTXÕlHh"
@@ -2930,10 +2929,10 @@ EDG_GSR_Monarchy_interactions_1_modifier:0 "îO¢‹Lˆ?eÕlxQ"
 EDG_GSR_Monarchy_interactions_2_modifier:0 "teTé…^SCg›R"
 EDG_MISSION_GSR_formal_2_7_modifier:0 "SYr)RKQ<SšNyQ"
 EDG_MISSION_GSR_formal_2_8_modifier:0 "ú^ËzŽUSôT/–¹:S"
-EDG_flavor_GSR_mission_6_a_province_modifier:0 "qÁk#W|V—V'YYeX"
+EDG_flavor_GSR_mission_6_a_province_modifier:0 "qÁk1W|V—V'YYeX"
 EDG_flavor_GSR_mission_7_a_modifier:0 "teTÉbN<SšN"
 EDG_MISSION_GSR_formal_2_17_modifier:0 "^XSôušN'Y9ƒXo„vàVÚ‹"
-EDG_MISSION_GSR_formal_4_19_modifier:0 "®‹O„v/ec"
+EDG_MISSION_GSR_formal_4_19_modifier:0 "®‹O„v=ec"
 EDG_MISSION_GSR_formal_4_17_province_modifier:0 "N¹e8f-NÃV"
 EDG_MISSION_GSR_formal_1_21_modifier:0 "°eôuYú‹ÕlxQ"
 EDG_MISSION_GSR_formal_5_21_modifier:0 "nf÷–¯eÉb+Y‡efRb–"
@@ -2966,7 +2965,7 @@ EDG_MISSION_GSR_formal_5_2_province_modifier:0 "?–SôT<SšNNˆz"
 EDG_MISSION_GSR_formal_5_4_modifier:0 "‰|ŽxÉbNºN´f?e"
 EDG_MISSION_GSR_formal_5_11_province_modifier:0 "Í‘ú^,gý‹sýV"
 EDG_MISSION_GSR_formal_5_12_province_modifier:0 "teTO’VYeO"
-EDG_MISSION_GSR_formal_5_13_modifier:0 "Í‘/TWlš-âl¯eb‰N"
+EDG_MISSION_GSR_formal_5_13_modifier:0 "Í‘=TWlš-âl¯eb‰N"
 EDG_MISSION_GSR_formal_5_14_modifier:0 "…ŠšN†SqS'Y"
 EDG_GSR_mil_vassal_overlord_modifier:0 "‚„›sS†˜0W"
 EDG_MISSION_GSR_formal_5_2_modifier:0 "?–SôT<SšNKQ<SšNyQ"
@@ -2989,7 +2988,7 @@ EDG_Mission_TUR_conquest_1_mission_1_3_modifier:0 "idÌ‘šNN6RlQ"
 EDG_Mission_TUR_conquest_1_mission_2_4_modifier:0 "teTÝO R)RšN š‘šuQ"
 EDG_Mission_TUR_conquest_1_mission_3_5_modifier:0 "IQY^ýVHrþV"
 EDG_Mission_TUR_conquest_1_mission_5_2_modifier:0 "eY¯eüfeYbSuuNo`"
-EDG_Mission_TUR_conquest_1_mission_1_4_province_modifier:0 "2SWSºN„v/ec"
+EDG_Mission_TUR_conquest_1_mission_1_4_province_modifier:0 "2SWSºN„v=ec"
 EDG_Mission_TUR_conquest_1_mission_4_4_modifier:0 "ÜbKQTXÀNYeâV"
 EDG_Mission_TUR_conquest_1_mission_1_8_province_modifier:0 "yrpQ‰æt<SšNŒTs^†˜"
 EDG_Mission_TUR_conquest_1_mission_1_6_modifier:0 "ÈuÓuz:RlQ"
@@ -3007,7 +3006,7 @@ EDG_estate_TUR_privilege_Albania_janisary_modifier:0 "0¯eNW·VùW0b�
 EDG_Mission_TUR_conquest_1_mission_4_7_province_modifier:0 "ÎžáQyrMR¿u"
 EDG_Mission_TUR_conquest_1_mission_3_8_province_modifier:0 "ôTSr^2–¿u"
 EDG_flavor_TUR_mission_4_a_modifier:0 "^Xfmï¯e„v¦lw–"
-EDG_Mission_TUR_conquest_1_mission_5_9_modifier:0 "2N#W0W„vÑv²bºN"
+EDG_Mission_TUR_conquest_1_mission_5_9_modifier:0 "2N1W0W„vÑv²bºN"
 EDG_Mission_TUR_conquest_1_mission_4_8_modifier:0 "VgÃWÊS"
 EDG_Mission_TUR_conquest_1_mission_4_8_modifier:0 "ÆR`?QLˆw"
 EDG_Mission_TUR_conquest_1_mission_3_10_modifier:0 "žR°seY¯eüfKN¦h"
@@ -3101,13 +3100,13 @@ EDG_Mission_TUR_conquest_2_mission_1_9_modifier:0 "‰R¾bS¯e'Y¹e5–
 EDG_Mission_TUR_conquest_2_mission_2_2_modifier:0 ":cÑOg"
 EDG_Mission_TUR_conquest_2_mission_2_3_province_modifier:0 "ã‰ce(„ÕlôuYeâV"
 EDG_Mission_TUR_conquest_2_mission_1_5_province_modifier:0 "ƒwnFzæt^·V>m"
-EDG_Mission_TUR_conquest_2_mission_1_5_342_province_modifier:0 "lš<hÌ‘^wm×v/nŒn"
+EDG_Mission_TUR_conquest_2_mission_1_5_342_province_modifier:0 "lš<hÌ‘^wm×v=nŒn"
 EDG_Mission_TUR_conquest_2_mission_2_5_modifier:0 "teTLNyQ+RKQ‘šuQ"
 EDG_Mission_TUR_conquest_2_mission_2_7_modifier:0 "eQµO'k2m"
 EDG_Mission_TUR_conquest_2_mission_2_8_modifier:0 "O¯efW^S›Q°h“^"
 EDG_Mission_TUR_conquest_2_mission_3_8_modifier:0 "ŽŽxôumN³u"
 EDG_Mission_TUR_conquest_2_mission_3_9_province_modifier:0 "«ˆØšè•EQlQ"
-EDG_Mission_TUR_conquest_2_mission_4_2_modifier:0 "ÁNHa/fgqSi–„vÒkoƒ"
+EDG_Mission_TUR_conquest_2_mission_4_2_modifier:0 "ÁNHa=fgqSi–„vÒkoƒ"
 EDG_Mission_TUR_conquest_2_mission_4_3_province_modifier:0 "„W­eâl¯eŒn"
 EDG_Mission_TUR_conquest_2_mission_4_5_modifier:0 "KQÌ‘s|šNé…^S"
 EDG_Mission_TUR_conquest_2_mission_4_8_province_modifier:0 "Ébpgnfyr‰^^"
@@ -3131,7 +3130,7 @@ EDG_TUR_censorship_1_decision_modifier:0 "¡RågýV¶R:g„g"
 EDG_TUR_censorship_2_decision_modifier:0 "¡Råg›Q‹NÄuÇu"
 EDG_TUR_censorship_3_decision_modifier:0 "¡RågLˆ?e:gsQ"
 EDG_TUR_Salim_disaster_12_a_modifier:0 "ý¼`i)RÆY"
-EDG_flavor_TUR_39_a_modifier:0 "Õl÷–KQ·fjSÉb#k"
+EDG_flavor_TUR_39_a_modifier:0 "Õl÷–KQ·fjSÉb1k"
 EDG_flavor_TUR_46_A_modifier:0 "s|kKN›sÏ‚9N"
 EDG_flavor_TUR_mission_21_A_modifier:0 "‰‰Ì‘óg"
 EDG_flavor_TUR_mission_30a_modifier:0 "eY¯eüfòT6qßu»lNLu"
@@ -3144,7 +3143,7 @@ EDG_TUR_original_disaster_6_b_modifier:0 "N¡RckN„v6w<SRÌ‘"
 EDG_TUR_original_disaster_7_a_modifier:0 "6w<SRÌ‘Šº‹¡rµc"
 EDG_TUR_original_disaster_7_b_modifier:0 ">eµu6w<SRÌ‘Áy®‹"
 EDG_TUR_original_disaster_8_a_modifier:0 "àVÚ‹„v6w<SRÌ‘?–æ"
-EDG_TUR_original_disaster_8_b_modifier:0 "êLˆvQ/f„v6w<SRÌ‘?–æ"
+EDG_TUR_original_disaster_8_b_modifier:0 "êLˆvQ=f„v6w<SRÌ‘?–æ"
 EDG_TUR_original_disaster_10_a_modifier:0 "¨Àw„v6w<SRÌ‘"
 EDG_flavor_TUR_58_A_modifier:0 "0t“^œ·FzUØž·V^Y"
 EDG_flavor_TUR_57_A_modifier:0 "ªRSôTªRÏ‚9N"
@@ -3174,8 +3173,8 @@ EDG_Mission_TUR_conquest_3_mission_1_8_modifier_2:0 "ðNIQtY¶–8f"
 EDG_Mission_TUR_conquest_3_mission_2_3_modifier:0 "eY^SNR ˜<SšN"
 EDG_Mission_TUR_conquest_3_mission_2_4_modifier:0 "eY¯eüfeQµO·Va×V"
 EDG_Mission_TUR_conquest_3_mission_2_5_modifier:0 "teT·Va×VcOuQNÇ‘‘"
-EDG_Mission_TUR_conquest_3_mission_2_5_ruler_modifier:0 "eQµO^y#WWlš^ýV"
-EDG_Mission_TUR_conquest_3_mission_2_6_ruler_modifier:0 "^y#WWlš^ýV„vÁkmpw"
+EDG_Mission_TUR_conquest_3_mission_2_5_ruler_modifier:0 "eQµO^y1WWlš^ýV"
+EDG_Mission_TUR_conquest_3_mission_2_6_ruler_modifier:0 "^y1WWlš^ýV„vÁkmpw"
 EDG_Mission_TUR_conquest_3_mission_2_6_province_modifier:0 "'Yåe3wüfI`cw:S"
 EDG_Mission_TUR_conquest_3_mission_2_8_modifier:0 "Œcác*Ys^m„vËT‰U"
 EDG_Mission_TUR_conquest_3_mission_2_9_province_modifier:0 "eY^SpS¦^<S‰šNlQøS"
@@ -3206,13 +3205,13 @@ EDG_TUR_caliph_2_modifier:0 "‰RÉb(W'Y0WN„vqVPR"
 EDG_TUR_caliph_4_b_modifier:0 "TÀNöS>m¥YOS"
 EDG_TUR_caliph_7_b_modifier:0 "ÛS»y„vnfNgr–™"
 EDG_TUR_caliph_10_a_modifier:0 "úQ°s*O?–Ôb¯eÈTÌ‘ÑS"
-EDG_flavor_TUR_88_a_ruler_modifier:0 "'YÛkÉb:±R.O/ec"
-EDG_flavor_TUR_88_b_ruler_modifier:0 "'YÛkÉb:b‰N/ec"
-EDG_flavor_TUR_88_c_ruler_modifier:0 "'YÛkÉb:tõV/ec"
-EDG_flavor_TUR_88_d_ruler_modifier:0 "'YÛkÉb:`no/ec"
-EDG_flavor_TUR_88_e_ruler_modifier:0 "'YÛkÉb:Vz/ec"
-EDG_flavor_TUR_88_f_ruler_modifier:0 "'YÛkÉb:.OYe/ec"
-EDG_flavor_TUR_88_g_ruler_modifier:0 "'YÛkÉb:T†áO/ec"
+EDG_flavor_TUR_88_a_ruler_modifier:0 "'YÛkÉb:±R.O=ec"
+EDG_flavor_TUR_88_b_ruler_modifier:0 "'YÛkÉb:b‰N=ec"
+EDG_flavor_TUR_88_c_ruler_modifier:0 "'YÛkÉb:tõV=ec"
+EDG_flavor_TUR_88_d_ruler_modifier:0 "'YÛkÉb:`no=ec"
+EDG_flavor_TUR_88_e_ruler_modifier:0 "'YÛkÉb:Vz=ec"
+EDG_flavor_TUR_88_f_ruler_modifier:0 "'YÛkÉb:.OYe=ec"
+EDG_flavor_TUR_88_g_ruler_modifier:0 "'YÛkÉb:T†áO=ec"
 EDG_flavor_TUR_mission_24_a_modifier:0 "àeKS^ýV"
 EDG_millet_ability_modifier:0 "s|)Ryr>y:SÕlb–"
 
@@ -3223,7 +3222,7 @@ EDG_TUR_Kapikulu_decree_button_4_modifier:0 "0aS®v“^œÕläN0Í�
 EDG_TUR_Kapikulu_decree_button_5_modifier:0 "0aS®v“^œÕläN0ib'YVuQÕläN"
 EDG_TUR_Kapikulu_decree_button_6_modifier:0 "0aS®v“^œÕläN0ib'YwmXTVßR"
 EDG_TUR_Kapikulu_decree_button_7_modifier:0 "0aS®v“^œÕläN0èb>kôu²b‰^X"
-EDG_TUR_Kapikulu_decree_button_8_modifier:0 "0aS®v“^œÕläN0xÑSkp®pŽb/g"
+EDG_TUR_Kapikulu_decree_button_8_modifier:0 "0aS®v“^œÕläN0xÑSkp®pŽb=g"
 EDG_TUR_Kapikulu_decree_button_9_modifier:0 "0aS®v“^œÕläN0 R:V›Q‹NÍdÃu"
 EDG_TUR_Kapikulu_decree_button_10_modifier:0 "0aS®v“^œÕläN0žX>m2N›Q›Qw™"
 EDG_TUR_Kapikulu_decree_button_11_modifier:0 "0aS®v“^œÕläN0ÔYûNóØšwm›QCQ^"
@@ -3240,7 +3239,7 @@ EDG_flavor_LOT_flavor_1_bonus_1_2_modifier:0 "‘šëXÞzŽb'YO0ªu�
 EDG_flavor_LOT_flavor_1_bonus_1_3_modifier:0 "‘šëXÞzŽb'YO0àeOu0"
 EDG_flavor_LOT_flavor_1_bonus_1_4_modifier:0 "‘šëXÞzŽb'YO0ñ‚ÇR0"
 EDG_flavor_LOT_flavor_1_bonus_1_5_modifier:0 "‘šëXÞzŽb'YO0ZWÅk0"
-EDG_flavor_LOT_flavor_1_bonus_1_6_modifier:0 "‘šëXÞzŽb'YO0lš/g0"
+EDG_flavor_LOT_flavor_1_bonus_1_6_modifier:0 "‘šëXÞzŽb'YO0lš=g0"
 EDG_flavor_LOT_flavor_1_bonus_1_7_modifier:0 "‘šëXÞzŽb'YO0Œeu0"
 EDG_flavor_LOT_flavor_1_bonus_1_8_modifier:0 "‘šëXÞzŽb'YO0ñ‚ÇR0"
 
@@ -3281,10 +3280,10 @@ EDG_flavor_LOT_mission_8_a_modifier:0 "SIYYe—R"
 EDG_flavor_LOT_mission_8_b_modifier:0 "—RYe†˜–ˆ"
 EDG_mission_LOT_1_6_province_modifier:0 "9e¦ž:Na„"
 EDG_mission_LOT_1_10_province_modifier:0 "a'Y)R²Q:S"
-EDG_LOT_productivity_economic_1_province_modifier:0 "ÏuNmuµN›Rÿ/ecœQN"
-EDG_LOT_productivity_economic_2_province_modifier:0 "ÏuNmuµN›Rÿ/ecåTz‚"
-EDG_LOT_productivity_economic_3_province_modifier:0 "ÏuNmuµN›Rÿ/ecLˆ?e"
-EDG_LOT_productivity_economic_4_province_modifier:0 "ÏuNmuµN›Rÿ/ecúWú^"
+EDG_LOT_productivity_economic_1_province_modifier:0 "ÏuNmuµN›Rÿ=ecœQN"
+EDG_LOT_productivity_economic_2_province_modifier:0 "ÏuNmuµN›Rÿ=ecåTz‚"
+EDG_LOT_productivity_economic_3_province_modifier:0 "ÏuNmuµN›Rÿ=ecLˆ?e"
+EDG_LOT_productivity_economic_4_province_modifier:0 "ÏuNmuµN›Rÿ=ecúWú^"
 EDG_LOT_productivity_cultural_1_province_modifier:0 "‡eSuµN›Rÿ¨c^Ye²w"
 EDG_LOT_productivity_cultural_2_province_modifier:0 "‡eSuµN›Rÿ¨c^1ZPN"
 EDG_LOT_productivity_cultural_3_province_modifier:0 "‡eSuµN›Rÿ¨c^˜RÝ‹"
@@ -3311,7 +3310,7 @@ EDG_mission_LOT_3_3_modifier_a:0 "N^(WN×ONLu„vãNŠºN"
 EDG_mission_LOT_3_3_modifier_b:0 "¾|^yNN×ONLu„vãNŠºN"
 EDG_LOT_War_of_Succession_1_a_modifier:0 " Rm—g8lN•XR"
 EDG_Transforming_into_crown_territory_state_action_in_50_years_modifier:0 "50t^…QÇY²NLˆ¨R¾‹ËzÇ‹s Q†˜0W"
-EDG_flavor_LOT_mission_24_a_modifier:0 "eQµO^y#WWlš^ýV"
+EDG_flavor_LOT_mission_24_a_modifier:0 "eQµO^y1WWlš^ýV"
 
 EDG_mission_LOT_3_6_province_modifier:0 "±ƒ5ƒpQ•bD"
 EDG_mission_LOT_3_6_province_modifier_upgrade:0 "±ƒ5ƒpQ•bD"
@@ -3330,8 +3329,8 @@ EDG_flavor_LOT_flavor_28_a_modifier:0 "lQckwnÉ^„v‹s­^"
 EDG_flavor_LOT_mission_31_a_province_modifier:0 "SZÛžyrNN'YfR"
 EDG_flavor_LOT_mission_31_c_province_modifier:0 "SZÛžyrNN'YfR"
 EDG_flavor_LOT_mission_31_B_province_modifier:0 "ÝO²ba„„Yr"
-estate_edg_paladin_privilege_16_modifier:0 "%N<h„v#W‘šëX­‹Ãu"
-estate_edg_paladin_privilege_18_modifier:0 "JSLwN#W‘šëX"
+estate_edg_paladin_privilege_16_modifier:0 "%N<h„v1W‘šëX­‹Ãu"
+estate_edg_paladin_privilege_18_modifier:0 "JSLwN1W‘šëX"
 EDG_FRA_crown_colony_decision_modifier:0 "wmYw"
 
 EDG_flavor_LOT_flavor_29_C_modifier:0 "&T²‹Y·V÷–kyrO®‹"
@@ -3348,10 +3347,10 @@ EDG_flavor_LOT_mission_35_A_modifier:0 "ÝO²båT.SuµNCg)R"
 EDG_mission_LOT_5_20_modifier:0 "ÝOœ–LˆO)RÊv"
 EDG_flavor_LOT_mission_36_A_modifier:0 "mTX—g	TšN‡ez‚YtQ"
 EDG_flavor_LOT_mission_36_A_modifier_upgrate:0 "mTX—g	TšN‡ez‚YtQ"
-EDG_flavor_LOT_mission_37_A_modifier:0 "^lbßu»lw„vz‚/g"
-EDG_flavor_LOT_mission_37_B_modifier:0 "ôu²b^yfR„vz‚/g"
-EDG_flavor_LOT_mission_37_C_modifier:0 "Lk‚˜ñ‚Ä–„vz‚/g"
-EDG_flavor_LOT_mission_37_D_modifier:0 "^ŽºNl„vz‚/g"
+EDG_flavor_LOT_mission_37_A_modifier:0 "^lbßu»lw„vz‚=g"
+EDG_flavor_LOT_mission_37_B_modifier:0 "ôu²b^yfR„vz‚=g"
+EDG_flavor_LOT_mission_37_C_modifier:0 "Lk‚˜ñ‚Ä–„vz‚=g"
+EDG_flavor_LOT_mission_37_D_modifier:0 "^ŽºNl„vz‚=g"
 EDG_mission_LOT_5_2_modifier:0 "‘šëXKNýV"
 EDG_mission_LOT_5_2_modifier_upgrate:0 "‘šëXKNýV"
 EDG_mission_LOT_5_3_modifier_ENG:0 "ñ‚<hpQ•VKb"
@@ -3370,7 +3369,7 @@ EDG_AEL_mission_1_5_province_modifier:0 "teTôT&O‰šN"
 EDG_AEL_mission_2_5_modifier:0 "ûQ%ÕlpQ‰ºN"
 EDG_AEL_mission_2_8_modifier:0 "±RðymðlS„vWµN"
 EDG_AEL_mission_3_5_modifier:0 "?–SÒR-a'Y)Rb‰N"
-EDG_AEL_mission_3_7_modiier:0 "#W|V—V„vwckçubw"
+EDG_AEL_mission_3_7_modiier:0 "1W|V—V„vwckçubw"
 EDG_AEL_mission_4_9_modifier:0 "8lR`)YýV"
 
 EDG_mission_STY_4_3_trigger_modifier:0 "eY0W)Ré…P"
@@ -3393,8 +3392,8 @@ EDG_mission_LOT_1_30_modifier:0 "ŒR„UuQyV6R¦^"
 EDG_mission_LOT_1_33_modifier:0 "ŒR„U›QâV6R"
 EDG_flavor_LOT_mission_41_a_modifier:0 "µOÍ‘kpªg"
 EDG_flavor_LOT_mission_41_b_modifier:0 "µOÍ‘•Ûw"
-EDG_flavor_LOT_mission_42_b_modifier:0 "ôu²b5ÏeŒT#W‘šëX"
-estate_edg_paladin_privilege_26_modifier:0 "#W‘šëXkpªguQâV"
+EDG_flavor_LOT_mission_42_b_modifier:0 "ôu²b5ÏeŒT1W‘šëX"
+estate_edg_paladin_privilege_26_modifier:0 "1W‘šëXkpªguQâV"
 EDG_mission_LOT_2_15_modifier:0 "Œvt^i`ÇN"
 EDG_mission_LOT_2_15_modifier:0 "CSt^TþVSbyV„vö^íu"
 EDG_mission_LOT_2_22_modifier:0 "ú^ËzLˆ?eÕlb–"
@@ -3439,7 +3438,7 @@ EDG_flavor_LOT_mission_59_b_modifier:0 "¿l(uÑ‘ÃWES"
 EDG_flavor_LOT_mission_59_c_modifier:0 "O(uiOW—g"
 EDG_mission_LOT_3_31_modifier:0 "mÎ"
 EDG_mission_LOT_3_31_modifier_2:0 "ËRŒg„v'^6R¦^"
-estate_edg_paladin_cost_modifier:0 "#W‘šëXÍ‘‘šuQ"
+estate_edg_paladin_cost_modifier:0 "1W‘šëXÍ‘‘šuQ"
 EDG_flavor_LOT_mission_2_a_army_modifier:0 "N3zšR„v›Q–"
 EDG_flavor_LOT_mission_60_a_modifier:0 "•dÁk0<hag¦u0"
 EDG_mission_LOT_4_4_province_modifier:0 "ï·Vôu^ÎW™X"
@@ -3447,7 +3446,7 @@ EDG_mission_LOT_4_4_province_modifier_upgrade:0 "ï·Vôu^ÎW™X"
 EDG_mission_LOT_4_10_modifier:0 ":YÖS^ýVgØšÕlb–"
 EDG_flavor_LOT_mission_61_a_modifier:0 "&T²‹^ýVªRàz"
 EDG_flavor_LOT_mission_61_b_modifier:0 "ÝOYu^ýVªRàz"
-EDG_mission_LOT_4_12_modifier:0 "^y#WWlš^ýV„v²`Lk"
+EDG_mission_LOT_4_12_modifier:0 "^y1WWlš^ýV„v²`Lk"
 EDG_mission_LOT_5_22_modifier:0 "N®‹b–ÝO²b^lyrCg"
 EDG_mission_LOT_5_25_modifier_a:0 "T†áO„v)YINYeTIN"
 EDG_mission_LOT_5_25_modifier_b:0 "N^‡^²bmTX—g	TšN"
@@ -3455,13 +3454,13 @@ EDG_mission_LOT_5_25_modifier_c:0 "ìrSN^"
 EDG_mission_LOT_5_26_modifier_a:0 "ZWšRåb²blQYeO"
 EDG_mission_LOT_5_26_modifier_b:0 "—RYe9ei—KNÎ˜"
 EDG_mission_LOT_4_22_modifier:0 "wm‹NÕlb–"
-EDG_mission_LOT_4_23_modifier:0 "/T™„ININ"
-EDG_flavor_LOT_mission_62_a_modifier:0 "l#ŒxQÿ^ŽTIN"
-EDG_flavor_LOT_mission_62_b_modifier:0 "l#ŒxQÿáOðNT†Ú‹"
-EDG_flavor_LOT_mission_62_c_modifier:0 "l#ŒxQÿôu²b5Ïe"
-EDG_flavor_LOT_mission_62_d_modifier:0 "l#ŒxQÿÝO²bœQl"
-EDG_flavor_LOT_mission_62_e_modifier:0 "l#ŒxQÿ^•NuIm"
-EDG_flavor_LOT_mission_62_f_modifier:0 "l#ŒxQÿˆ”-xöeV"
+EDG_mission_LOT_4_23_modifier:0 "=T™„ININ"
+EDG_flavor_LOT_mission_62_a_modifier:0 "l1ŒxQÿ^ŽTIN"
+EDG_flavor_LOT_mission_62_b_modifier:0 "l1ŒxQÿáOðNT†Ú‹"
+EDG_flavor_LOT_mission_62_c_modifier:0 "l1ŒxQÿôu²b5Ïe"
+EDG_flavor_LOT_mission_62_d_modifier:0 "l1ŒxQÿÝO²bœQl"
+EDG_flavor_LOT_mission_62_e_modifier:0 "l1ŒxQÿ^•NuIm"
+EDG_flavor_LOT_mission_62_f_modifier:0 "l1ŒxQÿˆ”-xöeV"
 EDG_subject_French_reduce_20_liberty_desire_modifier:0 "ÕlpQ‰‡eSÄu^SýV"
 EDG_mission_LOT_4_27_modifier:0 "lÏeýV¶R„vÞ‹u"
 EDG_mission_LOT_4_29_modifier:0 "någºNãS"
@@ -3472,7 +3471,7 @@ EDG_mission_LOT_4_30_modifier_upgrate:0 "ýV¶RlQ‡e<hV"
 EDG_mission_LOT_4_13_modifier:0 "teTšN—VÌ‘šNwm0‚–"
 EDG_mission_LOT_4_15_province_modifier:0 "âlpQ„v•þ”"
 EDG_mission_LOT_4_16_modifier:0 "âlW0W„v0ÌR"
-EDG_mission_LOT_4_16_province_modifiier:0 "0šNt#W6r'Y‡v«R0OP¿kÿ#W›sKNmyiW…S"
+EDG_mission_LOT_4_16_province_modifiier:0 "0šNt1W6r'Y‡v«R0OP¿kÿ1W›sKNmyiW…S"
 EDG_mission_LOT_4_17_modifier:0 "W¯eºN„veYäS¯eý"
 EDG_flavor_LOT_mission_64_a_modifier:0 "ŸSËYÎ˜4t®p"
 EDG_flavor_LOT_mission_65_a_modifier:0 "RµuÎ˜4t®p"
@@ -3481,7 +3480,7 @@ EDG_flavor_LOT_mission_67_a_modifier:0 "‡v¶RÎ˜4t®p"
 EDG_mission_LOT_4_34_province_modifier:0 "±UaS‡v¶Rø”®p‚S"
 EDG_mission_LOT_4_35_modifier:0 "NLuNg:V'Y„vwm›Q"
 EDG_mission_LOT_5_6_modifier:0 "˜b­e^ýVñgów"
-EDG_mission_LOT_5_7_modifier:0 "^y#WWlš^ýV„vtS"
+EDG_mission_LOT_5_7_modifier:0 "^y1WWlš^ýV„vtS"
 EDG_mission_LOT_5_8_modifier:0 "WS¹eê1u^„vÁkmp"
 EDG_mission_LOT_5_10_province_modifier_1:0 "N(„KQîhVìS-NÃV"
 EDG_mission_LOT_5_10_province_modifier_2:0 "Ilú‹Z‰Qlš:W"
@@ -3490,7 +3489,7 @@ EDG_mission_LOT_5_11_modifier_a:0 "aS‚ÔkšNR—Ü”®p"
 EDG_mission_LOT_5_11_modifier_b:0 "ûylNS"
 EDG_mission_LOT_5_16_ruler_modifier_a:0 "ÝO²bnfNgr–™"
 EDG_mission_LOT_5_16_ruler_modifier_b:0 "ÝO²bFz¯e—g"
-EDG_mission_LOT_2_29_ruler_modifier:0 "û•TwmY„vz‚/g^©RºN"
+EDG_mission_LOT_2_29_ruler_modifier:0 "û•TwmY„vz‚=g^©RºN"
 EDG_flavor_LOT_mission_71_modifier_a:0 "wm›QžRlQ²RÿVuQ"
 EDG_flavor_LOT_mission_71_modifier_b:0 "wm›QžRlQ²Rÿ›Q˜R"
 EDG_flavor_LOT_mission_71_modifier_c:0 "wm›QžRlQ²Rÿ9‚êS"
@@ -3527,12 +3526,12 @@ EDG_LOT_War_of_Succession_8_b_modifier:0 "·Va×Vê1uÕlHh"
 EDG_LOT_War_of_Succession_8_b_modifier_punish:0 "·Va×Vê1uÕlHh"
 
 EDG_LOT_disaster_marriage_35_a_modifier_1:0 "mTX—g	TšN„v‹v‘šëXeY·ViòS×‹"
-EDG_LOT_disaster_marriage_12_a_modifier:0 "·Va×VºN/ec"
-EDG_LOT_disaster_marriage_13_a_modifier:0 "ZÉ^„v/ec"
+EDG_LOT_disaster_marriage_12_a_modifier:0 "·Va×VºN=ec"
+EDG_LOT_disaster_marriage_13_a_modifier:0 "ZÉ^„v=ec"
 
 EDG_flavor_LOT_mission_50_b_province_modifier:0 "ÕlpQKQ<SšNºN«ˆ‰Ršb"
 EDG_flavor_LOT_mission_50_a_ruler_modifier:0 "Nb	gÕlpQKQºN„vTIN"
-EDG_flavor_LOT_mission_52_b_ruler_modifier:0 "û•T„vz‚/gD©RºN"
+EDG_flavor_LOT_mission_52_b_ruler_modifier:0 "û•T„vz‚=gD©RºN"
 EDG_flavor_LOT_mission_74_a_modifier:0 "1Y%„v›Q‹Nï¿u"
 EDG_flavor_LOT_mission_75_a_modifier:0 "1Y%„vÏuNmï¿u"
 EDG_flavor_LOT_mission_76_a_modifier:0 "1Y%„v‡eSï¿u"

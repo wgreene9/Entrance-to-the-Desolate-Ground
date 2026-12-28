@@ -1,0 +1,15 @@
+bookmark = {
+	name = "EDG_BOOKMARK_IRAN_INDIA"
+	desc = "EDG_BOOKMARK_IRAN_INDIA_DESC"
+	date = 1444.11.11
+	center = 2215	# HZB
+
+	country = ARL	# 1.096
+	country = AKK	# 1.097
+	country = TBR	# 1.160
+	country = ORM	# 1.160
+	country = BAH	# 1.180
+	country = HZB	# 1.190
+	country = TAB	# 1.271
+	country = AK2	# 1.284
+}

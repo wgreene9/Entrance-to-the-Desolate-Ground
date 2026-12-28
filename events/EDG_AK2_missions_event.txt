@@ -945,7 +945,14 @@ country_event = {#24神圣伊朗帝国
 	title = EDG_AK2_event.24.t 
 	desc = EDG_AK2_event.24.d
 	is_triggered_only = yes 
-	picture = DEVLET_I_RUM_event
+	picture = {
+		trigger = { has_dlc = "Domination" }
+		picture = DEVLET_I_RUM_eventPicture
+	}
+	picture = {
+		trigger = { NOT = { has_dlc = "Domination" } }
+		picture = CONSTANTINOPLE_eventPicture
+	}
 	option = {
 		name = EDG_AK2_event.24.a
 		add_government_reform = EDG_AK2_reform_1
@@ -958,7 +965,14 @@ country_event = {#25神圣乌古斯帝国
 	title = EDG_AK2_event.25.t 
 	desc = EDG_AK2_event.25.d
 	is_triggered_only = yes 
-	picture = DEVLET_I_RUM_event
+	picture = {
+		trigger = { has_dlc = "Domination" }
+		picture = DEVLET_I_RUM_eventPicture
+	}
+	picture = {
+		trigger = { NOT = { has_dlc = "Domination" } }
+		picture = CONSTANTINOPLE_eventPicture
+	}
 	option = {
 		name = EDG_AK2_event.25.a
 		add_government_reform = EDG_AK2_reform_1

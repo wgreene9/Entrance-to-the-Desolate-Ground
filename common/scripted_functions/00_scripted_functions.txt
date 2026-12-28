@@ -184,8 +184,8 @@ can_improve_manpower = {
 
 can_exploit_tax = {
 	condition = {
-		tooltip = "EDGMP_tax_cooldown_tt"
-		potential = { has_province_modifier = EDGMP_tax_cooldown_modifier }
+		tooltip = "EDG_Automation_tax_cooldown_tt"
+		potential = { has_province_modifier = EDG_Automation_tax_cooldown_modifier }
 		allow = { always = no }
 	}
 	condition = {
@@ -203,8 +203,8 @@ can_exploit_tax = {
 
 can_exploit_production = {
 	condition = {
-		tooltip = "EDGMP_tax_cooldown_tt"
-		potential = { has_province_modifier = EDGMP_tax_cooldown_modifier }
+		tooltip = "EDG_Automation_tax_cooldown_tt"
+		potential = { has_province_modifier = EDG_Automation_tax_cooldown_modifier }
 		allow = { always = no }
 	}
 	condition = {
@@ -222,8 +222,8 @@ can_exploit_production = {
 
 can_exploit_manpower = {
 	condition = {
-		tooltip = "EDGMP_tax_cooldown_tt"
-		potential = { has_province_modifier = EDGMP_tax_cooldown_modifier }
+		tooltip = "EDG_Automation_tax_cooldown_tt"
+		potential = { has_province_modifier = EDG_Automation_tax_cooldown_modifier }
 		allow = { always = no }
 	}
 	condition = {

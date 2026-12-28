@@ -1,0 +1,12 @@
+bookmark = {
+	name = "EDG_BOOKMARK_BALTIC"
+	desc = "EDG_BOOKMARK_BALTIC_DESC"
+	date = 1444.11.11
+	center = 1	# SWE
+
+	country = RIG	# 1.080
+	country = SWE	# 1.097
+	country = GOT	# 1.100
+	country = TEU	# 1.101
+	country = SMI	# 1.130
+}

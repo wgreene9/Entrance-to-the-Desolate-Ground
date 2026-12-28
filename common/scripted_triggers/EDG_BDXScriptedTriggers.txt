@@ -60,8 +60,8 @@ EDG_BDX_can_recruit_hetairoi_trigger = {
 EDG_BDX_province_can_be_assimilated_trigger = {
 	is_core = ROOT
 	OR = {
-		ROOT = {
-			has_country_flag = EDG_BDX_mission_endless_flag
+		AND = {
+			ROOT = { has_country_flag = EDG_BDX_mission_endless_flag }
 			NOT = {
 				OR = {
 					culture = greek

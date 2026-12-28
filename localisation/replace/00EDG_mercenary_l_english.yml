@@ -2,13 +2,13 @@
     EDG_merc_EDG_safavid_valve_UNLOCK_tooltip:0 "bìNSýwYÇ–cO§Y¾|•GYyQSôTÀN§!cOuQâVÿå‹cOuQâVåb	g§Y75%§!„v˜bcbÿNåb	gåNNîOckÿ§YF–›QëXl+20%§!,§YëXlb`Y+20%§!"  
     merc__EDG_safavid_valve_big:0 "§Y¾|•GYyQSôTÀN§!"
     merc__EDG_safavid_valve_small:0 "§Y¾|•GYyQSôTÀN§!"
-    merc__EDG_safavid_valve_big_desc:0 "GYyQSôTÀNÿsS¢u4Y›Qÿ/fÄub(„ÕlôuYeâV„v¾|•è–ÿÖNìNW„T„vñm¢ur‚4Y&^hˆfÖNìNàVŽNASŒNO›sîv0"
-    merc__EDG_safavid_valve_small_desc:0 "GYyQSôTÀNÿsS¢u4Y›Qÿ/fÄub(„ÕlôuYeâV„v¾|•è–ÿÖNìNW„T„vñm¢ur‚4Y&^hˆfÖNìNàVŽNASŒNO›sîv0"
+    merc__EDG_safavid_valve_big_desc:0 "GYyQSôTÀNÿsS¢u4Y›Qÿ=fÄub(„ÕlôuYeâV„v¾|•è–ÿÖNìNW„T„vñm¢ur‚4Y&^hˆfÖNìNàVŽNASŒNO›sîv0"
+    merc__EDG_safavid_valve_small_desc:0 "GYyQSôTÀNÿsS¢u4Y›Qÿ=fÄub(„ÕlôuYeâV„v¾|•è–ÿÖNìNW„T„vñm¢ur‚4Y&^hˆfÖNìNàVŽNASŒNO›sîv0"
     
     
     EDG_Delhi_knight_Unlock_tooltip:0 "bìNSýwYÇ–cO§Y·VÌ‘‘šëX§!cOuQâVÿå‹cOuQâVåb	g§Y75%§!„v˜bcbÿNåb	gåNNîOckÿ§Y‘šuQµOüIeûQýw›R+15%§!,§Y²QûQ2O³R+15%§!"  
     merc__EDG_Delhi_knight:0 "§Y·VÌ‘‘šëX§!"
-    merc__EDG_Delhi_knight_desc:0 "[Root.GetAdjective]^ýV„v-N.Y›QŒTýV¶R8^Y›Q«ˆðy:NaS®v“^œÿa:NýV¶RKNÆN0wµu8^Y›Q«ˆðy:NiÈT·V“^œÿa:NI`cwKNÆN0^ýVE^XTË–ÿT0W„viÈT·V“^œý	gNbNTÿ‚Y‰R³uXb)RšN0W:SY:N?–Nb^è–ÿå‹‰|‹Wè–„vfkhV1uI`cwÐc›OÿÂS›QwïSMQd–Kzÿv^(Wb‰Ngô•ÑS>egyV%m4ÿFO?–Nb^NTb—e›RN³0-N.Y„vaS®v“^œ›QâV-N	gT:N6w<SRÌ‘„v¾|•è–ÿ0W¹e„viÈT·V“^œmN	g:V'Y„v¾|•è–ÿegêôTSr^0W:S„v·VÌ‘‘šëX¿O/fšÇR„Ub„v‘šuQ›QâVÿ/fg:V'Y„viÈT·V“^œ›QâV0·VÌ‘‘šëXŒT6w<SRÌ‘N7hÿÝu'YèRúQ«ŽVYe’Vÿ9eáOO¯epQYeÿ¥c×SŒRte„v›Q‹N­‹Ãuÿåb	ggØš„vb—e.t‰Q0·VÌ‘›QâV«N	ggyV%m4ÿùR[Root.GetAdjective][Root.Monarch.GetTitle]g¦^àVÚ‹ÿ(Wb‰N-N`NOu‰kÿåb	gg:V„vb—ea×Vÿåb	ggØš„v:g¨R'`ŒTupOe¦^ÿêSiO4bSÏ‘„v²b2uÿFOiO4bèT'Y„v‘šuQþvÿ1S—r(Wb—e-N×S2OmNNOƒnÿw/fO	éb(u2OãSZQaLeºNÿv^çuíuÛLˆ¯uÂr„v²Q•ÿN¦^«ˆðy:N¯uPR‘šëX0·VÌ‘‘šëX	göeOz4b‚YTÑžžËü„vÅˆp™ÿàVw«ˆN›NâlpQºNðy:N/f[Root.GetAdjective]^ýV„vü‘šuQ0–NwbìN(WôTSr^0W:Sib.V„vbŸR¨cÛÿŠegŠY„v·VÌ‘›QâVÛeQ†NbìN„vÆ‰Î‘0"
+    merc__EDG_Delhi_knight_desc:0 "[Root.GetAdjective]^ýV„v-N.Y›QŒTýV¶R8^Y›Q«ˆðy:NaS®v“^œÿa:NýV¶RKNÆN0wµu8^Y›Q«ˆðy:NiÈT·V“^œÿa:NI`cwKNÆN0^ýVE^XTË–ÿT0W„viÈT·V“^œý	gNbNTÿ‚Y‰R³uXb)RšN0W:SY:N?–Nb^è–ÿå‹‰|‹Wè–„vfkhV1uI`cwÐc›OÿÂS›QwïSMQd–Kzÿv^(Wb‰Ngô•ÑS>egyV%m4ÿFO?–Nb^NTb—e›RN³0-N.Y„vaS®v“^œ›QâV-N	gT:N6w<SRÌ‘„v¾|•è–ÿ0W¹e„viÈT·V“^œmN	g:V'Y„v¾|•è–ÿegêôTSr^0W:S„v·VÌ‘‘šëX¿O=fšÇR„Ub„v‘šuQ›QâVÿ=fg:V'Y„viÈT·V“^œ›QâV0·VÌ‘‘šëXŒT6w<SRÌ‘N7hÿÝu'YèRúQ«ŽVYe’Vÿ9eáOO¯epQYeÿ¥c×SŒRte„v›Q‹N­‹Ãuÿåb	ggØš„vb—e.t‰Q0·VÌ‘›QâV«N	ggyV%m4ÿùR[Root.GetAdjective][Root.Monarch.GetTitle]g¦^àVÚ‹ÿ(Wb‰N-N`NOu‰kÿåb	gg:V„vb—ea×Vÿåb	ggØš„v:g¨R'`ŒTupOe¦^ÿêSiO4bSÏ‘„v²b2uÿFOiO4bèT'Y„v‘šuQþvÿ1S—r(Wb—e-N×S2OmNNOƒnÿw=fO	éb(u2OãSZQaLeºNÿv^çuíuÛLˆ¯uÂr„v²Q•ÿN¦^«ˆðy:N¯uPR‘šëX0·VÌ‘‘šëX	göeOz4b‚YTÑžžËü„vÅˆp™ÿàVw«ˆN›NâlpQºNðy:N=f[Root.GetAdjective]^ýV„vü‘šuQ0–NwbìN(WôTSr^0W:Sib.V„vbŸR¨cÛÿŠegŠY„v·VÌ‘›QâVÛeQ†NbìN„vÆ‰Î‘0"
     
     EDG_army_reforms_of_mehemed_II_tooltip:0 "bìNSýwYÇ–cO§Y6w<SRÌ‘,rN›QâV§!cOuQâVÿå‹cOuQâVåb	g§Y75%§!„v˜bcbÿNåb	gåNNîOckÿ§Y²QûQ2O³R+10%%§!,§Y×S0R²QûQ2O³R-10%§!,§Ykp›R2O³R+10%§!,§Y×S0Rkp›R2O³R-10%§!,§Y­‹Ãu¦^+10%§!,§YF–›QëXl+10%§!0"
     merc__EDG_janisary_the_first:0 "§Y6w<SRÌ‘,rN›QâV§!"
@@ -109,7 +109,7 @@ merc__EDG_Qizilbash_7:0 "§M?–+Y™lSGYyQSôTÀN§!"
 merc__EDG_Qizilbash_8:0 "§Mz` RGYyQSôTÀN§!"
 merc__EDG_Qizilbash_9:0 "§Mæt(„KQGYyQSôTÀN§!"
 
-#不列颠 ˜
+#不列颠
 merc_EDG_233_free_company:0 "·^ƒlSSKb%„"
 merc_EDG_237_free_company:0 "ir%mê1uuQâV"
 merc_EDG_374_free_company:0 "&O¯eyrìrËz%„"
@@ -247,7 +247,7 @@ allow_more_Switzerland_Mercenary_tt_flag:0 "AQ¸‹ôfY„v^tëXcOuQ�
 
 allow_EDG_Geneva_Contract_Mercenary_Corps_tt:0 "bìNSýwYÇ–cO§Yåe…QætQY¦ucOuQâV§!ÿå‹cOuQâVåb	g§M75%§!„v˜bcbÿNåb	gåNNîOckÿ§Mb×S²QûQ2O³R-20%§!,§M²QûQ2O³R+20%§!,§M²Q­‹Ãu¦^+5%§!"  
 allow_more_Switzerland_Mercenary_tt:0 "bìNSýwYã‰•ôfYegê§Y^tëX§!„vÇ–cOuQ0"  
-EDG_HRE_merc_reform_global_flag:0 "^y#WWlš^ýVÇ–cOuQ9ei—"
+EDG_HRE_merc_reform_global_flag:0 "^y1WWlš^ýVÇ–cOuQ9ei—"
 
 merc__EDG_Geneva_Contract_Mercenary_Corps:0 "åe…QætQY¦ucOuQâV"
 
@@ -263,7 +263,7 @@ merc_EDG_132_free_company:0 "ËeðlSlšKQekuQÞ"
 merc_EDG_4759_free_company:0 "NKQi`ÕnâV"
 merc_EDG_64_free_company:0 "pQ(ƒáwyrkpªgKb"
 merc_EDG_2957_free_company:0 "÷–9h¯e/XìrËzâV"
-merc_EDG_1761_free_company:0 "nfÕlS(ƒLˆ«R/O5rkS–"
+merc_EDG_1761_free_company:0 "nfÕlS(ƒLˆ«R=O5rkS–"
 merc_EDG_71_free_company:0 "‰R¯eôTkö”r‚'Y–"
 merc_EDG_77_free_company:0 "wm·V/XÇRëX"
 merc_EDG_4710_free_company:0 "^÷–9h(ƒQY¦uuQâV"
@@ -313,13 +313,13 @@ merc_EDG_4715_free_company:0 "WÕn/X•ªg–"
 
 
 #法兰西
-merc_EDG_183_free_company:0 "#Ws|GkSìrËz%„"
+merc_EDG_183_free_company:0 "1Ws|GkSìrËz%„"
 merc_EDG_182_free_company:0 "ætbSæt'Y–"
 merc_EDG_178_free_company:0 "‰R9ƒê1u›QâV"
 merc_EDG_188_free_company:0 "…h¯ekpªguQâV"
 merc_EDG_4766_free_company:0 "áQS‰vekuQÞ"
 merc_EDG_167_free_company:0 "ú‹üf•^ekuQ'Y–"
-merc_EDG_184_free_company:0 "#W©‹ZDQVO"
+merc_EDG_184_free_company:0 "1W©‹ZDQVO"
 merc_EDG_89_free_company:0 "ÇRbe®vaS,rºN"
 merc_EDG_4387_free_company:0 "fäS±ƒÆYAmjmw"
 merc_EDG_4696_free_company:0 "ætS¹2–›Q"

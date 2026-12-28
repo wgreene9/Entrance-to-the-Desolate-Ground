@@ -362,6 +362,7 @@ country_event = {#升腾的烟雾
 	picture = ECONOMY_eventPicture
 	
 	trigger = {
+		NOT = { has_global_flag = EDG_DEBUG_decision_price_revolution_ban_flag }
 		has_global_flag = EDG_Grand_Exchange_global_flag
 		NOT = { is_year = 1600 }
 		is_year = 1500

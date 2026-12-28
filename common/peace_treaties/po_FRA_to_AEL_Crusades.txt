@@ -121,6 +121,7 @@ po_FRA_to_AEL_Crusades = {
 				}
 				clr_province_flag = po_Holy_Roman_Invasion_province_flag
 			}
+			EDG_return_cores_to_existing_countries = yes
 			every_country = {
 				limit = {
 					has_country_flag = po_Holy_Roman_Invasion_country_flag

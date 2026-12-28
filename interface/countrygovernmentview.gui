@@ -1226,7 +1226,6 @@ guiTypes = {
 			name = "EDG_PER_Shahanshah_event_1"
 			quadTextureSprite ="GFX_achievement_106"
 			position = { x=1100 y=100 }
-			size = { width = 10 height = 10 }
 			Orientation = "UPPER_LEFT"
 			buttonFont = "vic_18"
 			clicksound = click

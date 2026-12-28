@@ -1,0 +1,8 @@
+on_startup = {
+	EDG_migrate_rome_rewards = yes
+}
+
+# Existing saves may already have run startup.
+on_monthly_pulse = {
+	EDG_migrate_rome_rewards = yes
+}

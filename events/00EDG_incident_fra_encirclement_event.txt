@@ -150,12 +150,16 @@ country_event = {#侵犯帝国的代价
           add_government_reform = feudalism_reform
         }
       }
-      else_if = {
+    }
+    EDG_return_cores_to_existing_countries = { limit = "is_part_of_hre = yes" }
+    every_owned_province = {
+      limit = {
+        is_part_of_hre = yes
+        is_capital = no
+      }
+      if = {
         limit = {
-          owned_by = root
-          NOT = {
-            region = france_region
-          }
+          NOT = { region = france_region }
         }
         cede_province = emperor
         add_core = emperor

@@ -176,7 +176,7 @@ country_decisions = {
 		major = yes
 		potential = {
 			has_country_flag = EDG_LIT_mission_3_6_flag
-			#NOT = { has_country_flag = pol_chose_pu_flag }
+			NOT = { has_country_flag = pol_chose_pu_flag }
 			NOT = { has_country_flag = EDG_LIT_RUS_enforced_flag }
 		}
 		provinces_to_highlight = {

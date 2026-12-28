@@ -176,6 +176,11 @@ country_event = { #兄弟阋墙
     name = "EDG_flavorFRA.2.a"
     ai_chance = {
       factor = 20
+      modifier = {
+        factor = 0
+        ai = yes
+        has_global_flag = EDG_route_ENG_john
+      }
     }
       release = NRM
       set_country_flag = EDG_FRA_flavor_2_flag_a
@@ -209,6 +214,11 @@ country_event = { #兄弟阋墙
     name = "EDG_flavorFRA.2.b"
     ai_chance = {
       factor = 5
+      modifier = {
+        factor = 0
+        ai = yes
+        has_global_flag = EDG_route_ENG_war
+      }
     }
     set_country_flag = EDG_FRA_flavor_2_flag_b
 	  add_stability = -1
@@ -461,13 +471,23 @@ country_event = {#公益同盟
     name = "EDG_flavorFRA.9.a"
     ai_chance = {
       factor = 20
+      modifier = {
+        factor = 0
+        ai = yes
+        has_global_flag = EDG_route_FRA_refuse
+      }
     }
     add_government_reform = EDG_FRA_Public_Welfare_Alliance_Reform
   }
   option = {#我们绝不低头！
     name = "EDG_flavorFRA.9.b"
     ai_chance = {
-      factor = 0
+      factor = 1
+      modifier = {
+        factor = 0
+        ai = yes
+        NOT = { has_global_flag = EDG_route_FRA_refuse }
+      }
     }
     every_country = {
       limit = {

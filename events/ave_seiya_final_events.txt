@@ -451,7 +451,7 @@ country_event = {
     id = EDG_flavorAVE_mission_Sa.15
     title = EDG_flavorAVE_mission_Sa.15.t
     desc = EDG_flavorAVE_mission_Sa.15.d
-    picture = COMET_SIGHTER_eventPicture
+    picture = COMET_SIGHTED_eventPicture
     is_triggered_only = yes
     fire_only_once = yes
     option = {
@@ -470,7 +470,7 @@ country_event = {
     id = EDG_flavorAVE_mission_Sa.16
     title = EDG_flavorAVE_mission_Sa.16.t
     desc = EDG_flavorAVE_mission_Sa.16.d
-    picture = COMET_SIGHTER_eventPicture
+    picture = COMET_SIGHTED_eventPicture
     mean_time_to_happen = {
         months = 12
     }
@@ -505,7 +505,7 @@ country_event = {
     id = EDG_flavorAVE_mission_Sa.17
     title = EDG_flavorAVE_mission_Sa.17.t
     desc = EDG_flavorAVE_mission_Sa.17.d
-    picture = COMET_SIGHTER_eventPicture
+    picture = COMET_SIGHTED_eventPicture
     mean_time_to_happen = {
         months = 12
     }
@@ -566,7 +566,7 @@ country_event = {
     id = EDG_flavorAVE_mission_Sa.18
     title = EDG_flavorAVE_mission_Sa.18.t
     desc = EDG_flavorAVE_mission_Sa.18.d
-    picture = COMET_SIGHTER_eventPicture
+    picture = COMET_SIGHTED_eventPicture
     mean_time_to_happen = {
         months = 12
     }
@@ -617,7 +617,7 @@ country_event = {
     id = EDG_flavorAVE_mission_Sa.19
     title = EDG_flavorAVE_mission_Sa.19.t
     desc = EDG_flavorAVE_mission_Sa.19.d
-    picture = COMET_SIGHTER_eventPicture
+    picture = COMET_SIGHTED_eventPicture
     mean_time_to_happen = {
         months = 12
     }
@@ -705,7 +705,7 @@ country_event = {
     id = EDG_flavorAVE_mission_Sa.20
     title = EDG_flavorAVE_mission_Sa.20.t
     desc = EDG_flavorAVE_mission_Sa.20.d
-    picture = COMET_SIGHTER_eventPicture
+    picture = COMET_SIGHTED_eventPicture
     mean_time_to_happen = {
         months = 12
     }
@@ -753,7 +753,7 @@ country_event = {
     id = EDG_flavorAVE_mission_Sa.21
     title = EDG_flavorAVE_mission_Sa.21.t
     desc = EDG_flavorAVE_mission_Sa.21.d
-    picture = COMET_SIGHTER_eventPicture
+    picture = COMET_SIGHTED_eventPicture
     mean_time_to_happen = {
         months = 12
     }
@@ -779,7 +779,7 @@ country_event = {
     id = EDG_flavorAVE_mission_Sa.22
     title = EDG_flavorAVE_mission_Sa.22.t
     desc = EDG_flavorAVE_mission_Sa.22.d
-    picture = COMET_SIGHTER_eventPicture
+    picture = COMET_SIGHTED_eventPicture
     mean_time_to_happen = {
         months = 12
     }

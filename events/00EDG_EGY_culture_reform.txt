@@ -24,6 +24,14 @@ country_event = {#开始文化改革
     name = "EDG_flavorEGY_reform.1.a"
     ai_chance = {
       factor = 10
+      modifier = {
+        factor = 0
+        ai = yes
+        OR = {
+          EDG_MAM_AI_neutral = yes
+          EDG_MAM_AI_coptic = yes
+        }
+      }
     }
     custom_tooltip = EDG_EGY_reform_NOM_influence_tooltip
     effect_EGY_NOM_influence_upgrade = yes
@@ -41,6 +49,14 @@ country_event = {#开始文化改革
     name = "EDG_flavorEGY_reform.1.b"
     ai_chance = {
       factor = 10
+      modifier = {
+        factor = 0
+        ai = yes
+        OR = {
+          EDG_MAM_AI_neutral = yes
+          EDG_MAM_AI_nom = yes
+        }
+      }
     }
     custom_tooltip = EDG_EGY_reform_COP_influence_tooltip
     effect_EGY_COP_influence_upgrade = yes
@@ -63,6 +79,14 @@ country_event = {#开始文化改革
     name = "EDG_flavorEGY_reform.1.c"
     ai_chance = {
       factor = 2
+      modifier = {
+        factor = 0
+        ai = yes
+        OR = {
+          EDG_MAM_AI_nom = yes
+          EDG_MAM_AI_coptic = yes
+        }
+      }
     }
     add_prestige = -5
     add_corruption = 2
@@ -109,6 +133,14 @@ country_event = {#	内阁的席位	#授予诺姆军官特权&委任科普特重�
     name = "EDG_flavorEGY_reform.2.a"
     ai_chance = {
       factor = 10
+      modifier = {
+        factor = 0
+        ai = yes
+        OR = {
+          EDG_MAM_AI_neutral = yes
+          EDG_MAM_AI_coptic = yes
+        }
+      }
     }
     custom_tooltip = EDG_EGY_reform_NOM_influence_tooltip
 	effect_EGY_NOM_influence_upgrade = yes
@@ -126,6 +158,14 @@ country_event = {#	内阁的席位	#授予诺姆军官特权&委任科普特重�
     name = "EDG_flavorEGY_reform.2.b"
     ai_chance = {
       factor = 10
+      modifier = {
+        factor = 0
+        ai = yes
+        OR = {
+          EDG_MAM_AI_neutral = yes
+          EDG_MAM_AI_nom = yes
+        }
+      }
     }
     custom_tooltip = EDG_EGY_reform_COP_influence_tooltip
 	effect_EGY_COP_influence_upgrade = yes
@@ -141,7 +181,8 @@ country_event = {#	内阁的席位	#授予诺姆军官特权&委任科普特重�
   option = {
     name = "EDG_flavorEGY_reform.2.c"
     ai_chance = {
-      factor = 0
+      factor = 1
+      modifier = { factor = 0 EDG_MAM_AI_neutral = no }
     }
 	add_prestige = -5
 	add_corruption = 2
@@ -167,6 +208,14 @@ country_event = {#诺姆军官的诉求
     name = "EDG_flavorEGY_reform.3.a"
     ai_chance = {
       factor = 10
+      modifier = {
+        factor = 0
+        ai = yes
+        OR = {
+          EDG_MAM_AI_neutral = yes
+          EDG_MAM_AI_coptic = yes
+        }
+      }
     }
     custom_tooltip = EDG_EGY_reform_NOM_influence_tooltip
 	effect_EGY_NOM_influence_upgrade = yes
@@ -184,6 +233,14 @@ country_event = {#诺姆军官的诉求
     name = "EDG_flavorEGY_reform.3.b"
     ai_chance = {
       factor = 10
+      modifier = {
+        factor = 0
+        ai = yes
+        OR = {
+          EDG_MAM_AI_neutral = yes
+          EDG_MAM_AI_nom = yes
+        }
+      }
     }
     custom_tooltip = EDG_EGY_reform_COP_influence_tooltip
 	effect_EGY_COP_influence_upgrade = yes
@@ -198,6 +255,14 @@ country_event = {#诺姆军官的诉求
     name = "EDG_flavorEGY_reform.3.c"
     ai_chance = {
       factor = 2
+      modifier = {
+        factor = 0
+        ai = yes
+        OR = {
+          EDG_MAM_AI_nom = yes
+          EDG_MAM_AI_coptic = yes
+        }
+      }
     }
 	add_prestige = -5
 	add_corruption = 2
@@ -223,6 +288,14 @@ country_event = {#科普特官僚的诉求
     name = "EDG_flavorEGY_reform.4.a"
     ai_chance = {
       factor = 10
+      modifier = {
+        factor = 0
+        ai = yes
+        OR = {
+          EDG_MAM_AI_neutral = yes
+          EDG_MAM_AI_coptic = yes
+        }
+      }
     }
     custom_tooltip = EDG_EGY_reform_NOM_influence_tooltip
 	effect_EGY_NOM_influence_upgrade = yes
@@ -238,6 +311,14 @@ country_event = {#科普特官僚的诉求
     name = "EDG_flavorEGY_reform.4.b"
     ai_chance = {
       factor = 10
+      modifier = {
+        factor = 0
+        ai = yes
+        OR = {
+          EDG_MAM_AI_neutral = yes
+          EDG_MAM_AI_nom = yes
+        }
+      }
     }
     custom_tooltip = EDG_EGY_reform_COP_influence_tooltip
 	effect_EGY_COP_influence_upgrade = yes
@@ -254,6 +335,14 @@ country_event = {#科普特官僚的诉求
     name = "EDG_flavorEGY_reform.4.c"
     ai_chance = {
       factor = 10
+      modifier = {
+        factor = 0
+        ai = yes
+        OR = {
+          EDG_MAM_AI_nom = yes
+          EDG_MAM_AI_coptic = yes
+        }
+      }
     }
 	add_prestige = -5
 	add_corruption = 2
@@ -287,6 +376,14 @@ country_event = {#	争论
     name = "EDG_flavorEGY_reform.5.a"
     ai_chance = {
       factor = 10
+      modifier = {
+        factor = 0
+        ai = yes
+        OR = {
+          EDG_MAM_AI_neutral = yes
+          EDG_MAM_AI_coptic = yes
+        }
+      }
     }
     custom_tooltip = EDG_EGY_reform_NOM_influence_tooltip
 	effect_EGY_NOM_influence_upgrade = yes
@@ -298,6 +395,14 @@ country_event = {#	争论
     name = "EDG_flavorEGY_reform.5.b"
     ai_chance = {
       factor = 10
+      modifier = {
+        factor = 0
+        ai = yes
+        OR = {
+          EDG_MAM_AI_neutral = yes
+          EDG_MAM_AI_nom = yes
+        }
+      }
     }
     custom_tooltip = EDG_EGY_reform_COP_influence_tooltip
 	effect_EGY_COP_influence_upgrade = yes
@@ -310,6 +415,14 @@ country_event = {#	争论
     name = "EDG_flavorEGY_reform.5.c"
     ai_chance = {
       factor = 10
+      modifier = {
+        factor = 0
+        ai = yes
+        OR = {
+          EDG_MAM_AI_nom = yes
+          EDG_MAM_AI_coptic = yes
+        }
+      }
     }
 	add_prestige = -5
   }
@@ -334,6 +447,14 @@ country_event = {#	赞美
     name = "EDG_flavorEGY_reform.6.a"
     ai_chance = {
       factor = 10
+      modifier = {
+        factor = 0
+        ai = yes
+        OR = {
+          EDG_MAM_AI_neutral = yes
+          EDG_MAM_AI_coptic = yes
+        }
+      }
     }
     custom_tooltip = EDG_EGY_reform_NOM_influence_tooltip
     effect_EGY_NOM_influence_upgrade = yes
@@ -345,6 +466,14 @@ country_event = {#	赞美
     name = "EDG_flavorEGY_reform.6.b"
     ai_chance = {
       factor = 10
+      modifier = {
+        factor = 0
+        ai = yes
+        OR = {
+          EDG_MAM_AI_neutral = yes
+          EDG_MAM_AI_nom = yes
+        }
+      }
     }
     custom_tooltip = EDG_EGY_reform_COP_influence_tooltip
     effect_EGY_COP_influence_upgrade = yes
@@ -357,6 +486,14 @@ country_event = {#	赞美
     name = "EDG_flavorEGY_reform.6.c"
     ai_chance = {
       factor = 10
+      modifier = {
+        factor = 0
+        ai = yes
+        OR = {
+          EDG_MAM_AI_nom = yes
+          EDG_MAM_AI_coptic = yes
+        }
+      }
     }
 	add_prestige_or_monarch_power = { amount = 10 }
   }
@@ -383,6 +520,14 @@ country_event = {#财税总署
     name = "EDG_flavorEGY_reform.7.a"
     ai_chance = {
       factor = 1
+      modifier = {
+        factor = 0
+        ai = yes
+        OR = {
+          EDG_MAM_AI_neutral = yes
+          EDG_MAM_AI_coptic = yes
+        }
+      }
     }
     custom_tooltip = EDG_EGY_reform_NOM_influence_tooltip
     effect_EGY_NOM_influence_upgrade = yes
@@ -397,6 +542,14 @@ country_event = {#财税总署
     name = "EDG_flavorEGY_reform.7.b"
     ai_chance = {
       factor = 1
+      modifier = {
+        factor = 0
+        ai = yes
+        OR = {
+          EDG_MAM_AI_neutral = yes
+          EDG_MAM_AI_nom = yes
+        }
+      }
     }
     custom_tooltip = EDG_EGY_reform_COP_influence_tooltip
     effect_EGY_COP_influence_upgrade = yes
@@ -411,6 +564,14 @@ country_event = {#财税总署
     name = "EDG_flavorEGY_reform.7.c"
     ai_chance = {
       factor = 10
+      modifier = {
+        factor = 0
+        ai = yes
+        OR = {
+          EDG_MAM_AI_nom = yes
+          EDG_MAM_AI_coptic = yes
+        }
+      }
     }
 	  add_prestige_or_monarch_power = { amount = 10 }
   }
@@ -435,6 +596,14 @@ country_event = {#新的行政重心
     name = "EDG_flavorEGY_reform.8.a"
     ai_chance = {
       factor = 1
+      modifier = {
+        factor = 0
+        ai = yes
+        OR = {
+          EDG_MAM_AI_neutral = yes
+          EDG_MAM_AI_coptic = yes
+        }
+      }
     }
     custom_tooltip = EDG_EGY_reform_NOM_influence_tooltip
     effect_EGY_NOM_influence_upgrade = yes
@@ -449,6 +618,14 @@ country_event = {#新的行政重心
     name = "EDG_flavorEGY_reform.8.b"
     ai_chance = {
       factor = 1
+      modifier = {
+        factor = 0
+        ai = yes
+        OR = {
+          EDG_MAM_AI_neutral = yes
+          EDG_MAM_AI_nom = yes
+        }
+      }
     }
     custom_tooltip = EDG_EGY_reform_COP_influence_tooltip
     effect_EGY_COP_influence_upgrade = yes
@@ -463,6 +640,14 @@ country_event = {#新的行政重心
     name = "EDG_flavorEGY_reform.8.c"
     ai_chance = {
       factor = 10
+      modifier = {
+        factor = 0
+        ai = yes
+        OR = {
+          EDG_MAM_AI_nom = yes
+          EDG_MAM_AI_coptic = yes
+        }
+      }
     }
     add_years_of_income = 0.45
 	  add_corruption = 2
@@ -489,6 +674,14 @@ country_event = {#空缺的地方政府职位
     name = "EDG_flavorEGY_reform.9.a"
     ai_chance = {
       factor = 1
+      modifier = {
+        factor = 0
+        ai = yes
+        OR = {
+          EDG_MAM_AI_neutral = yes
+          EDG_MAM_AI_coptic = yes
+        }
+      }
     }
     custom_tooltip = EDG_EGY_reform_NOM_influence_tooltip
     effect_EGY_NOM_influence_upgrade = yes
@@ -505,6 +698,14 @@ country_event = {#空缺的地方政府职位
     name = "EDG_flavorEGY_reform.9.b"
     ai_chance = {
       factor = 1
+      modifier = {
+        factor = 0
+        ai = yes
+        OR = {
+          EDG_MAM_AI_neutral = yes
+          EDG_MAM_AI_nom = yes
+        }
+      }
     }
     custom_tooltip = EDG_EGY_reform_COP_influence_tooltip
     effect_EGY_COP_influence_upgrade = yes
@@ -523,6 +724,14 @@ country_event = {#空缺的地方政府职位
     }
     ai_chance = {
       factor = 10
+      modifier = {
+        factor = 0
+        ai = yes
+        OR = {
+          EDG_MAM_AI_nom = yes
+          EDG_MAM_AI_coptic = yes
+        }
+      }
     }
     add_mil_power = 50
     add_estate_loyalty_modifier = {
@@ -537,6 +746,15 @@ country_event = {#空缺的地方政府职位
     name = "EDG_flavorEGY_reform.9.c"
     ai_chance = {
       factor = 10
+      modifier = {
+        factor = 0
+        ai = yes
+        OR = {
+          EDG_MAM_AI_nom = yes
+          EDG_MAM_AI_coptic = yes
+          AND = { EDG_MAM_AI_neutral = yes has_government_attribute = EDG_enable_estate_Mamluk_army_ability }
+        }
+      }
     }
     add_army_tradition = 5
     add_estate_loyalty_modifier = {

@@ -1,8 +1,3 @@
-
-music = {
-	name = "maintheme"
-	file = "maintheme.ogg"
-}
 music = {
 	name = "wuyan1"
 	file = "wuyan1.ogg"

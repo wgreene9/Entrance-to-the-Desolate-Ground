@@ -120,7 +120,8 @@ VertexShader =
 		    // EDG recommended_nations: the lobby adds DLC status after every title. Its trailing
             // parenthesis uses color q. The 7px spacer in the recommended_nations title puts
             // only this one at x=225 in EDG's 14px tooltip font.
-            if (all(abs(v.vFillColor.rgb - float3(253.0,252.0,254.0)/255.0) < 0.002))
+            float3 colorDelta = abs(v.vFillColor.rgb - float3(253.0,252.0,254.0)/255.0);
+            if (colorDelta.r < 0.002 && colorDelta.g < 0.002 && colorDelta.b < 0.002)
             {
                 Out.vFillColor.rgb = ModColor.rgb;
                 float2 corner = step(float2(0.0166,0.037), v.vTexCoord);

@@ -87,7 +87,7 @@ country_event = {
 			}
 			if = {
 				limit = {
-					has_country_flag = EDG_DMR_mission_assimilate_4_flag
+					has_country_flag = EDG_DMR_mission_assimilate_5_flag
 				}
 				EDG_DMR_cultural_assimilation_effect = {
 					id = 3

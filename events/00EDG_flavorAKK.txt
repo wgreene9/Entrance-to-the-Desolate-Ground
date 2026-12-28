@@ -250,6 +250,11 @@ country_event = {#入主巴格达
     name = "EDG_flavorAKK.6.a"
     ai_chance = {
       factor = 40
+      modifier = {
+        factor = 0
+        ai = yes
+        has_global_flag = EDG_route_AKK_stay
+      }
     }
     
     add_country_modifier = {
@@ -281,6 +286,11 @@ country_event = {#入主巴格达
     name = "EDG_flavorAKK.6.b"
     ai_chance = {
       factor = 1
+      modifier = {
+        factor = 0
+        ai = yes
+        has_global_flag = EDG_route_AKK_baghdad
+      }
     }
 	 add_stability_or_adm_power = yes
 	add_prestige_or_monarch_power = { amount = 15}

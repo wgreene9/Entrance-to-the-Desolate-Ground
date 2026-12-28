@@ -3610,7 +3610,7 @@ country_event = {
 			subject_type = EDG_KTP_papacy
 		}
 		PAP = { add_liberty_desire = -25 }
-		set_country_flag = EDG_papal_subjugation_free_flag
+		EDG_grant_papal_subjugation_exemption = yes
 		remove_government_reform = EDG_KTP_papal_protector_reform
 		custom_tooltip = EDG_SPACE_TT
 		add_stability = 1

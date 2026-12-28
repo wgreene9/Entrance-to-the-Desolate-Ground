@@ -1,8 +1,8 @@
 EDG_DMR_province_can_be_assimilated_trigger = {
 	is_core = ROOT
 	OR = {
-		ROOT = {
-			has_country_flag = EDG_DMR_mission_NEVER_END_flag
+		AND = {
+			ROOT = { has_country_flag = EDG_DMR_mission_NEVER_END_flag }
 			NOT = {
 				OR = {
 					culture = EDG_rom_rus_culture
@@ -17,44 +17,54 @@ EDG_DMR_province_can_be_assimilated_trigger = {
 			ROOT = {
 				has_country_flag = EDG_DMR_mission_assimilate_1_flag
 			}
-			culture = polish
-			culture = czech
-			culture = slovak
+			OR = {
+				culture = polish
+				culture = czech
+				culture = slovak
+			}
 		}
 		AND = {
 			ROOT = {
 				has_country_flag = EDG_DMR_mission_assimilate_2_flag
 			}
-			culture = bulgarian
-			culture = serbian
-			culture = albanian
+			OR = {
+				culture = bulgarian
+				culture = serbian
+				culture = albanian
+			}
 		}
 		AND = {
 			ROOT = {
 				has_country_flag = EDG_DMR_mission_assimilate_3_flag
 			}
-			culture = prussian
-			culture = austrian
-			culture = bavarian
-			culture = franconian
+			OR = {
+				culture = prussian
+				culture = austrian
+				culture = bavarian
+				culture = franconian
+			}
 		}
 		AND = {
 			ROOT = {
 				has_country_flag = EDG_DMR_mission_assimilate_4_flag
 			}
-			culture = cosmopolitan_french
-			culture = castillian
-			culture = english
-			culture = scottish
+			OR = {
+				culture = cosmopolitan_french
+				culture = castillian
+				culture = english
+				culture = scottish
+			}
 		}
 		AND = {
 			ROOT = {
 				has_country_flag = EDG_DMR_mission_assimilate_5_flag
 			}
-			culture = turkish
-			culture = al_misr_arabic
-			culture = al_suryah_arabic
-			culture = bedouin_arabic
+			OR = {
+				culture = turkish
+				culture = al_misr_arabic
+				culture = al_suryah_arabic
+				culture = bedouin_arabic
+			}
 		}
 	}
 	NOT = {

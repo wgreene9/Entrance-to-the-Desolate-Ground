@@ -10,13 +10,6 @@ country_event = {
 
 	option = {
 		name = EDG_ADCEvents.0.aa
-		trigger = {
-			OR = {
-				ai = no
-				has_global_flag = EDG_game_rule_3_3_common_flag
-				has_global_flag = EDG_game_rule_3_3_catholicism_flag
-			}
-		}
 		custom_tooltip = EDG_ADCEvents.0.aa.tt
 		custom_tooltip = EDG_SPACE_TT
 		change_religion = catholic
@@ -28,22 +21,25 @@ country_event = {
 		swap_non_generic_missions = yes
 		ai_chance = {
 			factor = 1
+			modifier = {
+				factor = 0
+				ai = yes
+				has_global_flag = EDG_game_rule_3_3_sunni_flag
+			}
 		}
 	}
 	option = {
 		name = EDG_ADCEvents.0.bb
-		trigger = {
-			OR = {
-				ai = no
-				has_global_flag = EDG_game_rule_3_3_common_flag
-				has_global_flag = EDG_game_rule_3_3_sunni_flag
-			}
-		}
 		custom_tooltip = EDG_ADCEvents.0.bb.tt
 		custom_tooltip = EDG_SPACE_TT
 		add_prestige_or_monarch_power = { amount = 20 }
 		ai_chance = {
 			factor = 5
+			modifier = {
+				factor = 0
+				ai = yes
+				has_global_flag = EDG_game_rule_3_3_catholicism_flag
+			}
 		}
 		
 	}

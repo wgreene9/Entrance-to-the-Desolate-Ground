@@ -132,6 +132,7 @@ custom_icon = {
 	name = EDG_city_picture_248
 	potential = {
 		province_id = 248
+		NOT = { development = 24 }
 	}
 }
 custom_icon = {
@@ -180,6 +181,7 @@ custom_icon = {
 	name = EDG_city_picture_4370
 	potential = {
 		province_id = 4370
+		NOT = { development = 16 }
 	}
 }
 custom_icon = {
@@ -204,12 +206,15 @@ custom_icon = {
 	name = EDG_city_picture_235
 	potential = {
 		province_id = 235
+		NOT = { development = 18 }
 	}
 }
 custom_icon = {
 	name = EDG_city_picture_236
 	potential = {
 		province_id = 236
+		development = 20
+		NOT = { development = 35 }
 	}
 }
 custom_icon = {
@@ -241,6 +246,7 @@ custom_icon = {
 	name = EDG_city_picture_231
 	potential = {
 		province_id = 231
+		NOT = { development = 25 }
 	}
 }
 custom_icon = {
@@ -253,6 +259,7 @@ custom_icon = {
 	name = EDG_city_picture_227
 	potential = {
 		province_id = 227
+		NOT = { development = 24 }
 	}
 }
 custom_icon = {
@@ -283,12 +290,15 @@ custom_icon = {
 	name = EDG_city_picture_217
 	potential = {
 		province_id = 217
+		development = 20
+		NOT = { development = 35 }
 	}
 }
 custom_icon = {
 	name = EDG_city_picture_219
 	potential = {
 		province_id = 219
+		NOT = { development = 22 }
 	}
 }
 custom_icon = {
@@ -344,6 +354,7 @@ custom_icon = {
 	name = EDG_city_picture_338
 	potential = {
 		province_id = 338
+		NOT = { development = 22 }
 	}
 }
 custom_icon = {
@@ -362,6 +373,7 @@ custom_icon = {
 	name = EDG_city_picture_341
 	potential = {
 		province_id = 341
+		NOT = { development = 23 }
 	}
 }
 custom_icon = {
@@ -375,6 +387,7 @@ custom_icon = {
 	name = EDG_city_picture_358
 	potential = {
 		province_id = 358
+		development = 13
 	}
 }
 custom_icon = {
@@ -425,18 +438,21 @@ custom_icon = {
 	name = EDG_city_picture_390
 	potential = {
 		province_id = 390
+		NOT = { development = 25 }
 	}
 }
 custom_icon = {
 	name = EDG_city_picture_385
 	potential = {
 		province_id = 385
+		NOT = { development = 30 }
 	}
 }
 custom_icon = {
 	name = EDG_city_picture_384
 	potential = {
 		province_id = 384
+		NOT = { development = 20 }
 	}
 }
 #马什里克
@@ -444,6 +460,7 @@ custom_icon = {
 	name = EDG_city_picture_379
 	potential = {
 		province_id = 379
+		NOT = { development = 20 }
 	}
 }
 custom_icon = {
@@ -468,6 +485,7 @@ custom_icon = {
 	name = EDG_city_picture_382
 	potential = {
 		province_id = 382
+		NOT = { development = 30 }
 	}
 }
 custom_icon = {
@@ -486,18 +504,21 @@ custom_icon = {
 	name = EDG_city_picture_377
 	potential = {
 		province_id = 377
+		NOT = { development = 30 }
 	}
 }
 custom_icon = {
 	name = EDG_city_picture_411
 	potential = {
 		province_id = 411
+		NOT = { development = 21 }
 	}
 }
 custom_icon = {
 	name = EDG_city_picture_410
 	potential = {
 		province_id = 410
+		NOT = { development = 24 }
 	}
 }
 custom_icon = {
@@ -510,12 +531,14 @@ custom_icon = {
 	name = EDG_city_picture_408
 	potential = {
 		province_id = 408
+		NOT = { development = 18 }
 	}
 }
 custom_icon = {
 	name = EDG_city_picture_1849
 	potential = {
 		province_id = 1849
+		NOT = { development = 16 }
 	}
 }
 #安纳托利亚
@@ -560,18 +583,24 @@ custom_icon = {
 	name = EDG_city_picture_151
 	potential = {
 		province_id = 151
+		OR = {
+			religion_group = muslim
+			has_great_project = { type = sultan_ahmed_mosque tier = 1 }
+		}
 	}
 }
 custom_icon = {
 	name = EDG_city_picture_146
 	potential = {
 		province_id = 146
+		NOT = { has_great_project = { type = parthenon tier = 2 } }
 	}
 }
 custom_icon = {
 	name = EDG_city_picture_142
 	potential = {
 		province_id = 142
+		NOT = { development = 16 }
 	}
 }
 custom_icon = {
@@ -590,6 +619,7 @@ custom_icon = {
 	name = EDG_city_picture_137
 	potential = {
 		province_id = 137
+		NOT = { development = 23 }
 	}
 }
 custom_icon = {
@@ -647,6 +677,7 @@ custom_icon = {
 	name = EDG_city_picture_454
 	potential = {
 		province_id = 454
+		development = 18
 	}
 }
 #东欧大草原
@@ -679,24 +710,28 @@ custom_icon = {
 	name = EDG_city_picture_257
 	potential = {
 		province_id = 257
+		NOT = { development = 24 }
 	}
 }
 custom_icon = {
 	name = EDG_city_picture_260
 	potential = {
 		province_id = 260
+		NOT = { development = 21 }
 	}
 }
 custom_icon = {
 	name = EDG_city_picture_262
 	potential = {
 		province_id = 262
+		NOT = { development = 23 }
 	}
 }
 custom_icon = {
 	name = EDG_city_picture_254
 	potential = {
 		province_id = 254
+		NOT = { development = 25 }
 	}
 }
 custom_icon = {
@@ -716,6 +751,7 @@ custom_icon = {
 	name = EDG_city_picture_416
 	potential = {
 		province_id = 416
+		NOT = { development = 26 }
 	}
 }
 custom_icon = {
@@ -728,6 +764,7 @@ custom_icon = {
 	name = EDG_city_picture_428
 	potential = {
 		province_id = 428
+		NOT = { development = 22 }
 	}
 }
 custom_icon = {
@@ -851,6 +888,7 @@ custom_icon = {
 	name = EDG_city_picture_21
 	potential = {
 		province_id = 21
+		development = 8
 	}
 }
 custom_icon = {
@@ -888,6 +926,8 @@ custom_icon = {
 	name = EDG_city_picture_280
 	potential = {
 		province_id = 280
+		development = 20
+		NOT = { development = 35 }
 	}
 }
 custom_icon = {
@@ -962,6 +1002,12 @@ custom_icon = {
 	name = EDG_city_picture_33
 	potential = {
 		province_id = 33
+		NOT = {
+			OR = {
+				has_great_project = { type = winter_palace tier = 1 }
+				AND = { is_capital = yes development = 20 }
+			}
+		}
 	}
 }
 custom_icon = {
@@ -974,6 +1020,7 @@ custom_icon = {
 	name = EDG_city_picture_310
 	potential = {
 		province_id = 310
+		development = 16
 	}
 }
 custom_icon = {
@@ -1058,6 +1105,12 @@ custom_icon = {
 	name = EDG_city_picture_295
 	potential = {
 		province_id = 295
+		NOT = {
+			OR = {
+				has_great_project = { type = st_basil_cathedral tier = 1 }
+				AND = { is_capital = yes development = 30 }
+			}
+		}
 	}
 }
 custom_icon = {
@@ -1095,6 +1148,7 @@ custom_icon = {
 	name = EDG_city_picture_125
 	potential = {
 		province_id = 125
+		development = 13
 	}
 }
 custom_icon = {
@@ -1143,6 +1197,12 @@ custom_icon = {
 	name = EDG_city_picture_112
 	potential = {
 		province_id = 112
+		NOT = {
+			OR = {
+				has_great_project = { type = doges_palace tier = 2 }
+				development = 38
+			}
+		}
 	}
 }
 custom_icon = {
@@ -1191,6 +1251,7 @@ custom_icon = {
 	name = EDG_city_picture_118
 	potential = {
 		province_id = 118
+		NOT = { AND = { owner = { tag = PAP } is_capital = yes } }
 	}
 }
 #低地
@@ -1397,6 +1458,8 @@ custom_icon = {
 	name = EDG_city_picture_50
 	potential = {
 		province_id = 50
+		development = 15
+		NOT = { development = 30 }
 	}
 }
 custom_icon = {
@@ -1421,12 +1484,14 @@ custom_icon = {
 	name = EDG_city_picture_61
 	potential = {
 		province_id = 61
+		NOT = { development = 26 }
 	}
 }
 custom_icon = {
 	name = EDG_city_picture_266
 	potential = {
 		province_id = 266
+		NOT = { development = 32 }
 	}
 }
 custom_icon = {
@@ -1590,6 +1655,8 @@ custom_icon = {
 	name = EDG_city_picture_134
 	potential = {
 		province_id = 134
+		development = 17
+		NOT = { development = 33 }
 	}
 }
 custom_icon = {
@@ -1620,5 +1687,2356 @@ custom_icon = {
 	name = EDG_city_picture_1872
 	potential = {
 		province_id = 1872
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_14
+	potential = {
+		province_id = 14
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_25
+	potential = {
+		province_id = 25
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_35
+	potential = {
+		province_id = 35
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_47
+	potential = {
+		province_id = 47
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_48
+	potential = {
+		province_id = 48
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_49
+	potential = {
+		province_id = 49
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_51
+	potential = {
+		province_id = 51
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_55
+	potential = {
+		province_id = 55
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_58
+	potential = {
+		province_id = 58
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_73
+	potential = {
+		province_id = 73
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_74
+	potential = {
+		province_id = 74
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_76
+	potential = {
+		province_id = 76
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_126
+	potential = {
+		province_id = 126
+		development = 20
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_133
+	potential = {
+		province_id = 133
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_222
+	potential = {
+		province_id = 222
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_226
+	potential = {
+		province_id = 226
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_228
+	potential = {
+		province_id = 228
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_252
+	potential = {
+		province_id = 252
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_253
+	potential = {
+		province_id = 253
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_315
+	potential = {
+		province_id = 315
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_354
+	potential = {
+		province_id = 354
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_365
+	potential = {
+		province_id = 365
+		NOT = { has_great_project = { type = EDG_Saint_Catherine_Monastery tier = 1 } }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_369
+	potential = {
+		province_id = 369
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_380
+	potential = {
+		province_id = 380
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_388
+	potential = {
+		province_id = 388
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_400
+	potential = {
+		province_id = 400
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_506
+	potential = {
+		province_id = 506
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_507
+	potential = {
+		province_id = 507
+		development = 20
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_508
+	potential = {
+		province_id = 508
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_517
+	potential = {
+		province_id = 517
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_522
+	potential = {
+		province_id = 522
+		NOT = { AND = { is_year = 1638 development = 25 } }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_523
+	potential = {
+		province_id = 523
+		NOT = { development = 19 }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_525
+	potential = {
+		province_id = 525
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_533
+	potential = {
+		province_id = 533
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_535
+	potential = {
+		province_id = 535
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_541
+	potential = {
+		province_id = 541
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_542
+	potential = {
+		province_id = 542
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_555
+	potential = {
+		province_id = 555
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_557
+	potential = {
+		province_id = 557
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_584
+	potential = {
+		province_id = 584
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_596
+	potential = {
+		province_id = 596
+		development = 20
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_600
+	potential = {
+		province_id = 600
+		NOT = { development = 32 }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_609
+	potential = {
+		province_id = 609
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_615
+	potential = {
+		province_id = 615
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_641
+	potential = {
+		province_id = 641
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_649
+	potential = {
+		province_id = 649
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_662
+	potential = {
+		province_id = 662
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_667
+	potential = {
+		province_id = 667
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_677
+	potential = {
+		province_id = 677
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_679
+	potential = {
+		province_id = 679
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_682
+	potential = {
+		province_id = 682
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_684
+	potential = {
+		province_id = 684
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_685
+	potential = {
+		province_id = 685
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_697
+	potential = {
+		province_id = 697
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_707
+	potential = {
+		province_id = 707
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_726
+	potential = {
+		province_id = 726
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_730
+	potential = {
+		province_id = 730
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_735
+	potential = {
+		province_id = 735
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_802
+	potential = {
+		province_id = 802
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_831
+	potential = {
+		province_id = 831
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_852
+	potential = {
+		province_id = 852
+		NOT = { AND = { religion = nahuatl has_great_project = { type = tenochtitlan tier = 2 } } }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_1020
+	potential = {
+		province_id = 1020
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_1099
+	potential = {
+		province_id = 1099
+		development = 8
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_1132
+	potential = {
+		province_id = 1132
+		development = 20
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_1134
+	potential = {
+		province_id = 1134
+		NOT = { development = 20 }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_1147
+	potential = {
+		province_id = 1147
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_1155
+	potential = {
+		province_id = 1155
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_1166
+	potential = {
+		province_id = 1166
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_1170
+	potential = {
+		province_id = 1170
+		development = 15
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_1196
+	potential = {
+		province_id = 1196
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_1201
+	potential = {
+		province_id = 1201
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_1202
+	potential = {
+		province_id = 1202
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_1232
+	potential = {
+		province_id = 1232
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_1749
+	potential = {
+		province_id = 1749
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_1751
+	potential = {
+		province_id = 1751
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_1757
+	potential = {
+		province_id = 1757
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_1773
+	potential = {
+		province_id = 1773
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_1816
+	potential = {
+		province_id = 1816
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_1821
+	potential = {
+		province_id = 1821
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_1836
+	potential = {
+		province_id = 1836
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_1845
+	potential = {
+		province_id = 1845
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_1947
+	potential = {
+		province_id = 1947
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_1981
+	potential = {
+		province_id = 1981
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_1984
+	potential = {
+		province_id = 1984
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_1988
+	potential = {
+		province_id = 1988
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_2030
+	potential = {
+		province_id = 2030
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_2054
+	potential = {
+		province_id = 2054
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_2171
+	potential = {
+		province_id = 2171
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_2215
+	potential = {
+		province_id = 2215
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_2218
+	potential = {
+		province_id = 2218
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_2310
+	potential = {
+		province_id = 2310
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_2380
+	potential = {
+		province_id = 2380
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_2454
+	potential = {
+		province_id = 2454
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_2632
+	potential = {
+		province_id = 2632
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_2644
+	potential = {
+		province_id = 2644
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_2745
+	potential = {
+		province_id = 2745
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_2752
+	potential = {
+		province_id = 2752
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_2955
+	potential = {
+		province_id = 2955
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_2956
+	potential = {
+		province_id = 2956
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_2968
+	potential = {
+		province_id = 2968
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_2969
+	potential = {
+		province_id = 2969
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_2971
+	potential = {
+		province_id = 2971
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_2973
+	potential = {
+		province_id = 2973
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_2993
+	potential = {
+		province_id = 2993
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_2995
+	potential = {
+		province_id = 2995
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_2996
+	potential = {
+		province_id = 2996
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_4149
+	potential = {
+		province_id = 4149
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_4239
+	potential = {
+		province_id = 4239
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_4268
+	potential = {
+		province_id = 4268
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_4271
+	potential = {
+		province_id = 4271
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_4297
+	potential = {
+		province_id = 4297
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_4410
+	potential = {
+		province_id = 4410
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_4587
+	potential = {
+		province_id = 4587
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_4695
+	potential = {
+		province_id = 4695
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_4748
+	potential = {
+		province_id = 4748
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_4778
+	potential = {
+		province_id = 4778
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_4831
+	potential = {
+		province_id = 4831
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_236_dev_0
+	potential = {
+		province_id = 236
+		NOT = { development = 20 }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_236_dev_35
+	potential = {
+		province_id = 236
+		development = 35
+		NOT = { development = 50 }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_50_dev_0
+	potential = {
+		province_id = 50
+		NOT = { development = 15 }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_50_dev_30
+	potential = {
+		province_id = 50
+		development = 30
+		NOT = { development = 45 }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_217_dev_0
+	potential = {
+		province_id = 217
+		NOT = { development = 20 }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_217_dev_35
+	potential = {
+		province_id = 217
+		development = 35
+		NOT = { development = 48 }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_379_dev_20
+	potential = {
+		province_id = 379
+		development = 20
+		NOT = { development = 35 }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_379_dev_35
+	potential = {
+		province_id = 379
+		development = 35
+		NOT = { has_great_project = { type = holy_city_jerusalem tier = 3 } }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_384_dev_20
+	potential = {
+		province_id = 384
+		development = 20
+		NOT = { development = 35 }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_280_dev_0
+	potential = {
+		province_id = 280
+		NOT = { development = 20 }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_280_dev_35
+	potential = {
+		province_id = 280
+		development = 35
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_126_dev_0
+	potential = {
+		province_id = 126
+		NOT = { development = 20 }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_596_dev_0
+	potential = {
+		province_id = 596
+		NOT = { development = 20 }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_1134_dev_20
+	potential = {
+		province_id = 1134
+		development = 20
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_1132_dev_0
+	potential = {
+		province_id = 1132
+		NOT = { development = 20 }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_385_dev_30
+	potential = {
+		province_id = 385
+		development = 30
+		NOT = { has_great_project = { type = kaaba tier = 3 } }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_507_dev_0
+	potential = {
+		province_id = 507
+		NOT = { development = 20 }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_386
+	potential = {
+		province_id = 386
+		development = 10
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_4288
+	potential = {
+		province_id = 4288
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_1095
+	potential = {
+		province_id = 1095
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_484
+	potential = {
+		province_id = 484
+		is_year = 1500
+		development = 10
+		OR = {
+			culture_group = british
+			culture_group = french
+			culture_group = iberian
+			culture_group = germanic
+			culture_group = latin
+			culture_group = scandinavian
+		}
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_965
+	potential = {
+		province_id = 965
+		is_year = 1600
+		development = 10
+		OR = {
+			culture_group = british
+			culture_group = french
+			culture_group = iberian
+			culture_group = germanic
+			culture_group = latin
+			culture_group = scandinavian
+		}
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_968
+	potential = {
+		province_id = 968
+		is_year = 1600
+		development = 10
+		OR = {
+			culture_group = british
+			culture_group = french
+			culture_group = iberian
+			culture_group = germanic
+			culture_group = latin
+			culture_group = scandinavian
+		}
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_893
+	potential = {
+		province_id = 893
+		is_year = 1700
+		development = 10
+		OR = {
+			culture_group = british
+			culture_group = french
+			culture_group = iberian
+			culture_group = germanic
+			culture_group = latin
+			culture_group = scandinavian
+		}
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_1177
+	potential = {
+		province_id = 1177
+		is_year = 1650
+		development = 10
+		OR = {
+			culture_group = british
+			culture_group = french
+			culture_group = iberian
+			culture_group = germanic
+			culture_group = latin
+			culture_group = scandinavian
+		}
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_756
+	potential = {
+		province_id = 756
+		is_year = 1550
+		development = 10
+		OR = {
+			culture_group = british
+			culture_group = french
+			culture_group = iberian
+			culture_group = germanic
+			culture_group = latin
+			culture_group = scandinavian
+		}
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_763
+	potential = {
+		province_id = 763
+		is_year = 1550
+		development = 10
+		OR = {
+			culture_group = british
+			culture_group = french
+			culture_group = iberian
+			culture_group = germanic
+			culture_group = latin
+			culture_group = scandinavian
+		}
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_778
+	potential = {
+		province_id = 778
+		is_year = 1550
+		development = 10
+		OR = {
+			culture_group = british
+			culture_group = french
+			culture_group = iberian
+			culture_group = germanic
+			culture_group = latin
+			culture_group = scandinavian
+		}
+	}
+}
+
+# EDG city variants, landmarks, regional landscapes and colony views
+custom_icon = {
+	name = EDG_city_picture_248_edinburgh
+	potential = {
+		province_id = 248
+		development = 24
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_4370_cambridge_j2
+	potential = {
+		province_id = 4370
+		development = 16
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_235_kent
+	potential = {
+		province_id = 235
+		development = 18
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_227_lisboa
+	potential = {
+		province_id = 227
+		development = 24
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_231_porto
+	potential = {
+		province_id = 231
+		development = 25
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_219_combat_terrain_toledo
+	potential = {
+		province_id = 219
+		development = 22
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_341_tunis
+	potential = {
+		province_id = 341
+		development = 23
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_358_alexandria
+	potential = {
+		province_id = 358
+		NOT = { development = 13 }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_390_sanaa
+	potential = {
+		province_id = 390
+		development = 25
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_382_damascus
+	potential = {
+		province_id = 382
+		development = 30
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_377_aleppo
+	potential = {
+		province_id = 377
+		development = 30
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_411_mosul
+	potential = {
+		province_id = 411
+		development = 21
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_410_baghdad
+	potential = {
+		province_id = 410
+		development = 24
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_408_basra
+	potential = {
+		province_id = 408
+		development = 18
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_1849_hama
+	potential = {
+		province_id = 1849
+		development = 16
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_142_corfu
+	potential = {
+		province_id = 142
+		development = 16
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_257_warsaw
+	potential = {
+		province_id = 257
+		development = 24
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_260_lublin
+	potential = {
+		province_id = 260
+		development = 21
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_254_posnan_j3
+	potential = {
+		province_id = 254
+		development = 25
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_416_tabriz_j
+	potential = {
+		province_id = 416
+		development = 26
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_428_tehran_j4
+	potential = {
+		province_id = 428
+		development = 22
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_61_dresden
+	potential = {
+		province_id = 61
+		development = 26
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_266_praga
+	potential = {
+		province_id = 266
+		development = 32
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_523_lucknow
+	potential = {
+		province_id = 523
+		development = 19
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_600_ayutthaya_ai_j5
+	potential = {
+		province_id = 600
+		development = 32
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_137_ragusa
+	potential = {
+		province_id = 137
+		development = 23
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_262_krakau
+	potential = {
+		province_id = 262
+		development = 23
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_338_mitija_algiers
+	potential = {
+		province_id = 338
+		development = 22
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_21_halogaland
+	potential = {
+		province_id = 21
+		NOT = { development = 8 }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_1099_socotra
+	potential = {
+		province_id = 1099
+		NOT = { development = 8 }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_386_asir_j4
+	potential = {
+		province_id = 386
+		NOT = { development = 10 }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_125_palermo
+	potential = {
+		province_id = 125
+		NOT = { development = 13 }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_454_samarkand
+	potential = {
+		province_id = 454
+		NOT = { development = 18 }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_310_novgorod
+	potential = {
+		province_id = 310
+		NOT = { development = 16 }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_134_vienna_j
+	potential = {
+		province_id = 134
+		NOT = { development = 17 }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_134_combat_terrain_vienna
+	potential = {
+		province_id = 134
+		development = 33
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_1170_mbanza_kongo_j1
+	potential = {
+		province_id = 1170
+		NOT = { development = 10 }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_1170_mbanza_kongo_j4
+	potential = {
+		province_id = 1170
+		development = 10
+		NOT = { development = 15 }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_151_combat_terrain_constantinople
+	potential = {
+		province_id = 151
+		NOT = {
+			OR = {
+				religion_group = muslim
+				has_great_project = { type = sultan_ahmed_mosque tier = 1 }
+			}
+		}
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_118_combat_terrain_rome
+	potential = {
+		province_id = 118
+		AND = { owner = { tag = PAP } is_capital = yes }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_146_combat_terrain_athens
+	potential = {
+		province_id = 146
+		has_great_project = { type = parthenon tier = 2 }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_112_combat_terrain_venice
+	potential = {
+		province_id = 112
+		OR = {
+			has_great_project = { type = doges_palace tier = 2 }
+			development = 38
+		}
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_385_combat_terrain_mecca
+	potential = {
+		province_id = 385
+		development = 30
+		has_great_project = { type = kaaba tier = 3 }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_365_mountsinai
+	potential = {
+		province_id = 365
+		has_great_project = { type = EDG_Saint_Catherine_Monastery tier = 1 }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_33_saint_petersburg
+	potential = {
+		province_id = 33
+		OR = {
+			has_great_project = { type = winter_palace tier = 1 }
+			AND = { is_capital = yes development = 20 }
+		}
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_295_moscow
+	potential = {
+		province_id = 295
+		OR = {
+			has_great_project = { type = st_basil_cathedral tier = 1 }
+			AND = { is_capital = yes development = 30 }
+		}
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_852_combat_terrain_tenochtitlan
+	potential = {
+		province_id = 852
+		AND = { religion = nahuatl has_great_project = { type = tenochtitlan tier = 2 } }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_522_old_delhi_j1
+	potential = {
+		province_id = 522
+		AND = { is_year = 1638 development = 25 }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_50_berlin_j2
+	potential = {
+		province_id = 50
+		development = 45
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_217_madrid_j
+	potential = {
+		province_id = 217
+		development = 48
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_236_london_j1
+	potential = {
+		province_id = 236
+		development = 50
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_384_medina
+	potential = {
+		province_id = 384
+		development = 35
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_558_patna_j
+	potential = {
+		province_id = 558
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_564_dhaka
+	potential = {
+		province_id = 564
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_2210_kermanshah
+	potential = {
+		province_id = 2210
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_844_zaachila_j3
+	potential = {
+		province_id = 844
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_847_tututepec_j
+	potential = {
+		province_id = 847
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_617_kuturaja_j
+	potential = {
+		province_id = 617
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_147_larissa
+	potential = {
+		province_id = 147
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_4128_brasov
+	potential = {
+		province_id = 4128
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_1832_generic_japanese_temple
+	potential = {
+		province_id = 1832
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_1029_mount_fuji
+	potential = {
+		province_id = 1029
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_2743_mount_paektu
+	potential = {
+		province_id = 2743
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_809_pachacamac_j3
+	potential = {
+		province_id = 809
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_628_trowulan_j2
+	potential = {
+		province_id = 628
+		owner = { tag = MAJ }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_698_chinese_wall
+	potential = {
+		province_id = 698
+		has_great_project = { type = the_great_wall_of_china tier = 1 }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_807_machu_pichu
+	potential = {
+		province_id = 807
+		has_great_project = { type = machu_picchu tier = 1 }
+	}
+}
+custom_icon = {
+	name = EDG_city_picture_379_combat_terrain_jerusalem
+	potential = {
+		province_id = 379
+		development = 35
+		has_great_project = { type = holy_city_jerusalem tier = 3 }
+	}
+}
+custom_icon = {
+	name = EDG_landscape_bremervoerde
+	potential = {
+		province_id = 54
+	}
+}
+custom_icon = {
+	name = EDG_landscape_oppland_j2
+	potential = {
+		province_id = 22
+	}
+}
+custom_icon = {
+	name = EDG_landscape_vestjylland
+	potential = {
+		province_id = 15
+	}
+}
+custom_icon = {
+	name = EDG_landscape_ostjylland
+	potential = {
+		province_id = 4142
+	}
+}
+custom_icon = {
+	name = EDG_landscape_steiermark
+	potential = {
+		province_id = 132
+	}
+}
+custom_icon = {
+	name = EDG_landscape_hebrids
+	potential = {
+		province_id = 4364
+	}
+}
+custom_icon = {
+	name = EDG_landscape_tir_coghain
+	potential = {
+		province_id = 4380
+	}
+}
+custom_icon = {
+	name = EDG_landscape_irish_woods_j
+	potential = {
+		OR = {
+			province_id = 372
+			province_id = 374
+			province_id = 375
+			province_id = 376
+			province_id = 4118
+			province_id = 4119
+			province_id = 4120
+			province_id = 4121
+			province_id = 4377
+			province_id = 4378
+			province_id = 4379
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_scottish_highlands
+	potential = {
+		OR = {
+			province_id = 250
+			province_id = 4110
+			province_id = 4363
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_sweden_forest
+	potential = {
+		OR = {
+			province_id = 2
+			province_id = 4
+			province_id = 8
+			province_id = 9
+			province_id = 11
+			province_id = 18
+			province_id = 1985
+			province_id = 4166
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_thuringen
+	potential = {
+		OR = {
+			province_id = 63
+			province_id = 2965
+			province_id = 4743
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_bohemian_highlands
+	potential = {
+		province_id = 2970
+	}
+}
+custom_icon = {
+	name = EDG_landscape_bohemian_grasland
+	potential = {
+		province_id = 4724
+	}
+}
+custom_icon = {
+	name = EDG_landscape_bohemian_forest
+	potential = {
+		province_id = 4725
+	}
+}
+custom_icon = {
+	name = EDG_landscape_alpine_j
+	potential = {
+		OR = {
+			province_id = 166
+			province_id = 1768
+			province_id = 4758
+			province_id = 8004
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_alpine_j3
+	potential = {
+		OR = {
+			province_id = 1871
+			province_id = 1873
+			province_id = 4722
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_alpine_j9
+	potential = {
+		OR = {
+			province_id = 8006
+			province_id = 128
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_carpathian_mountains_j4
+	potential = {
+		OR = {
+			province_id = 158
+			province_id = 1952
+			province_id = 4236
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_pyrenees_j
+	potential = {
+		province_id = 176
+	}
+}
+custom_icon = {
+	name = EDG_landscape_pyrenees_j3
+	potential = {
+		province_id = 4694
+	}
+}
+custom_icon = {
+	name = EDG_landscape_tuscan_hills_j1
+	potential = {
+		province_id = 2978
+	}
+}
+custom_icon = {
+	name = EDG_landscape_tuscan_hills_j3
+	potential = {
+		province_id = 2980
+	}
+}
+custom_icon = {
+	name = EDG_landscape_sibillini_j1
+	potential = {
+		province_id = 119
+	}
+}
+custom_icon = {
+	name = EDG_landscape_sibillini_j6
+	potential = {
+		province_id = 2976
+	}
+}
+custom_icon = {
+	name = EDG_landscape_turkish_highlands_j1
+	potential = {
+		OR = {
+			province_id = 323
+			province_id = 324
+			province_id = 326
+			province_id = 329
+			province_id = 1846
+			province_id = 1848
+			province_id = 2301
+			province_id = 4311
+			province_id = 4312
+			province_id = 4313
+			province_id = 4315
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_rifmountains
+	potential = {
+		province_id = 335
+	}
+}
+custom_icon = {
+	name = EDG_landscape_atlas_j1
+	potential = {
+		province_id = 346
+	}
+}
+custom_icon = {
+	name = EDG_landscape_atlas_j2
+	potential = {
+		province_id = 349
+	}
+}
+custom_icon = {
+	name = EDG_landscape_hautesplaines
+	potential = {
+		OR = {
+			province_id = 2459
+			province_id = 2462
+			province_id = 2463
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_ethiopian_highlands_j6
+	potential = {
+		OR = {
+			province_id = 2762
+			province_id = 2763
+			province_id = 2770
+			province_id = 2772
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_ethiopian_mountains_j
+	potential = {
+		OR = {
+			province_id = 2757
+			province_id = 2758
+			province_id = 2766
+			province_id = 2771
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_guinean_forests_j
+	potential = {
+		OR = {
+			province_id = 1118
+			province_id = 1139
+			province_id = 1151
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_congo_rainforest_j
+	potential = {
+		OR = {
+			province_id = 4081
+			province_id = 4085
+			province_id = 4086
+			province_id = 4088
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_midian_j4
+	potential = {
+		province_id = 383
+	}
+}
+custom_icon = {
+	name = EDG_landscape_midian_j6
+	potential = {
+		province_id = 4269
+	}
+}
+custom_icon = {
+	name = EDG_landscape_desert_mountains_j
+	potential = {
+		province_id = 2328
+	}
+}
+custom_icon = {
+	name = EDG_landscape_combat_terrain_desert
+	potential = {
+		OR = {
+			province_id = 393
+			province_id = 1233
+			province_id = 2318
+			province_id = 2338
+			province_id = 4272
+			province_id = 4323
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_combat_terrain_very_drylands
+	potential = {
+		OR = {
+			province_id = 392
+			province_id = 2335
+			province_id = 2336
+			province_id = 2337
+			province_id = 2339
+			province_id = 4273
+			province_id = 4274
+			province_id = 4275
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_dry_zagros_j1
+	potential = {
+		province_id = 2209
+	}
+}
+custom_icon = {
+	name = EDG_landscape_dry_zagros_j3
+	potential = {
+		province_id = 414
+	}
+}
+custom_icon = {
+	name = EDG_landscape_grassy_zagros_j1
+	potential = {
+		province_id = 413
+	}
+}
+custom_icon = {
+	name = EDG_landscape_grassy_zagros_j8
+	potential = {
+		province_id = 2211
+	}
+}
+custom_icon = {
+	name = EDG_landscape_luscious_zagros_j
+	potential = {
+		province_id = 4293
+	}
+}
+custom_icon = {
+	name = EDG_landscape_luscious_zagros_j1
+	potential = {
+		province_id = 4294
+	}
+}
+custom_icon = {
+	name = EDG_landscape_afghan_j3
+	potential = {
+		province_id = 578
+	}
+}
+custom_icon = {
+	name = EDG_landscape_arid_mountains_j1
+	potential = {
+		province_id = 452
+	}
+}
+custom_icon = {
+	name = EDG_landscape_arid_highlands_jfinal
+	potential = {
+		province_id = 2235
+	}
+}
+custom_icon = {
+	name = EDG_landscape_kashmir_mountains_j1
+	potential = {
+		OR = {
+			province_id = 2073
+			province_id = 2074
+			province_id = 4521
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_himalaya
+	potential = {
+		OR = {
+			province_id = 509
+			province_id = 511
+			province_id = 2069
+			province_id = 2070
+			province_id = 2071
+			province_id = 4481
+			province_id = 4482
+			province_id = 4483
+			province_id = 4485
+			province_id = 4493
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_tibetan_j10
+	potential = {
+		OR = {
+			province_id = 678
+			province_id = 705
+			province_id = 2131
+			province_id = 2132
+			province_id = 2133
+			province_id = 2134
+			province_id = 2135
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_tibetan_j17
+	potential = {
+		OR = {
+			province_id = 676
+			province_id = 2130
+			province_id = 4205
+			province_id = 4514
+			province_id = 4515
+			province_id = 4516
+			province_id = 4517
+			province_id = 4518
+			province_id = 4519
+			province_id = 4520
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_indian_jungle_j
+	potential = {
+		OR = {
+			province_id = 551
+			province_id = 2028
+			province_id = 4438
+			province_id = 4444
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_westernghats
+	potential = {
+		OR = {
+			province_id = 529
+			province_id = 530
+			province_id = 531
+			province_id = 2032
+			province_id = 2089
+			province_id = 4427
+			province_id = 4429
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_westernghats2
+	potential = {
+		OR = {
+			province_id = 534
+			province_id = 537
+			province_id = 2029
+			province_id = 4413
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_bjerge_i_sumatra
+	potential = {
+		province_id = 2685
+	}
+}
+custom_icon = {
+	name = EDG_landscape_borneo_rainforest_j
+	potential = {
+		OR = {
+			province_id = 2703
+			province_id = 2709
+			province_id = 4799
+			province_id = 4804
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_chinese_hills
+	potential = {
+		OR = {
+			province_id = 661
+			province_id = 673
+			province_id = 674
+			province_id = 675
+			province_id = 2165
+			province_id = 2167
+			province_id = 2168
+			province_id = 2170
+			province_id = 2748
+			province_id = 4199
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_changbai_j1
+	potential = {
+		OR = {
+			province_id = 4201
+			province_id = 2111
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_manchurian_mountains_j
+	potential = {
+		OR = {
+			province_id = 729
+			province_id = 2105
+			province_id = 4217
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_mongol_mountains_j
+	potential = {
+		OR = {
+			province_id = 716
+			province_id = 718
+			province_id = 719
+			province_id = 1066
+			province_id = 2117
+			province_id = 2189
+			province_id = 2190
+			province_id = 4222
+			province_id = 4679
+			province_id = 4680
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_combat_terrain_steppe
+	potential = {
+		OR = {
+			province_id = 717
+			province_id = 721
+			province_id = 722
+			province_id = 723
+			province_id = 2109
+			province_id = 2115
+			province_id = 2116
+			province_id = 2187
+			province_id = 4202
+			province_id = 4203
+			province_id = 4219
+			province_id = 4220
+			province_id = 4666
+			province_id = 4667
+			province_id = 4672
+			province_id = 4673
+			province_id = 4674
+			province_id = 4675
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_japanese_farmland
+	potential = {
+		OR = {
+			province_id = 1021
+			province_id = 1023
+			province_id = 1024
+			province_id = 1028
+			province_id = 1030
+			province_id = 1837
+			province_id = 1839
+			province_id = 4359
+			province_id = 4360
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_japanese_highlands
+	potential = {
+		OR = {
+			province_id = 1018
+			province_id = 1025
+			province_id = 1820
+			province_id = 1830
+			province_id = 1843
+			province_id = 4131
+			province_id = 4180
+			province_id = 4183
+			province_id = 4185
+			province_id = 4188
+			province_id = 4192
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_australian_woods_j1
+	potential = {
+		OR = {
+			province_id = 4852
+			province_id = 4853
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_ural_mountains
+	potential = {
+		OR = {
+			province_id = 1078
+			province_id = 1080
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_combat_terrain_arctic
+	potential = {
+		OR = {
+			province_id = 1104
+			province_id = 1105
+			province_id = 2574
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_combat_terrain_plains
+	potential = {
+		OR = {
+			province_id = 2602
+			province_id = 2511
+			province_id = 903
+			province_id = 890
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_combat_terrain_jungle
+	potential = {
+		OR = {
+			province_id = 1237
+			province_id = 1245
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_combat_terrain_arctic_ice
+	potential = {
+		OR = {
+			province_id = 1034
+			province_id = 1035
+			province_id = 2440
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_rocky_mountains
+	potential = {
+		OR = {
+			province_id = 2003
+			province_id = 2020
+			province_id = 2604
+			province_id = 2605
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_appalachian
+	potential = {
+		OR = {
+			province_id = 935
+			province_id = 936
+			province_id = 951
+			province_id = 2527
+			province_id = 2551
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_coast_america
+	potential = {
+		province_id = 871
+	}
+}
+custom_icon = {
+	name = EDG_landscape_mexican_mountains_j1
+	potential = {
+		OR = {
+			province_id = 850
+			province_id = 854
+			province_id = 856
+			province_id = 2617
+			province_id = 2621
+			province_id = 2622
+			province_id = 2623
+			province_id = 2624
+			province_id = 2626
+			province_id = 2628
+			province_id = 2657
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_amazon_rainforest_j
+	potential = {
+		OR = {
+			province_id = 815
+			province_id = 818
+			province_id = 821
+			province_id = 822
+			province_id = 2816
+			province_id = 2823
+			province_id = 2889
+			province_id = 2930
+			province_id = 2933
+			province_id = 2934
+			province_id = 2944
+			province_id = 2945
+			province_id = 4605
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_dry_andes_j
+	potential = {
+		OR = {
+			province_id = 810
+			province_id = 811
+			province_id = 2824
+			province_id = 2825
+			province_id = 794
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_tropical_andes_j
+	potential = {
+		OR = {
+			province_id = 814
+			province_id = 813
+			province_id = 2826
+		}
+	}
+}
+custom_icon = {
+	name = EDG_landscape_combat_terrain_marsh_mee
+	potential = {
+		OR = {
+			province_id = 999
+			province_id = 1000
+			province_id = 1003
+			province_id = 1004
+		}
+	}
+}
+custom_icon = {
+	name = EDG_colony_pre_havanna
+	potential = {
+		province_id = 484
+		is_city = no
+		NOT = { has_global_flag = EDG_disable_city_picture_flag }
+	}
+}
+custom_icon = {
+	name = EDG_colony_pre_new_orleans
+	potential = {
+		province_id = 893
+		is_city = no
+		NOT = { has_global_flag = EDG_disable_city_picture_flag }
+	}
+}
+custom_icon = {
+	name = EDG_colony_pre_nassau
+	potential = {
+		province_id = 482
+		is_city = no
+		NOT = { has_global_flag = EDG_disable_city_picture_flag }
+	}
+}
+custom_icon = {
+	name = EDG_colony_colony_easter_island
+	potential = {
+		province_id = 1988
+		is_city = no
+		NOT = { has_global_flag = EDG_disable_city_picture_flag }
+	}
+}
+custom_icon = {
+	name = EDG_colony_colony_terrain_arctic
+	potential = {
+		OR = {
+			province_id = 1104
+			province_id = 1105
+		}
+		is_city = no
+		NOT = { has_global_flag = EDG_disable_city_picture_flag }
+	}
+}
+custom_icon = {
+	name = EDG_colony_colony_terrain_arctic_ice
+	potential = {
+		province_id = 2574
+		is_city = no
+		NOT = { has_global_flag = EDG_disable_city_picture_flag }
+	}
+}
+custom_icon = {
+	name = EDG_colony_colony_ural
+	potential = {
+		OR = {
+			province_id = 1078
+			province_id = 1080
+		}
+		is_city = no
+		NOT = { has_global_flag = EDG_disable_city_picture_flag }
+	}
+}
+custom_icon = {
+	name = EDG_colony_colony_rocky_mountains
+	potential = {
+		OR = {
+			province_id = 2003
+			province_id = 2604
+			province_id = 2605
+		}
+		is_city = no
+		NOT = { has_global_flag = EDG_disable_city_picture_flag }
+	}
+}
+custom_icon = {
+	name = EDG_colony_colony_appalachian
+	potential = {
+		OR = {
+			province_id = 951
+			province_id = 2551
+		}
+		is_city = no
+		NOT = { has_global_flag = EDG_disable_city_picture_flag }
+	}
+}
+custom_icon = {
+	name = EDG_colony_colony_terrain_steppe
+	potential = {
+		OR = {
+			province_id = 1057
+			province_id = 889
+			province_id = 2009
+			province_id = 2625
+			province_id = 2672
+			province_id = 885
+			province_id = 892
+			province_id = 906
+		}
+		is_city = no
+		NOT = { has_global_flag = EDG_disable_city_picture_flag }
+	}
+}
+custom_icon = {
+	name = EDG_colony_colony_terrain_coast_america
+	potential = {
+		province_id = 871
+		is_city = no
+		NOT = { has_global_flag = EDG_disable_city_picture_flag }
+	}
+}
+custom_icon = {
+	name = EDG_colony_guinean_forests_col_j
+	potential = {
+		OR = {
+			province_id = 1118
+			province_id = 1139
+			province_id = 1151
+		}
+		is_city = no
+		NOT = { has_global_flag = EDG_disable_city_picture_flag }
 	}
 }

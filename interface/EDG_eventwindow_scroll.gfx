@@ -1,0 +1,12 @@
+spriteTypes = {
+
+	##########################################
+	### EVENT WINDOW SCROLL ANCHOR
+
+	corneredTileSpriteType = {
+		name = "GFX_EDG_event_bg_middle_zero_anchor"
+		size = { x = 0 y = 0 }
+		texturefile = "gfx/interface/transparency.dds"
+		borderSize = { x = 0 y = 0 }
+	}
+}

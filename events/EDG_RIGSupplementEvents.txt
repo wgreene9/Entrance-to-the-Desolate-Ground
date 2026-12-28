@@ -1594,7 +1594,9 @@ country_event = {
 					is_subject_of = root
 				}
 			}
-			add_government_reform = rig_rigalia_world_peace_territory
+			RGL = {
+				add_government_reform = rig_rigalia_world_peace_territory
+			}
 		}
 	}
 }

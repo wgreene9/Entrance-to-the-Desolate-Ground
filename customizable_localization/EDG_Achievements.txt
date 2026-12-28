@@ -1,0 +1,244 @@
+defined_text = {
+	name = EDGOpeningTabAchievements
+	random = no
+	text = { trigger = { is_variable_equal = { which = EDG_opening_page value = 6 } } localisation_key = EDG_opening_achievements_selected }
+	text = { localisation_key = EDG_opening_achievements_name }
+}
+
+defined_text = {
+	name = EDGAchievementFDM1
+	random = no
+	text = { trigger = { has_country_flag = EDG_FDM_achievement_Fatima_reborn_decision_flag } localisation_key = EDG_achievement_done }
+	text = { localisation_key = EDG_achievement_wait }
+}
+
+defined_text = {
+	name = EDGAchievementFDM2
+	random = no
+	text = { trigger = { has_country_flag = EDG_FDM_achievement_all_under_anlah_decision_flag } localisation_key = EDG_achievement_done }
+	text = { localisation_key = EDG_achievement_wait }
+}
+
+defined_text = {
+	name = EDGAchievementFDM3
+	random = no
+	text = { trigger = { has_country_flag = EDG_FDM_achievement_overlord_bavaria_decision_flag } localisation_key = EDG_achievement_done }
+	text = { localisation_key = EDG_achievement_wait }
+}
+
+defined_text = {
+	name = EDGAchievementFDM4
+	random = no
+	text = { trigger = { has_country_flag = EDG_FDM_achievement_anti_fatimid_alliance_decision_flag } localisation_key = EDG_achievement_done }
+	text = { localisation_key = EDG_achievement_wait }
+}
+
+defined_text = {
+	name = EDGAchievementFDM5
+	random = no
+	text = { trigger = { has_country_flag = EDG_FDM_achievement_overlord_mazandaran_decision_flag } localisation_key = EDG_achievement_done }
+	text = { localisation_key = EDG_achievement_wait }
+}
+
+defined_text = {
+	name = EDGAchievementFDM6
+	random = no
+	text = { trigger = { has_country_flag = EDG_FDM_achievement_overlord_byzantine_decision_flag } localisation_key = EDG_achievement_done }
+	text = { localisation_key = EDG_achievement_wait }
+}
+
+defined_text = {
+	name = EDGAchievementFDM7
+	random = no
+	text = { trigger = { has_country_flag = EDG_FDM_achievement_iberian_unifier_decision_flag } localisation_key = EDG_achievement_done }
+	text = { localisation_key = EDG_achievement_wait }
+}
+
+defined_text = {
+	name = EDGAchievementLBV1
+	random = no
+	text = { trigger = { has_country_flag = EDG_BAV_achievement_louis_iv_ambition_decision_flag } localisation_key = EDG_achievement_done }
+	text = { localisation_key = EDG_achievement_wait }
+}
+
+defined_text = {
+	name = EDGAchievementLBV2
+	random = no
+	text = { trigger = { has_country_flag = EDG_BAV_achievement_1000k_income_decision_flag } localisation_key = EDG_achievement_done }
+	text = { localisation_key = EDG_achievement_wait }
+}
+
+defined_text = {
+	name = EDGAchievementLBV3
+	random = no
+	text = { trigger = { has_country_flag = EDG_BAV_achievement_all_grain_decision_flag } localisation_key = EDG_achievement_done }
+	text = { localisation_key = EDG_achievement_wait }
+}
+
+defined_text = {
+	name = EDGAchievementLBV4
+	random = no
+	text = { trigger = { has_country_flag = EDG_BAV_achievement_ba_vs_ba_decision_flag } localisation_key = EDG_achievement_done }
+	text = { localisation_key = EDG_achievement_wait }
+}
+
+defined_text = {
+	name = EDGAchievementLBV5
+	random = no
+	text = { trigger = { has_country_flag = EDG_BAV_achievement_milan_treaty_decision_flag } localisation_key = EDG_achievement_done }
+	text = { localisation_key = EDG_achievement_wait }
+}
+
+defined_text = {
+	name = EDGAchievementLBV6
+	random = no
+	text = { trigger = { has_country_flag = EDG_BAV_achievement_i_admire_your_bravery_decision_flag } localisation_key = EDG_achievement_done }
+	text = { localisation_key = EDG_achievement_wait }
+}
+
+defined_text = {
+	name = EDGAchievementLBV7
+	random = no
+	text = { trigger = { has_country_flag = EDG_BAV_achievement_westphalian_treaty_decision_flag } localisation_key = EDG_achievement_done }
+	text = { localisation_key = EDG_achievement_wait }
+}
+
+defined_text = {
+	name = EDGAchievementLBV8
+	random = no
+	text = { trigger = { has_country_flag = EDG_BAV_achievement_who_the_hell_are_you_decision_flag } localisation_key = EDG_achievement_done }
+	text = { localisation_key = EDG_achievement_wait }
+}
+
+defined_text = {
+	name = EDGAchievementTAB1
+	random = no
+	text = { trigger = { has_country_flag = EDG_TAB_achievement_sacred_fire_rekindled_decision_flag } localisation_key = EDG_achievement_done }
+	text = { localisation_key = EDG_achievement_wait }
+}
+
+defined_text = {
+	name = EDGAchievementTAB2
+	random = no
+	text = { trigger = { has_country_flag = EDG_TAB_achievement_my_tag_is_better_than_danxiaoguqaqs_decision_flag } localisation_key = EDG_achievement_done }
+	text = { localisation_key = EDG_achievement_wait }
+}
+
+defined_text = {
+	name = EDGAchievementTAB3
+	random = no
+	text = { trigger = { has_country_flag = EDG_TAB_achievement_si_lan_ma_ly_decision_flag } localisation_key = EDG_achievement_done }
+	text = { localisation_key = EDG_achievement_wait }
+}
+
+defined_text = {
+	name = EDGAchievementTAB4
+	random = no
+	text = { trigger = { has_country_flag = EDG_TAB_achievement_vlashokriti_decision_flag } localisation_key = EDG_achievement_done }
+	text = { localisation_key = EDG_achievement_wait }
+}
+
+defined_text = {
+	name = EDGAchievementTAB5
+	random = no
+	text = { trigger = { has_country_flag = EDG_TAB_achievement_ultimate_insult_decision_flag } localisation_key = EDG_achievement_done }
+	text = { localisation_key = EDG_achievement_wait }
+}
+
+defined_text = {
+	name = EDGAchievementTAB6
+	random = no
+	text = { trigger = { has_country_flag = EDG_TAB_achievement_are_you_kidding_me_decision_flag } localisation_key = EDG_achievement_done }
+	text = { localisation_key = EDG_achievement_wait }
+}
+
+defined_text = {
+	name = EDGAchievementTAB7
+	random = no
+	text = { trigger = { has_country_flag = EDG_TAB_achievement_hi_this_is_me_decision_flag } localisation_key = EDG_achievement_done }
+	text = { localisation_key = EDG_achievement_wait }
+}
+
+defined_text = {
+	name = EDGAchievementTAB8
+	random = no
+	text = { trigger = { has_country_flag = EDG_TAB_achievement_top_and_last_defense_decision_flag } localisation_key = EDG_achievement_done }
+	text = { localisation_key = EDG_achievement_wait }
+}
+
+defined_text = {
+	name = EDGAchievementTAB9
+	random = no
+	text = { trigger = { has_country_flag = EDG_TAB_achievement_as_i_have_always_been_decision_flag } localisation_key = EDG_achievement_done }
+	text = { localisation_key = EDG_achievement_wait }
+}
+
+defined_text = {
+	name = EDGAchievementTAB10
+	random = no
+	text = { trigger = { has_country_flag = EDG_TAB_achievement_the_long_road_home_decision_flag } localisation_key = EDG_achievement_done }
+	text = { localisation_key = EDG_achievement_wait }
+}
+
+defined_text = {
+	name = EDGAchievementTAB11
+	random = no
+	text = { trigger = { has_country_flag = EDG_TAB_achievement_now_i_become_the_emperor_decision_flag } localisation_key = EDG_achievement_done }
+	text = { localisation_key = EDG_achievement_wait }
+}
+
+defined_text = {
+	name = EDGAchievementTAB12
+	random = no
+	text = { trigger = { has_country_flag = EDG_TAB_achievement_xibei_sanma_decision_flag } localisation_key = EDG_achievement_done }
+	text = { localisation_key = EDG_achievement_wait }
+}
+
+defined_text = {
+	name = EDGAchievementTAB13
+	random = no
+	text = { trigger = { has_country_flag = EDG_TAB_achievement_zan_de_dynasty_decision_flag } localisation_key = EDG_achievement_done }
+	text = { localisation_key = EDG_achievement_wait }
+}
+
+defined_text = {
+	name = EDGAchievementKTP1
+	random = no
+	text = { trigger = { has_country_flag = EDG_KTP_achievement_brotherhood_of_orders_decision_flag } localisation_key = EDG_achievement_done }
+	text = { localisation_key = EDG_achievement_wait }
+}
+
+defined_text = {
+	name = EDGAchievementKTP2
+	random = no
+	text = { trigger = { has_country_flag = EDG_KTP_achievement_remember_the_old_days_decision_flag } localisation_key = EDG_achievement_done }
+	text = { localisation_key = EDG_achievement_wait }
+}
+
+defined_text = {
+	name = EDGAchievementKTP3
+	random = no
+	text = { trigger = { has_country_flag = EDG_KTP_achievement_how_many_divisions_does_the_pope_have_decision_flag } localisation_key = EDG_achievement_done }
+	text = { localisation_key = EDG_achievement_wait }
+}
+
+defined_text = {
+	name = EDGAchievementKTP4
+	random = no
+	text = { trigger = { has_country_flag = EDG_KTP_achievement_black_friday_decision_flag } localisation_key = EDG_achievement_done }
+	text = { localisation_key = EDG_achievement_wait }
+}
+
+defined_text = {
+	name = EDGAchievementKTP5
+	random = no
+	text = { trigger = { has_country_flag = EDG_KTP_achievement_back_in_business_decision_flag } localisation_key = EDG_achievement_done }
+	text = { localisation_key = EDG_achievement_wait }
+}
+
+defined_text = {
+	name = EDGAchievementKTP6
+	random = no
+	text = { trigger = { has_country_flag = EDG_KTP_achievement_no_old_man_of_the_mountain_decision_flag } localisation_key = EDG_achievement_done }
+	text = { localisation_key = EDG_achievement_wait }
+}

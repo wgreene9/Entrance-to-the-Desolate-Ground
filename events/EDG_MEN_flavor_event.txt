@@ -10,8 +10,8 @@ country_event = {
 	option = {
 		#御驾亲征
 		name = EDG_flavorMEN.0.a
-		join_all_defensive_wars_of = MEN
-		join_all_offensive_wars_of = MEN
+		join_all_defensive_wars_of = FROM
+		join_all_offensive_wars_of = FROM
 		ai_chance = {
 			factor = 1000
 			modifier = {

@@ -1,0 +1,10 @@
+EDG_clear_muslim_scholar_modifiers = {
+	clear_religious_scholar_modifiers_effect = yes
+	if = {
+		limit = {
+			has_country_modifier = muwashid_school_modifier
+			NOT = { has_country_flag = EDG_FDM_integrate_muwashid_decision_flag }
+		}
+		remove_country_modifier = muwashid_school_modifier
+	}
+}

@@ -1,0 +1,11 @@
+bookmark = {
+	name = "EDG_BOOKMARK_FRANCE"
+	desc = "EDG_BOOKMARK_FRANCE_DESC"
+	date = 1444.11.11
+	center = 183	# FRA
+
+	country = AEL	# 1.046
+	country = FRA	# 1.091
+	country = BRI	# 1.232
+	country = LOT	# 1.281
+}

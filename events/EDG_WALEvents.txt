@@ -851,6 +851,7 @@ country_event = {
 			kill_ruler = yes
 			release_all_possible_countries = yes
 			release_all_subjects = yes
+			EDG_return_cores_to_existing_countries = yes
 			disband_all_units = yes
 		}
 	}
@@ -864,6 +865,7 @@ country_event = {
 			kill_ruler = yes
 			release_all_possible_countries = yes
 			release_all_subjects = yes
+			EDG_return_cores_to_existing_countries = yes
 		}
 	}
 }

@@ -1,0 +1,74 @@
+namespace = EDG_EasterEggEvents
+
+# 扁扁给你讲故事
+country_event = {
+	id = EDG_EasterEggEvents.1
+	title = EDG_EasterEggEvents.1.title
+	desc = EDG_EasterEggEvents.1.desc
+	picture = WESTERNISATION_eventPicture
+	fire_only_once = yes
+	is_triggered_only = yes
+	trigger = {
+		NOT = { has_global_flag = EDG_game_rule_1_4_close_flag }
+		ai = no
+		in_golden_age = yes
+	}
+	option = {#有意思。
+		name = EDG_EasterEggEvents.1.aa
+		add_adm_power = 25
+	}
+	option = {#什么叫黄金时代不小心把国家弄破产了？
+		name = EDG_EasterEggEvents.1.bb
+		set_bankruptcy = ROOT
+	}
+	option = {#经济形势稳中向好是什么意思？
+		name = EDG_EasterEggEvents.1.cc
+		add_inflation = 200
+	}
+	option = {#你说的扁破仑是什么？
+		name = EDG_EasterEggEvents.1.dd
+		add_country_modifier = {
+			name = EDG_DLC_check_event_3_d_modifier
+			duration = -1
+		}
+	}
+	option = {#啥叫关羽下凡？
+		name = EDG_EasterEggEvents.1.ff
+		define_general = {
+			shock = 100
+			fire = 100
+			manuever = 100
+			siege = 100
+		}
+	}
+	option = {#好好好。
+		name = EDG_EasterEggEvents.1.ee
+		add_prestige_or_monarch_power = { amount = 10 }
+	}
+}
+
+# 神学家茹莱
+country_event = {
+	id = EDG_EasterEggEvents.2
+	title = EDG_EasterEggEvents.2.title
+	desc = EDG_EasterEggEvents.2.desc
+	picture = POPE_PREACHING_eventPicture
+	fire_only_once = yes
+	trigger = {
+		normal_or_historical_nations = yes
+		NOT = { has_global_flag = EDG_game_rule_1_4_close_flag }
+		is_year = 1477
+		ai = no
+		is_great_power = yes
+	}
+	mean_time_to_happen = {
+		months = 360
+	}
+	option = {#若至。
+		name = EDG_EasterEggEvents.2.aa
+		ai_chance = {
+			factor = 10
+		}
+		add_prestige_or_monarch_power = { amount = 5 }
+	}
+}

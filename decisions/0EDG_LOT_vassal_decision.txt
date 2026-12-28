@@ -2387,8 +2387,18 @@ country_decisions = {
 							country_or_non_sovereign_subject_holds = ROOT
 							NOT = { owned_by = ROOT }
 							NOT = { owned_by = IBR }
-							culture_group = iberian
+							OR = {
+								culture_group = iberian
+								AND = {
+									region = iberia_region
+									OR = {
+										EDG_FRAs_SPA_culture_trigger = yes
+										culture = EDG_Lotharingia_culture
+									}
+								}
+							}
 						}
+						add_core = IBR
 						cede_province = ROOT
 					}
 				}

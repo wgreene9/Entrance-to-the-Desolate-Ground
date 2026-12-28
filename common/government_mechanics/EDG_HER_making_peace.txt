@@ -517,8 +517,8 @@ EDG_HER_making_peace = {
 					hidden_effect = {
 						EDG_CWN_gangkoucheng_effect = yes
 						EDG_CWN_shengchanzhongxin_effect = yes
-						EDG_CWN_daxue_effect = yes
 					}
+					EDG_CWN_daxue_effect = yes
 				}
 				if = {
 					limit = {

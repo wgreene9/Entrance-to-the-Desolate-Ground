@@ -80,6 +80,11 @@ country_event = {#奥地利的归属
     name = "EDG_flavorHAB.2.a"
     ai_chance = {
       factor = 10
+      modifier = {
+        factor = 0
+        ai = yes
+        has_global_flag = EDG_route_H02_refuse
+      }
     }
     random_country = {
       limit = { has_country_flag = EDG_HAB_flag }
@@ -90,15 +95,17 @@ country_event = {#奥地利的归属
     name = "EDG_flavorHAB.1.b"
     trigger = {
       or = {
+        AND = { ai = yes has_global_flag = EDG_route_H02_refuse }
         ai = no
         has_global_flag = EDG_HAB_mission_4_10_global_flag
       }
     }
     ai_chance = {
-      factor = 0
+      factor = 1
       modifier = {
         factor = 0
-        has_global_flag = EDG_HAB_mission_4_10_global_flag
+        ai = yes
+        NOT = { has_global_flag = EDG_route_H02_refuse }
       }
     }
 	  add_prestige = -5
@@ -252,30 +259,6 @@ country_event = {#阿尔布雷特·丢勒
       factor = 10
     }
     add_prestige = -5
-  }
-}
-country_event = {#神学家茹茹
-  id = EDG_flavorHAB.6
-  title = "EDG_flavorHAB.6.t"
-  desc = "EDG_flavorHAB.6.d"
-  picture = POPE_PREACHING_eventPicture
-  fire_only_once = yes
-  trigger = {
-    is_year = 1477
-    ai = no
-    is_great_power = yes
-    #has_country_flag = EDG_HAB_flag
-  }
-  mean_time_to_happen = {
-    months = 360
-  }
-  
-  option = {#若至。
-    name = "EDG_flavorHAB.6.a"
-    ai_chance = {
-      factor = 10
-    }
-    add_prestige_or_monarch_power = { amount = 5 }
   }
 }
 country_event = {#卢布尔雅那主教辖区
@@ -1295,6 +1278,11 @@ country_event = {#匈牙利大贵族会议
           WUR = { ai = yes }
         }
       }
+      modifier = {
+        factor = 0
+        ai = yes
+        has_global_flag = EDG_route_HUN_refuse
+      }
     }
     add_stability_or_adm_power = yes
     if = {
@@ -1318,6 +1306,7 @@ country_event = {#匈牙利大贵族会议
     name = "EDG_flavorHAB.25.b"
     trigger = {
       OR = {
+        AND = { ai = yes has_global_flag = EDG_route_HUN_refuse }
         ai = no
         NOT = {
           OR = {
@@ -1334,6 +1323,7 @@ country_event = {#匈牙利大贵族会议
     ai_chance = {
       factor = 10
       modifier = {
+        NOT = { has_global_flag = EDG_route_HUN_refuse }
         factor = 0
         OR = {
           has_global_flag = EDG_HAB_mission_4_15_a_flag_tt_flag
@@ -1341,6 +1331,11 @@ country_event = {#匈牙利大贵族会议
             mission_completed = EDG_HAB_mission_4_15
           }
         }
+      }
+      modifier = {
+        factor = 0
+        ai = yes
+        has_global_flag = EDG_route_HUN_accept
       }
     }
     random_country = {

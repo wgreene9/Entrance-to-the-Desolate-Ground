@@ -698,7 +698,8 @@ EDG_MISSION_MLO_slot_2 = {
 		effect = {
 			country_event = { id = new_flavour_sav.2 }
 			
-			set_country_flag = EDG_Legally_holding_Rome_flag
+			EDG_grant_legal_rome = yes
+			EDG_grant_papal_subjugation_exemption = yes
 			custom_tooltip = EDG_SPACE_TT
 			if = {
 				limit = { NOT = { religion = catholic } }
@@ -737,16 +738,12 @@ EDG_MISSION_MLO_slot_2 = {
 				limit = { religion = catholic }
 				custom_tooltip = EDG_TTS_mission_3_8_2_tt_yes
 				add_adm_power = 50
-				custom_tooltip = EDG_SPACE_TT
-				custom_tooltip = EDG_Legally_holding_Rome_tt
 			}
 			else = {
 				custom_tooltip = EDG_TTS_mission_3_8_2_tt_no
 				tooltip = {
 					add_adm_power = 50
 				}
-				custom_tooltip = EDG_SPACE_TT
-				custom_tooltip = EDG_Legally_holding_Rome_tt
 			}
 		}
 	}

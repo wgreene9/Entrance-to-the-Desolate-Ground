@@ -1,10 +1,6 @@
 spriteTypes = {
 
 	spriteType = {
-		name = "GFX_country_religion_view_bg"
-		texturefile = "gfx/interface/defender_of_the_faith/country_religion_view_bg.dds"
-	}
-	spriteType = {
 		name = "GFX_country_religion_view_bg_large"
 		texturefile = "gfx/interface/defender_of_the_faith/country_religion_view_bg_large.dds"
 	}
@@ -47,7 +43,7 @@ spriteTypes = {
 	
 	spriteType = {
 		name = "GFX_protestant_aspects_bg"
-		texturefile = "gfx/interface/protestant_aspects_bg.dds"
+		texturefile = "gfx/interface/country_religion_view_protestant_bg.dds"
 	}	
 
 	spriteType = {
@@ -285,11 +281,6 @@ spriteTypes = {
 		loadType = "INGAME"
 	}
 	
-	spriteType = {
-		name = "GFX_religion_overlay_bg"
-		texturefile = "gfx/interface/religion_overlay_bg.dds"
-		loadType = "INGAME"
-	}	
 
 	spriteType = {
 		name = "GFX_become_Defender_of_the_Faith"
@@ -518,17 +509,17 @@ spriteTypes = {
 
 	spriteType = {
 		name = "GFX_totemism_ancestors_scroll"
-		texturefile = "gfx/interface/totemism/totemism_ancestors_scroll.dds"
+		texturefile = "gfx/interface/totemism/totemism_ancestor_scroll.dds"
 	}
 
 	spriteType = {
 		name = "GFX_totemism_ancestors_scroll_bg"
-		texturefile = "gfx/interface/totemism/totemism_ancestors_scroll_bg.dds"
+		texturefile = "gfx/interface/totemism/totemism_ancestor_scroll_bg.dds"
 	}
 
 	spriteType = {
 		name = "GFX_totemism_ancestors_title_scroll"
-		texturefile = "gfx/interface/totemism/totemism_ancestors_title_scroll.dds"
+		texturefile = "gfx/interface/totemism/totemism_ancestor_title_scroll.dds"
 	}
 	
 	spriteType = {

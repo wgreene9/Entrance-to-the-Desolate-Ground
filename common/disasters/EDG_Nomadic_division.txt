@@ -4,8 +4,9 @@ EDG_Nomadic_division = {#游牧政权的分裂
 		government = tribal
 		is_subject = no
 		if = {
-			limit = { 
+			limit = {
 				ai = yes
+				OR = { tag = SHY was_tag = SHY }
 			}
 			NOT = {
 				has_global_flag = EDG_game_rule_2_6_epic_flag

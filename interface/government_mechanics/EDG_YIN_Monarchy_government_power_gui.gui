@@ -33,7 +33,7 @@ guiTypes = {
 	}
 
 	windowType = {
-		name = "habsburg_glory_interaction"
+		name = "EDG_YIN_government_interaction"
 		size = { x = 100 y = 100 }
 		moveable = 1
 

@@ -1,0 +1,13 @@
+bookmark = {
+	name = "EDG_BOOKMARK_RUS"
+	desc = "EDG_BOOKMARK_RUS_DESC"
+	date = 1444.11.11
+	center = 279	# VOL
+
+	country = VOL	# 1.000
+	country = SMO	# 1.052
+	country = ZAZ	# 1.054
+	country = TVE	# 1.060
+	country = MOS	# 1.175
+	country = TOV	# 1.248
+}

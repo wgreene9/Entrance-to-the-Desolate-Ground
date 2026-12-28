@@ -440,10 +440,6 @@ spriteTypes = {
 		texturefile = "gfx/interface/city_picture/tehran_j6.dds"
 	}
 	spriteType = {
-		name = "GFX_combat_terrain_urban_antioch"
-		texturefile = "gfx/interface/city_picture/antioch.dds"
-	}
-	spriteType = {
 		name = "GFX_combat_terrain_urban_isfahan"
 		texturefile = "gfx/interface/city_picture/isfahan.dds"
 	}
@@ -994,10 +990,6 @@ spriteTypes = {
 		texturefile = "gfx/interface/city_picture/geneva_j1.dds"
 	}
 	spriteType = {
-		name = "GFX_combat_terrain_zurich_j2"
-		texturefile = "gfx/interface/city_picture/zurich_j2.dds"
-	}
-	spriteType = {
 		name = "GFX_combat_terrain_urban_bern"
 		texturefile = "gfx/interface/city_picture/bern.dds"
 	}
@@ -1036,5 +1028,1221 @@ spriteTypes = {
 	spriteType = {															# added by LOL
 		name = "GFX_combat_terrain_urban_ulm"
 		texturefile = "gfx/interface/city_picture/ulm.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_14"
+		texturefile = "gfx/interface/city_picture/fyn.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_25"
+		texturefile = "gfx/interface/city_picture/gotland.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_35"
+		texturefile = "gfx/interface/city_picture/oesel.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_47"
+		texturefile = "gfx/interface/city_picture/stralsund.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_48"
+		texturefile = "gfx/interface/city_picture/kolberg.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_49"
+		texturefile = "gfx/interface/city_picture/landsberg_warthe.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_51"
+		texturefile = "gfx/interface/city_picture/neuruppin.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_55"
+		texturefile = "gfx/interface/city_picture/oldenburg.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_58"
+		texturefile = "gfx/interface/city_picture/dessau.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_73"
+		texturefile = "gfx/interface/city_picture/tirol.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_74"
+		texturefile = "gfx/interface/city_picture/baden.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_76"
+		texturefile = "gfx/interface/city_picture/salzburg.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_113"
+		texturefile = "gfx/interface/city_picture/ferrara_j1.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_126"
+		texturefile = "gfx/interface/city_picture/malta_j.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_133"
+		texturefile = "gfx/interface/city_picture/linz.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_222"
+		texturefile = "gfx/interface/city_picture/almeria.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_226"
+		texturefile = "gfx/interface/city_picture/gibraltar.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_228"
+		texturefile = "gfx/interface/city_picture/viseu.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_252"
+		texturefile = "gfx/interface/city_picture/iverness.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_253"
+		texturefile = "gfx/interface/city_picture/hebrides_j1.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_315"
+		texturefile = "gfx/interface/city_picture/finnmark.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_354"
+		texturefile = "gfx/interface/city_picture/tripolitania.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_365"
+		texturefile = "gfx/interface/city_picture/sinai_j2.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_369"
+		texturefile = "gfx/interface/city_picture/orkney.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_380"
+		texturefile = "gfx/interface/city_picture/kerak.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_388"
+		texturefile = "gfx/interface/city_picture/aden.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_400"
+		texturefile = "gfx/interface/city_picture/muscat.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_506"
+		texturefile = "gfx/interface/city_picture/multan.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_507"
+		texturefile = "gfx/interface/city_picture/lahore_j2.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_508"
+		texturefile = "gfx/interface/city_picture/kashmir.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_517"
+		texturefile = "gfx/interface/city_picture/surat_j.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_522"
+		texturefile = "gfx/interface/city_picture/delhi.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_523"
+		texturefile = "gfx/interface/city_picture/lucknow_j.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_525"
+		texturefile = "gfx/interface/city_picture/gird.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_533"
+		texturefile = "gfx/interface/city_picture/mysore.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_535"
+		texturefile = "gfx/interface/city_picture/kochin_j1.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_541"
+		texturefile = "gfx/interface/city_picture/vijayanagar_ai_j3.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_542"
+		texturefile = "gfx/interface/city_picture/golconda.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_555"
+		texturefile = "gfx/interface/city_picture/jaunpur.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_557"
+		texturefile = "gfx/interface/city_picture/kathmandu_j4.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_584"
+		texturefile = "gfx/interface/city_picture/inwa_j.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_596"
+		texturefile = "gfx/interface/city_picture/malacca_j4.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_600"
+		texturefile = "gfx/interface/city_picture/ayutthaya_j1.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_609"
+		texturefile = "gfx/interface/city_picture/angkor_wat.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_615"
+		texturefile = "gfx/interface/city_picture/xieng_thong_j1.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_641"
+		texturefile = "gfx/interface/city_picture/makassar_j1.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_649"
+		texturefile = "gfx/interface/city_picture/ternate.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_662"
+		texturefile = "gfx/interface/city_picture/yunnan.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_667"
+		texturefile = "gfx/interface/city_picture/canton.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_677"
+		texturefile = "gfx/interface/city_picture/lhasa.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_679"
+		texturefile = "gfx/interface/city_picture/chengdu.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_682"
+		texturefile = "gfx/interface/city_picture/wuchang.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_684"
+		texturefile = "gfx/interface/city_picture/hangzhou.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_685"
+		texturefile = "gfx/interface/city_picture/yangzhou.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_697"
+		texturefile = "gfx/interface/city_picture/datong.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_707"
+		texturefile = "gfx/interface/city_picture/yumen.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_726"
+		texturefile = "gfx/interface/city_picture/shenyang.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_730"
+		texturefile = "gfx/interface/city_picture/girin.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_735"
+		texturefile = "gfx/interface/city_picture/hanseong.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_802"
+		texturefile = "gfx/interface/city_picture/chuquiabo_j3.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_831"
+		texturefile = "gfx/interface/city_picture/caracas_j2.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_852"
+		texturefile = "gfx/interface/city_picture/tenochtitlan_jfin.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_1020"
+		texturefile = "gfx/interface/city_picture/kyoto.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_1099"
+		texturefile = "gfx/interface/city_picture/socotra_j.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_1132"
+		texturefile = "gfx/interface/city_picture/timbuktu_j.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_1134"
+		texturefile = "gfx/interface/city_picture/djenne_j1.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_1147"
+		texturefile = "gfx/interface/city_picture/benin_j1.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_1155"
+		texturefile = "gfx/interface/city_picture/kano_j1.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_1166"
+		texturefile = "gfx/interface/city_picture/loango_j1.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_1170"
+		texturefile = "gfx/interface/city_picture/mbanza_kongo_j6.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_1196"
+		texturefile = "gfx/interface/city_picture/kilwa.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_1201"
+		texturefile = "gfx/interface/city_picture/zanzibar.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_1202"
+		texturefile = "gfx/interface/city_picture/mombasa.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_1232"
+		texturefile = "gfx/interface/city_picture/suakin.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_1749"
+		texturefile = "gfx/interface/city_picture/cadiz.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_1751"
+		texturefile = "gfx/interface/city_picture/ceuta.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_1757"
+		texturefile = "gfx/interface/city_picture/amberg.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_1773"
+		texturefile = "gfx/interface/city_picture/nafplio.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_1816"
+		texturefile = "gfx/interface/city_picture/beijing.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_1821"
+		texturefile = "gfx/interface/city_picture/nanjing.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_1836"
+		texturefile = "gfx/interface/city_picture/luoyang.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_1845"
+		texturefile = "gfx/interface/city_picture/pyeongyang.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_1947"
+		texturefile = "gfx/interface/city_picture/gingee.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_1981"
+		texturefile = "gfx/interface/city_picture/bornholm.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_1984"
+		texturefile = "gfx/interface/city_picture/nordjylland.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_1988"
+		texturefile = "gfx/interface/city_picture/easter_island.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_2030"
+		texturefile = "gfx/interface/city_picture/goa.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_2054"
+		texturefile = "gfx/interface/city_picture/ahmedabad_j1.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_2171"
+		texturefile = "gfx/interface/city_picture/xiangyang.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_2213"
+		texturefile = "gfx/interface/city_picture/urban_qom.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_2215"
+		texturefile = "gfx/interface/city_picture/qasvin_j.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_2218"
+		texturefile = "gfx/interface/city_picture/shiraz.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_2310"
+		texturefile = "gfx/interface/city_picture/tikrit.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_2380"
+		texturefile = "gfx/interface/city_picture/phnom_penh_j.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_2454"
+		texturefile = "gfx/interface/city_picture/Kef.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_2632"
+		texturefile = "gfx/interface/city_picture/xicallanco_j3.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_2644"
+		texturefile = "gfx/interface/city_picture/cholula_j1.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_2745"
+		texturefile = "gfx/interface/city_picture/gyeongju.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_2752"
+		texturefile = "gfx/interface/city_picture/sogn.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_2955"
+		texturefile = "gfx/interface/city_picture/ingolstadt.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_2956"
+		texturefile = "gfx/interface/city_picture/straubing.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_2968"
+		texturefile = "gfx/interface/city_picture/budweis.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_2969"
+		texturefile = "gfx/interface/city_picture/sternberg.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_2971"
+		texturefile = "gfx/interface/city_picture/hoya.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_2973"
+		texturefile = "gfx/interface/city_picture/meppen.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_2993"
+		texturefile = "gfx/interface/city_picture/prenzlau.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_2995"
+		texturefile = "gfx/interface/city_picture/stolp.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_2996"
+		texturefile = "gfx/interface/city_picture/wismar.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_4149"
+		texturefile = "gfx/interface/city_picture/kolding.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_4239"
+		texturefile = "gfx/interface/city_picture/belgrad.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_4268"
+		texturefile = "gfx/interface/city_picture/aqabah.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_4271"
+		texturefile = "gfx/interface/city_picture/suwayda.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_4297"
+		texturefile = "gfx/interface/city_picture/homs.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_4410"
+		texturefile = "gfx/interface/city_picture/kumari.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_4587"
+		texturefile = "gfx/interface/city_picture/qumarkaj_j7.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_4695"
+		texturefile = "gfx/interface/city_picture/carcassonne.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_4748"
+		texturefile = "gfx/interface/city_picture/combat_terrain_brandenburg.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_4778"
+		texturefile = "gfx/interface/city_picture/gorlitz_j1.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_4831"
+		texturefile = "gfx/interface/city_picture/bangkok.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_236_dev_0"
+		texturefile = "gfx/interface/city_picture/london3.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_236_dev_35"
+		texturefile = "gfx/interface/city_picture/london2.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_50_dev_0"
+		texturefile = "gfx/interface/city_picture/berlin_j6.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_50_dev_30"
+		texturefile = "gfx/interface/city_picture/berlin.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_217_dev_0"
+		texturefile = "gfx/interface/city_picture/madrid.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_217_dev_35"
+		texturefile = "gfx/interface/city_picture/madrid_j1.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_379_dev_20"
+		texturefile = "gfx/interface/city_picture/jerusalem_j1.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_379_dev_35"
+		texturefile = "gfx/interface/city_picture/jerusalem2.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_384_dev_20"
+		texturefile = "gfx/interface/city_picture/medina_j.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_280_dev_0"
+		texturefile = "gfx/interface/city_picture/kiev.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_280_dev_35"
+		texturefile = "gfx/interface/city_picture/kyiv_j1.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_126_dev_0"
+		texturefile = "gfx/interface/city_picture/malta.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_596_dev_0"
+		texturefile = "gfx/interface/city_picture/malacca.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_1134_dev_20"
+		texturefile = "gfx/interface/city_picture/djenne.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_1132_dev_0"
+		texturefile = "gfx/interface/city_picture/timbuktu.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_385_dev_30"
+		texturefile = "gfx/interface/city_picture/mecca.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_507_dev_0"
+		texturefile = "gfx/interface/city_picture/lahore.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_386"
+		texturefile = "gfx/interface/city_picture/asir_j3.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_4288"
+		texturefile = "gfx/interface/city_picture/shatt.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_1095"
+		texturefile = "gfx/interface/city_picture/falklands_j.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_484"
+		texturefile = "gfx/interface/city_picture/havanna.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_965"
+		texturefile = "gfx/interface/city_picture/new_york.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_968"
+		texturefile = "gfx/interface/city_picture/boston.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_893"
+		texturefile = "gfx/interface/city_picture/new_orleans.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_1177"
+		texturefile = "gfx/interface/city_picture/cape_town_j.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_756"
+		texturefile = "gfx/interface/city_picture/salvador_j.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_763"
+		texturefile = "gfx/interface/city_picture/rio_j.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_778"
+		texturefile = "gfx/interface/city_picture/buenos_aires_j2.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_248_edinburgh"
+		texturefile = "gfx/interface/city_picture/edinburgh.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_4370_cambridge_j2"
+		texturefile = "gfx/interface/city_picture/cambridge_j2.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_235_kent"
+		texturefile = "gfx/interface/city_picture/kent.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_227_lisboa"
+		texturefile = "gfx/interface/city_picture/lisboa.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_231_porto"
+		texturefile = "gfx/interface/city_picture/porto.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_219_combat_terrain_toledo"
+		texturefile = "gfx/interface/city_picture/combat_terrain_toledo.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_341_tunis"
+		texturefile = "gfx/interface/city_picture/tunis.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_358_alexandria"
+		texturefile = "gfx/interface/city_picture/alexandria.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_390_sanaa"
+		texturefile = "gfx/interface/city_picture/sanaa.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_382_damascus"
+		texturefile = "gfx/interface/city_picture/damascus.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_377_aleppo"
+		texturefile = "gfx/interface/city_picture/aleppo.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_411_mosul"
+		texturefile = "gfx/interface/city_picture/mosul.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_410_baghdad"
+		texturefile = "gfx/interface/city_picture/baghdad.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_408_basra"
+		texturefile = "gfx/interface/city_picture/basra.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_1849_hama"
+		texturefile = "gfx/interface/city_picture/hama.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_142_corfu"
+		texturefile = "gfx/interface/city_picture/corfu.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_257_warsaw"
+		texturefile = "gfx/interface/city_picture/warsaw.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_260_lublin"
+		texturefile = "gfx/interface/city_picture/lublin.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_254_posnan_j3"
+		texturefile = "gfx/interface/city_picture/posnan_j3.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_416_tabriz_j"
+		texturefile = "gfx/interface/city_picture/tabriz_j.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_428_tehran_j4"
+		texturefile = "gfx/interface/city_picture/tehran_j4.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_61_dresden"
+		texturefile = "gfx/interface/city_picture/dresden.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_266_praga"
+		texturefile = "gfx/interface/city_picture/praga.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_523_lucknow"
+		texturefile = "gfx/interface/city_picture/lucknow.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_600_ayutthaya_ai_j5"
+		texturefile = "gfx/interface/city_picture/ayutthaya_ai_j5.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_137_ragusa"
+		texturefile = "gfx/interface/city_picture/ragusa.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_262_krakau"
+		texturefile = "gfx/interface/city_picture/krakau.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_338_mitija_algiers"
+		texturefile = "gfx/interface/city_picture/mitija-algiers.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_21_halogaland"
+		texturefile = "gfx/interface/city_picture/halogaland.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_1099_socotra"
+		texturefile = "gfx/interface/city_picture/socotra.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_386_asir_j4"
+		texturefile = "gfx/interface/city_picture/asir_j4.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_125_palermo"
+		texturefile = "gfx/interface/city_picture/palermo.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_454_samarkand"
+		texturefile = "gfx/interface/city_picture/samarkand.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_310_novgorod"
+		texturefile = "gfx/interface/city_picture/novgorod.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_134_vienna_j"
+		texturefile = "gfx/interface/city_picture/vienna_j.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_134_combat_terrain_vienna"
+		texturefile = "gfx/interface/city_picture/combat_terrain_vienna.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_1170_mbanza_kongo_j1"
+		texturefile = "gfx/interface/city_picture/mbanza_kongo_j1.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_1170_mbanza_kongo_j4"
+		texturefile = "gfx/interface/city_picture/mbanza_kongo_j4.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_151_combat_terrain_constantinople"
+		texturefile = "gfx/interface/city_picture/combat_terrain_constantinople.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_118_combat_terrain_rome"
+		texturefile = "gfx/interface/city_picture/combat_terrain_rome.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_146_combat_terrain_athens"
+		texturefile = "gfx/interface/city_picture/combat_terrain_athens.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_112_combat_terrain_venice"
+		texturefile = "gfx/interface/city_picture/combat_terrain_venice.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_385_combat_terrain_mecca"
+		texturefile = "gfx/interface/city_picture/combat_terrain_mecca.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_365_mountsinai"
+		texturefile = "gfx/interface/city_picture/mountsinai.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_33_saint_petersburg"
+		texturefile = "gfx/interface/city_picture/saint_petersburg.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_295_moscow"
+		texturefile = "gfx/interface/city_picture/moscow.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_852_combat_terrain_tenochtitlan"
+		texturefile = "gfx/interface/city_picture/combat_terrain_tenochtitlan.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_522_old_delhi_j1"
+		texturefile = "gfx/interface/city_picture/old_delhi_j1.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_50_berlin_j2"
+		texturefile = "gfx/interface/city_picture/berlin_j2.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_217_madrid_j"
+		texturefile = "gfx/interface/city_picture/madrid_j.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_236_london_j1"
+		texturefile = "gfx/interface/city_picture/london_j1.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_384_medina"
+		texturefile = "gfx/interface/city_picture/medina.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_558_patna_j"
+		texturefile = "gfx/interface/city_picture/patna_j.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_564_dhaka"
+		texturefile = "gfx/interface/city_picture/dhaka.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_2210_kermanshah"
+		texturefile = "gfx/interface/city_picture/kermanshah.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_844_zaachila_j3"
+		texturefile = "gfx/interface/city_picture/zaachila_j3.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_847_tututepec_j"
+		texturefile = "gfx/interface/city_picture/tututepec_j.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_617_kuturaja_j"
+		texturefile = "gfx/interface/city_picture/kuturaja_j.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_147_larissa"
+		texturefile = "gfx/interface/city_picture/larissa.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_4128_brasov"
+		texturefile = "gfx/interface/city_picture/brasov.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_1832_generic_japanese_temple"
+		texturefile = "gfx/interface/city_picture/generic_japanese_temple.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_1029_mount_fuji"
+		texturefile = "gfx/interface/city_picture/mount_fuji.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_2743_mount_paektu"
+		texturefile = "gfx/interface/city_picture/mount_paektu.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_809_pachacamac_j3"
+		texturefile = "gfx/interface/city_picture/pachacamac_j3.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_628_trowulan_j2"
+		texturefile = "gfx/interface/city_picture/trowulan_j2.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_698_chinese_wall"
+		texturefile = "gfx/interface/city_picture/chinese_wall.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_807_machu_pichu"
+		texturefile = "gfx/interface/city_picture/machu_pichu.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_city_picture_379_combat_terrain_jerusalem"
+		texturefile = "gfx/interface/city_picture/combat_terrain_jerusalem.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_bremervoerde"
+		texturefile = "gfx/interface/city_picture/bremervoerde.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_oppland_j2"
+		texturefile = "gfx/interface/city_picture/oppland_j2.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_vestjylland"
+		texturefile = "gfx/interface/city_picture/vestjylland.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_ostjylland"
+		texturefile = "gfx/interface/city_picture/ostjylland.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_steiermark"
+		texturefile = "gfx/interface/city_picture/steiermark.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_hebrids"
+		texturefile = "gfx/interface/city_picture/hebrids.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_tir_coghain"
+		texturefile = "gfx/interface/city_picture/tir_coghain.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_irish_woods_j"
+		texturefile = "gfx/interface/city_picture/irish_woods_j.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_scottish_highlands"
+		texturefile = "gfx/interface/city_picture/scottish_highlands.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_sweden_forest"
+		texturefile = "gfx/interface/city_picture/sweden_forest.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_thuringen"
+		texturefile = "gfx/interface/city_picture/thuringen.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_bohemian_highlands"
+		texturefile = "gfx/interface/city_picture/bohemian_highlands.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_bohemian_grasland"
+		texturefile = "gfx/interface/city_picture/bohemian_grasland.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_bohemian_forest"
+		texturefile = "gfx/interface/city_picture/bohemian_forest.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_alpine_j"
+		texturefile = "gfx/interface/city_picture/alpine_j.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_alpine_j3"
+		texturefile = "gfx/interface/city_picture/alpine_j3.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_alpine_j9"
+		texturefile = "gfx/interface/city_picture/alpine_j9.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_carpathian_mountains_j4"
+		texturefile = "gfx/interface/city_picture/carpathian_mountains_j4.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_pyrenees_j"
+		texturefile = "gfx/interface/city_picture/pyrenees_j.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_pyrenees_j3"
+		texturefile = "gfx/interface/city_picture/pyrenees_j3.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_tuscan_hills_j1"
+		texturefile = "gfx/interface/city_picture/tuscan_hills_j1.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_tuscan_hills_j3"
+		texturefile = "gfx/interface/city_picture/tuscan_hills_j3.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_sibillini_j1"
+		texturefile = "gfx/interface/city_picture/sibillini_j1.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_sibillini_j6"
+		texturefile = "gfx/interface/city_picture/sibillini_j6.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_turkish_highlands_j1"
+		texturefile = "gfx/interface/city_picture/turkish_highlands_j1.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_rifmountains"
+		texturefile = "gfx/interface/city_picture/rifmountains.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_atlas_j1"
+		texturefile = "gfx/interface/city_picture/atlas_j1.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_atlas_j2"
+		texturefile = "gfx/interface/city_picture/atlas_j2.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_hautesplaines"
+		texturefile = "gfx/interface/city_picture/hautesplaines.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_ethiopian_highlands_j6"
+		texturefile = "gfx/interface/city_picture/ethiopian_highlands_j6.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_ethiopian_mountains_j"
+		texturefile = "gfx/interface/city_picture/ethiopian_mountains_j.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_guinean_forests_j"
+		texturefile = "gfx/interface/city_picture/guinean_forests_j.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_congo_rainforest_j"
+		texturefile = "gfx/interface/city_picture/congo_rainforest_j.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_midian_j4"
+		texturefile = "gfx/interface/city_picture/midian_j4.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_midian_j6"
+		texturefile = "gfx/interface/city_picture/midian_j6.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_desert_mountains_j"
+		texturefile = "gfx/interface/city_picture/desert_mountains_j.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_combat_terrain_desert"
+		texturefile = "gfx/interface/city_picture/combat_terrain_desert.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_combat_terrain_very_drylands"
+		texturefile = "gfx/interface/city_picture/combat_terrain_very_drylands.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_dry_zagros_j1"
+		texturefile = "gfx/interface/city_picture/dry_zagros_j1.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_dry_zagros_j3"
+		texturefile = "gfx/interface/city_picture/dry_zagros_j3.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_grassy_zagros_j1"
+		texturefile = "gfx/interface/city_picture/grassy_zagros_j1.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_grassy_zagros_j8"
+		texturefile = "gfx/interface/city_picture/grassy_zagros_j8.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_luscious_zagros_j"
+		texturefile = "gfx/interface/city_picture/luscious_zagros_j.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_luscious_zagros_j1"
+		texturefile = "gfx/interface/city_picture/luscious_zagros_j1.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_afghan_j3"
+		texturefile = "gfx/interface/city_picture/afghan_j3.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_arid_mountains_j1"
+		texturefile = "gfx/interface/city_picture/arid_mountains_j1.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_arid_highlands_jfinal"
+		texturefile = "gfx/interface/city_picture/arid_highlands_jfinal.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_kashmir_mountains_j1"
+		texturefile = "gfx/interface/city_picture/kashmir_mountains_j1.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_himalaya"
+		texturefile = "gfx/interface/city_picture/himalaya.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_tibetan_j10"
+		texturefile = "gfx/interface/city_picture/tibetan_j10.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_tibetan_j17"
+		texturefile = "gfx/interface/city_picture/tibetan_j17.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_indian_jungle_j"
+		texturefile = "gfx/interface/city_picture/indian_jungle_j.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_westernghats"
+		texturefile = "gfx/interface/city_picture/westernghats.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_westernghats2"
+		texturefile = "gfx/interface/city_picture/westernghats2.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_bjerge_i_sumatra"
+		texturefile = "gfx/interface/city_picture/bjerge i sumatra.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_borneo_rainforest_j"
+		texturefile = "gfx/interface/city_picture/borneo_rainforest_j.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_chinese_hills"
+		texturefile = "gfx/interface/city_picture/chinese_hills.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_changbai_j1"
+		texturefile = "gfx/interface/city_picture/changbai_j1.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_manchurian_mountains_j"
+		texturefile = "gfx/interface/city_picture/manchurian_mountains_j.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_mongol_mountains_j"
+		texturefile = "gfx/interface/city_picture/mongol_mountains_j.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_combat_terrain_steppe"
+		texturefile = "gfx/interface/city_picture/combat_terrain_steppe.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_japanese_farmland"
+		texturefile = "gfx/interface/city_picture/japanese_farmland.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_japanese_highlands"
+		texturefile = "gfx/interface/city_picture/japanese_highlands.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_australian_woods_j1"
+		texturefile = "gfx/interface/city_picture/australian_woods_j1.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_ural_mountains"
+		texturefile = "gfx/interface/city_picture/ural_mountains.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_combat_terrain_arctic"
+		texturefile = "gfx/interface/city_picture/combat_terrain_arctic.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_combat_terrain_plains"
+		texturefile = "gfx/interface/city_picture/combat_terrain_plains.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_combat_terrain_jungle"
+		texturefile = "gfx/interface/city_picture/combat_terrain_jungle.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_combat_terrain_arctic_ice"
+		texturefile = "gfx/interface/city_picture/combat_terrain_arctic_ice.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_rocky_mountains"
+		texturefile = "gfx/interface/city_picture/rocky_mountains.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_appalachian"
+		texturefile = "gfx/interface/city_picture/appalachian.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_coast_america"
+		texturefile = "gfx/interface/city_picture/coast_america.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_mexican_mountains_j1"
+		texturefile = "gfx/interface/city_picture/mexican_mountains_j1.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_amazon_rainforest_j"
+		texturefile = "gfx/interface/city_picture/amazon_rainforest_j.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_dry_andes_j"
+		texturefile = "gfx/interface/city_picture/dry_andes_j.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_tropical_andes_j"
+		texturefile = "gfx/interface/city_picture/tropical_andes_j.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_landscape_combat_terrain_marsh_mee"
+		texturefile = "gfx/interface/city_picture/combat_terrain_marsh_mee.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_colony_pre_havanna"
+		texturefile = "gfx/interface/city_picture/pre_havanna.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_colony_pre_new_orleans"
+		texturefile = "gfx/interface/city_picture/pre_new_orleans.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_colony_pre_nassau"
+		texturefile = "gfx/interface/city_picture/pre_nassau.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_colony_colony_easter_island"
+		texturefile = "gfx/interface/city_picture/colony_easter_island.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_colony_colony_terrain_arctic"
+		texturefile = "gfx/interface/city_picture/colony_terrain_arctic.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_colony_colony_terrain_arctic_ice"
+		texturefile = "gfx/interface/city_picture/colony_terrain_arctic_ice.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_colony_colony_ural"
+		texturefile = "gfx/interface/city_picture/colony_ural.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_colony_colony_rocky_mountains"
+		texturefile = "gfx/interface/city_picture/colony_rocky_mountains.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_colony_colony_appalachian"
+		texturefile = "gfx/interface/city_picture/colony_appalachian.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_colony_colony_terrain_steppe"
+		texturefile = "gfx/interface/city_picture/colony_terrain_steppe.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_colony_colony_terrain_coast_america"
+		texturefile = "gfx/interface/city_picture/colony_terrain_coast_america.dds"
+	}
+	spriteType = {
+		name = "GFX_EDG_colony_guinean_forests_col_j"
+		texturefile = "gfx/interface/city_picture/guinean_forests_col_j.dds"
 	}
 }

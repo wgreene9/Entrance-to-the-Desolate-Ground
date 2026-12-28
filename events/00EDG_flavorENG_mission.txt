@@ -693,6 +693,7 @@ country_event = { #与阿尔勒国王的谈判
 				}
 				clr_province_flag = po_Holy_Roman_Invasion_province_flag
 			}
+			AEL = { EDG_return_cores_to_existing_countries = yes }
             every_country = {
 				limit = {
 					has_country_flag = po_Holy_Roman_Invasion_country_flag

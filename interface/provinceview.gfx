@@ -3,7 +3,7 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_icon_no_institution"
 		texturefile = "gfx//interface//estates_icons.dds"
-		noOfFrames = 20 #11
+		noOfFrames = 28
 		loadType = "INGAME"
 	}
 
@@ -248,10 +248,6 @@ spriteTypes = {
 		texturefile = "gfx/interface/development_button_base_manpower.dds"
 	}		
 		
-	spriteType = {
-		name = "GFX_transfer_occupation_button"
-		texturefile = "gfx/interface/transfer_occupation_button.dds"
-	}	
 
 	spriteType = {
 		name = "GFX_transfer_occupation_bg"
@@ -457,12 +453,6 @@ spriteTypes = {
 		transparencecheck = yes
 	}
 
-	spriteType = {
-		name = "GFX_provinceview_bg_state"
-		texturefile = "gfx/interface/provinceview_bg_state.dds"
-		loadType = "INGAME"
-		transparencecheck = yes
-	}
 	
 	spriteType = {
 		name = "GFX_provinceview_bg_foreign_large_state"
@@ -1139,7 +1129,7 @@ spriteTypes = {
 	
 	spriteType = {
 		name = "GFX_country_modifier_button"
-		texturefile = "gfx//interface//country_modifier_button.tga"
+		texturefile = "gfx//interface//country_modifier_button.dds"
 		noOfFrames = 1
 		effectFile = "gfx/FX/buttonstate.lua"
 		loadType = "INGAME"

@@ -140,10 +140,6 @@ spriteTypes = {
 		texturefile = "gfx//interface//government_reform_icons//NOV_1.dds"
 	}
 	spriteType = {
-		name = "government_reform_EFY_1"
-		texturefile = "gfx//interface//government_reform_icons//EFY_1.dds"
-	}
-	spriteType = {
 		name = "government_reform_EFY_2"
 		texturefile = "gfx//interface//government_reform_icons//EFY_2.dds"
 	}
@@ -532,10 +528,6 @@ spriteTypes = {
 		texturefile = "gfx//interface//government_reform_icons//HRE_14.dds"
 	}
 	spriteType = {
-		name = "government_reform_SAX_1"
-		texturefile = "gfx//interface//government_reform_icons//SAX_1.dds"
-	}
-	spriteType = {
 		name = "government_reform_SAX_2"
 		texturefile = "gfx//interface//government_reform_icons//SAX_2.dds"
 	}
@@ -634,14 +626,6 @@ spriteTypes = {
 	spriteType = {
 		name = "government_reform_MRK_4"
 		texturefile = "gfx//interface//government_reform_icons//MRK_4.dds"
-	}
-	spriteType = {
-		name = "government_reform_MRK_5"
-		texturefile = "gfx//interface//government_reform_icons//MRK_5.dds"
-	}
-	spriteType = {
-		name = "government_reform_MRK_6"
-		texturefile = "gfx//interface//government_reform_icons//MRK_6.dds"
 	}
 	spriteType = {
 		name = "government_reform_MRK_7"

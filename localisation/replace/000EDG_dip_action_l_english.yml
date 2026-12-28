@@ -1,7 +1,7 @@
 ﻿l_english:
-EDG_entry_DIPLO_PAP:0 "/fYe—R"
-EDG_entry_DIPLO_free_city:0 "/fê1u^"
-EDG_NOT_is_great_power_TOOLTIP:0 "bìNÅV‰˜/f§YR:V§!"
+EDG_entry_DIPLO_PAP:0 "=fYe—R"
+EDG_entry_DIPLO_free_city:0 "=fê1u^"
+EDG_NOT_is_great_power_TOOLTIP:0 "bìNÅV‰˜=f§YR:V§!"
 DIPLO_OPPINION_100_base:0 "úWNx„va?a"
 
 
@@ -286,8 +286,8 @@ EDG_Prohibition_order_action_tooltip:0 "bìNSùRùR¹e˜^§YyYe
 
 EDG_Transforming_into_SAX_march_state_action:0 "lØS:N§Y^ýV›Q‹NÇ‘‘§!"
 EDG_Transforming_into_SAX_march_state_action_title:0 "lØS:N§Y^ýV›Q‹NÇ‘‘§!"
-EDG_Transforming_into_SAX_march_state_action_desc:0 "bìNSO9eØSÖNìN„vIN¡RÿSÖNìNlØS:NbìN„v§Y^ýV›Q‹NÇ‘‘§!0\nå‹^SýVS§Y`S(uY²NsQû|§!ÿFOïSåNÇùR§YD–¸^ýV§!ŒT§Y^y#WWlšj–ãýV§!Ç‘ÖSyršR„v§MY²NLˆ¨R§!·ƒÖSÿvQyr'`N§YkSbýV§!NôÿFOÏk*N§Y^ýV›Q‹NÇ‘‘§!SO˜Y:NbìNÐc›O§M1%§!„v§Y­‹Ãu¦^§!ŒT§M0.02§!„vg¦^§Y^ýV›Q‹N†˜–ˆ§!¹ppe0"
-EDG_Transforming_into_SAX_march_state_action_tooltip:0 "bìNSO9eØSÖNìN„vIN¡RÿSÖNìNlØS:NbìN„v§Y^ýV›Q‹NÇ‘‘§!0\nå‹^SýVS§Y`S(uY²NsQû|§!ÿFOïSåNÇùR§YD–¸^ýV§!ŒT§Y^y#WWlšj–ãýV§!Ç‘ÖSyršR„v§MY²NLˆ¨R§!·ƒÖSÿvQyr'`N§YkSbýV§!NôÿFOÏk*N§Y^ýV›Q‹NÇ‘‘§!SO˜Y:NbìNÐc›O§M1%§!„v§Y­‹Ãu¦^§!ŒT§M0.02§!„vg¦^§Y^ýV›Q‹N†˜–ˆ§!¹ppe0"
+EDG_Transforming_into_SAX_march_state_action_desc:0 "bìNSO9eØSÖNìN„vIN¡RÿSÖNìNlØS:NbìN„v§Y^ýV›Q‹NÇ‘‘§!0\nå‹^SýVS§Y`S(uY²NsQû|§!ÿFOïSåNÇùR§YD–¸^ýV§!ŒT§Y^y1WWlšj–ãýV§!Ç‘ÖSyršR„v§MY²NLˆ¨R§!·ƒÖSÿvQyr'`N§YkSbýV§!NôÿFOÏk*N§Y^ýV›Q‹NÇ‘‘§!SO˜Y:NbìNÐc›O§M1%§!„v§Y­‹Ãu¦^§!ŒT§M0.02§!„vg¦^§Y^ýV›Q‹N†˜–ˆ§!¹ppe0"
+EDG_Transforming_into_SAX_march_state_action_tooltip:0 "bìNSO9eØSÖNìN„vIN¡RÿSÖNìNlØS:NbìN„v§Y^ýV›Q‹NÇ‘‘§!0\nå‹^SýVS§Y`S(uY²NsQû|§!ÿFOïSåNÇùR§YD–¸^ýV§!ŒT§Y^y1WWlšj–ãýV§!Ç‘ÖSyršR„v§MY²NLˆ¨R§!·ƒÖSÿvQyr'`N§YkSbýV§!NôÿFOÏk*N§Y^ýV›Q‹NÇ‘‘§!SO˜Y:NbìNÐc›O§M1%§!„v§Y­‹Ãu¦^§!ŒT§M0.02§!„vg¦^§Y^ýV›Q‹N†˜–ˆ§!¹ppe0"
 EDG_Transforming_into_SAX_march_state_action_alert_tooltip:0 "lØS:N§Y^ýV›Q‹NÇ‘‘§!"
 EDG_Transforming_into_SAX_march_state_action_dialog:0 "ÖNìNSO9eØSbìN„vIN¡RÿSbìNlØS:NÖNìN„v§Y^ýV›Q‹NÇ‘‘§!0"
 
@@ -303,13 +303,13 @@ EDG_LIT_mission_Attracting_immigrants_action_dialog:0 "bìNSæ‰ÑS‹N
 
 EDG_FYM_Purchase_slaves_action:0 "÷‹Bl-pNtY¶–"
 EDG_FYM_Purchase_slaves_action_title:0 "÷‹Bl-pNtY¶–"
-EDG_FYM_Purchase_slaves_action_desc:0 "1uŽNbìNã‰•†Nøv”^„v:g6RÿbìNïSåNTùR¹e§Y-pNtY¶–§!0\nbìNS/eØNùR¹e§MNt^„v6eeQ§!åNbcÖS§YïS(u„vtY¶–§!0\nùR¹e„vÏk*NµNir:N§YtY¶–§!„vwýNSO:NbìNÐc›O§M3§!USMO„v§YïS(u„vtY¶–§!0\n§YèK„6R§!„výV¶RSOôf>PTŽN¥c×SbìN„v÷‹Bl0"
-EDG_FYM_Purchase_slaves_action_tooltip:0 "1uŽNbìNã‰•†Nøv”^„v:g6RÿbìNïSåNTùR¹e§Y-pNtY¶–§!0\nbìNS/eØNùR¹e§MNt^„v6eeQ§!åNbcÖS§YïS(u„vtY¶–§!0\nùR¹e„vÏk*NµNir:N§YtY¶–§!„vwýNSO:NbìNÐc›O§M3§!USMO„v§YïS(u„vtY¶–§!0\n§YèK„6R§!„výV¶RSOôf>PTŽN¥c×SbìN„v÷‹Bl0"
+EDG_FYM_Purchase_slaves_action_desc:0 "1uŽNbìNã‰•†Nøv”^„v:g6RÿbìNïSåNTùR¹e§Y-pNtY¶–§!0\nbìNS=eØNùR¹e§MNt^„v6eeQ§!åNbcÖS§YïS(u„vtY¶–§!0\nùR¹e„vÏk*NµNir:N§YtY¶–§!„vwýNSO:NbìNÐc›O§M3§!USMO„v§YïS(u„vtY¶–§!0\n§YèK„6R§!„výV¶RSOôf>PTŽN¥c×SbìN„v÷‹Bl0"
+EDG_FYM_Purchase_slaves_action_tooltip:0 "1uŽNbìNã‰•†Nøv”^„v:g6RÿbìNïSåNTùR¹e§Y-pNtY¶–§!0\nbìNS=eØNùR¹e§MNt^„v6eeQ§!åNbcÖS§YïS(u„vtY¶–§!0\nùR¹e„vÏk*NµNir:N§YtY¶–§!„vwýNSO:NbìNÐc›O§M3§!USMO„v§YïS(u„vtY¶–§!0\n§YèK„6R§!„výV¶RSOôf>PTŽN¥c×SbìN„v÷‹Bl0"
 EDG_FYM_Purchase_slaves_action_alert_tooltip:0 "÷‹Bl-pNtY¶–"
 EDG_FYM_Purchase_slaves_action_dialog:0 "ÖNìNS(ubìNNt^„v6eeQbcÖSNèRtY¶–ÿåNán³ÖNìN„v?e»l—‰0"
 
-AI_india_25_entry:0 "/fpS¦^ýV¶R"
-AI_Tribal_50_entry:0 "/fèK„6RýV¶R"
+AI_india_25_entry:0 "=fpS¦^ýV¶R"
+AI_Tribal_50_entry:0 "=fèK„6RýV¶R"
 
 EDG_sunni_Caliph_condemns_action:0 "<S>mÈTÌ‘ÑS6RÁˆ"
 EDG_sunni_Caliph_condemns_action_title:0 "<S>mÈTÌ‘ÑS6RÁˆ"
@@ -329,8 +329,8 @@ EDG_shiite_Caliph_condemns_action_dialog:0 "ÖNìNSùRbìNÑS¨RÀN�
 
 EDG_Caliph_Jihad_action:0 "ÑS¨R	TÈT·V"
 EDG_Caliph_Jihad_action_title:0 "ÑS¨R	TÈT·V"
-EDG_Caliph_Jihad_action_desc:0 "1uŽNbìNã‰•†Nøv”^„v:g6RÿbìNïSåNTùR¹eÑS¨R§Y	TÈT·V§!0\nbìNS±‚9§M100§!¹pY²N¹pÿSìbbìNêñT(W…Q„vNÖNìN¥cäX„váOðN[Root.Religion.GetName]„výV¶RS·ƒ—Vˆ”ùRÖNìN„v§Y#Wb§!±Rbt1u0\nbìNÏk”–§M10§!t^ÅNïSÑS¨RN/k	TÈT·V0\nå‚bìNµc6R§Y?–Ôb¯eÈTÌ‘ÑS§!ÿ±HNNÖNìN¥cäX„vNb	g§Y<S>m§!„výV¶RmNS·ƒ—Vˆ”ùRÖNìN„v§Y#Wb§!±Rbt1u0\nå‚bìNµc6R§YÕl‚„›sÈTÌ‘ÑS§!ÿ±HNNÖNìN¥cäX„vNb	g§YÀNöS>m§!„výV¶RmNS·ƒ—Vˆ”ùRÖNìN„v§Y#Wb§!±Rbt1u0"
-EDG_Caliph_Jihad_action_tooltip:0 "1uŽNbìNã‰•†Nøv”^„v:g6RÿbìNïSåNTùR¹eÑS¨R§Y	TÈT·V§!0\nbìNS±‚9§M100§!¹pY²N¹pÿSìbbìNêñT(W…Q„vNÖNìN¥cäX„váOðN[Root.Religion.GetName]„výV¶RS·ƒ—Vˆ”ùRÖNìN„v§Y#Wb§!±Rbt1u0\nbìNÏk”–§M10§!t^ÅNïSÑS¨RN/k	TÈT·V0\nå‚bìNµc6R§Y?–Ôb¯eÈTÌ‘ÑS§!ÿ±HNNÖNìN¥cäX„vNb	g§Y<S>m§!„výV¶RmNS·ƒ—Vˆ”ùRÖNìN„v§Y#Wb§!±Rbt1u0\nå‚bìNµc6R§YÕl‚„›sÈTÌ‘ÑS§!ÿ±HNNÖNìN¥cäX„vNb	g§YÀNöS>m§!„výV¶RmNS·ƒ—Vˆ”ùRÖNìN„v§Y#Wb§!±Rbt1u0"
+EDG_Caliph_Jihad_action_desc:0 "1uŽNbìNã‰•†Nøv”^„v:g6RÿbìNïSåNTùR¹eÑS¨R§Y	TÈT·V§!0\nbìNS±‚9§M100§!¹pY²N¹pÿSìbbìNêñT(W…Q„vNÖNìN¥cäX„váOðN[Root.Religion.GetName]„výV¶RS·ƒ—Vˆ”ùRÖNìN„v§Y1Wb§!±Rbt1u0\nbìNÏk”–§M10§!t^ÅNïSÑS¨RN/k	TÈT·V0\nå‚bìNµc6R§Y?–Ôb¯eÈTÌ‘ÑS§!ÿ±HNNÖNìN¥cäX„vNb	g§Y<S>m§!„výV¶RmNS·ƒ—Vˆ”ùRÖNìN„v§Y1Wb§!±Rbt1u0\nå‚bìNµc6R§YÕl‚„›sÈTÌ‘ÑS§!ÿ±HNNÖNìN¥cäX„vNb	g§YÀNöS>m§!„výV¶RmNS·ƒ—Vˆ”ùRÖNìN„v§Y1Wb§!±Rbt1u0"
+EDG_Caliph_Jihad_action_tooltip:0 "1uŽNbìNã‰•†Nøv”^„v:g6RÿbìNïSåNTùR¹eÑS¨R§Y	TÈT·V§!0\nbìNS±‚9§M100§!¹pY²N¹pÿSìbbìNêñT(W…Q„vNÖNìN¥cäX„váOðN[Root.Religion.GetName]„výV¶RS·ƒ—Vˆ”ùRÖNìN„v§Y1Wb§!±Rbt1u0\nbìNÏk”–§M10§!t^ÅNïSÑS¨RN/k	TÈT·V0\nå‚bìNµc6R§Y?–Ôb¯eÈTÌ‘ÑS§!ÿ±HNNÖNìN¥cäX„vNb	g§Y<S>m§!„výV¶RmNS·ƒ—Vˆ”ùRÖNìN„v§Y1Wb§!±Rbt1u0\nå‚bìNµc6R§YÕl‚„›sÈTÌ‘ÑS§!ÿ±HNNÖNìN¥cäX„vNb	g§YÀNöS>m§!„výV¶RmNS·ƒ—Vˆ”ùRÖNìN„v§Y1Wb§!±Rbt1u0"
 EDG_Caliph_Jihad_action_alert_tooltip:0 "ÑS¨R	TÈT·V"
 EDG_Caliph_Jihad_action_dialog:0 "ÖNìNSùRbìNÑS¨R	TÈT·V0"
 
@@ -391,9 +391,9 @@ EDG_Request_General_action_dialog:0 "bìNS«ˆ0tÖSN*NS›Q0"
 
  EDG_release_subject_action:0 "ÆQ¸‹^SýVìrËz"
  EDG_release_subject_action_title:0 "ÆQ¸‹^SýVìrËz"
- EDG_release_subject_action_desc:0 "ùR¹e/fbìN„v^SýVÿbìNSïSåNêIN>eVTùR¹e„v—RINsQû|ÿÙS±‚9bìN§M10§!¹p§YZg§!0\nùR¹eS·ƒ—V§YìrËz§!ÿv^NbìNbVb§YjPbOS®‹§!0"
- EDG_release_subject_action_tooltip:0 "ùR¹e/fbìN„v^SýVÿbìNSïSåNêIN>eVTùR¹e„v—RINsQû|ÿÙS±‚9bìN§M10§!¹p§YZg§!0\nùR¹eS·ƒ—V§YìrËz§!ÿv^NbìNbVb§YjPbOS®‹§!0"
- EDG_release_subject_action_dialog:0 "bìN/fÖNìN„v^SýVÿbìNS·ƒ—V§YìrËz§!ÿv^NÖNìNbVb§YjPbOS®‹§!0"
+ EDG_release_subject_action_desc:0 "ùR¹e=fbìN„v^SýVÿbìNSïSåNêIN>eVTùR¹e„v—RINsQû|ÿÙS±‚9bìN§M10§!¹p§YZg§!0\nùR¹eS·ƒ—V§YìrËz§!ÿv^NbìNbVb§YjPbOS®‹§!0"
+ EDG_release_subject_action_tooltip:0 "ùR¹e=fbìN„v^SýVÿbìNSïSåNêIN>eVTùR¹e„v—RINsQû|ÿÙS±‚9bìN§M10§!¹p§YZg§!0\nùR¹eS·ƒ—V§YìrËz§!ÿv^NbìNbVb§YjPbOS®‹§!0"
+ EDG_release_subject_action_dialog:0 "bìN=fÖNìN„v^SýVÿbìNS·ƒ—V§YìrËz§!ÿv^NÖNìNbVb§YjPbOS®‹§!0"
 
 
 EDG_Transforming_into_EDG_GSR_mil_vassal_state_action:0 "‰Blb:N‚„›sS†˜0W"
@@ -405,10 +405,10 @@ EDG_Transforming_into_EDG_GSR_mil_vassal_state_action_dialog:0 "ÖNìN‰B
 
 EDG_tribute_to_horde_state_action:0 "T8ngrg/"
 EDG_tribute_to_horde_state_action_title:0 "T8ngrg/"
-EDG_tribute_to_horde_state_action_desc:0 "1uŽNÖNìN/f:V'Y„v8ngrèÏeÿbìN÷‹Blb:NÖNìN„v§Yg/ýV§!0"
-EDG_tribute_to_horde_state_action_tooltip:0 "1uŽNÖNìN/f:V'Y„v8ngrèÏeÿbìN÷‹Blb:NÖNìN„v§Yg/ýV§!0"
+EDG_tribute_to_horde_state_action_desc:0 "1uŽNÖNìN=f:V'Y„v8ngrèÏeÿbìN÷‹Blb:NÖNìN„v§Yg/ýV§!0"
+EDG_tribute_to_horde_state_action_tooltip:0 "1uŽNÖNìN=f:V'Y„v8ngrèÏeÿbìN÷‹Blb:NÖNìN„v§Yg/ýV§!0"
 EDG_tribute_to_horde_state_action_alert_tooltip:0 "T8ngrg/"
-EDG_tribute_to_horde_state_action_dialog:0 "1uŽNbìN/f:V'Y„v8ngrèÏeÿÖNìN÷‹Blb:NbìN„v§Yg/ýV§!0"
+EDG_tribute_to_horde_state_action_dialog:0 "1uŽNbìN=f:V'Y„v8ngrèÏeÿÖNìN÷‹Blb:NbìN„v§Yg/ýV§!0"
 
 
 EDG_HZB_great_conquer_diplomatic_action:0 "yrR'YeQµO"
@@ -486,5 +486,5 @@ EDG_Transforming_vassal_state_into_EDG_catharism_vassal_action_dialog:0 "ÖNì
 
 EDG_Prohibition_order_TO_HRE_MEMBERS_action:0 "ùR^ýVø‹¯O˜^yYeäN"
 EDG_Prohibition_order_TO_HRE_MEMBERS_action_title:0 "ùR^ýVø‹¯O˜^yYeäN"
-EDG_Prohibition_order_TO_HRE_MEMBERS_action_desc:0 "bìNSùRùR¹e˜^§YyYeäN§!0ùR¹eSb×SNšR„vb—îOckÿFOïSýwÇTÍy.nSˆmd–ÙNqVÍT0\nå‚bìN/f§YYe—R§!ÿS±‚9bìN§M100§!¹pY²N¹p0&TRS±‚9bìN§M50§!¹pYe÷^qVÍT›R0"
-EDG_Prohibition_order_TO_HRE_MEMBERS_action_tooltip:0 "bìNSùRùR¹e˜^§YyYeäN§!0ùR¹eSb×SNšR„vb—îOckÿFOïSýwÇTÍy.nSˆmd–ÙNqVÍT0\nå‚bìN/f§YYe—R§!ÿS±‚9bìN§M100§!¹pY²N¹p0&TRS±‚9bìN§M50§!¹pYe÷^qVÍT›R0"
+EDG_Prohibition_order_TO_HRE_MEMBERS_action_desc:0 "bìNSùRùR¹e˜^§YyYeäN§!0ùR¹eSb×SNšR„vb—îOckÿFOïSýwÇTÍy.nSˆmd–ÙNqVÍT0\nå‚bìN=f§YYe—R§!ÿS±‚9bìN§M100§!¹pY²N¹p0&TRS±‚9bìN§M50§!¹pYe÷^qVÍT›R0"
+EDG_Prohibition_order_TO_HRE_MEMBERS_action_tooltip:0 "bìNSùRùR¹e˜^§YyYeäN§!0ùR¹eSb×SNšR„vb—îOckÿFOïSýwÇTÍy.nSˆmd–ÙNqVÍT0\nå‚bìN=f§YYe—R§!ÿS±‚9bìN§M100§!¹pY²N¹p0&TRS±‚9bìN§M50§!¹pYe÷^qVÍT›R0"

@@ -195,10 +195,6 @@ spriteTypes = {
 		texturefile = "gfx//interface//government_mechanics//GFX_mechanic_EDG_FRA_government_3.dds"
 	}
 	spriteType = {
-		name = "GFX_mechanic_EDG_FRA_government"
-		texturefile = "gfx//interface//government_mechanics//mechanic_EDG_FRA_government.dds"
-	}
-	spriteType = {
 		name = "GFX_mechanic_EDG_SAX_Monarchy_government"
 		texturefile = "gfx//interface//government_mechanics//mechanic_EDG_SAX_Monarchy_government.dds"
 	}

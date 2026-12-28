@@ -1,6 +1,7 @@
 EDG_FOI_SPA_generic_mission_tag_trigger = {
     OR = {
 		tag = ASU
+		tag = LON
 		tag = GAL
 		tag = NAV
 		#tag = ADC

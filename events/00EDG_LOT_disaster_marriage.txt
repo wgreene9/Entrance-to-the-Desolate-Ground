@@ -828,6 +828,7 @@ country_event = {#莫大的仁慈
     custom_tooltip = EDG_LOT_disaster_marriage_36_a_tt
 		release_all_possible_countries = yes
 		release_all_subjects = yes
+		EDG_return_cores_to_existing_countries = yes
 		EDG_lost_all_core_effect = yes
     add_government_reform = feudalism_reform
     kill_ruler =  yes

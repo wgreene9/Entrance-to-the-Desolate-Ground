@@ -159,6 +159,7 @@ country_event = {
 				white_peace = root
 				release_all_subjects = yes
 				release_all_possible_countries = yes
+				EDG_return_cores_to_existing_countries = yes
 			}
 		}
 		add_prestige_or_monarch_power = {
@@ -322,6 +323,7 @@ country_event = {
 		PAP = {
 			release_all_subjects = yes
 			release_all_possible_countries = yes
+			EDG_return_cores_to_existing_countries = yes
 		}
 		hidden_effect = {
 			every_country = {

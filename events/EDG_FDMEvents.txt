@@ -684,6 +684,7 @@ country_event = {
 		name = EDG_FDMEvents.25.a
 		release_all_possible_countries = yes
 		release_all_subjects = yes
+		EDG_return_cores_to_existing_countries = yes
 		TUN = {
 			inherit = ROOT
 		}
@@ -707,6 +708,7 @@ country_event = {
 		swap_non_generic_missions = yes
 		release_all_possible_countries = yes
 		release_all_subjects = yes
+		EDG_return_cores_to_existing_countries = yes
 	}
 }
 
@@ -737,6 +739,7 @@ country_event = {
 				}
 			}
 		}
+		EDG_return_cores_to_existing_countries = yes
 	}
 	option = {
 		name = EDG_FDMEvents.26.a
